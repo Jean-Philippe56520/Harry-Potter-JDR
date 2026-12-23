@@ -59,3 +59,15 @@ class PeriodTests(unittest.TestCase):
                 load_attested_periods(records,"1983-12-22")
         with self.assertRaises(ValueError):
             load_attested_periods([row],"1983-10-04")
+
+    def test_documentary_sources(self):
+        from engine.periods import verify_documentary_sources
+        path="campaign/06_JOURNAL.md"
+        ref={"path":path,"quote":"fixture closure"}
+        row={"source":ref,"closure_source":ref}
+        self.assertEqual(verify_documentary_sources([row],{path:"fixture closure"}),[row])
+        for bad in ({}, {path:"different text"}):
+            with self.assertRaises(ValueError):
+                verify_documentary_sources([row],bad)
+        with self.assertRaises(ValueError):
+            verify_documentary_sources([{**row,"closure_source":"fixture"}],{path:"fixture closure"})
