@@ -17,7 +17,7 @@ class CandidateTests(unittest.TestCase):
 
     def test_import(self):
         records = self.validate()
-        self.assertEqual(len(records), 52)
+        self.assertEqual(len(records), 57)
         self.assertEqual(sum("rank" in r["facts"] for r in records.values()), 11)
         self.assertEqual(sum("quidditch_role" in r["facts"] for r in records.values()), 40)
         self.assertTrue(all(r["depth"] is None for r in records.values()))
@@ -35,13 +35,13 @@ class CandidateTests(unittest.TestCase):
     def test_copy(self):
         records = self.validate()
         records.clear()
-        self.assertEqual(len(self.doc["records"]), 52)
+        self.assertEqual(len(self.doc["records"]), 57)
 
     def test_registry_isolation(self):
         from engine.npc_registry import NPCRegistry
         registry = NPCRegistry()
         registry.load_candidates(self.doc, source_blob=self.blob)
-        self.assertEqual(len(registry.candidate_names()), 52)
+        self.assertEqual(len(registry.candidate_names()), 57)
         self.assertEqual(registry.public_identities(), [])
         name = registry.candidate_names()[0]
         record = registry.candidate(name)
@@ -49,4 +49,4 @@ class CandidateTests(unittest.TestCase):
         self.assertTrue(registry.candidate(name)["facts"])
         with self.assertRaises(ValueError):
             registry.load_candidates(self.doc, source_blob=self.blob)
-        self.assertEqual(len(registry.candidate_names()), 52)
+        self.assertEqual(len(registry.candidate_names()), 57)
