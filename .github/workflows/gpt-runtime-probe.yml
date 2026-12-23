@@ -1,0 +1,27 @@
+name: GPT runtime probe
+on:
+  push:
+    branches: [test-gpt-runtime]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Execute actual engine
+        run: |
+          python - <<'PY'
+          from engine.ledger import Ledger
+          from engine.checks import resolve
+          from dataclasses import asdict
+          from unittest.mock import patch
+          import json
+          ledger = Ledger()
+          first = ledger.resolve("gpt-probe-001")
+          restored = Ledger.load(ledger.serialize())
+          with patch("engine.ledger.roll", side_effect=AssertionError("unexpected reroll")):
+              second = restored.resolve("gpt-probe-001")
+          assert first == second
+          print("GPT_RESULT=" + json.dumps({"operation":first.id,"check":asdict(resolve(65,first.result)),"replay_identical":first==second}))
+          PY
