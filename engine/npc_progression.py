@@ -38,3 +38,20 @@ def prepare_period_application(key, expected_head, previous, updated, old_ledger
     if not key.startswith("npc-xp-"):
         raise ValueError("Not an NPC experience operation")
     return prepare_application(key, expected_head, previous, updated, old_ledger, old_operations)
+
+def updated_npc_skill(npc, skill, period, old_score, result, operations, *, as_of):
+    """Prepare a private NPC copy; never mutate the original before publication."""
+    from copy import deepcopy
+    from .operations import validate_operations
+    validate_operations(operations)
+    identity = json.dumps([npc.id, skill, period], ensure_ascii=False)
+    key = "npc-xp-" + sha256(identity.encode()).hexdigest()
+    entry = operations[key]
+    if entry["applied"] or entry["result"] != result:
+        raise ValueError("Invalid or already applied experience")
+    field = "skill:" + skill
+    if npc.current(field) != old_score:
+        raise ValueError("Stale NPC skill")
+    updated = deepcopy(npc)
+    updated.establish(field, result["score"], as_of=as_of, source=key)
+    return updated
