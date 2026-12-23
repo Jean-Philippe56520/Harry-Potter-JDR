@@ -2,15 +2,20 @@ name: GPT runtime probe
 on:
   push:
     branches: [test-gpt-runtime]
-    paths: ['runtime-test/request.json']
+    paths: ['runtime/request.json']
 permissions:
   contents: read
 jobs:
-  execute:
+  probe:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Execute existing JSON CLI
+      - name: Execute existing CLI
         run: |
-          python -m engine.cli < runtime-test/request.json > response.json
-          python -c 'import json; print("GPT_RESULT="+json.dumps(json.load(open("response.json"))))'
+          python -m engine.cli < runtime/request.json > /tmp/result.json
+          python - <<'PY'
+          import json
+          with open('/tmp/result.json') as f:
+              result = json.load(f)
+          print("GPT_RESULT=" + json.dumps(result["result"]))
+          PY
