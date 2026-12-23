@@ -559,5 +559,385 @@
       "reference": "campaign/05_ETAT_ACTUEL.md — SERPENTARD"
     },
     "rules_reference": "campaign/04 — règlement en vigueur"
+  },
+  "quidditch": {
+    "season": "1983-1984",
+    "roster": [
+      {
+        "house": "Serpentard",
+        "position": "Poursuiveur",
+        "name": "Dafydd Merriweather",
+        "year": 6,
+        "reserve": false,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Serpentard",
+        "position": "Poursuiveur",
+        "name": "Iris Fenwick",
+        "year": 6,
+        "reserve": false,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Serpentard",
+        "position": "Poursuiveur",
+        "name": "Benedict Crowhurst",
+        "year": 4,
+        "reserve": false,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Serpentard",
+        "position": "Batteur",
+        "name": "Fenella Avery",
+        "year": 5,
+        "reserve": false,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Serpentard",
+        "position": "Batteur",
+        "name": "Gethin Blount",
+        "year": 6,
+        "reserve": false,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Serpentard",
+        "position": "Gardien et capitaine",
+        "name": "Keir Hallowes",
+        "year": 7,
+        "reserve": false,
+        "captain": true,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Serpentard",
+        "position": "Attrapeur",
+        "name": "Cormac Wylde",
+        "year": 6,
+        "reserve": false,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Serpentard",
+        "position": "Réserve P/G",
+        "name": "William Bletchley",
+        "year": 2,
+        "reserve": true,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Serpentard",
+        "position": "Réserve B",
+        "name": "Théodore Rosier",
+        "year": 2,
+        "reserve": true,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Serpentard",
+        "position": "Réserve A/P",
+        "name": "Iona Darby",
+        "year": 4,
+        "reserve": true,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Gryffondor",
+        "position": "Poursuiveur",
+        "name": "Charlotte Abbott",
+        "year": 2,
+        "reserve": false,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Gryffondor",
+        "position": "Poursuiveur",
+        "name": "Fergus McBride",
+        "year": 7,
+        "reserve": false,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Gryffondor",
+        "position": "Poursuiveur",
+        "name": "Miriam Fenbrook",
+        "year": 5,
+        "reserve": false,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Gryffondor",
+        "position": "Batteur",
+        "name": "Gavin Rookley",
+        "year": 6,
+        "reserve": false,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Gryffondor",
+        "position": "Batteur",
+        "name": "Jago Wicks",
+        "year": 3,
+        "reserve": false,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Gryffondor",
+        "position": "Gardien et capitaine",
+        "name": "Fiona Brackenby",
+        "year": 6,
+        "reserve": false,
+        "captain": true,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Gryffondor",
+        "position": "Attrapeur",
+        "name": "Eleri Morgan",
+        "year": 2,
+        "reserve": false,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Gryffondor",
+        "position": "Réserve A/P",
+        "name": "Owain Bell",
+        "year": 2,
+        "reserve": true,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Gryffondor",
+        "position": "Réserve P/B",
+        "name": "Tamsin Wrenlow",
+        "year": 1,
+        "reserve": true,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Gryffondor",
+        "position": "Réserve G/B",
+        "name": "Hugh Alderwick",
+        "year": 4,
+        "reserve": true,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Serdaigle",
+        "position": "Poursuiveur",
+        "name": "Cressida Malkin",
+        "year": 2,
+        "reserve": false,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Serdaigle",
+        "position": "Poursuiveur",
+        "name": "Hester Marlowby",
+        "year": 4,
+        "reserve": false,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Serdaigle",
+        "position": "Poursuiveur",
+        "name": "Jasper Woodmere",
+        "year": 5,
+        "reserve": false,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Serdaigle",
+        "position": "Batteur",
+        "name": "Duncan Wellingford",
+        "year": 6,
+        "reserve": false,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Serdaigle",
+        "position": "Batteur",
+        "name": "Celia Hartwick",
+        "year": 5,
+        "reserve": false,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Serdaigle",
+        "position": "Gardien et capitaine",
+        "name": "Sabine Fairbairn",
+        "year": 7,
+        "reserve": false,
+        "captain": true,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Serdaigle",
+        "position": "Attrapeur",
+        "name": "Agatha Pembroke",
+        "year": 3,
+        "reserve": false,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Serdaigle",
+        "position": "Réserve A/P",
+        "name": "Lyra Sedgecroft",
+        "year": 1,
+        "reserve": true,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Serdaigle",
+        "position": "Réserve B/G",
+        "name": "Rhys Broomfield",
+        "year": 4,
+        "reserve": true,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Serdaigle",
+        "position": "Réserve P/G",
+        "name": "Mabel Grimbleby",
+        "year": 3,
+        "reserve": true,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Poufsouffle",
+        "position": "Poursuiveur",
+        "name": "Kerenza Bolt",
+        "year": 3,
+        "reserve": false,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Poufsouffle",
+        "position": "Poursuiveur",
+        "name": "Felix Applethwaite",
+        "year": 6,
+        "reserve": false,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Poufsouffle",
+        "position": "Poursuiveur",
+        "name": "Rosemary Cottrell",
+        "year": 4,
+        "reserve": false,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Poufsouffle",
+        "position": "Batteur",
+        "name": "Pippa Hazelbrook",
+        "year": 5,
+        "reserve": false,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Poufsouffle",
+        "position": "Batteur",
+        "name": "Bramwell Pike",
+        "year": 4,
+        "reserve": false,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Poufsouffle",
+        "position": "Gardien et capitaine",
+        "name": "Owen Tanglewood",
+        "year": 6,
+        "reserve": false,
+        "captain": true,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Poufsouffle",
+        "position": "Attrapeur",
+        "name": "Winifred Hatherley",
+        "year": 7,
+        "reserve": false,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Poufsouffle",
+        "position": "Réserve P/B",
+        "name": "Verena Ashfold",
+        "year": 1,
+        "reserve": true,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Poufsouffle",
+        "position": "Réserve A/P",
+        "name": "Niamh Pinewick",
+        "year": 1,
+        "reserve": true,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      },
+      {
+        "house": "Poufsouffle",
+        "position": "Réserve G/B",
+        "name": "Arthur Marshwick",
+        "year": 3,
+        "reserve": true,
+        "captain": false,
+        "availability": "no_new_unavailability_documented"
+      }
+    ],
+    "results": [],
+    "announced_matches": [],
+    "lucius_member": false,
+    "planned_first_match": {
+      "date": "1983-11-05",
+      "houses": [
+        "Serpentard",
+        "Gryffondor"
+      ],
+      "announced": false
+    },
+    "cup_points_policy": "actual_match_points_both_houses_no_win_bonus_no_double_count",
+    "rules_reference": "04; manuel §24.3 p188 et §28 pp200–205",
+    "replacement_policy": "capitaine choisit réserve compatible si vacance; essais si indisponible; règles spécifiques en match",
+    "calendar_status": "prepared_not_announced"
   }
 }
