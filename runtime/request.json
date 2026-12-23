@@ -2,7 +2,7 @@
   "expected_revision": 1,
   "request": {
     "action": "check",
-    "id": "persist-001",
+    "id": "stale-001",
     "threshold": 65
   }
 }
