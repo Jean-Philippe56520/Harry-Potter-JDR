@@ -1,9 +1,8 @@
 {
+  "expected_revision": 0,
   "request": {
     "action": "check",
-    "id": "runtime-002",
+    "id": "persist-001",
     "threshold": 65
-  },
-  "ledger": [],
-  "operations": {}
+  }
 }
