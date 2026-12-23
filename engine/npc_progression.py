@@ -21,3 +21,20 @@ def resolve_period(*, npc_id, skill, period, closed, evidence, score, intelligen
                "intelligence": intelligence, "cap": cap, "eligible": True,
                "secret": True, "evidence": evidence}
     return key, resolve_once(request, ledger, operations)
+
+def prepare_period_resolution(expected_head, documents, old_ledger, old_operations, **kwargs):
+    from copy import deepcopy
+    from .ledger import Ledger
+    from .complete_save import prepare_complete
+    ledger = Ledger.load(old_ledger)
+    operations = deepcopy(old_operations)
+    key, result = resolve_period(ledger=ledger, operations=operations, **kwargs)
+    tx = prepare_complete(key, expected_head, documents, documents,
+                          old_ledger, ledger, old_operations, operations)
+    return key, result, tx
+
+def prepare_period_application(key, expected_head, previous, updated, old_ledger, old_operations):
+    from .session import prepare_application
+    if not key.startswith("npc-xp-"):
+        raise ValueError("Not an NPC experience operation")
+    return prepare_application(key, expected_head, previous, updated, old_ledger, old_operations)
