@@ -1,0 +1,28 @@
+{
+  "revision": 1,
+  "ledger": [
+    {
+      "id": "persist-001",
+      "sides": 100,
+      "result": 69,
+      "secret": false
+    }
+  ],
+  "operations": {
+    "persist-001": {
+      "signature": "dfb2fed019375f8578c4c306bf76bae65ab05e3ba5f96addce0d06fb9ebde9ad",
+      "result": {
+        "threshold": 65,
+        "roll": 69,
+        "outcome": "failure"
+      },
+      "applied": false
+    }
+  },
+  "result": {
+    "threshold": 65,
+    "roll": 69,
+    "outcome": "failure"
+  },
+  "replay": false
+}
