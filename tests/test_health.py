@@ -22,3 +22,10 @@ class HealthTests(unittest.TestCase):
         self.assertEqual(shock_threshold(15),75)
         self.assertEqual(shock_threshold(15,agony=True),45)
         self.assertEqual(unconscious_duration(15),6)
+
+    def test_weekly(self):
+        from unittest.mock import patch
+        from engine.health import weekly_recovery
+        with patch("engine.dice.roll",return_value=3):
+            self.assertEqual(weekly_recovery(Health(9,2),"hospital").hp,8)
+            self.assertEqual(weekly_recovery(Health(9,8),"bed").hp,9)
