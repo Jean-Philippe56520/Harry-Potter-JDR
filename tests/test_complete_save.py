@@ -18,3 +18,10 @@ class CompleteSaveTests(unittest.TestCase):
         self.assertIn(OPERATIONS_PATH,tx.files)
         with self.assertRaises(ValueError):
             prepare_complete("save","a"*40,docs,docs,"[]",ledger,ops,old)
+
+    def test_reject_invalid_registry(self):
+        docs=dict.fromkeys(PATHS,"old")
+        for old,new in (([],{}),({},{"bad":{"signature":"invalid","result":42,"applied":False}})):
+            with self.subTest(old=old,new=new):
+                with self.assertRaises(ValueError):
+                    prepare_complete("save","a"*40,docs,docs,"[]",Ledger(),old,new)
