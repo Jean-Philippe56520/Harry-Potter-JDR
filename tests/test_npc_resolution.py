@@ -14,7 +14,7 @@ class NPCResolutionTests(unittest.TestCase):
         actor.establish("available", True, as_of="1983-10-04", source="fixture")
         self.now = "1983-10-04T12:00"
         self.item = Initiative("test", "actor", "fixture", self.now)
-        self.req = {"id":"npc/test","action":"check","threshold":50,"secret":True}
+        self.req = {"id":"npc-test","action":"check","threshold":50,"secret":True}
         self.args = dict(now=self.now, completed=[], cleared_obstacles=[],
                          expected_head="a"*40, documents=dict.fromkeys(PATHS,"old"),
                          old_ledger="[]", old_operations={})
