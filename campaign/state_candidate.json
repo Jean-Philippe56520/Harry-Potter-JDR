@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "status": "candidate_not_authoritative",
+  "source": {
+    "path": "campaign/05_ETAT_ACTUEL.md",
+    "revision": 40
+  },
+  "time": {
+    "date": "1983-10-04",
+    "period": "dejeuner",
+    "location": "Grande Salle",
+    "school_year": "1983-1984",
+    "scenario": 2
+  },
+  "lucius": {
+    "year": 2,
+    "house": "Serpentard",
+    "rank": "Initié",
+    "hp": 9,
+    "max_hp": 9,
+    "fougue": 0,
+    "max_fougue": 5,
+    "attributes": {
+      "FOR": 8,
+      "CON": 11,
+      "TAI": 7,
+      "INT": 16,
+      "POU": 16,
+      "PER": 13,
+      "APP": 15,
+      "DEX": 12
+    },
+    "skills": {
+      "Astronomie": 28,
+      "Botanique": 23,
+      "DCFM": 21,
+      "Histoire": 23,
+      "Métamorphose": 27,
+      "Potions": 30,
+      "Mauvais sorts": 19,
+      "Vol": 26,
+      "Enchantements": 32,
+      "Acrobatie": 10,
+      "Artisanat": 5,
+      "Athlétisme": 30,
+      "Bagarre": 30,
+      "Bibliothèque": 53,
+      "Commandement": 40,
+      "Connaissance scolaire": 10,
+      "Déguisement": 5,
+      "Discrétion": 30,
+      "Dressage/soin": 12,
+      "Empathie": 45,
+      "Esquive": 45,
+      "Fouille/Ménage": 40,
+      "Langue natale": 70,
+      "Orientation": 20,
+      "Persuasion/Baratin": 59,
+      "Psychologie": 55,
+      "Secourisme": 5,
+      "Survie": 0,
+      "Triche": 0,
+      "Vigilance": 51,
+      "Magie noire": 50,
+      "Connaissance des Moldus": 0,
+      "Culture générale sorciers": 40,
+      "Jeux sorciers": 10,
+      "Latin": 28,
+      "Mythes/légendes": 25,
+      "Connaissance spécialisée illusions": 6,
+      "Animagus": 25,
+      "Occlumancie": 31,
+      "Légilimancie": 26,
+      "Fourchelangue": 20,
+      "Troisième œil": 56
+    },
+    "experience_checks": [
+      "Bibliothèque",
+      "Troisième œil",
+      "Esquive",
+      "Enchantements",
+      "Persuasion/Baratin",
+      "Occlumancie",
+      "Mauvais sorts",
+      "Métamorphose"
+    ],
+    "pending_checks": [
+      "Magie noire"
+    ],
+    "merit": null,
+    "temporary_effects": [],
+    "money": {
+      "personal": {
+        "G": 5,
+        "M": 0,
+        "N": 0
+      },
+      "research": {
+        "G": 10,
+        "M": 0,
+        "N": 0
+      },
+      "annual_allowance_confirmed": null
+    }
+  },
+  "cup": {
+    "Serpentard": 70,
+    "Gryffondor": 30,
+    "Serdaigle": 25,
+    "Poufsouffle": 40
+  },
+  "coverage": "partial; remaining sections stay in source"
+}
