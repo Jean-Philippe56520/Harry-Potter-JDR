@@ -46,3 +46,16 @@ class PeriodTests(unittest.TestCase):
         for week in (0,53,True):
             with self.assertRaises(ValueError):
                 week_bounds("1983-09-01",week)
+
+    def test_attested_loader(self):
+        from engine.periods import load_attested_periods
+        row={"id":"school-1983-p1","start":"1983-09-01","end":"1983-12-21",
+             "source":"fixture","closure_source":"fixture","status":"attested","closed":True}
+        self.assertEqual(load_attested_periods([row],"1983-12-22")[row["id"]],row)
+        self.assertEqual(load_attested_periods([],"1983-10-04"),{})
+        for records in ([{**row,"status":"planning_only"}],[{**row,"closure_source":""}],
+                        [row,row],[row,{**row,"id":"school-1983-p2"}]):
+            with self.assertRaises(ValueError):
+                load_attested_periods(records,"1983-12-22")
+        with self.assertRaises(ValueError):
+            load_attested_periods([row],"1983-10-04")
