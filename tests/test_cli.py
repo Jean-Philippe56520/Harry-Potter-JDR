@@ -55,3 +55,11 @@ class CliTests(unittest.TestCase):
             self.assertEqual(execute(req,ledger)["damage"],3)
             self.assertEqual(execute(req,ledger)["damage"],3)
             self.assertEqual(die.call_count,2)
+
+    def test_innate_and_silent(self):
+        ledger=Ledger()
+        with patch("engine.ledger.roll",return_value=42) as die:
+            self.assertTrue(execute({"action":"innate","id":"i","skill":60},ledger)["success"])
+            self.assertEqual(die.call_count,0)
+            self.assertEqual(execute({"action":"innate","id":"io","skill":60,"opposed":True},ledger)["margin"],18)
+            self.assertEqual(execute({"action":"silent","id":"s","spell":{"skill":80,"penalty":20}},ledger)["threshold"],30)
