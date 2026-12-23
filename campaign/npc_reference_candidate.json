@@ -1,0 +1,411 @@
+{
+  "schema_version": 1,
+  "status": "reference_only_not_active",
+  "source": {
+    "path": "campaign/08_REFERENTIEL_PNJ.md",
+    "blob": "3bb4e43ca2afa0bc55caefbfff0adff94ffdbe54"
+  },
+  "profiles": [
+    {
+      "name": "Adulte humain de référence",
+      "attributes": {
+        "FOR": 11,
+        "CON": 11,
+        "TAI": 11,
+        "PER": 11,
+        "DEX": 11,
+        "INT": 11,
+        "APP": 11,
+        "POU": 11
+      },
+      "reference_values": {
+        "health": "11",
+        "damage_bonus": "0",
+        "idea": "55",
+        "luck": "55",
+        "dexterity": "11",
+        "school": "74/72/70/68/70",
+        "duel": "0",
+        "affinity": "aucune affinité présumée"
+      },
+      "active_state": null,
+      "depth": null
+    },
+    {
+      "name": "Albus Dumbledore",
+      "attributes": {
+        "FOR": 8,
+        "CON": 12,
+        "TAI": 12,
+        "PER": 17,
+        "DEX": 13,
+        "INT": 18,
+        "APP": 16,
+        "POU": 18
+      },
+      "reference_values": {
+        "health": "12",
+        "damage_bonus": "0",
+        "idea": "90",
+        "luck": "90",
+        "dexterity": "13",
+        "school": "100/98/95/85/95",
+        "duel": "+5",
+        "affinity": "E"
+      },
+      "active_state": null,
+      "depth": null
+    },
+    {
+      "name": "Severus Rogue",
+      "attributes": {
+        "FOR": 10,
+        "CON": 13,
+        "TAI": 12,
+        "PER": 16,
+        "DEX": 15,
+        "INT": 18,
+        "APP": 10,
+        "POU": 17
+      },
+      "reference_values": {
+        "health": "13",
+        "damage_bonus": "0",
+        "idea": "90",
+        "luck": "85",
+        "dexterity": "15",
+        "school": "90/85/94/97/90",
+        "duel": "+3",
+        "affinity": "S"
+      },
+      "active_state": null,
+      "depth": null
+    },
+    {
+      "name": "Minerva McGonagall",
+      "attributes": {
+        "FOR": 9,
+        "CON": 13,
+        "TAI": 12,
+        "PER": 16,
+        "DEX": 14,
+        "INT": 17,
+        "APP": 15,
+        "POU": 17
+      },
+      "reference_values": {
+        "health": "13",
+        "damage_bonus": "0",
+        "idea": "85",
+        "luck": "85",
+        "dexterity": "14",
+        "school": "90/98/85/70/87",
+        "duel": "+3",
+        "affinity": "M"
+      },
+      "active_state": null,
+      "depth": null
+    },
+    {
+      "name": "Filius Flitwick",
+      "attributes": {
+        "FOR": 6,
+        "CON": 12,
+        "TAI": 5,
+        "PER": 15,
+        "DEX": 17,
+        "INT": 17,
+        "APP": 13,
+        "POU": 17
+      },
+      "reference_values": {
+        "health": "9",
+        "damage_bonus": "0",
+        "idea": "85",
+        "luck": "85",
+        "dexterity": "17",
+        "school": "98/85/88/70/87",
+        "duel": "+5",
+        "affinity": "E"
+      },
+      "active_state": null,
+      "depth": null
+    },
+    {
+      "name": "Pomona Chourave",
+      "attributes": {
+        "FOR": 11,
+        "CON": 14,
+        "TAI": 12,
+        "PER": 15,
+        "DEX": 12,
+        "INT": 16,
+        "APP": 14,
+        "POU": 15
+      },
+      "reference_values": {
+        "health": "13",
+        "damage_bonus": "0",
+        "idea": "80",
+        "luck": "75",
+        "dexterity": "12",
+        "school": "80/75/60/80/75",
+        "duel": "0",
+        "affinity": "E"
+      },
+      "active_state": null,
+      "depth": null
+    },
+    {
+      "name": "Poppy Pomfresh",
+      "attributes": {
+        "FOR": 9,
+        "CON": 13,
+        "TAI": 11,
+        "PER": 16,
+        "DEX": 14,
+        "INT": 17,
+        "APP": 14,
+        "POU": 16
+      },
+      "reference_values": {
+        "health": "12",
+        "damage_bonus": "0",
+        "idea": "85",
+        "luck": "80",
+        "dexterity": "14",
+        "school": "90/82/65/92/85",
+        "duel": "0",
+        "affinity": "E"
+      },
+      "active_state": null,
+      "depth": null
+    },
+    {
+      "name": "Rolanda Bibine",
+      "attributes": {
+        "FOR": 11,
+        "CON": 13,
+        "TAI": 12,
+        "PER": 16,
+        "DEX": 17,
+        "INT": 13,
+        "APP": 13,
+        "POU": 13
+      },
+      "reference_values": {
+        "health": "13",
+        "damage_bonus": "0",
+        "idea": "65",
+        "luck": "65",
+        "dexterity": "17",
+        "school": "74/70/65/60/72",
+        "duel": "0",
+        "affinity": "E"
+      },
+      "active_state": null,
+      "depth": null
+    },
+    {
+      "name": "Irma Pince",
+      "attributes": {
+        "FOR": 8,
+        "CON": 10,
+        "TAI": 10,
+        "PER": 16,
+        "DEX": 11,
+        "INT": 15,
+        "APP": 9,
+        "POU": 13
+      },
+      "reference_values": {
+        "health": "10",
+        "damage_bonus": "0",
+        "idea": "75",
+        "luck": "65",
+        "dexterity": "11",
+        "school": "72/66/60/65/68",
+        "duel": "0",
+        "affinity": "E"
+      },
+      "active_state": null,
+      "depth": null
+    },
+    {
+      "name": "Rubeus Hagrid (demi-géant)",
+      "attributes": {
+        "FOR": 20,
+        "CON": 18,
+        "TAI": 21,
+        "PER": 11,
+        "DEX": 9,
+        "INT": 12,
+        "APP": 10,
+        "POU": 12
+      },
+      "reference_values": {
+        "health": "20",
+        "damage_bonus": "+2d6",
+        "idea": "60",
+        "luck": "60",
+        "dexterity": "9",
+        "school": "—",
+        "duel": "0",
+        "affinity": "—"
+      },
+      "active_state": null,
+      "depth": null
+    },
+    {
+      "name": "Argus Rusard (Cracmol)",
+      "attributes": {
+        "FOR": 9,
+        "CON": 10,
+        "TAI": 11,
+        "PER": 13,
+        "DEX": 10,
+        "INT": 11,
+        "APP": 9,
+        "POU": 10
+      },
+      "reference_values": {
+        "health": "11",
+        "damage_bonus": "0",
+        "idea": "55",
+        "luck": "50",
+        "dexterity": "10",
+        "school": "—",
+        "duel": "0",
+        "affinity": "—"
+      },
+      "active_state": null,
+      "depth": null
+    },
+    {
+      "name": "Cuthbert Binns (fantôme)",
+      "attributes": {
+        "FOR": 0,
+        "CON": 0,
+        "TAI": 11,
+        "PER": 10,
+        "DEX": 10,
+        "INT": 15,
+        "APP": 9,
+        "POU": 13
+      },
+      "reference_values": {
+        "health": "EX 13",
+        "damage_bonus": "—",
+        "idea": "75",
+        "luck": "65",
+        "dexterity": "10",
+        "school": "—",
+        "duel": "—",
+        "affinity": "—"
+      },
+      "active_state": null,
+      "depth": null
+    },
+    {
+      "name": "Auror expérimenté (type)",
+      "attributes": {
+        "FOR": 13,
+        "CON": 14,
+        "TAI": 13,
+        "PER": 16,
+        "DEX": 16,
+        "INT": 15,
+        "APP": 13,
+        "POU": 16
+      },
+      "reference_values": {
+        "health": "14",
+        "damage_bonus": "+1d3",
+        "idea": "75",
+        "luck": "80",
+        "dexterity": "16",
+        "school": "88/78/92/65/92",
+        "duel": "+4",
+        "affinity": "S"
+      },
+      "active_state": null,
+      "depth": null
+    },
+    {
+      "name": "Alastor Maugrey (référence)",
+      "attributes": {
+        "FOR": 13,
+        "CON": 15,
+        "TAI": 13,
+        "PER": 17,
+        "DEX": 15,
+        "INT": 16,
+        "APP": 12,
+        "POU": 17
+      },
+      "reference_values": {
+        "health": "14",
+        "damage_bonus": "+1d3",
+        "idea": "80",
+        "luck": "85",
+        "dexterity": "15",
+        "school": "92/82/95/70/95",
+        "duel": "+5",
+        "affinity": "S"
+      },
+      "active_state": null,
+      "depth": null
+    },
+    {
+      "name": "Lucius Malefoy (référence)",
+      "attributes": {
+        "FOR": 10,
+        "CON": 12,
+        "TAI": 13,
+        "PER": 14,
+        "DEX": 14,
+        "INT": 15,
+        "APP": 16,
+        "POU": 16
+      },
+      "reference_values": {
+        "health": "13",
+        "damage_bonus": "0",
+        "idea": "75",
+        "luck": "80",
+        "dexterity": "14",
+        "school": "82/78/87/68/80",
+        "duel": "+3",
+        "affinity": "S"
+      },
+      "active_state": null,
+      "depth": null
+    },
+    {
+      "name": "Sorcier noir de haut niveau (type)",
+      "attributes": {
+        "FOR": 10,
+        "CON": 13,
+        "TAI": 12,
+        "PER": 15,
+        "DEX": 15,
+        "INT": 17,
+        "APP": 14,
+        "POU": 17
+      },
+      "reference_values": {
+        "health": "13",
+        "damage_bonus": "0",
+        "idea": "85",
+        "luck": "85",
+        "dexterity": "15",
+        "school": "88/82/94/75/90",
+        "duel": "+4",
+        "affinity": "S"
+      },
+      "active_state": null,
+      "depth": null
+    }
+  ],
+  "policy": "05 puis faits dates 06 priment; 09 pour complements prives; aucune valeur active deduite de la base; profondeur A/B/C a confirmer"
+}
