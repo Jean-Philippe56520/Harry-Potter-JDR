@@ -64,6 +64,44 @@ def execute(request, ledger):
             raise ValueError("Annee invalide")
         value=ledger.resolve(request["id"],6 if year<=2 else 4,secret=request.get("secret",False)).result
         return {"gain":value+int(year<=4)}
+    if action=="extreme":
+        from .extreme import Formula
+        penalty=Formula(**request["formula"]).penalty(**request.get("mastery",{}))
+        return execute({**request,"action":"spell","spell":{**request["spell"],"penalty":penalty}},ledger)
+    if action=="initiative_fougue":
+        from .duel import Initiative
+        from .fougue import validate
+        points=request["points"]
+        validate(points)
+        if not points:
+            raise ValueError("Fougue insuffisante")
+        previous=Initiative(**request["previous"])
+        value=ledger.resolve(request["id"],6,secret=request.get("secret",False)).result
+        return {"initiative":asdict(Initiative(previous.priority,previous.score-previous.die+value+2,value)),"remaining":points-1}
+    if action in ("damage","recover","weekly_recovery"):
+        from .health import Health,damage,recover
+        from dataclasses import replace
+        state=Health(**request["health"])
+        if action=="damage":
+            state,shock=damage(state,**request["options"])
+            return {"health":asdict(state),"shock":shock,"status":state.status}
+        if action=="recover":
+            state=recover(state,**request["options"])
+        else:
+            mode=request["mode"]
+            if mode not in ("normal","bed","hospital"):
+                raise ValueError("Mode invalide")
+            if state.status!="dead" and state.hp<state.maximum:
+                key=request["id"]
+                secret=request.get("secret",False)
+                gain=ledger.resolve(key+"/1",6 if mode=="bed" else 3,secret=secret).result
+                if mode=="hospital":
+                    gain+=ledger.resolve(key+"/2",3,secret=secret).result
+                state=replace(state,hp=min(state.maximum,state.hp+gain))
+        return {"health":asdict(state),"status":state.status}
+    if action=="protection_duration":
+        value=ledger.resolve(request["id"],8,secret=request.get("secret",False)).result
+        return {"hours":value+(4 if request.get("extreme",False) else 2)}
     raise ValueError("Action inconnue")
 
 def main():
