@@ -47,3 +47,32 @@ class NPCProgressionTests(unittest.TestCase):
         self.ops[key]["applied"] = True
         with self.assertRaises(ValueError):
             update()
+
+    def test_atomic_skill_application(self):
+        import json
+        from engine.npc import NPC
+        from engine.npc_progression import prepare_skill_application
+        from engine.persistence import PATHS
+        from engine.complete_save import OPERATIONS_PATH
+        from engine.save import LEDGER_PATH
+        npc = NPC("test", "Synthetic", "A")
+        npc.establish("skill:skill", 40, as_of="1983-01-01", source="fixture")
+        with patch("engine.ledger.roll", side_effect=[80, 6]):
+            key, result = resolve_period(**self.args)
+        kwargs = dict(as_of="1983-01-02", expected_head="a"*40,
+                      documents=dict.fromkeys(PATHS, "synthetic"),
+                      old_ledger=self.ledger.serialize(), old_operations=self.ops)
+        tx = prepare_skill_application(npc, "skill", "p1", 40, result, **kwargs)
+        record_path = "campaign/private/npc_records/test.json"
+        self.assertEqual(set(tx.files), set(PATHS) | {OPERATIONS_PATH, LEDGER_PATH, record_path})
+        record = json.loads(tx.files[record_path])
+        self.assertEqual(record["active"]["skill:skill"]["value"], 45)
+        self.assertEqual(record["active"]["skill:skill"]["source"], key)
+        self.assertEqual(npc.current("skill:skill"), 40)
+        self.assertFalse(self.ops[key]["applied"])
+        persisted = json.loads(tx.files[OPERATIONS_PATH])
+        self.assertTrue(persisted[key]["applied"])
+        self.assertEqual(tx.files[LEDGER_PATH], kwargs["old_ledger"])
+        with self.assertRaises(ValueError):
+            prepare_skill_application(npc, "skill", "p1", 40, result,
+                                      **{**kwargs, "old_operations": persisted})
