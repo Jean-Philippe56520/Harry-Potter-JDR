@@ -26,3 +26,13 @@ class CliTests(unittest.TestCase):
             self.assertEqual(execute(req,ledger)["die"],3)
             self.assertEqual(execute({"action":"learning","id":"l","learning":{"intelligence":16,"penalty":20}},ledger)["threshold"],60)
             self.assertEqual(die.call_count,3)
+
+    def test_progression_and_fougue(self):
+        ledger=Ledger()
+        with patch("engine.ledger.roll",side_effect=[42,80,4,3]) as die:
+            self.assertEqual(execute({"action":"fougue","id":"f","points":2},ledger),{"remaining":1,"original":42,"reversed":24})
+            req={"action":"experience","id":"xp","score":50,"intelligence":16,"cap":80,"eligible":True}
+            self.assertEqual(execute(req,ledger)["gain"],5)
+            self.assertEqual(execute(req,ledger)["score"],55)
+            self.assertEqual(execute({"action":"school_period","id":"school","years_taught":3},ledger)["gain"],4)
+            self.assertEqual(die.call_count,4)
