@@ -21,3 +21,11 @@ class OperationTests(unittest.TestCase):
     def test_reserved_separator(self):
         with self.assertRaises(ValueError):
             resolve_once({"id":"one/check","action":"roll"},Ledger(),{})
+
+    def test_invalid_registry_before_roll(self):
+        req={"id":"new","action":"roll"}
+        for ops in ([], {"bad":{"signature":"x","result":42,"applied":False}}, {"bad":{"signature":"a"*64,"result":42,"applied":1}}, {"bad/key":{"signature":"a"*64,"result":42,"applied":False}}):
+            with self.subTest(ops=ops), patch("engine.ledger.roll") as die:
+                with self.assertRaises(ValueError):
+                    resolve_once(req,Ledger(),ops)
+                die.assert_not_called()
