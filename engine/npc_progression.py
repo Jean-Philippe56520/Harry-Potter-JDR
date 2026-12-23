@@ -52,6 +52,8 @@ def updated_npc_skill(npc, skill, period, old_score, result, operations, *, as_o
     field = "skill:" + skill
     if npc.current(field) != old_score:
         raise ValueError("Stale NPC skill")
+    if result['score'] - result['gain'] != old_score:
+        raise ValueError('Experience baseline mismatch')
     updated = deepcopy(npc)
     updated.establish(field, result["score"], as_of=as_of, source=key)
     return updated
@@ -80,3 +82,11 @@ def prepare_skill_application(npc, skill, period, old_score, result, *, as_of,
     files = {**tx.files, path: json.dumps(asdict(updated), ensure_ascii=False,
                                          sort_keys=True, allow_nan=False)}
     return Save(tx.operation_id, tx.expected_head, MappingProxyType(files))
+
+
+def prepare_calendar_resolution(expected_head, documents, old_ledger, old_operations, *, calendar, as_of, period, evidence, **kwargs):
+    """Campaign entry point: validate sourced chronology before resolving any dice."""
+    from .periods import validate_period
+    validate_period(period, calendar, as_of, evidence)
+    return prepare_period_resolution(expected_head, documents, old_ledger, old_operations,
+                                     period=period, evidence=evidence, closed=True, **kwargs)
