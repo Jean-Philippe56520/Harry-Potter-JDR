@@ -17,3 +17,7 @@ class OperationTests(unittest.TestCase):
         mark_applied("one",ops)
         with self.assertRaises(ValueError):
             mark_applied("one",ops)
+
+    def test_reserved_separator(self):
+        with self.assertRaises(ValueError):
+            resolve_once({"id":"one/check","action":"roll"},Ledger(),{})
