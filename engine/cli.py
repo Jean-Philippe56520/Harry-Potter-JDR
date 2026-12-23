@@ -114,8 +114,10 @@ def execute(request, ledger):
 def main():
     request=json.load(sys.stdin)
     ledger=Ledger.load(json.dumps(request["ledger"]))
-    result=execute(request["request"],ledger)
-    json.dump({"result":result,"ledger":json.loads(ledger.serialize())},sys.stdout)
+    from .operations import resolve_once
+    operations=request["operations"]
+    result=resolve_once(request["request"],ledger,operations)
+    json.dump({"result":result,"ledger":json.loads(ledger.serialize()),"operations":operations},sys.stdout,allow_nan=False)
 
 if __name__=="__main__":
     main()
