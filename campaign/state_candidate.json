@@ -939,5 +939,212 @@
     "rules_reference": "04; manuel §24.3 p188 et §28 pp200–205",
     "replacement_policy": "capitaine choisit réserve compatible si vacance; essais si indisponible; règles spécifiques en match",
     "calendar_status": "prepared_not_announced"
+  },
+  "schedule": {
+    "weekday_convention": "ISO Monday=1",
+    "recurring": [
+      {
+        "activity": "Wren",
+        "days": [
+          1,
+          4
+        ],
+        "start": "17:00",
+        "end": "18:00",
+        "status": "habitual_adjustable"
+      },
+      {
+        "activity": "Wren",
+        "days": [
+          7
+        ],
+        "start": "14:00",
+        "end": "15:00",
+        "status": "habitual_adjustable"
+      },
+      {
+        "activity": "Ancrage de conscience",
+        "days": [
+          2,
+          4,
+          7
+        ],
+        "start": "20:00",
+        "end": "21:00",
+        "status": "habitual_adjustable"
+      },
+      {
+        "activity": "Cornelius",
+        "days": [
+          2
+        ],
+        "start": "17:00",
+        "end": "18:00",
+        "status": "habitual_adjustable"
+      },
+      {
+        "activity": "Flitwick",
+        "days": [
+          4
+        ],
+        "start": "16:00",
+        "end": "16:45",
+        "status": "habitual_adjustable"
+      },
+      {
+        "activity": "Cecily recherche et BUSE",
+        "days": [
+          3,
+          6
+        ],
+        "start": "17:00",
+        "end": "19:00",
+        "status": "habitual_adjustable"
+      },
+      {
+        "activity": "Rogue / Cecily",
+        "days": [
+          5
+        ],
+        "start": "17:00",
+        "end": "19:00",
+        "status": "conditional"
+      },
+      {
+        "activity": "Phaedra entraînement",
+        "days": [
+          6
+        ],
+        "start": "11:30",
+        "end": "12:30",
+        "status": "habitual_adjustable"
+      },
+      {
+        "activity": "Abracadabra contre-malédictions",
+        "days": [
+          1,
+          3
+        ],
+        "start": "20:00",
+        "end": "21:00",
+        "status": "habitual_adjustable"
+      },
+      {
+        "activity": "Nouveaux sorts",
+        "days": [
+          2,
+          5
+        ],
+        "start": "21:00",
+        "end": "22:00",
+        "status": "habitual_adjustable"
+      },
+      {
+        "activity": "Animagus",
+        "days": [
+          6
+        ],
+        "start": "10:00",
+        "end": "11:00",
+        "status": "habitual_adjustable"
+      },
+      {
+        "activity": "Fourchelangue",
+        "days": [
+          7
+        ],
+        "start": "10:00",
+        "end": "10:30",
+        "status": "habitual_adjustable"
+      },
+      {
+        "activity": "Coordination groupe",
+        "days": [
+          6
+        ],
+        "start": "12:30",
+        "end": "12:45",
+        "status": "habitual_adjustable"
+      },
+      {
+        "activity": "MMM",
+        "days": [
+          6
+        ],
+        "start": "14:00",
+        "end": "16:00",
+        "status": "reconfirm"
+      }
+    ],
+    "weekly_hours": {
+      "ancrage": 4,
+      "ancrage_included_in_wren": 1,
+      "contre_maledictions": 2,
+      "nouveaux_sorts": 2
+    },
+    "deadlines": [
+      {
+        "date": "1983-10-04",
+        "period": "soir",
+        "activity": "Fond Coupe",
+        "status": "pending"
+      },
+      {
+        "date": "1983-10-05",
+        "activity": "Décision promotion attendue",
+        "status": "pending"
+      },
+      {
+        "date": "1983-10-05",
+        "activity": "Préparer notes Cecily",
+        "status": "planned"
+      },
+      {
+        "date": "1983-10-06",
+        "time": "16:00",
+        "activity": "Essai Mobilicorpus multiple supervisé",
+        "participants": [
+          "Flitwick",
+          "Charlotte",
+          "Edmund"
+        ],
+        "status": "planned"
+      },
+      {
+        "relative": "prochain cours DCFM",
+        "activity": "Relancer Calder",
+        "status": "pending"
+      },
+      {
+        "relative": "avant Toussaint",
+        "activity": "Rapport Béatrix",
+        "status": "pending"
+      },
+      {
+        "relative": "Noël",
+        "activity": "Restitution Abracadabra et bilan règlement",
+        "status": "pending"
+      },
+      {
+        "relative": "deuxième période",
+        "activity": "Choisir deux options scolaires",
+        "status": "pending"
+      },
+      {
+        "relative": "offre écrite attendue",
+        "activity": "Wycliffe",
+        "status": "pending"
+      },
+      {
+        "date": "1983-11-05",
+        "activity": "Premier match Quidditch S/G",
+        "status": "prepared_not_announced"
+      }
+    ],
+    "conditional": [
+      "Hagrid dimanche selon disponibilité",
+      "Charlotte selon disponibilité"
+    ],
+    "policy": "déplacer si obligations ou événements; aucun progrès automatique; échéances privées à vérifier séparément"
   }
 }
