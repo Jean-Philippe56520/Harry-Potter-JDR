@@ -39,5 +39,54 @@
   "first_week": 1,
   "absolute_dates": null,
   "closure_status": null,
-  "notes": "Week ranges inclusive; absolute dates and closure require campaign chronology and v1.12 verification. No narrative triggers."
+  "notes": "Week ranges inclusive; absolute dates and closure require campaign chronology and v1.12 verification. No narrative triggers.",
+  "projection_1983_1984": {
+    "anchor": "1983-09-01",
+    "source": "campaign/06_JOURNAL.md: Année2 commencée jeudi 1er septembre 1983",
+    "status": "planning_only",
+    "experience": [
+      {
+        "week": 16,
+        "window": [
+          "1983-12-15",
+          "1983-12-21"
+        ],
+        "closed": false
+      },
+      {
+        "week": 31,
+        "window": [
+          "1984-03-29",
+          "1984-04-04"
+        ],
+        "closed": false
+      },
+      {
+        "week": 46,
+        "window": [
+          "1984-07-12",
+          "1984-07-18"
+        ],
+        "closed": false
+      }
+    ],
+    "holidays": {
+      "christmas": [
+        "1983-12-22",
+        "1984-01-04"
+      ],
+      "easter": [
+        "1984-04-05",
+        "1984-04-18"
+      ],
+      "summer": [
+        "1984-07-19",
+        "1984-08-29"
+      ]
+    },
+    "exams": [
+      "1984-06-21",
+      "1984-07-11"
+    ]
+  }
 }
