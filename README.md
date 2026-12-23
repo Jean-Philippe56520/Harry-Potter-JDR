@@ -14,14 +14,14 @@ Les 13 documents importés sont dans `campaign/`. `campaign/05_ETAT_ACTUEL.md` r
 
 ## Avancement de la migration — 23 décembre 2026
 
-Dernier contrôle CI confirmé : exécution 83, succès, commit 4fa6d9b. Raccord du registre candidat ajouté ensuite, validation CI en attente. Le raccord PNJ utilise désormais des identifiants compatibles avec le registre transactionnel.
+Dernier contrôle CI confirmé pour le raccord candidat : exécution 85, succès. Test distant GPT/Python : exécution 51457930788, succès sur test-gpt-runtime (734255f). Le raccord PNJ utilise désormais des identifiants compatibles avec le registre transactionnel.
 
 | Chantier | État | Reste à faire |
 |---|---|---|
 | 1. Inventaire | Réalisé | Contrôle final des sources et références |
 | 2. Mécaniques | Modules et tests existants | Audit exhaustif v1.12/04, dons, plafonds, apprentissages, intégration et confidentialité CLI |
 | 3. État structuré | Candidat rev40, validation structurelle | Comparaison sémantique complète, champs inconnus, validation explicite |
-| 4. PNJ | 29 références, 51 états individuels candidats, validation testée, registre candidat isolé (CI en attente), sélection d'initiatives, raccord transactionnel testé | compléter les états individuels, profils privés, conflits, objectifs, cohortes, prodiges et progression |
+| 4. PNJ | 29 références, 51 états individuels candidats, validation testée, registre candidat isolé (CI réussie), sélection d'initiatives, raccord transactionnel testé | compléter les états individuels, profils privés, conflits, objectifs, cohortes, prodiges et progression |
 | 5. Temps et événements | Planning documentaire | Moteur chronologique, échéances conditionnelles, arrêt avant choix PJ, Quidditch, scénario annuel |
 | 6. Sauvegarde | Transactions et test GitHub sur branche isolée | Intégration réelle bout en bout, reprise après interruption, validation des révisions, restauration et contrôle de confidentialité |
 | 7. Interface MJ | CLI mécanique partielle | Interface unifiée de reprise, état, résolution, PNJ, avance, apprentissage, sauvegarde et audit |
@@ -38,11 +38,15 @@ Dernier contrôle CI confirmé : exécution 83, succès, commit 4fa6d9b. Raccord
 - `docs/SAUVEGARDE.md` : protocole transactionnel.
 - Branche `test-sauvegarde-atomique` : simulation isolée, pas de fusion des données fictives.
 
-## Priorités suivantes
-1. Importer les états individuels attestés et les données privées sans les exposer.
-2. Implémenter les cohortes et transitions selon A7 et les probabilités de prodiges déjà validées.
-3. Construire le moteur temporel et ses arrêts obligatoires.
-4. Achever l'audit mécanique et sémantique, puis intégrer la persistance et l'interface MJ.
-5. Recette isolée, validation utilisateur et bascule seulement après succès.
+## Priorités suivantes — architecture minimale
+1. Réutiliser la CLI Python et un workflow GitHub Actions unique : demande JSON, réponse JSON. Vérifier le déclenchement disponible via le connecteur (aucune commande dispatch dédiée identifiée), mesurer la latence et éviter toute modification du code par action.
+2. Tester la persistance et l'idempotence entre exécutions indépendantes, sur branche isolée, avec contrôle de révision et publication atomique.
+3. Finaliser les PNJ : structurer les sources privées attestées, cohortes, transitions A7, prodiges et progression.
+4. Construire le moteur temporel et ses arrêts obligatoires.
+5. Achever l'audit mécanique v1.12/A1-A7 et la comparaison sémantique de la révision 40.
+6. Recette isolée de sessions complètes, reprise après interruption, confidentialité et fonctionnement Instant.
+7. Validation utilisateur explicite, instructions projet et bascule.
+
+Test de faisabilité : le workflow isolé a exécuté les modules réels ledger/checks et renvoyé un résultat JSON lu par GPT ; rejeu après sérialisation sans nouveau jet confirmé. La persistance entre runs et la latence totale restent à valider. Aucun serveur, base externe ou interface graphique tant qu'un besoin démontré ne le justifie. Regrouper les mécaniques indépendantes lorsque possible, sans franchir une décision du joueur.
 
 Aucune progression fictive, aucun résultat ancien rejoué, aucune nouvelle règle pendant ces travaux. Le dépôt privé ne dispense pas de séparer les sorties publiques des données MJ. Ne pas considérer un test unitaire réussi comme une validation de la campagne complète.
