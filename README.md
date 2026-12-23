@@ -14,14 +14,14 @@ Les 13 documents importés sont dans `campaign/`. `campaign/05_ETAT_ACTUEL.md` r
 
 ## Avancement de la migration — 23 décembre 2026
 
-Dernier contrôle CI confirmé : exécution 81, succès, commit 523b04f. Le raccord PNJ utilise désormais des identifiants compatibles avec le registre transactionnel.
+Dernier contrôle CI confirmé : exécution 83, succès, commit 4fa6d9b. Raccord du registre candidat ajouté ensuite, validation CI en attente. Le raccord PNJ utilise désormais des identifiants compatibles avec le registre transactionnel.
 
 | Chantier | État | Reste à faire |
 |---|---|---|
 | 1. Inventaire | Réalisé | Contrôle final des sources et références |
 | 2. Mécaniques | Modules et tests existants | Audit exhaustif v1.12/04, dons, plafonds, apprentissages, intégration et confidentialité CLI |
 | 3. État structuré | Candidat rev40, validation structurelle | Comparaison sémantique complète, champs inconnus, validation explicite |
-| 4. PNJ | 29 références, modèle, registre, sélection d'initiatives, raccord transactionnel testé | identités actives, profils privés, conflits, objectifs, cohortes, prodiges et progression |
+| 4. PNJ | 29 références, 51 états individuels candidats, validation testée, registre candidat isolé (CI en attente), sélection d'initiatives, raccord transactionnel testé | compléter les états individuels, profils privés, conflits, objectifs, cohortes, prodiges et progression |
 | 5. Temps et événements | Planning documentaire | Moteur chronologique, échéances conditionnelles, arrêt avant choix PJ, Quidditch, scénario annuel |
 | 6. Sauvegarde | Transactions et test GitHub sur branche isolée | Intégration réelle bout en bout, reprise après interruption, validation des révisions, restauration et contrôle de confidentialité |
 | 7. Interface MJ | CLI mécanique partielle | Interface unifiée de reprise, état, résolution, PNJ, avance, apprentissage, sauvegarde et audit |
@@ -33,6 +33,7 @@ Dernier contrôle CI confirmé : exécution 81, succès, commit 523b04f. Le racc
 - `tests/` : tests Python exécutés par GitHub Actions.
 - `campaign/state_candidate.json` : candidat non autoritatif, issu de la révision 40.
 - `campaign/npc_reference_candidate.json` : références historiques uniquement, aucune présence ou valeur active implicite.
+- `campaign/private/npc_active_candidate.json` : 51 identités attestées, sans activation ni profondeur déduite.
 - `campaign/private/` : registres privés des nouvelles opérations et des jets, sans reconstruction fictive du passé.
 - `docs/SAUVEGARDE.md` : protocole transactionnel.
 - Branche `test-sauvegarde-atomique` : simulation isolée, pas de fusion des données fictives.
