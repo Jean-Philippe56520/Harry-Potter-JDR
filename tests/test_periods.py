@@ -35,3 +35,14 @@ class PeriodTests(unittest.TestCase):
         with patch("engine.ledger.roll",side_effect=[80,6]):
             _, result, _ = prepare_calendar_resolution("a"*40,docs,"[]",{},**{**args,"as_of":"1983-03-01"})
         self.assertEqual(result["score"],45)
+
+    def test_projected_weeks_never_close(self):
+        from engine.periods import week_bounds, project_experience_deadlines
+        self.assertEqual(week_bounds("1983-09-01",1),("1983-09-01","1983-09-07"))
+        self.assertEqual(week_bounds("1983-09-01",16),("1983-12-15","1983-12-21"))
+        rows=project_experience_deadlines("1983-09-01",{"experience_weeks":[16,31,46]},source="fixture")
+        self.assertEqual([x["week"] for x in rows],[16,31,46])
+        self.assertTrue(all(x["closed"] is False for x in rows))
+        for week in (0,53,True):
+            with self.assertRaises(ValueError):
+                week_bounds("1983-09-01",week)
