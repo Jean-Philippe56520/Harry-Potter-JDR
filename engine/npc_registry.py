@@ -1,11 +1,13 @@
 """Registry with explicit identity binding; no automatic activation."""
 from copy import deepcopy
 from engine.npc import NPC
+from engine.npc_candidate import validate_candidate
 
 class NPCRegistry:
     def __init__(self):
         self._records = {}
         self._references = {}
+        self._candidates = {}
 
     def load_references(self, document):
         if document.get("status") != "reference_only_not_active":
@@ -37,3 +39,15 @@ class NPCRegistry:
 
     def reference_names(self):
         return tuple(sorted(self._references))
+
+    def load_candidates(self, document, *, source_blob, revision=40):
+        pending = validate_candidate(document, source_blob=source_blob, revision=revision)
+        if self._candidates.keys() & pending.keys():
+            raise ValueError("Duplicate candidate identity")
+        self._candidates.update(pending)
+
+    def candidate(self, name):
+        return deepcopy(self._candidates[name.casefold()])
+
+    def candidate_names(self):
+        return tuple(sorted(record["name"] for record in self._candidates.values()))
