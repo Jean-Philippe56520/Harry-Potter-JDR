@@ -416,5 +416,148 @@
     "Serdaigle": 25,
     "Poufsouffle": 40
   },
-  "coverage": "partial; remaining sections stay in source"
+  "coverage": "partial; remaining sections stay in source",
+  "slytherin": {
+    "as_of": "1983-10-04",
+    "coverage": "attested roster only",
+    "members": [
+      {
+        "name": "Victoria Burke",
+        "year": 7,
+        "rank": "Préfète",
+        "superior": null,
+        "merit": null
+      },
+      {
+        "name": "Marcus Avery",
+        "year": 7,
+        "rank": "Préfet",
+        "superior": null,
+        "merit": null
+      },
+      {
+        "name": "Taliesin Warrington",
+        "year": 7,
+        "rank": "Primus",
+        "superior": null,
+        "merit": null
+      },
+      {
+        "name": "Alistair Davenant",
+        "year": 7,
+        "rank": "Émérite",
+        "superior": null,
+        "merit": null
+      },
+      {
+        "name": "Delyth Rookwood",
+        "year": 7,
+        "rank": "Émérite",
+        "superior": null,
+        "merit": null
+      },
+      {
+        "name": "Calista Farrow",
+        "year": 6,
+        "rank": "Émérite",
+        "superior": null,
+        "merit": null
+      },
+      {
+        "name": "Lionel Sykes",
+        "year": 6,
+        "rank": "Émérite",
+        "superior": null,
+        "merit": null
+      },
+      {
+        "name": "Alistair Greengrass",
+        "year": 5,
+        "rank": "Émérite",
+        "superior": null,
+        "merit": null
+      },
+      {
+        "name": "Lucius Ashcroft",
+        "year": 2,
+        "rank": "Initié",
+        "superior": "Alistair Davenant",
+        "merit": null
+      },
+      {
+        "name": "Phaedra Goyle",
+        "year": 5,
+        "rank": "Aspirante",
+        "superior": "Lucius Ashcroft",
+        "merit": null
+      },
+      {
+        "name": "Octavius Flint",
+        "year": 4,
+        "rank": "Aspirant",
+        "superior": "Lucius Ashcroft",
+        "merit": null
+      },
+      {
+        "name": "Tristan Blackthorn",
+        "year": 2,
+        "rank": "Aspirant",
+        "superior": "Lucius Ashcroft",
+        "merit": null
+      }
+    ],
+    "last_attested_merit": {
+      "Alistair Davenant": 23
+    },
+    "historical_merit": {
+      "Lucius Ashcroft": 25,
+      "Phaedra Goyle": 13,
+      "Octavius Flint": 3,
+      "Tristan Blackthorn": 4
+    },
+    "pending_merit": [
+      {
+        "name": "Lucius Ashcroft",
+        "amount": 1,
+        "reason": "Calder",
+        "validated": false
+      },
+      {
+        "name": "Lucius Ashcroft",
+        "amount": 4,
+        "reason": "Flitwick",
+        "validated": false
+      },
+      {
+        "name": "Octavius Flint",
+        "amount": 1,
+        "reason": "projet et progrès",
+        "validated": false
+      }
+    ],
+    "promotion": {
+      "decision_expected": "1983-10-05",
+      "lucius": "pending",
+      "candidates_to_present": [
+        "Phaedra Goyle",
+        "Octavius Flint",
+        "Tristan Blackthorn"
+      ],
+      "approved": []
+    },
+    "reform": {
+      "adopted": false,
+      "supporters": [
+        "Alistair Davenant",
+        "Calista Farrow",
+        "Lionel Sykes",
+        "Delyth Rookwood"
+      ],
+      "consultation_pending": [
+        "Alistair Greengrass"
+      ],
+      "reference": "campaign/05_ETAT_ACTUEL.md — SERPENTARD"
+    },
+    "rules_reference": "campaign/04 — règlement en vigueur"
+  }
 }
