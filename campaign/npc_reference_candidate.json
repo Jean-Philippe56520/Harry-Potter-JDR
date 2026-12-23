@@ -54,7 +54,8 @@
         "affinity": "E"
       },
       "active_state": null,
-      "depth": null
+      "depth": null,
+      "specialties_source": "Bibliothèque 85 ; Connaissance scolaire 85 ; Psychologie 75 ; Vigilance 75 ; Persuasion 80 ; Commandement 75 ; Connaissance magie noire 90 ; Alchimie 85 (connaissance spécialisée). Legilimancie 80, Occlumancie 75, valeurs de table."
     },
     {
       "name": "Severus Rogue",
@@ -79,7 +80,8 @@
         "affinity": "S"
       },
       "active_state": null,
-      "depth": null
+      "depth": null,
+      "specialties_source": "Bibliothèque 80 ; Psychologie 75 ; Vigilance 75 ; Discrétion 60 ; Persuasion 65 ; Esquive 60 ; Connaissance magie noire 85 ; connaissance ingrédients/potions 90. Legilimancie 78, Occlumancie 80, valeurs de table."
     },
     {
       "name": "Minerva McGonagall",
@@ -104,7 +106,8 @@
         "affinity": "M"
       },
       "active_state": null,
-      "depth": null
+      "depth": null,
+      "specialties_source": "Bibliothèque 75 ; Commandement 70 ; Psychologie 65 ; Vigilance 75 ; Persuasion 70 ; Esquive 60 ; Connaissance scolaire 80. Animagus chat 90 (capacité réputée, profil animal à consulter séparément)."
     },
     {
       "name": "Filius Flitwick",
@@ -129,7 +132,8 @@
         "affinity": "E"
       },
       "active_state": null,
-      "depth": null
+      "depth": null,
+      "specialties_source": "Bibliothèque 75 ; Vigilance 70 ; Esquive 75 ; Persuasion 65 ; Psychologie 60 ; Connaissance scolaire 80. Dextérité et entraînement de duelliste ; pas d'ascendance magique supplémentaire présumée."
     },
     {
       "name": "Pomona Chourave",
@@ -154,7 +158,8 @@
         "affinity": "E"
       },
       "active_state": null,
-      "depth": null
+      "depth": null,
+      "specialties_source": "Botanique 97 ; Connaissance plantes magiques 90 ; Dressage/soin 65 ; Bibliothèque 65 ; Empathie 70 ; Vigilance 60 ; Secourisme 35."
     },
     {
       "name": "Poppy Pomfresh",
@@ -179,7 +184,8 @@
         "affinity": "E"
       },
       "active_state": null,
-      "depth": null
+      "depth": null,
+      "specialties_source": "Connaissance spécialisée Médicomagie 90 ; Secourisme 85 (formation professionnelle et plafond étendu par le MJ, ne concerne pas Lucius) ; Empathie 65 ; Vigilance 70 ; Psychologie 60 ; Dressage/soin 45."
     },
     {
       "name": "Rolanda Bibine",
@@ -204,7 +210,8 @@
         "affinity": "E"
       },
       "active_state": null,
-      "depth": null
+      "depth": null,
+      "specialties_source": "Vol en balai 95 ; Acrobatie/Quidditch 85 (entraînement spécialisé au-delà du plafond scolaire de base) ; Athlétisme 70 ; Vigilance 75 ; Esquive 70 ; Connaissance Quidditch 85."
     },
     {
       "name": "Irma Pince",
@@ -229,7 +236,8 @@
         "affinity": "E"
       },
       "active_state": null,
-      "depth": null
+      "depth": null,
+      "specialties_source": "Bibliothèque 90 ; Fouille 65 ; Vigilance 75 ; Psychologie 55 ; Connaissance scolaire 80 ; Histoire de la magie 70."
     },
     {
       "name": "Rubeus Hagrid (demi-géant)",
@@ -254,7 +262,8 @@
         "affinity": "—"
       },
       "active_state": null,
-      "depth": null
+      "depth": null,
+      "specialties_source": "Soins des créatures magiques 95 ; Connaissance créatures fantastiques 90 ; Dressage/soin 80 ; Athlétisme 70 (inclut déjà le bonus de +10 de demi-géant) ; Survie 75 ; Orientation 70 ; Vigilance 60 ; Bagarre 65. Langue des géants 25. Voir §17 pour capacités magiques et restrictions raciales exactes."
     },
     {
       "name": "Argus Rusard (Cracmol)",
@@ -279,7 +288,8 @@
         "affinity": "—"
       },
       "active_state": null,
-      "depth": null
+      "depth": null,
+      "specialties_source": "Fouille/ménage 75 ; Vigilance 70 ; Orientation 75 (château) ; Discrétion 45 ; Psychologie 50 ; connaissance spécialisée règlement de Poudlard 65. Pas de magie."
     },
     {
       "name": "Cuthbert Binns (fantôme)",
@@ -304,7 +314,8 @@
         "affinity": "—"
       },
       "active_state": null,
-      "depth": null
+      "depth": null,
+      "specialties_source": "Histoire de la magie 95 ; Bibliothèque 65 ; Connaissance historique spécialisée 90 ; Persuasion 35 ; Psychologie 35 ; Vigilance 35. Ces compétences n'évoluent pas ensuite."
     },
     {
       "name": "Auror expérimenté (type)",
@@ -329,7 +340,8 @@
         "affinity": "S"
       },
       "active_state": null,
-      "depth": null
+      "depth": null,
+      "specialties_source": "Bagarre 55 ; Esquive 70 ; Vigilance 75 ; Discrétion 60 ; Psychologie 60 ; Connaissance magie noire 75 ; Commandement 60 ; Secourisme 35."
     },
     {
       "name": "Alastor Maugrey (référence)",
@@ -354,7 +366,8 @@
         "affinity": "S"
       },
       "active_state": null,
-      "depth": null
+      "depth": null,
+      "specialties_source": "Bagarre 65 ; Esquive 70 ; Vigilance 80 (plafond étendu par expérience) ; Discrétion 65 ; Psychologie 65 ; Connaissance magie noire 85 ; Commandement 60. Aucun effet d'objet magique attribué sans établir sa présence à la date jouée."
     },
     {
       "name": "Lucius Malefoy (référence)",
@@ -379,7 +392,8 @@
         "affinity": "S"
       },
       "active_state": null,
-      "depth": null
+      "depth": null,
+      "specialties_source": "Persuasion 75 ; Psychologie 65 ; Commandement 60 ; Vigilance 60 ; Connaissance magie noire 75 ; Culture générale 75 ; Discrétion 50."
     },
     {
       "name": "Sorcier noir de haut niveau (type)",
@@ -404,8 +418,401 @@
         "affinity": "S"
       },
       "active_state": null,
+      "depth": null,
+      "specialties_source": "Esquive 60 ; Vigilance 70 ; Psychologie 65 ; Discrétion 65 ; Connaissance magie noire 85 ; Persuasion 65. Aucun maléfice spécifique ou artefact donné automatiquement."
+    }
+  ],
+  "policy": "05 puis faits dates 06 priment; 09 pour complements prives; aucune valeur active deduite de la base; profondeur A/B/C a confirmer",
+  "students": [
+    {
+      "name": "Edmund Selwyn",
+      "reference_date": "1982-09-02",
+      "reference_year": 1,
+      "attributes": {
+        "FOR": 6,
+        "CON": 7,
+        "TAI": 6,
+        "PER": 12,
+        "DEX": 13,
+        "INT": 12,
+        "APP": 14,
+        "POU": 11
+      },
+      "reference_values": {
+        "hp": 7,
+        "damage_bonus": "0",
+        "idea": 60,
+        "luck": 55,
+        "dexterity": 13,
+        "social": "50/45/35/45/30",
+        "school": "5/0/0"
+      },
+      "specialties_source": "Persuasion 50; Jeux sorciers 45; Culture générale 35; Acrobatie 35; Athlétisme 35",
+      "active_state": null,
+      "depth": null
+    },
+    {
+      "name": "Cassandre Selwyn",
+      "reference_date": "1982-09-02",
+      "reference_year": 1,
+      "attributes": {
+        "FOR": 5,
+        "CON": 7,
+        "TAI": 6,
+        "PER": 13,
+        "DEX": 12,
+        "INT": 13,
+        "APP": 14,
+        "POU": 12
+      },
+      "reference_values": {
+        "hp": 7,
+        "damage_bonus": "0",
+        "idea": 65,
+        "luck": 60,
+        "dexterity": 12,
+        "social": "40/45/50/40/35",
+        "school": "5/0/0"
+      },
+      "specialties_source": "Empathie 50; Persuasion 40; Bibliothèque 45; Culture générale 40",
+      "active_state": null,
+      "depth": null
+    },
+    {
+      "name": "Adrian Nott",
+      "reference_date": "1982-09-02",
+      "reference_year": 1,
+      "attributes": {
+        "FOR": 5,
+        "CON": 6,
+        "TAI": 6,
+        "PER": 13,
+        "DEX": 11,
+        "INT": 15,
+        "APP": 11,
+        "POU": 13
+      },
+      "reference_values": {
+        "hp": 6,
+        "damage_bonus": "0",
+        "idea": 75,
+        "luck": 65,
+        "dexterity": 11,
+        "social": "30/45/45/50/35",
+        "school": "5/0/0"
+      },
+      "specialties_source": "Bibliothèque 50; Psychologie 45; Connaissance scolaire 45; Culture générale 40",
+      "active_state": null,
+      "depth": null
+    },
+    {
+      "name": "Charlotte Abbott",
+      "reference_date": "1982-09-02",
+      "reference_year": 1,
+      "attributes": {
+        "FOR": 6,
+        "CON": 7,
+        "TAI": 6,
+        "PER": 13,
+        "DEX": 13,
+        "INT": 14,
+        "APP": 12,
+        "POU": 12
+      },
+      "reference_values": {
+        "hp": 7,
+        "damage_bonus": "0",
+        "idea": 70,
+        "luck": 60,
+        "dexterity": 13,
+        "social": "40/45/45/35/35",
+        "school": "5/0/0"
+      },
+      "specialties_source": "Bibliothèque 50; Acrobatie/Quidditch 40; Connaissance scolaire 45; Empathie 45; Athlétisme 35",
+      "active_state": null,
+      "depth": null
+    },
+    {
+      "name": "Éléonore Marchbanks",
+      "reference_date": "1982-09-02",
+      "reference_year": 2,
+      "attributes": {
+        "FOR": 6,
+        "CON": 8,
+        "TAI": 8,
+        "PER": 14,
+        "DEX": 12,
+        "INT": 15,
+        "APP": 12,
+        "POU": 13
+      },
+      "reference_values": {
+        "hp": 8,
+        "damage_bonus": "0",
+        "idea": 75,
+        "luck": 65,
+        "dexterity": 12,
+        "social": "45/50/45/50/40",
+        "school": "24/20/15"
+      },
+      "specialties_source": "Bibliothèque 55; Fouille 50; Mythes et légendes 40; Discrétion 40; Alohomora : usage simplement déclaré par elle",
+      "active_state": null,
+      "depth": null
+    },
+    {
+      "name": "Octavius Flint",
+      "reference_date": "1982-09-02",
+      "reference_year": 3,
+      "attributes": {
+        "FOR": 10,
+        "CON": 10,
+        "TAI": 10,
+        "PER": 12,
+        "DEX": 13,
+        "INT": 12,
+        "APP": 13,
+        "POU": 13
+      },
+      "reference_values": {
+        "hp": 10,
+        "damage_bonus": "0",
+        "idea": 60,
+        "luck": 65,
+        "dexterity": 13,
+        "social": "55/45/45/40/55",
+        "school": "34/30/35"
+      },
+      "specialties_source": "Bagarre 50; Commandement 50; Culture générale 45; Athlétisme 45; Intimidation via APP selon §1",
+      "active_state": null,
+      "depth": null
+    },
+    {
+      "name": "Marcus Avery",
+      "reference_date": "1982-09-02",
+      "reference_year": 6,
+      "attributes": {
+        "FOR": 12,
+        "CON": 13,
+        "TAI": 12,
+        "PER": 14,
+        "DEX": 14,
+        "INT": 14,
+        "APP": 15,
+        "POU": 14
+      },
+      "reference_values": {
+        "hp": 13,
+        "damage_bonus": "0",
+        "idea": 70,
+        "luck": 70,
+        "dexterity": 14,
+        "social": "65/60/55/45/50",
+        "school": "64/57/62"
+      },
+      "specialties_source": "Commandement 60; Psychologie 55; Culture générale 55; Bibliothèque 50",
+      "active_state": null,
+      "depth": null
+    },
+    {
+      "name": "Victoria Burke",
+      "reference_date": "1982-09-02",
+      "reference_year": 6,
+      "attributes": {
+        "FOR": 10,
+        "CON": 12,
+        "TAI": 11,
+        "PER": 15,
+        "DEX": 13,
+        "INT": 15,
+        "APP": 14,
+        "POU": 15
+      },
+      "reference_values": {
+        "hp": 12,
+        "damage_bonus": "0",
+        "idea": 75,
+        "luck": 75,
+        "dexterity": 13,
+        "social": "60/65/60/50/45",
+        "school": "65/60/57"
+      },
+      "specialties_source": "Commandement 60; Connaissance scolaire 70; Culture générale 55; Bibliothèque 55",
+      "active_state": null,
+      "depth": null
+    },
+    {
+      "name": "Thomas Whitmore",
+      "reference_date": "1982-09-02",
+      "reference_year": 1,
+      "attributes": {
+        "FOR": 5,
+        "CON": 6,
+        "TAI": 5,
+        "PER": 11,
+        "DEX": 11,
+        "INT": 12,
+        "APP": 11,
+        "POU": 11
+      },
+      "reference_values": {
+        "hp": 6,
+        "damage_bonus": "0",
+        "idea": 60,
+        "luck": 55,
+        "dexterity": 11,
+        "social": "30/35/45/35/25",
+        "school": "5/0/0"
+      },
+      "specialties_source": "Empathie 45; Bibliothèque 35; Athlétisme 25",
+      "active_state": null,
+      "depth": null
+    },
+    {
+      "name": "Théodore Rosier",
+      "reference_date": "1982-09-02",
+      "reference_year": 1,
+      "attributes": {
+        "FOR": 7,
+        "CON": 7,
+        "TAI": 6,
+        "PER": 12,
+        "DEX": 12,
+        "INT": 12,
+        "APP": 12,
+        "POU": 12
+      },
+      "reference_values": {
+        "hp": 7,
+        "damage_bonus": "0",
+        "idea": 60,
+        "luck": 60,
+        "dexterity": 12,
+        "social": "35/40/35/35/45",
+        "school": "5/0/0"
+      },
+      "specialties_source": "Bagarre 45; Culture générale 35; Athlétisme 35",
+      "active_state": null,
+      "depth": null
+    },
+    {
+      "name": "William Bletchley",
+      "reference_date": "1982-09-02",
+      "reference_year": 1,
+      "attributes": {
+        "FOR": 7,
+        "CON": 8,
+        "TAI": 7,
+        "PER": 11,
+        "DEX": 13,
+        "INT": 11,
+        "APP": 12,
+        "POU": 11
+      },
+      "reference_values": {
+        "hp": 8,
+        "damage_bonus": "0",
+        "idea": 55,
+        "luck": 55,
+        "dexterity": 13,
+        "social": "35/35/35/35/40",
+        "school": "5/0/0"
+      },
+      "specialties_source": "Acrobatie 40; Bagarre 40; Athlétisme 40; Jeux sorciers 35",
+      "active_state": null,
+      "depth": null
+    },
+    {
+      "name": "Béatrice Travers",
+      "reference_date": "1982-09-02",
+      "reference_year": 1,
+      "attributes": {
+        "FOR": 5,
+        "CON": 6,
+        "TAI": 6,
+        "PER": 12,
+        "DEX": 12,
+        "INT": 12,
+        "APP": 14,
+        "POU": 12
+      },
+      "reference_values": {
+        "hp": 6,
+        "damage_bonus": "0",
+        "idea": 60,
+        "luck": 60,
+        "dexterity": 12,
+        "social": "50/40/40/35/30",
+        "school": "5/0/0"
+      },
+      "specialties_source": "Persuasion 50; Culture générale 40; Empathie 40",
+      "active_state": null,
+      "depth": null
+    },
+    {
+      "name": "Helena Fawley",
+      "reference_date": "1982-09-02",
+      "reference_year": 1,
+      "attributes": {
+        "FOR": 5,
+        "CON": 7,
+        "TAI": 6,
+        "PER": 14,
+        "DEX": 12,
+        "INT": 13,
+        "APP": 12,
+        "POU": 12
+      },
+      "reference_values": {
+        "hp": 7,
+        "damage_bonus": "0",
+        "idea": 65,
+        "luck": 60,
+        "dexterity": 12,
+        "social": "35/45/45/50/30",
+        "school": "5/0/0"
+      },
+      "specialties_source": "Psychologie 45; Bibliothèque 45; Discrétion 35",
+      "active_state": null,
       "depth": null
     }
   ],
-  "policy": "05 puis faits dates 06 priment; 09 pour complements prives; aucune valeur active deduite de la base; profondeur A/B/C a confirmer"
+  "conflicts": [
+    {
+      "name": "Adrian Nott",
+      "field": "Psychologie",
+      "reference_value": 50,
+      "conflicting_annex": 45,
+      "resolution": "08 §0; later dated facts prevail"
+    },
+    {
+      "name": "Octavius Flint",
+      "field": "Bagarre",
+      "reference_value": null,
+      "conflicting_values": [
+        55,
+        50
+      ],
+      "resolution": "verify before use"
+    },
+    {
+      "name": "Helena Fawley",
+      "field": "Psychologie",
+      "reference_value": null,
+      "conflicting_values": [
+        50,
+        45
+      ],
+      "resolution": "verify before use"
+    },
+    {
+      "name": "Marcus Avery",
+      "field": "Psychologie",
+      "reference_value": null,
+      "conflicting_values": [
+        45,
+        55
+      ],
+      "resolution": "verify before use"
+    }
+  ]
 }
