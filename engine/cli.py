@@ -102,6 +102,13 @@ def execute(request, ledger):
     if action=="protection_duration":
         value=ledger.resolve(request["id"],8,secret=request.get("secret",False)).result
         return {"hours":value+(4 if request.get("extreme",False) else 2)}
+    if action=="brawl_damage":
+        from .combat import brawl_damage
+        from itertools import count
+        index=count(1)
+        def roller(sides):
+            return ledger.resolve(request["id"]+"/damage/"+str(next(index)),sides,secret=request.get("secret",False)).result
+        return {"damage":brawl_damage(**request["combat"],roller=roller),"nonlethal":True}
     raise ValueError("Action inconnue")
 
 def main():
