@@ -1,5 +1,6 @@
 """Registre des operations resolues, distinct de leur application en campagne."""
 import json
+import re
 from hashlib import sha256
 from copy import deepcopy
 from .cli import execute
@@ -9,7 +10,7 @@ def signature(request):
 
 def resolve_once(request, ledger, operations):
     key=request["id"]
-    if not isinstance(key,str) or not key.strip():
+    if not isinstance(key,str) or not re.fullmatch(r"[A-Za-z0-9_-]{1,128}",key):
         raise ValueError("Identifiant invalide")
     sig=signature(request)
     if key in operations:
