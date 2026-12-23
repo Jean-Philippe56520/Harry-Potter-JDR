@@ -36,3 +36,24 @@ def project_experience_deadlines(anchor, reference, *, source):
     return [{"week": week, "window": week_bounds(anchor, week),
              "source": source, "closed": False}
             for week in reference["experience_weeks"]]
+
+
+def load_attested_periods(records, as_of):
+    """Load documented closures only; projections are never accepted as records."""
+    import re
+    now = date.fromisoformat(as_of)
+    calendar = {}
+    for entry in records:
+        key = entry["id"]
+        if not re.fullmatch(r"school-\d{4}-p[123]", key) or key in calendar:
+            raise ValueError("Invalid or duplicate period identity")
+        start, end = map(date.fromisoformat, (entry["start"], entry["end"]))
+        if (entry.get("status") != "attested" or entry.get("closed") is not True
+                or not entry.get("source") or not entry.get("closure_source")
+                or not start <= end <= now):
+            raise ValueError("Unattested closure")
+        if any(start <= date.fromisoformat(x["end"]) and end >= date.fromisoformat(x["start"])
+               for x in calendar.values()):
+            raise ValueError("Overlapping periods")
+        calendar[key] = dict(entry)
+    return calendar
