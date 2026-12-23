@@ -16,3 +16,23 @@ def validate_period(period_id, calendar, as_of, evidence):
         if not start <= day <= end or item.get("success") is not True or not item.get("source"):
             raise ValueError("Evidence outside period or undocumented")
     return period_id
+
+
+def week_bounds(anchor, week):
+    """Project a numbered seven-day week from an explicit first-week anchor."""
+    from datetime import timedelta
+    if type(week) is not int or not 1 <= week <= 52:
+        raise ValueError("Invalid school week")
+    start = date.fromisoformat(anchor) + timedelta(days=7*(week-1))
+    return start.isoformat(), (start+timedelta(days=6)).isoformat()
+
+
+def project_experience_deadlines(anchor, reference, *, source):
+    """Planning only: projected dates never establish actual period closure."""
+    if not isinstance(source, str) or not source.strip():
+        raise ValueError("Missing anchor provenance")
+    if reference.get("experience_weeks") != [16, 31, 46]:
+        raise ValueError("Unverified school reference")
+    return [{"week": week, "window": week_bounds(anchor, week),
+             "source": source, "closed": False}
+            for week in reference["experience_weeks"]]
