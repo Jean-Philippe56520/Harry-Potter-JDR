@@ -10,32 +10,33 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Generate and publish synthetic transaction
+      - name: Verify persisted replay without writes
         run: |
           python - <<'PY'
-          import json, pathlib, os
+          import json, pathlib
           from unittest.mock import patch
           from engine.npc import NPC
-          from engine.npc_progression import prepare_period_resolution, prepare_skill_application
+          from engine.ledger import Ledger
+          from engine.npc_progression import resolve_period, prepare_skill_application
           from engine.persistence import PATHS
           from engine.complete_save import OPERATIONS_PATH
           from engine.save import LEDGER_PATH
-          assert os.environ["GITHUB_REF_NAME"] == "test-npc-runtime"
-          docs = dict.fromkeys(PATHS, "synthetic fixture only")
-          npc = NPC("synthetic-test", "Synthetic", "A")
-          npc.establish("skill:fixture", 40, as_of="1983-01-01", source="fixture")
-          with patch("engine.ledger.roll", side_effect=[80, 6]):
-              key, result, resolved = prepare_period_resolution(os.environ["GITHUB_SHA"], docs, "[]", {}, npc_id=npc.id, skill="fixture", period="p1", closed=True, evidence=[{"success":True,"source":"fixture","date":"1983-01-01"}], score=40,intelligence=15,cap=45)
-          ops = json.loads(resolved.files[OPERATIONS_PATH])
-          tx = prepare_skill_application(npc,"fixture","p1",40,result,as_of="1983-01-02",expected_head=os.environ["GITHUB_SHA"],documents=docs,old_ledger=resolved.files[LEDGER_PATH],old_operations=ops)
-          assert len(tx.files)==6
-          for name, value in tx.files.items():
-              p=pathlib.Path(name)
-              p.parent.mkdir(parents=True,exist_ok=True)
-              p.write_text(value)
+          p = pathlib.Path("campaign/private/npc_records/synthetic-test.json")
+          npc = NPC(**json.loads(p.read_text()))
+          raw = pathlib.Path(LEDGER_PATH).read_text()
+          ops = json.loads(pathlib.Path(OPERATIONS_PATH).read_text())
+          ledger = Ledger.load(raw)
+          with patch("engine.ledger.roll", side_effect=AssertionError("unexpected reroll")):
+              key, result = resolve_period(npc_id=npc.id,skill="fixture",period="p1",closed=True,evidence=[{"success":True,"source":"fixture","date":"1983-01-01"}],score=40,intelligence=15,cap=45,ledger=ledger,operations=ops)
+          assert result["score"] == npc.current("skill:fixture") == 45
+          assert ops[key]["applied"]
+          assert json.loads(ledger.serialize()) == json.loads(raw)
+          try:
+              prepare_skill_application(npc,"fixture","p1",40,result,as_of="1983-01-02",expected_head="a"*40,documents={x:pathlib.Path(x).read_text() for x in PATHS},old_ledger=raw,old_operations=ops)
+          except ValueError:
+              pass
+          else:
+              raise AssertionError("double application accepted")
+          print("REPLAY_OK")
           PY
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add campaign
-          git commit -m "Publish synthetic Python NPC transaction; never merge"
-          git push origin HEAD:test-npc-runtime
+          git diff --exit-code
