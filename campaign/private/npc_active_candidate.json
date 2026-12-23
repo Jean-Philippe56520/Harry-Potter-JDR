@@ -1077,6 +1077,47 @@
           "source": "QUIDDITCH"
         }
       }
+    },
+    {
+      "name": "Neal Johnson",
+      "depth": null,
+      "facts": {
+        "identity": {
+          "value": "- Identité attestée : Neal Johnson, première année de Poufsouffle, sang-mêlé, originaire de Greenock. Ses progrès récents suscitent des commentaires. Ne pas confondre réputation et aptitude permanente.",
+          "as_of": "1983-10-04",
+          "source": "campaign/09_CHRONIQUE_MJ.md:1357"
+        },
+        "appearance": {
+          "value": "- Apparence (création MJ) : silhouette menue, cheveux châtains courts, tenue scolaire soignée mais sans recherche de distinction.",
+          "as_of": "1983-10-04",
+          "source": "campaign/09_CHRONIQUE_MJ.md:1358"
+        },
+        "personality": {
+          "value": "- Personnalité (création MJ) : appliqué, sensible au jugement de ses camarades, réservé avec les inconnus, plus disert lorsqu’il parle de ses études. Apprécie les encouragements sincères ; se ferme face aux interrogatoires insistants ou aux humiliations. Ni naïveté ni loyauté automatique envers Lucius.",
+          "as_of": "1983-10-04",
+          "source": "campaign/09_CHRONIQUE_MJ.md:1359"
+        },
+        "objectives": {
+          "value": "- Objectifs ordinaires : réussir sa première année, être reconnu pour ses efforts et trouver sa place parmi ses camarades. Les objectifs et comportements spécifiques du scénario restent prioritaires.",
+          "as_of": "1983-10-04",
+          "source": "campaign/09_CHRONIQUE_MJ.md:1360"
+        },
+        "relations": {
+          "value": "- Relations : fréquente naturellement les élèves de sa promotion à Poufsouffle ; aucun ami intime nommé ni lien privilégié avec Thomas Whitmore ou Lucius n’est établi. Thomas peut faciliter une présentation, sans présumer de son succès. Construire les relations en jeu selon les rencontres effectives.",
+          "as_of": "1983-10-04",
+          "source": "campaign/09_CHRONIQUE_MJ.md:1361"
+        },
+        "constraints": {
+          "value": "- Ressources et limites : accès ordinaire d’un élève de première année aux cours et à la bibliothèque. Aucun don, sort, score, équipement exceptionnel ou connaissance supplémentaire attribué par cette maintenance. Pour toute résolution chiffrée, consulter la source officielle et le dossier 10 ; si une valeur manque, appliquer le protocole de création PNJ avant le jet, sans ajustement en fonction de Lucius.",
+          "as_of": "1983-10-04",
+          "source": "campaign/09_CHRONIQUE_MJ.md:1362"
+        },
+        "knowledge_constraints": {
+          "value": "- Savoir : distinguer strictement ses connaissances personnelles, les rumeurs publiques et les informations confidentielles du scénario. Ne pas transformer une rumeur en fait avéré. Réactions autonomes et proportionnées ; aucune rencontre ni issue imposée.",
+          "as_of": "1983-10-04",
+          "source": "campaign/09_CHRONIQUE_MJ.md:1363"
+        }
+      }
     }
   ]
 }
