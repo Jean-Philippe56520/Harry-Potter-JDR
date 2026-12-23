@@ -14,14 +14,14 @@ Les 13 documents importés sont dans `campaign/`. `campaign/05_ETAT_ACTUEL.md` r
 
 ## Avancement de la migration — 23 décembre 2026
 
-Dernier contrôle CI confirmé pour le raccord candidat : exécution 85, succès. Test distant GPT/Python : exécution 51457930788, succès sur test-gpt-runtime (734255f). Le raccord PNJ utilise désormais des identifiants compatibles avec le registre transactionnel.
+Dernier contrôle CI confirmé pour le raccord candidat : exécution 87, succès (97/97) ; modifications suivantes en attente de CI. Test distant GPT/Python : exécution 51457930788, succès sur test-gpt-runtime (734255f). Le raccord PNJ utilise désormais des identifiants compatibles avec le registre transactionnel.
 
 | Chantier | État | Reste à faire |
 |---|---|---|
 | 1. Inventaire | Réalisé | Contrôle final des sources et références |
 | 2. Mécaniques | Modules et tests existants | Audit exhaustif v1.12/04, dons, plafonds, apprentissages, intégration et confidentialité CLI |
 | 3. État structuré | Candidat rev40, validation structurelle | Comparaison sémantique complète, champs inconnus, validation explicite |
-| 4. PNJ | 29 références, 51 états individuels candidats, validation testée, registre candidat isolé (CI réussie), sélection d'initiatives, raccord transactionnel testé | compléter les états individuels, profils privés, conflits, objectifs, cohortes, prodiges et progression |
+| 4. PNJ | 29 références, 57 états individuels candidats, validation testée, registre candidat isolé (CI réussie), sélection d'initiatives, raccord transactionnel testé | compléter les états individuels, profils privés, conflits, objectifs, cohortes, prodiges et progression |
 | 5. Temps et événements | Planning documentaire | Moteur chronologique, échéances conditionnelles, arrêt avant choix PJ, Quidditch, scénario annuel |
 | 6. Sauvegarde | Transactions et test GitHub sur branche isolée | Intégration réelle bout en bout, reprise après interruption, validation des révisions, restauration et contrôle de confidentialité |
 | 7. Interface MJ | CLI mécanique partielle | Interface unifiée de reprise, état, résolution, PNJ, avance, apprentissage, sauvegarde et audit |
@@ -33,7 +33,7 @@ Dernier contrôle CI confirmé pour le raccord candidat : exécution 85, succès
 - `tests/` : tests Python exécutés par GitHub Actions.
 - `campaign/state_candidate.json` : candidat non autoritatif, issu de la révision 40.
 - `campaign/npc_reference_candidate.json` : références historiques uniquement, aucune présence ou valeur active implicite.
-- `campaign/private/npc_active_candidate.json` : 51 identités attestées, sans activation ni profondeur déduite.
+- `campaign/private/npc_active_candidate.json` : 57 identités attestées, sans activation ni profondeur déduite.
 - `campaign/private/` : registres privés des nouvelles opérations et des jets, sans reconstruction fictive du passé.
 - `docs/SAUVEGARDE.md` : protocole transactionnel.
 - Branche `test-sauvegarde-atomique` : simulation isolée, pas de fusion des données fictives.
@@ -41,7 +41,7 @@ Dernier contrôle CI confirmé pour le raccord candidat : exécution 85, succès
 ## Priorités suivantes — architecture minimale
 1. Interface CLI réutilisable validée sur test-gpt-runtime : déclenchement par runtime/request.json, run 51458766856 réussi (02d0560), résultat JSON récupéré sans modification du code. Temps runner-résultat 2,17 s ; latence totale à mesurer.
 2. Faisabilité de la persistance validée sur test-gpt-runtime : runs 51459101070 et 51459256610 réussis, même résultat sans nouveau jet ; run 51459387346 rejeté comme attendu pour révision obsolète, registre intact. Intégration campagne et tests de concurrence restent à faire.
-3. Prochaine étape : finaliser les PNJ. Index privé de 16 entrées créé et vérifié (efe2d12), non autoritatif. Rattacher les faits aux identités, structurer profils, connaissances, relations, objectifs et initiatives avec provenance ; contrôler les sources privées restantes, cohortes, transitions A7, prodiges et progression ; tester avant activation.
+3. Prochaine étape : finaliser les PNJ. Index privé de 16 entrées créé et vérifié (efe2d12), non autoritatif. 11 rattachements de continuité et cinq identités supplémentaires intégrés ; initiatives attestées conservées comme faits en attente, non exécutables. Poursuivre les rattachements, structurer profils, connaissances, relations, objectifs et initiatives avec provenance ; contrôler les sources privées restantes, cohortes, transitions A7, prodiges et progression ; tester avant activation.
 4. Construire le moteur temporel et ses arrêts obligatoires.
 5. Achever l'audit mécanique v1.12/A1-A7 et la comparaison sémantique de la révision 40.
 6. Intégrer les commandes MJ et les sauvegardes campagne, puis recette isolée de sessions complètes, reprise après interruption, concurrence, confidentialité, latence totale et fonctionnement Instant.
