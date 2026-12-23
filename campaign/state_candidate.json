@@ -150,7 +150,8 @@
           "category": "E",
           "penalty": 0,
           "origin": "learned",
-          "extreme_mastered": false
+          "extreme_mastered": false,
+          "source_detail": "Appris 8 sept ; éclairage volontaire."
         },
         {
           "name": "Aparecium",
@@ -158,7 +159,8 @@
           "category": "E",
           "penalty": 20,
           "origin": "learned",
-          "extreme_mastered": false
+          "extreme_mastered": false,
+          "source_detail": "Appris 8 sept ; révélation ; vérif. cible."
         },
         {
           "name": "Wingardium Leviosa",
@@ -166,7 +168,8 @@
           "category": "E",
           "penalty": 0,
           "origin": "learned",
-          "extreme_mastered": false
+          "extreme_mastered": false,
+          "source_detail": "Appris 19 sept ; POU×3=48kg max ; durée volontaire."
         },
         {
           "name": "Copie illusoire",
@@ -174,7 +177,8 @@
           "category": "E",
           "penalty": 20,
           "origin": "learned",
-          "extreme_mastered": false
+          "extreme_mastered": false,
+          "source_detail": "Appris 19 sept ; double illusoire sans substance, portée160m max/durée48h, PER×1 pour déceler."
         },
         {
           "name": "Cridurut",
@@ -182,7 +186,8 @@
           "category": "E",
           "penalty": 25,
           "origin": "learned",
-          "extreme_mastered": false
+          "extreme_mastered": false,
+          "source_detail": "Appris 20 sept ; alarme intrusion, 1j."
         },
         {
           "name": "Vestigia Tactus",
@@ -190,7 +195,8 @@
           "category": "E",
           "penalty": 20,
           "origin": "learned",
-          "extreme_mastered": false
+          "extreme_mastered": false,
+          "source_detail": "Appris 30 sept ; original Wren, cible O, 24h, contacts invisibles révélables Aparecium ; pas identité/heure/alarme, Finite si applicable."
         },
         {
           "name": "Protego",
@@ -198,7 +204,8 @@
           "category": "S",
           "penalty": 40,
           "origin": "learned",
-          "extreme_mastered": false
+          "extreme_mastered": false,
+          "source_detail": "Appris 31 oct, 12/40 ; catégorie Mauvais sorts corrigée prospectivement (manuel p134), anciens jets inchangés."
         },
         {
           "name": "Fixatio Sensus",
@@ -206,7 +213,8 @@
           "category": "E",
           "penalty": 30,
           "origin": "learned",
-          "extreme_mastered": false
+          "extreme_mastered": false,
+          "source_detail": "Original Cornelius, acquis 16 nov (critique1/50) ; personne consentante, 10min, +10 circonstanciel détection d'illusions, pas protection mémorielle ni Troisième œil, pas FE."
         },
         {
           "name": "Désillusion",
@@ -214,7 +222,8 @@
           "category": "E",
           "penalty": 50,
           "origin": "learned",
-          "extreme_mastered": false
+          "extreme_mastered": false,
+          "source_detail": "Acquis 28 nov (6/30) ; apprentissage distinct du lancement."
         },
         {
           "name": "Specialis Revelio",
@@ -222,7 +231,8 @@
           "category": "E",
           "penalty": 45,
           "origin": "learned",
-          "extreme_mastered": false
+          "extreme_mastered": false,
+          "source_detail": "Acquis 26 déc (35/35) ; identifie enchantements sur objet ou ingrédients de potion ; second lancement sur potion vérifie sa préparation."
         },
         {
           "name": "Cave Inimicum",
@@ -230,7 +240,8 @@
           "category": "E",
           "penalty": 55,
           "origin": "learned",
-          "extreme_mastered": false
+          "extreme_mastered": false,
+          "source_detail": "Acquis 2 janv (8/25) ; bulle POU mètres, invisibilité et inaudibilité extérieures, cesse sur sort lancé depuis l'intérieur, POU heures ; cible X, pas bonus d'affinité."
         },
         {
           "name": "Expelliarmus",
@@ -238,7 +249,8 @@
           "category": "E",
           "penalty": 20,
           "origin": "learned",
-          "extreme_mastered": false
+          "extreme_mastered": false,
+          "source_detail": "Désarmement ; cible P, opposition POU/POU ; appris sous Beatrix (100/60 maladresse le4 août, réapprentissage encadré 55/60 avant17 août). Lancement de base E32−FC20=12 hors contexte ; aucune FE."
         }
       ],
       "potions": [
@@ -288,30 +300,36 @@
         "affinity": "Métamorphose",
         "affinity_bonus": 10
       },
-      "reference": "campaign/05_ETAT_ACTUEL.md#sorts-potions-et-formes"
+      "reference": "campaign/05_ETAT_ACTUEL.md#sorts-potions-et-formes",
+      "source_text": "## SORTS, POTIONS ET FORMES — catalogue connu en vigueur\n**17 sorts connus (3 innés, 2 préscolaires, 12 entrées scolaires/apprises).** Les dates d’acquisition indiquées sont historiques, non des événements à rejouer.\n- Incendio (N1 E FC15), Digitus Wibbly (N1 S FC15), Mobilicorpus (N1 E FC0) sont innés : incantation sans baguette, réussite automatique hors opposition et restrictions du contexte ; pas de FE. Digitus Wibbly −50 aux actions manuelles selon 03/04 ; Mobilicorpus n'immobilise pas automatiquement. Incendio 1d4 feu, 50% inflammation ; vérifier le type de cible.\n- Création temporaire N0 M FC5, base préscolaire POU×3=48, cible X exclut affinité (10 sept), seuil maximal 43, petit objet 2d4 min. Objet vers Objet N1 M FC10, base 48+10 d'affinité si cible applicable, seuil maximal 48, transformation permanente. Les perches des scènes historiques avaient des malus contextuels, pas un seuil universel.\n| Sort | N/type/FC | Détail utile déjà connu |\n|---|---|---|\n| Lumos/Nox | 1 E 0 | Appris 8 sept ; éclairage volontaire. |\n| Aparecium | 1 E 20 | Appris 8 sept ; révélation ; vérif. cible. |\n| Wingardium Leviosa | 1 E 0 | Appris 19 sept ; POU×3=48kg max ; durée volontaire. |\n| Copie illusoire | 3 E 20 | Appris 19 sept ; double illusoire sans substance, portée160m max/durée48h, PER×1 pour déceler. |\n| Cridurut | 3 E 25 | Appris 20 sept ; alarme intrusion, 1j. |\n| Vestigia Tactus | 2 E 20 | Appris 30 sept ; original Wren, cible O, 24h, contacts invisibles révélables Aparecium ; pas identité/heure/alarme, Finite si applicable. |\n| Protego | 4 S 40 | Appris 31 oct, 12/40 ; catégorie Mauvais sorts corrigée prospectivement (manuel p134), anciens jets inchangés. |\n| Fixatio Sensus | 3 E 30 | Original Cornelius, acquis 16 nov (critique1/50) ; personne consentante, 10min, +10 circonstanciel détection d'illusions, pas protection mémorielle ni Troisième œil, pas FE. |\n| Désillusion | 3 E 50 | Acquis 28 nov (6/30) ; apprentissage distinct du lancement. |\n| Specialis Revelio | 4 E 45 | Acquis 26 déc (35/35) ; identifie enchantements sur objet ou ingrédients de potion ; second lancement sur potion vérifie sa préparation. |\n| Cave Inimicum | 4 E 55 | Acquis 2 janv (8/25) ; bulle POU mètres, invisibilité et inaudibilité extérieures, cesse sur sort lancé depuis l'intérieur, POU heures ; cible X, pas bonus d'affinité. |\n| Expelliarmus | 2 E 20 | Désarmement ; cible P, opposition POU/POU ; appris sous Beatrix (100/60 maladresse le4 août, réapprentissage encadré 55/60 avant17 août). Lancement de base E32−FC20=12 hors contexte ; aucune FE. |\nSolution de développement N1 maîtrisée depuis le 7 avril (§9.8 p94), anti-furoncles travaillée mais non maîtrisée. Aucun autre sort, potion ou FE maîtrisé. Pour les seuils de contextualisation FC, relire 04 ; un seuil négatif n'efface pas les possibilités critiques réglementaires. Le cas exceptionnel de correction des jets Protego du 9–18 avril est déjà appliqué et archivé, ne pas refaire.\n- Forme corbeau : Bestiaire p58 ; Discrétion45, Acrobatie45, Fouille40, Vigilance50, Orientation20, Athlétisme20, Survie25, Esquive40 ; PER moyen7 (ouïe PER×5), DEX9, FOR8, TAI9, CON5–6, conserve intelligence humaine comme joué. Pas de vol silencieux automatique. Troisième œil en corbeau : base PER animal7×4=28, +4 de maîtrise acquise =32 en vertu de 04 ; anciens jets à28 inchangés. Baguette ne fusionne pas, vêtements fusionnent ; incantations en corbeau non établies. Jet aller/retour Animagus §16 pp157–159 ; pas retour automatique. Aucun nouvel usage depuis le 11 sept, scène du 12 annulée et exclue.\n\n- Non-verbal inné : proposition non validée, ne pas appliquer avant arbitrage.\n\n"
     },
     "gifts": {
       "Animagus": {
         "cost": 2,
         "form": "corbeau",
         "declared": false,
-        "cap": 90
+        "cap": 90,
+        "current": 25
       },
       "Troisième œil": {
         "cost": 2,
-        "cap": 90
+        "cap": 90,
+        "current": 56
       },
       "Légilimancie": {
         "cost": 2,
-        "cap": 80
+        "cap": 80,
+        "current": 26
       },
       "Occlumancie": {
         "cost": 1,
-        "cap": 80
+        "cap": 80,
+        "current": 31
       },
       "Fourchelangue": {
         "cost": 1,
-        "cap": 80
+        "cap": 80,
+        "current": 20
       }
     },
     "disadvantages": {
@@ -403,7 +421,15 @@
           "hours_required": 30,
           "reading_bonus_applied": true,
           "return_due": "Noël 1983",
-          "transfer_allowed": false
+          "transfer_allowed": false,
+          "weekly_target_hours": 2,
+          "weekly_completed_hours": 1,
+          "sale_allowed": false,
+          "reading_bonus": {
+            "E": 2,
+            "S": 2,
+            "M": 1
+          }
         }
       ],
       "notes_reference": "campaign/05_ETAT_ACTUEL.md — INVENTAIRE",
@@ -559,7 +585,8 @@
       ],
       "reference": "campaign/05_ETAT_ACTUEL.md — SERPENTARD"
     },
-    "rules_reference": "campaign/04 — règlement en vigueur"
+    "rules_reference": "campaign/04 — règlement en vigueur",
+    "source_text": "## SERPENTARD — registre en vigueur au 1er octobre 1983\nPérimètre : liste attestée des préfets, du Primus, des Émérites et groupe direct de Lucius. Les autres Initiés/Aspirants, leurs rattachements et les totaux de mérite non retrouvés restent non établis. Les deux Alistair sont des personnes distinctes. Provenance : rentrée jouée (06 rev28), rétrogradations du 21 septembre (06 rev29), réunion du 1er octobre et décision ci-dessus. Aucune promotion ultérieure attestée.\n\n| Identité | Année | Rang actuel | Fonction, activité ou lien connu |\n|---|---:|---|---|\n| Victoria Burke | 7e | Préfète | Autorité officielle sous Rogue |\n| Marcus Avery | 7e | Préfet | Autorité officielle sous Rogue |\n| Taliesin Warrington | 7e | Primus (unique) | Conseil et coordination interne |\n| Alistair Davenant | 7e | Émérite | Supérieur direct de Lucius ; diplomatie, influence/coopération intermaisons ; à la réunion |\n| Delyth Rookwood | 7e | Émérite | Potions médicinales ; soutient la réforme |\n| Calista Farrow | 6e | Émérite | Organisation et excellence scolaire ; à la réunion |\n| Lionel Sykes | 6e | Émérite | Duels et entraînement ; à la réunion |\n| Alistair Greengrass | 5e | Émérite | Enchantements avancés ; à solliciter |\n| Lucius Ashcroft | 2e | Initié | Supérieur direct : Alistair Davenant |\n| Phaedra Goyle | 5e | Aspirante | Sous Lucius ; entraînements du groupe |\n| Octavius Flint | 4e | Aspirant | Sous Lucius ; auteur du projet de réforme |\n| Tristan Blackthorn | 2e | Aspirant | Sous Lucius |\n\n**Cinq Émérites en exercice ; Lucius n’en fait plus partie depuis le 21 septembre.** Alistair Davenant : dernier compte attesté 23 marques (7 manquantes pour éligibilité au Primus, aval préfets encore nécessaire). Lucius conserve les marques lors de sa rétrogradation ; dernier total historique attesté 25 (29 juin), total courant non établi ; +1 à faire valider pour les +5 points Calder (ne pas anticiper la validation). +4 marques potentielles pour les 20 points Flitwick lundi, validation préfets non établie. Autres totaux : inconnus. Le règlement en vigueur est dans 04, rubrique « Règlement intérieur de Serpentard — règles en vigueur » ; il ne confère pas à un Initié de pouvoir disciplinaire autonome.\n- Phaedra veut remonter ; Alistair soutient son retour sous conditions de résultats. Flint reconnaît publiquement la supériorité au combat de Lucius, s’engage à essayer jusqu’à Noël et à ne plus provoquer de bagarres ; aucune loyauté acquise. Ses proches sont en partie réservés ; poignée non dénombrée. Tristan souhaite éviter les sanctions injustes. Phaedra a averti Lucius de l’intérêt des proches de Flint pour ses innés. Aucune modification de rang/points/mérite liée au duel du 23 septembre. Flint a repris les cours ; PV exact non observé, effet Digitus expiré. Aucun ancien subordonné non listé n’est encore sous Lucius par présomption.\n- Conduite : entraînement collectif non blessant et sans fougue autorisé par Marcus au petit local ; Lucius a proposé 15 min/semaine de coordination des gains de points à partir de la semaine du 3 octobre. Projet d’enseignement discipline/histoire évoqué à Rogue, non validé. Proposition de retrait d’une marque à soumettre à Alistair, non appliquée. Éviter révélation à Flint de l’identité d’Hester Cliffmere ; Lucius a expliqué à Rogue les faits rapportés par Hester (Poufsouffle1) et Thomas Whitmore (Poufsouffle2) selon l’historique, aucune sanction rétroactive. Voir 06 rev29–30 pour les circonstances.\n- Projet Flint — propositions discutées, **non en vigueur** : défiance/défis de compétence, discipline et cohésion, manquement de trahison de maison (agir délibérément au bénéfice adverse au détriment de sa maison, distingué de coopération équitable), applicable même au Primus par préfets ; entraînements supplémentaires raisonnables ; Initié vis-à-vis Aspirants (max 1 marque/mois et suspension 1 semaine) ; retrait jusqu’à 3 marques à deux échelons (Émérite/Aspirant, Primus/Initié, préfet/Émérite), pas de cumul abusif, recours maintenus, sanction maximale fin d’année scolaire, rang récupérable ensuite, marques perdues non restaurées automatiquement. Règlement scolaire prime ; aucune violence ni interdiction de signaler un abus. Lucius veut se consacrer à ses apprentissages et aux points, pas tout organiser. Flint présentera le projet, aucun aval acquis. Le 1er octobre, Lucius propose d’ajouter les récompenses : N+1, 1 marque maximum par mois et par subordonné, positive ou négative ; N+2, jusqu’à 3 uniquement à la demande motivée du N+1, sans initiative propre ni cumul pour le même fait ; justification et registre, contrôle a posteriori des préfets avec intervention possible en cas d’abus ou faute grave. Flint et Davenant conviennent de soumettre ces amendements aux autres Émérites ; Flint conserve le texte. Calista doit contacter Delyth, Davenant Greengrass ; réunion proposée dimanche 2 octobre après dîner, participation des absents non confirmée. Aucune adoption. Lucius souhaite retrouver son rang d’Émérite : vote du Primus (actuellement Taliesin seul), éligibilité et disponibilité selon règlement ; aucun résultat garanti. Flint aspire à devenir Initié. Lucius recommande +1 marque pour le projet et les progrès de Flint, non créditée faute de validation préfectorale ; il soutiendra auprès de Davenant une récompense supplémentaire si le projet aboutit, sans promesse de gain ni de nomination. Total Flint inconnu.\n\n- Réforme : Davenant, Farrow, Sykes et Rookwood soutiennent le texte au 4 octobre ; Greengrass reste à consulter par Davenant. Aucune adoption. Excellence individuelle, concours et défis, abandon du barème fixe, devoir ordinaire sans mérite automatique. Taliesin favorable au retour de Lucius parmi les Émérites après entretiens des 3 et 4 octobre ; décision et répartition attendues le 5 octobre. Davenant doit présenter les candidatures de Phaedra, Flint et Tristan ; marques proposées non créditées, promotions non acquises. Derniers comptes historiques évoqués : Phaedra 13, Flint 3, Tristan 4 ; totaux courants inconnus. Edmund ou Cassandre évoqués comme autres rattachements possibles, aucun changement.\n- Incident du 3 octobre : Flint a ignoré la provocation de Bevis Trask sur signe de Lucius, sans perte de points. Plus tard Lucius a employé Digitus Wibbly puis Mobilicorpus sur Bevis en salle commune, menace verbale, relâché sans blessure constatée ; Bevis a accepté de laisser Flint tranquille. Davenant prévenu auparavant ; aucune sanction ni réaction de Calista établie. Effets temporaires expirés.\n\n"
   },
   "quidditch": {
     "season": "1983-1984",
@@ -1146,7 +1173,8 @@
       "Hagrid dimanche selon disponibilité",
       "Charlotte selon disponibilité"
     ],
-    "policy": "déplacer si obligations ou événements; aucun progrès automatique; échéances privées à vérifier séparément"
+    "policy": "déplacer si obligations ou événements; aucun progrès automatique; échéances privées à vérifier séparément",
+    "source_text": "## PLANNING — engagements et échéances\n| Créneau confirmé / habituel | Activité |\n|---|---|\n| Lundi et jeudi 17–18h, dimanche 14–15h | Wren (perception, enchantements, compétences et sorts selon règles) |\n| Dimanche 14–15h (inclus dans Wren) + mardi, jeudi, dimanche 20–21h | Ancrage de conscience : 4h/semaine au total ; créneaux personnels prévus, adaptables aux devoirs, autres engagements conservés |\n| Mardi 17–18h | Cornelius |\n| Jeudi 16h–16h45 | Flitwick |\n| Mercredi et samedi 17–19h | Recherche Cecily et révisions BUSE (prioritaires) |\n| Vendredi 17–19h selon disponibilité | Rogue / Cecily |\n| Samedi 11h30–12h30 | Phaedra, entraînement collectif autorisé au petit local |\n| Lundi et mercredi 20–21h | Abracadabra : contre-malédictions (2h/semaine, apprentissage ciblé) |\n| Mardi et vendredi 21–22h | Nouveaux sorts (2h/semaine) |\n| Samedi 10–11h | Animagus discret (1h) |\n| Dimanche 10–10h30 | Fourchelangue discret |\n| Samedi 12h30–12h45 | Coordination groupe |\n| Samedi 14–16h | MMM (à reconfirmer) |\n\n- Créneaux personnels proposés pour appliquer les volumes validés, à déplacer si devoirs, repas, rendez-vous ou événements ; entretien Taliesin du lundi 3 octobre effectué ; séance contre-malédictions effectuée. Hagrid dimanche et Charlotte selon disponibilité. Pas d'admission duel automatique. Marianne diplômée. Aucun progrès sans résolution.\n- Jeudi 16h : essai Mobilicorpus multiple supervisé par Flitwick, Charlotte et Edmund volontaires. Mercredi préparer notes avec Cecily puis fixer rendez-vous Flitwick. Prochain DCFM : relancer Calder pour rapport et directives du gardien, dernière rencontre Marius. Avant Toussaint : rapport Béatrix. Noël : restituer Abracadabra, bilan règlement. Wycliffe : offre écrite attendue, aucune acceptation ni retrait formel. Deux options scolaires en deuxième période. Quidditch : calendrier à annoncer, premier match prévu S/G 5 novembre.\n- Préférence joueur : faire vivre les cours intermaisons de deuxième année et les camarades de même promotion, varier matières/maisons, descriptions et initiatives, sans scènes routinières interminables (04).\n\n"
   },
   "projects": {
     "reference": "campaign/05_ETAT_ACTUEL.md",
@@ -1212,5 +1240,16 @@
   "resume": {
     "source_text": "— dernière scène jouée\nLucius termine sa discussion avec Edmund sur le tournoi des quatre reliques ; Edmund doit mettre le projet au propre et le présenter à Éléonore et aux préfets avant Flitwick. Thomas Whitmore doit parler à Neal Johnson, première année de Poufsouffle, au sujet du concours ; aucune rencontre directe avec Neal encore jouée. Reprise au déjeuner du mardi 4 octobre, sans avancer le temps. Entretien Taliesin tenu ; décision de promotion attendue, aucune nomination acquise.",
     "scene_advanced": false
+  },
+  "audit": {
+    "source_revision": 40,
+    "source_blob": "9167e9db2c182c458561d9417a22c5caeef4db73",
+    "checked_sections": [
+      "SORTS",
+      "PLANNING",
+      "SERPENTARD"
+    ],
+    "status": "partial_semantic_review",
+    "authoritative": false
   }
 }
