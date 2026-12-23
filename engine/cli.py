@@ -17,6 +17,19 @@ def execute(request, ledger):
             raise ValueError("Seuil invalide")
         entry=ledger.resolve(request["id"],100,secret=request.get("secret",False))
         return asdict(resolve(target,entry.result))
+    if action=="innate":
+        from .magic import innate
+        skill=request["skill"]
+        opposed=request.get("opposed",False)
+        if type(opposed) is not bool:
+            raise ValueError("Opposition invalide")
+        innate(skill,opposed=opposed,value=1 if opposed else None)
+        value=ledger.resolve(request["id"],100,secret=request.get("secret",False)).result if opposed else None
+        return innate(skill,opposed=opposed,value=value)
+    if action=="silent":
+        options=dict(request["spell"])
+        options["modifier"]=options.get("modifier",0)-30
+        return execute({**request,"action":"spell","spell":options},ledger)
     if action=="resistance":
         from .resistance import resistance
         a,p=request["active"],request["passive"]
