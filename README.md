@@ -39,8 +39,8 @@ Dernier contrôle CI confirmé pour le raccord candidat : exécution 85, succès
 - Branche `test-sauvegarde-atomique` : simulation isolée, pas de fusion des données fictives.
 
 ## Priorités suivantes — architecture minimale
-1. Réutiliser la CLI Python et un workflow GitHub Actions unique : demande JSON, réponse JSON. Vérifier le déclenchement disponible via le connecteur (aucune commande dispatch dédiée identifiée), mesurer la latence et éviter toute modification du code par action.
-2. Tester la persistance et l'idempotence entre exécutions indépendantes, sur branche isolée, avec contrôle de révision et publication atomique.
+1. Interface CLI réutilisable validée sur test-gpt-runtime : déclenchement par runtime/request.json, run 51458766856 réussi (02d0560), résultat JSON récupéré sans modification du code. Temps runner-résultat 2,17 s ; latence totale à mesurer.
+2. Prochaine étape : tester la persistance et l'idempotence entre exécutions indépendantes, sur branche isolée, avec contrôle de révision et publication atomique.
 3. Finaliser les PNJ : structurer les sources privées attestées, cohortes, transitions A7, prodiges et progression.
 4. Construire le moteur temporel et ses arrêts obligatoires.
 5. Achever l'audit mécanique v1.12/A1-A7 et la comparaison sémantique de la révision 40.
