@@ -37,6 +37,33 @@ def execute(request, ledger):
         learning(**options,value=1)
         value=ledger.resolve(request["id"],100,secret=request.get("secret",False)).result
         return asdict(learning(**options,value=value))
+    if action=="fougue":
+        from .fougue import validate, reverse_d100
+        points=request["points"]
+        validate(points)
+        if not points:
+            raise ValueError("Fougue insuffisante")
+        value=ledger.resolve(request["id"],100,secret=request.get("secret",False)).result
+        return {"remaining":points-1,"original":value,"reversed":reverse_d100(value)}
+    if action=="experience":
+        score,intelligence,cap=(request[k] for k in ("score","intelligence","cap"))
+        eligible=request["eligible"]
+        if any(type(x) is not int for x in (score,intelligence,cap)) or not 0<=score<=cap<=100 or not 0<=intelligence<=100 or type(eligible) is not bool:
+            raise ValueError("Parametres invalides")
+        if not eligible or score==cap:
+            return {"roll":None,"gain":0,"score":score}
+        key=request["id"]
+        secret=request.get("secret",False)
+        value=ledger.resolve(key+"/check",100,secret=secret).result
+        success=value<=intelligence if score>=90 else value>score
+        gain=min(cap-score,1 if score>=90 else ledger.resolve(key+"/gain",6,secret=secret).result+1) if success else 0
+        return {"roll":value,"gain":gain,"score":score+gain}
+    if action=="school_period":
+        year=request["years_taught"]
+        if type(year) is not int or not 1<=year<=7:
+            raise ValueError("Annee invalide")
+        value=ledger.resolve(request["id"],6 if year<=2 else 4,secret=request.get("secret",False)).result
+        return {"gain":value+int(year<=4)}
     raise ValueError("Action inconnue")
 
 def main():
