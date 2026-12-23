@@ -33,3 +33,7 @@ def innate(skill: int, *, opposed: bool = False, value: int | None = None):
     if type(result) is not int or not 1 <= result <= 100:
         raise ValueError("d100 invalide")
     return {"success": True, "roll": result, "margin": max(0, skill-result)}
+
+def silent_cast(skill: int, penalty: int, *, value: int | None = None, modifier: int = 0, **options):
+    """Ordinary spell without incantation; eligibility checked by GM."""
+    return cast(skill,penalty,value=value,modifier=modifier-30,**options)
