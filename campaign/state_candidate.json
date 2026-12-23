@@ -289,6 +289,125 @@
         "affinity_bonus": 10
       },
       "reference": "campaign/05_ETAT_ACTUEL.md#sorts-potions-et-formes"
+    },
+    "gifts": {
+      "Animagus": {
+        "cost": 2,
+        "form": "corbeau",
+        "declared": false,
+        "cap": 90
+      },
+      "Troisième œil": {
+        "cost": 2,
+        "cap": 90
+      },
+      "Légilimancie": {
+        "cost": 2,
+        "cap": 80
+      },
+      "Occlumancie": {
+        "cost": 1,
+        "cap": 80
+      },
+      "Fourchelangue": {
+        "cost": 1,
+        "cap": 80
+      }
+    },
+    "disadvantages": {
+      "Fauché": {
+        "annual_galleons": 8
+      },
+      "Code moral": {
+        "constraint": "loyauté envers ceux à qui il s'est engagé"
+      },
+      "Lacunes en vol": {
+        "modifier": -10,
+        "experience_reduction_fraction": "1/3"
+      },
+      "Souffre-douleur": {
+        "professor": "Calder",
+        "active": true
+      }
+    },
+    "axioms": {
+      "Fourberie": {
+        "bonus": 30,
+        "uses_per_scenario": 1,
+        "used_current_scenario": null,
+        "condition": "préparation d'un plan nuisible ou transgressif"
+      },
+      "Sur le qui-vive": {
+        "bonus": 15,
+        "skills": [
+          "Vigilance",
+          "Discrétion",
+          "Persuasion/Baratin"
+        ],
+        "condition": "dissimuler ses mauvaises actions"
+      }
+    },
+    "animal_form": {
+      "current": "humain",
+      "species": "corbeau",
+      "attributes": {
+        "PER": 7,
+        "DEX": 9,
+        "FOR": 8,
+        "TAI": 9,
+        "CON_range": [
+          5,
+          6
+        ]
+      },
+      "skills": {
+        "Discrétion": 45,
+        "Acrobatie": 45,
+        "Fouille": 40,
+        "Vigilance": 50,
+        "Orientation": 20,
+        "Athlétisme": 20,
+        "Survie": 25,
+        "Esquive": 40,
+        "Troisième œil": 32
+      },
+      "wand_merges": false,
+      "clothes_merge": true,
+      "incantation_established": false
+    },
+    "inventory": {
+      "personal_familiar": false,
+      "personal_broom": false,
+      "personal_artifact": false,
+      "school_kit": [
+        "3 robes de travail",
+        "chapeau",
+        "cape",
+        "gants",
+        "chaudron d'étain",
+        "balance",
+        "télescope",
+        "fioles",
+        "ingrédients scolaires usuels",
+        "manuels de première année",
+        "parchemins",
+        "plumes",
+        "encre",
+        "malle"
+      ],
+      "loans": [
+        {
+          "name": "Abracadabra : un A-Z des sorts effrayants",
+          "owner": "Béatrix",
+          "hours_completed": 30,
+          "hours_required": 30,
+          "reading_bonus_applied": true,
+          "return_due": "Noël 1983",
+          "transfer_allowed": false
+        }
+      ],
+      "notes_reference": "campaign/05_ETAT_ACTUEL.md — INVENTAIRE",
+      "research_materials_personal": false
     }
   },
   "cup": {
