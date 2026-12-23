@@ -55,3 +55,28 @@ def updated_npc_skill(npc, skill, period, old_score, result, operations, *, as_o
     updated = deepcopy(npc)
     updated.establish(field, result["score"], as_of=as_of, source=key)
     return updated
+
+def prepare_skill_application(npc, skill, period, old_score, result, *, as_of,
+                              expected_head, documents, old_ledger, old_operations):
+    """Prepare the private record and operation marker in one Git transaction."""
+    from dataclasses import asdict
+    from types import MappingProxyType
+    from .save import Save
+    from .ledger import Ledger
+    from .complete_save import prepare_complete
+    from .operations import mark_applied
+    from copy import deepcopy
+    import re
+    if not re.fullmatch(r"[A-Za-z0-9_-]+", npc.id):
+        raise ValueError("Invalid NPC file identity")
+    updated = updated_npc_skill(npc, skill, period, old_score, result,
+                                old_operations, as_of=as_of)
+    key = updated.active["skill:" + skill]["source"]
+    operations = deepcopy(old_operations)
+    mark_applied(key, operations)
+    tx = prepare_complete(key, expected_head, documents, documents,
+                          old_ledger, Ledger.load(old_ledger), old_operations, operations)
+    path = "campaign/private/npc_records/" + npc.id + ".json"
+    files = {**tx.files, path: json.dumps(asdict(updated), ensure_ascii=False,
+                                         sort_keys=True, allow_nan=False)}
+    return Save(tx.operation_id, tx.expected_head, MappingProxyType(files))
