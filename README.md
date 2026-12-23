@@ -40,13 +40,13 @@ Dernier contrôle CI confirmé pour le raccord candidat : exécution 85, succès
 
 ## Priorités suivantes — architecture minimale
 1. Interface CLI réutilisable validée sur test-gpt-runtime : déclenchement par runtime/request.json, run 51458766856 réussi (02d0560), résultat JSON récupéré sans modification du code. Temps runner-résultat 2,17 s ; latence totale à mesurer.
-2. Prochaine étape : tester la persistance et l'idempotence entre exécutions indépendantes, sur branche isolée, avec contrôle de révision et publication atomique.
-3. Finaliser les PNJ : structurer les sources privées attestées, cohortes, transitions A7, prodiges et progression.
+2. Faisabilité de la persistance validée sur test-gpt-runtime : runs 51459101070 et 51459256610 réussis, même résultat sans nouveau jet ; run 51459387346 rejeté comme attendu pour révision obsolète, registre intact. Intégration campagne et tests de concurrence restent à faire.
+3. Prochaine étape : finaliser les PNJ : structurer les sources privées attestées, cohortes, transitions A7, prodiges et progression.
 4. Construire le moteur temporel et ses arrêts obligatoires.
 5. Achever l'audit mécanique v1.12/A1-A7 et la comparaison sémantique de la révision 40.
 6. Recette isolée de sessions complètes, reprise après interruption, confidentialité et fonctionnement Instant.
 7. Validation utilisateur explicite, instructions projet et bascule.
 
-Test de faisabilité : le workflow isolé a exécuté les modules réels ledger/checks et renvoyé un résultat JSON lu par GPT ; rejeu après sérialisation sans nouveau jet confirmé. La persistance entre runs et la latence totale restent à valider. Aucun serveur, base externe ou interface graphique tant qu'un besoin démontré ne le justifie. Regrouper les mécaniques indépendantes lorsque possible, sans franchir une décision du joueur.
+Test de faisabilité : le workflow isolé a exécuté les modules réels ledger/checks et renvoyé un résultat JSON lu par GPT ; rejeu après sérialisation sans nouveau jet confirmé. La persistance entre runs est validée sur données fictives ; la latence totale et l'intégration campagne restent à valider. Aucun serveur, base externe ou interface graphique tant qu'un besoin démontré ne le justifie. Regrouper les mécaniques indépendantes lorsque possible, sans franchir une décision du joueur.
 
 Aucune progression fictive, aucun résultat ancien rejoué, aucune nouvelle règle pendant ces travaux. Le dépôt privé ne dispense pas de séparer les sorties publiques des données MJ. Ne pas considérer un test unitaire réussi comme une validation de la campagne complète.
