@@ -15,7 +15,7 @@ def damage_bonus(strength: int, size: int, *, roller=None):
         return roller(3)
     if total <= 40:
         return roller(6)
-    return roll(6)+roller(6)
+    return roller(6)+roller(6)
 
 def brawl_damage(strength: int, size: int, *, armor: int = 0, critical: bool = False, roller=None):
     if type(armor) is not int or armor < 0:
