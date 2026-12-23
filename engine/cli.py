@@ -17,6 +17,19 @@ def execute(request, ledger):
             raise ValueError("Seuil invalide")
         entry=ledger.resolve(request["id"],100,secret=request.get("secret",False))
         return asdict(resolve(target,entry.result))
+    if action=="opposition":
+        from .opposition import compare
+        first, second = request["first_threshold"], request["second_threshold"]
+        tie = request.get("tie", "unresolved")
+        if type(first) is not int or type(second) is not int:
+            raise ValueError("Seuil invalide")
+        if tie not in ("first", "second", "unresolved"):
+            raise ValueError("Departage invalide")
+        key = request["id"]
+        secret = request.get("secret", False)
+        a = resolve(first, ledger.resolve(key+"/first",100,secret=secret).result)
+        b = resolve(second, ledger.resolve(key+"/second",100,secret=secret).result)
+        return {"first":asdict(a),"second":asdict(b),"winner":compare(a,b,tie=tie)}
     if action=="innate":
         from .magic import innate
         skill=request["skill"]
