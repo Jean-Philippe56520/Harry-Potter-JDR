@@ -1,0 +1,24 @@
+"""Session de resolution: persister avant narration, appliquer ensuite."""
+from copy import deepcopy
+from .ledger import Ledger
+from .operations import resolve_once, mark_applied, validate_operations
+from .complete_save import prepare_complete
+
+def prepare_resolution(request, expected_head, documents, old_ledger, old_operations):
+    validate_operations(old_operations)
+    ledger = Ledger.load(old_ledger)
+    operations = deepcopy(old_operations)
+    result = resolve_once(request, ledger, operations)
+    tx = prepare_complete(request["id"], expected_head, documents, documents,
+                          old_ledger, ledger, old_operations, operations)
+    return result, tx
+
+def prepare_application(key, expected_head, previous, updated, old_ledger, old_operations):
+    validate_operations(old_operations)
+    operations = deepcopy(old_operations)
+    mark_applied(key, operations)
+    if previous == updated:
+        raise ValueError("Aucune consequence documentee")
+    ledger = Ledger.load(old_ledger)
+    return prepare_complete(key, expected_head, previous, updated,
+                            old_ledger, ledger, old_operations, operations)
