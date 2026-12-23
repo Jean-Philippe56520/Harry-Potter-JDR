@@ -63,3 +63,20 @@ class CliTests(unittest.TestCase):
             self.assertEqual(die.call_count,0)
             self.assertEqual(execute({"action":"innate","id":"io","skill":60,"opposed":True},ledger)["margin"],18)
             self.assertEqual(execute({"action":"silent","id":"s","spell":{"skill":80,"penalty":20}},ledger)["threshold"],30)
+
+    def test_opposition_replay(self):
+        from engine.operations import resolve_once
+        ledger, ops = Ledger(), {}
+        req = {"action":"opposition","id":"opp","first_threshold":58,"second_threshold":60}
+        with patch("engine.ledger.roll",side_effect=[46,45]) as die:
+            result = resolve_once(req,ledger,ops)
+            self.assertEqual(result["winner"],"second")
+            self.assertEqual(resolve_once(req,Ledger.load(ledger.serialize()),ops),result)
+            self.assertEqual(die.call_count,2)
+        self.assertEqual(len(ledger.public()),2)
+
+    def test_invalid_opposition_no_roll(self):
+        with patch("engine.ledger.roll") as die:
+            with self.assertRaises(ValueError):
+                execute({"action":"opposition","id":"opp","first_threshold":58,"second_threshold":60,"tie":"invalid"},Ledger())
+            die.assert_not_called()
