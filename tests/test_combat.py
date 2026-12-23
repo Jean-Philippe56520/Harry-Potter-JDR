@@ -21,3 +21,11 @@ class CombatTests(unittest.TestCase):
         with patch("engine.combat.roll",side_effect=[4,3]) as die:
             self.assertEqual(brawl_damage(12,11,critical=True),3)
             self.assertEqual(die.call_count,2)
+
+    def test_bonus_uses_injected_roller_for_both_dice(self):
+        from unittest.mock import Mock
+        roller = Mock(side_effect=[2, 5])
+        with patch("engine.combat.roll", side_effect=AssertionError("Unregistered roll")):
+            self.assertEqual(damage_bonus(21, 20, roller=roller), 7)
+        self.assertEqual(roller.call_count, 2)
+        self.assertEqual([call.args for call in roller.call_args_list], [(6,), (6,)])
