@@ -41,10 +41,10 @@ Dernier contrôle CI confirmé pour le raccord candidat : exécution 85, succès
 ## Priorités suivantes — architecture minimale
 1. Interface CLI réutilisable validée sur test-gpt-runtime : déclenchement par runtime/request.json, run 51458766856 réussi (02d0560), résultat JSON récupéré sans modification du code. Temps runner-résultat 2,17 s ; latence totale à mesurer.
 2. Faisabilité de la persistance validée sur test-gpt-runtime : runs 51459101070 et 51459256610 réussis, même résultat sans nouveau jet ; run 51459387346 rejeté comme attendu pour révision obsolète, registre intact. Intégration campagne et tests de concurrence restent à faire.
-3. Prochaine étape : finaliser les PNJ : structurer les sources privées attestées, cohortes, transitions A7, prodiges et progression.
+3. Prochaine étape : finaliser les PNJ. Index privé de 16 entrées créé et vérifié (efe2d12), non autoritatif. Rattacher les faits aux identités, structurer profils, connaissances, relations, objectifs et initiatives avec provenance ; contrôler les sources privées restantes, cohortes, transitions A7, prodiges et progression ; tester avant activation.
 4. Construire le moteur temporel et ses arrêts obligatoires.
 5. Achever l'audit mécanique v1.12/A1-A7 et la comparaison sémantique de la révision 40.
-6. Recette isolée de sessions complètes, reprise après interruption, confidentialité et fonctionnement Instant.
+6. Intégrer les commandes MJ et les sauvegardes campagne, puis recette isolée de sessions complètes, reprise après interruption, concurrence, confidentialité, latence totale et fonctionnement Instant.
 7. Validation utilisateur explicite, instructions projet et bascule.
 
 Test de faisabilité : le workflow isolé a exécuté les modules réels ledger/checks et renvoyé un résultat JSON lu par GPT ; rejeu après sérialisation sans nouveau jet confirmé. La persistance entre runs est validée sur données fictives ; la latence totale et l'intégration campagne restent à valider. Aucun serveur, base externe ou interface graphique tant qu'un besoin démontré ne le justifie. Regrouper les mécaniques indépendantes lorsque possible, sans franchir une décision du joueur.
