@@ -14,14 +14,14 @@ Les 13 documents importés sont dans `campaign/`. `campaign/05_ETAT_ACTUEL.md` r
 
 ## Avancement de la migration — 23 décembre 2026
 
-Dernier contrôle CI confirmé : exécution 77, succès. Le raccord PNJ ajouté ensuite reste à tester.
+Dernier contrôle CI confirmé : exécution 81, succès, commit 523b04f. Le raccord PNJ utilise désormais des identifiants compatibles avec le registre transactionnel.
 
 | Chantier | État | Reste à faire |
 |---|---|---|
 | 1. Inventaire | Réalisé | Contrôle final des sources et références |
 | 2. Mécaniques | Modules et tests existants | Audit exhaustif v1.12/04, dons, plafonds, apprentissages, intégration et confidentialité CLI |
 | 3. État structuré | Candidat rev40, validation structurelle | Comparaison sémantique complète, champs inconnus, validation explicite |
-| 4. PNJ | 29 références, modèle, registre, sélection d'initiatives, raccord transactionnel initial | Tests du raccord, identités actives, profils privés, conflits, objectifs, cohortes, prodiges et progression |
+| 4. PNJ | 29 références, modèle, registre, sélection d'initiatives, raccord transactionnel testé | identités actives, profils privés, conflits, objectifs, cohortes, prodiges et progression |
 | 5. Temps et événements | Planning documentaire | Moteur chronologique, échéances conditionnelles, arrêt avant choix PJ, Quidditch, scénario annuel |
 | 6. Sauvegarde | Transactions et test GitHub sur branche isolée | Intégration réelle bout en bout, reprise après interruption, validation des révisions, restauration et contrôle de confidentialité |
 | 7. Interface MJ | CLI mécanique partielle | Interface unifiée de reprise, état, résolution, PNJ, avance, apprentissage, sauvegarde et audit |
@@ -38,7 +38,7 @@ Dernier contrôle CI confirmé : exécution 77, succès. Le raccord PNJ ajouté 
 - Branche `test-sauvegarde-atomique` : simulation isolée, pas de fusion des données fictives.
 
 ## Priorités suivantes
-1. Tester et sécuriser le raccord des initiatives PNJ à la résolution, puis importer les états individuels attestés et les données privées sans les exposer.
+1. Importer les états individuels attestés et les données privées sans les exposer.
 2. Implémenter les cohortes et transitions selon A7 et les probabilités de prodiges déjà validées.
 3. Construire le moteur temporel et ses arrêts obligatoires.
 4. Achever l'audit mécanique et sémantique, puis intégrer la persistance et l'interface MJ.
