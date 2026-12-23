@@ -22,3 +22,16 @@ class PeriodTests(unittest.TestCase):
         for evidence in [[],[{"date":"1982-12-31","success":True,"source":"fixture"}],[{"date":"1983-03-02","success":True,"source":"fixture"}],[{"date":"1983-02-01","success":False,"source":"fixture"}],[{"date":"1983-02-01","success":True,"source":""}]]:
             with self.subTest(evidence=evidence), self.assertRaises(ValueError):
                 validate_period("p1",self.calendar,"1983-03-01",evidence)
+
+    def test_transaction_checks_before_roll(self):
+        from unittest.mock import patch
+        from engine.npc_progression import prepare_calendar_resolution
+        from engine.persistence import PATHS
+        args=dict(calendar=self.calendar,as_of="1983-02-28",period="p1",evidence=self.evidence,npc_id="test",skill="fixture",score=40,intelligence=15,cap=45)
+        docs=dict.fromkeys(PATHS,"synthetic")
+        with patch("engine.ledger.roll",side_effect=AssertionError("premature roll")):
+            with self.assertRaises(ValueError):
+                prepare_calendar_resolution("a"*40,docs,"[]",{},**args)
+        with patch("engine.ledger.roll",side_effect=[80,6]):
+            _, result, _ = prepare_calendar_resolution("a"*40,docs,"[]",{},**{**args,"as_of":"1983-03-01"})
+        self.assertEqual(result["score"],45)
