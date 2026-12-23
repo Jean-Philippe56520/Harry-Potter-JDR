@@ -1,5 +1,5 @@
 {
-  "revision": 1,
+  "revision": 2,
   "ledger": [
     {
       "id": "persist-001",
@@ -24,5 +24,5 @@
     "roll": 69,
     "outcome": "failure"
   },
-  "replay": false
+  "replay": true
 }
