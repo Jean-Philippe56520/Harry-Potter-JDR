@@ -48,3 +48,12 @@ def recover(state: Health, *, rest_hours: int = 0, magical_healing: int = 0):
         return state
     return replace(state,hp=min(state.maximum,state.hp+magical_healing),
                    nonlethal=max(0,state.nonlethal-rest_hours-magical_healing))
+
+def weekly_recovery(state: Health, mode: str):
+    from .dice import roll
+    if mode not in ("normal","bed","hospital"):
+        raise ValueError("Mode de soins invalide")
+    if state.status == "dead" or state.hp == state.maximum:
+        return state
+    gain = roll(3) if mode == "normal" else roll(6) if mode == "bed" else roll(3)+roll(3)
+    return replace(state,hp=min(state.maximum,state.hp+gain))
