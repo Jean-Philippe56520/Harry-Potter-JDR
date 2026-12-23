@@ -24,3 +24,8 @@ class MagicTests(unittest.TestCase):
             threshold(60,15,wand="invalid")
         with self.assertRaises(ValueError):
             innate(30,value=20)
+
+    def test_silent(self):
+        from engine.magic import silent_cast
+        self.assertEqual(silent_cast(80,10,value=40).threshold,40)
+        self.assertEqual(silent_cast(80,10,value=40,wand="none").threshold,-35)
