@@ -47,3 +47,11 @@ class CliTests(unittest.TestCase):
             result=execute({"action":"extreme","id":"spell","formula":{"classic":40,"improved":30,"extreme":50},"mastery":{"mastered":True,"extreme":True},"spell":{"skill":70}},ledger)
             self.assertEqual(result["threshold"],20)
             self.assertEqual(execute({"action":"protection_duration","id":"shield","extreme":True},ledger)["hours"],7)
+
+    def test_brawl_replay(self):
+        ledger=Ledger()
+        req={"action":"brawl_damage","id":"hit","combat":{"strength":12,"size":11,"critical":True}}
+        with patch("engine.ledger.roll",side_effect=[4,3]) as die:
+            self.assertEqual(execute(req,ledger)["damage"],3)
+            self.assertEqual(execute(req,ledger)["damage"],3)
+            self.assertEqual(die.call_count,2)
