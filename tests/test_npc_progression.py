@@ -25,3 +25,25 @@ class NPCProgressionTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 resolve_period(**{**self.args,**changes})
         self.assertEqual(self.ops,{})
+
+    def test_verified_skill_update(self):
+        from engine.npc import NPC
+        from engine.npc_progression import updated_npc_skill
+        npc = NPC("test", "Synthetic", "A")
+        npc.establish("skill:skill", 40, as_of="1983-01-01", source="fixture")
+        with patch("engine.ledger.roll", side_effect=[80, 6]):
+            key, result = resolve_period(**self.args)
+        def update(score=40, outcome=result):
+            return updated_npc_skill(npc, "skill", "p1", score, outcome,
+                                     self.ops, as_of="1983-01-02")
+        updated = update()
+        self.assertEqual(updated.current("skill:skill"), 45)
+        self.assertEqual(npc.current("skill:skill"), 40)
+        self.assertEqual(updated.active["skill:skill"]["source"], key)
+        with self.assertRaises(ValueError):
+            update(outcome={**result, "score": 99})
+        with self.assertRaises(ValueError):
+            update(score=41)
+        self.ops[key]["applied"] = True
+        with self.assertRaises(ValueError):
+            update()
