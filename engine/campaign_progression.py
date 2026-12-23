@@ -16,3 +16,20 @@ def prepare_campaign_progression(request, expected_head, documents, old_ledger,
 
 def prepare_campaign_npc(*args, **kwargs):
     return prepare_calendar_resolution(*args, **kwargs)
+
+
+def prepare_attested_progression(request, expected_head, documents, old_ledger,
+                                 old_operations, *, records, as_of, period, evidence):
+    from .periods import load_attested_periods
+    calendar = load_attested_periods(records, as_of)
+    return prepare_campaign_progression(request, expected_head, documents, old_ledger,
+                                        old_operations, calendar=calendar, as_of=as_of,
+                                        period=period, evidence=evidence)
+
+
+def prepare_attested_npc(expected_head, documents, old_ledger, old_operations,
+                         *, records, as_of, period, evidence, **kwargs):
+    from .periods import load_attested_periods
+    return prepare_calendar_resolution(expected_head, documents, old_ledger, old_operations,
+                                       calendar=load_attested_periods(records, as_of),
+                                       as_of=as_of, period=period, evidence=evidence, **kwargs)
