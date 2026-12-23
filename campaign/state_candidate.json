@@ -101,6 +101,194 @@
         "N": 0
       },
       "annual_allowance_confirmed": null
+    },
+    "magic": {
+      "spells": [
+        {
+          "name": "Incendio",
+          "level": 1,
+          "category": "E",
+          "penalty": 15,
+          "origin": "innate",
+          "extreme_mastered": false
+        },
+        {
+          "name": "Digitus Wibbly",
+          "level": 1,
+          "category": "S",
+          "penalty": 15,
+          "origin": "innate",
+          "extreme_mastered": false
+        },
+        {
+          "name": "Mobilicorpus",
+          "level": 1,
+          "category": "E",
+          "penalty": 0,
+          "origin": "innate",
+          "extreme_mastered": false
+        },
+        {
+          "name": "Création temporaire",
+          "level": 0,
+          "category": "M",
+          "penalty": 5,
+          "origin": "preschool",
+          "extreme_mastered": false
+        },
+        {
+          "name": "Objet vers Objet",
+          "level": 1,
+          "category": "M",
+          "penalty": 10,
+          "origin": "preschool",
+          "extreme_mastered": false
+        },
+        {
+          "name": "Lumos/Nox",
+          "level": 1,
+          "category": "E",
+          "penalty": 0,
+          "origin": "learned",
+          "extreme_mastered": false
+        },
+        {
+          "name": "Aparecium",
+          "level": 1,
+          "category": "E",
+          "penalty": 20,
+          "origin": "learned",
+          "extreme_mastered": false
+        },
+        {
+          "name": "Wingardium Leviosa",
+          "level": 1,
+          "category": "E",
+          "penalty": 0,
+          "origin": "learned",
+          "extreme_mastered": false
+        },
+        {
+          "name": "Copie illusoire",
+          "level": 3,
+          "category": "E",
+          "penalty": 20,
+          "origin": "learned",
+          "extreme_mastered": false
+        },
+        {
+          "name": "Cridurut",
+          "level": 3,
+          "category": "E",
+          "penalty": 25,
+          "origin": "learned",
+          "extreme_mastered": false
+        },
+        {
+          "name": "Vestigia Tactus",
+          "level": 2,
+          "category": "E",
+          "penalty": 20,
+          "origin": "learned",
+          "extreme_mastered": false
+        },
+        {
+          "name": "Protego",
+          "level": 4,
+          "category": "S",
+          "penalty": 40,
+          "origin": "learned",
+          "extreme_mastered": false
+        },
+        {
+          "name": "Fixatio Sensus",
+          "level": 3,
+          "category": "E",
+          "penalty": 30,
+          "origin": "learned",
+          "extreme_mastered": false
+        },
+        {
+          "name": "Désillusion",
+          "level": 3,
+          "category": "E",
+          "penalty": 50,
+          "origin": "learned",
+          "extreme_mastered": false
+        },
+        {
+          "name": "Specialis Revelio",
+          "level": 4,
+          "category": "E",
+          "penalty": 45,
+          "origin": "learned",
+          "extreme_mastered": false
+        },
+        {
+          "name": "Cave Inimicum",
+          "level": 4,
+          "category": "E",
+          "penalty": 55,
+          "origin": "learned",
+          "extreme_mastered": false
+        },
+        {
+          "name": "Expelliarmus",
+          "level": 2,
+          "category": "E",
+          "penalty": 20,
+          "origin": "learned",
+          "extreme_mastered": false
+        }
+      ],
+      "potions": [
+        {
+          "name": "Solution de développement",
+          "level": 1,
+          "mastered": true
+        },
+        {
+          "name": "Anti-furoncles",
+          "mastered": false
+        }
+      ],
+      "learning": [
+        {
+          "name": "Anti-Doigtencoton",
+          "level": 1,
+          "category": "E",
+          "penalty": 15,
+          "threshold": 65,
+          "mastered": false,
+          "supervised_relearning_required": true,
+          "previous_roll_verified": false
+        },
+        {
+          "name": "Ancrage de conscience",
+          "category": "E",
+          "penalty": 120,
+          "theory_hours_required": 60,
+          "theory_hours_completed": 1,
+          "weekly_hours": 4,
+          "mastered": false,
+          "mentor": "Wren"
+        }
+      ],
+      "innate_silent_authorized": false,
+      "category_skills": {
+        "E": "Enchantements",
+        "S": "Mauvais sorts",
+        "M": "Métamorphose"
+      },
+      "wand": {
+        "wood": "ébène",
+        "core": "ventricule de dragon",
+        "length_cm": 16.5,
+        "rigid": true,
+        "affinity": "Métamorphose",
+        "affinity_bonus": 10
+      },
+      "reference": "campaign/05_ETAT_ACTUEL.md#sorts-potions-et-formes"
     }
   },
   "cup": {
