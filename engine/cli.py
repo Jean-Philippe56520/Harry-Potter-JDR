@@ -17,6 +17,26 @@ def execute(request, ledger):
             raise ValueError("Seuil invalide")
         entry=ledger.resolve(request["id"],100,secret=request.get("secret",False))
         return asdict(resolve(target,entry.result))
+    if action=="resistance":
+        from .resistance import resistance
+        a,p=request["active"],request["passive"]
+        if type(a) is not int or type(p) is not int:
+            raise ValueError("Caracteristiques invalides")
+        target=50+5*(a-p)
+        value=None if target<=0 or target>=100 else ledger.resolve(request["id"],100,secret=request.get("secret",False)).result
+        return asdict(resistance(a,p,value))
+    if action=="initiative":
+        from .duel import initiative
+        options=request["initiative"]
+        initiative(**options,value=1)
+        value=ledger.resolve(request["id"],6,secret=request.get("secret",False)).result
+        return asdict(initiative(**options,value=value))
+    if action=="learning":
+        from .progression import learning
+        options=request["learning"]
+        learning(**options,value=1)
+        value=ledger.resolve(request["id"],100,secret=request.get("secret",False)).result
+        return asdict(learning(**options,value=value))
     raise ValueError("Action inconnue")
 
 def main():
