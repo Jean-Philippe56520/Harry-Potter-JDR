@@ -20,3 +20,12 @@ def initiative(dexterity: int, kind: str, bonus: int = 0, *, value: int | None =
 
 def order_key(result: Initiative):
     return result.priority, -result.score
+
+def reroll_initiative(previous: Initiative, points: int) -> tuple[Initiative, int]:
+    """Spend one point before rerolling; replace the original d6."""
+    from .fougue import validate
+    validate(points)
+    if points == 0:
+        raise ValueError("Fougue insuffisante")
+    die = roll(6)
+    return Initiative(previous.priority, previous.score - previous.die + die + 2, die), points - 1
