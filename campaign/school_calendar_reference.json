@@ -1,0 +1,43 @@
+{
+  "status": "reference_only",
+  "sources": [
+    {
+      "file": "Geek-It_01_Amulette_calendrier.pdf",
+      "library_id": "libfile_2f0356dbd0a4819194d37d17fa0adec8",
+      "campaign_year": "1983-1984"
+    },
+    {
+      "file": "Geek-It_02_Calice_calendrier.pdf",
+      "library_id": "libfile_c84a7fd9b1cc8191a8d3d7ffd4dd7339",
+      "campaign_year": "1984-1985",
+      "note": "Original header 1982-1983"
+    }
+  ],
+  "experience_weeks": [
+    16,
+    31,
+    46
+  ],
+  "holidays": {
+    "christmas": [
+      17,
+      18
+    ],
+    "easter": [
+      32,
+      33
+    ],
+    "summer": [
+      47,
+      52
+    ]
+  },
+  "exam_weeks": [
+    43,
+    45
+  ],
+  "first_week": 1,
+  "absolute_dates": null,
+  "closure_status": null,
+  "notes": "Week ranges inclusive; absolute dates and closure require campaign chronology and v1.12 verification. No narrative triggers."
+}
