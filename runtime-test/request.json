@@ -4,6 +4,23 @@
     "id": "runtime-002",
     "threshold": 65
   },
-  "ledger": [],
-  "operations": {}
+  "ledger": [
+    {
+      "id": "runtime-002",
+      "sides": 100,
+      "result": 71,
+      "secret": false
+    }
+  ],
+  "operations": {
+    "runtime-002": {
+      "signature": "34619350a4b4e3e220e53b10e1ba10c8ed88b837157997269cbeb1b2ee453541",
+      "result": {
+        "threshold": 65,
+        "roll": 71,
+        "outcome": "failure"
+      },
+      "applied": false
+    }
+  }
 }
