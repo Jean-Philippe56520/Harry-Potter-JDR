@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "status": "candidate_not_authoritative",
+  "visibility": "mj_only",
+  "source": {
+    "path": "campaign/09_CHRONIQUE_MJ.md",
+    "blob": "b6d57b569e2b3c1becf9902ffe23b9286984812f"
+  },
+  "records": [
+    {
+      "line": 1357,
+      "text": "- Identité attestée : Neal Johnson, première année de Poufsouffle, sang-mêlé, originaire de Greenock. Ses progrès récents suscitent des commentaires. Ne pas confondre réputation et aptitude permanente.",
+      "kind": "identity"
+    },
+    {
+      "line": 1358,
+      "text": "- Apparence (création MJ) : silhouette menue, cheveux châtains courts, tenue scolaire soignée mais sans recherche de distinction.",
+      "kind": "continuity_note"
+    },
+    {
+      "line": 1359,
+      "text": "- Personnalité (création MJ) : appliqué, sensible au jugement de ses camarades, réservé avec les inconnus, plus disert lorsqu’il parle de ses études. Apprécie les encouragements sincères ; se ferme face aux interrogatoires insistants ou aux humiliations. Ni naïveté ni loyauté automatique envers Lucius.",
+      "kind": "continuity_note"
+    },
+    {
+      "line": 1360,
+      "text": "- Objectifs ordinaires : réussir sa première année, être reconnu pour ses efforts et trouver sa place parmi ses camarades. Les objectifs et comportements spécifiques du scénario restent prioritaires.",
+      "kind": "objectives"
+    },
+    {
+      "line": 1361,
+      "text": "- Relations : fréquente naturellement les élèves de sa promotion à Poufsouffle ; aucun ami intime nommé ni lien privilégié avec Thomas Whitmore ou Lucius n’est établi. Thomas peut faciliter une présentation, sans présumer de son succès. Construire les relations en jeu selon les rencontres effectives.",
+      "kind": "relations"
+    },
+    {
+      "line": 1362,
+      "text": "- Ressources et limites : accès ordinaire d’un élève de première année aux cours et à la bibliothèque. Aucun don, sort, score, équipement exceptionnel ou connaissance supplémentaire attribué par cette maintenance. Pour toute résolution chiffrée, consulter la source officielle et le dossier 10 ; si une valeur manque, appliquer le protocole de création PNJ avant le jet, sans ajustement en fonction de Lucius.",
+      "kind": "constraints"
+    },
+    {
+      "line": 1363,
+      "text": "- Savoir : distinguer strictement ses connaissances personnelles, les rumeurs publiques et les informations confidentielles du scénario. Ne pas transformer une rumeur en fait avéré. Réactions autonomes et proportionnées ; aucune rencontre ni issue imposée.",
+      "kind": "knowledge"
+    },
+    {
+      "line": 1364,
+      "text": "- Statut : profil narratif ajouté ; aucune modification des échéances, de la mécanique ou des événements. Le dernier bloc actif de continuité précédent demeure applicable.",
+      "kind": "continuity_note"
+    },
+    {
+      "line": 1368,
+      "text": "- Projet Tournoi des quatre reliques, proposé le mardi 4 octobre 1983 au déjeuner par Lucius et Edmund : quatre QG, quatre couloirs privatifs et un couloir neutre ; six élèves par maison proposés, rôles attaquants/défenseurs adaptables. Chaque QG possède trois coffrets à énigmes complexes d’enchantements, chacun contenant la clé du coffre à relique d’une maison adverse ; une salle secrète magiquement dissimulée contient le coffre de sa propre relique. Coffre public à baguettes indépendant dans la salle principale. Enchantements initiaux professoraux, renforçables par les élèves selon leurs capacités et jets réglementaires. Attaquants libres dès le départ : reconnaissance, localisation des salles, harcèlement, désarmement, récupération des baguettes et secours. Désarmement effectif : immobilisation arbitrale proposée par Petrificus Totalus, levée à restitution de la baguette ; baguettes récupérées déposables au coffre public. Toutes maisons libres de s’affronter et de former/rompre des alliances ; aucun rapport proie-prédateur. Élimination définitive par récupération de la relique adverse avec la clé correspondante et dépôt dans sa propre salle secrète ; dernière maison active gagnante. Edmund met au propre et présentera à Éléonore et aux préfets avant Flitwick. Aucun accord acquis ; effectifs, durée, sécurité, devenir des baguettes après élimination, départage et récompenses à valider. Aucun jet ni événement futur induit.",
+      "kind": "continuity_note"
+    },
+    {
+      "line": 1369,
+      "text": "- Initiative à suivre : Edmund prépare le texte et sollicite les interlocuteurs selon leurs disponibilités ; aucune réponse ou échéance précise présumée. Ne pas déclencher le tournoi avant validation. Cette mise à jour ciblée ne clôt pas la sauvegarde générale des scènes postérieures à la révision 39.",
+      "kind": "initiative"
+    },
+    {
+      "line": 1373,
+      "text": "- Dernière scène jouée : discussion Lucius/Edmund en Grande Salle, projet des quatre reliques à présenter. Thomas doit parler à Neal ; aucune rencontre ni réponse acquise. Edmund prépare la proposition pour Éléonore et les préfets, puis Flitwick ; aucun accord ni date de tournoi. Conserver le règlement du bloc précédent.",
+      "kind": "continuity_note"
+    },
+    {
+      "line": 1374,
+      "text": "- Rumeur publique du 3 octobre effectivement jouée ; reprise du fil le 4 avec Edmund et Thomas. Ne pas rejouer le déclencheur. Prochaine progression autonome : semaine 5 selon dossier 10, contrôler son calendrier avant toute accélération. Aucune progression future validée.",
+      "kind": "continuity_note"
+    },
+    {
+      "line": 1375,
+      "text": "- Occasion hebdomadaire S du 2 octobre clôturée par désescalade de Flint au déjeuner du 3, aucun point perdu. Bevis Trask ensuite neutralisé et menacé par Lucius en salle commune ; libéré sans blessure constatée. Témoins Flint, Phaedra, Dorian et Catrin (partie avant la fin) ; suites éventuelles non établies, respecter leurs profils et savoirs. Alistair prévenu ; aucune sanction ni réaction de Calista acquise.",
+      "kind": "continuity_note"
+    },
+    {
+      "line": 1376,
+      "text": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur.",
+      "kind": "continuity_note"
+    },
+    {
+      "line": 1377,
+      "text": "- Apprentissage Wren et contre-malédictions du lundi effectués selon faits narrés ; jets de cette séance, pondération de l'occasion et fond lundi non vérifiables comme réellement aléatoires. Ne pas les relancer sans arbitrage du joueur ; aucun gain de compétence ou sort supplémentaire présumé. Se reporter à 05 pour valeurs actives.",
+      "kind": "continuity_note"
+    },
+    {
+      "line": 1378,
+      "text": "- Prochains créneaux : Cornelius mardi 17–18h, ancrage 20–21h, sorts 21–22h ; mercredi Cecily et notes, jeudi essai Flitwick. Autres échéances du bloc rev39 maintenues sauf fait joué contraire. Aucun temps avancé par cette consolidation. Vérifier 05 et 06 avant reprise ; aucune revue exhaustive des branches futures certifiée.",
+      "kind": "continuity_note"
+    }
+  ]
+}
