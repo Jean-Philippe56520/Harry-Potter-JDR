@@ -1,0 +1,1082 @@
+{
+  "schema_version": 1,
+  "status": "candidate_not_authoritative",
+  "source": {
+    "path": "campaign/05_ETAT_ACTUEL.md",
+    "blob": "9167e9db2c182c458561d9417a22c5caeef4db73",
+    "revision": 40
+  },
+  "records": [
+    {
+      "name": "Victoria Burke",
+      "depth": null,
+      "facts": {
+        "school_year": {
+          "value": 7,
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        },
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        },
+        "rank": {
+          "value": "Préfète",
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        }
+      }
+    },
+    {
+      "name": "Marcus Avery",
+      "depth": null,
+      "facts": {
+        "school_year": {
+          "value": 7,
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        },
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        },
+        "rank": {
+          "value": "Préfet",
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        }
+      }
+    },
+    {
+      "name": "Taliesin Warrington",
+      "depth": null,
+      "facts": {
+        "school_year": {
+          "value": 7,
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        },
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        },
+        "rank": {
+          "value": "Primus (unique)",
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        }
+      }
+    },
+    {
+      "name": "Alistair Davenant",
+      "depth": null,
+      "facts": {
+        "school_year": {
+          "value": 7,
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        },
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        },
+        "rank": {
+          "value": "Émérite",
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        }
+      }
+    },
+    {
+      "name": "Delyth Rookwood",
+      "depth": null,
+      "facts": {
+        "school_year": {
+          "value": 7,
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        },
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        },
+        "rank": {
+          "value": "Émérite",
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        }
+      }
+    },
+    {
+      "name": "Calista Farrow",
+      "depth": null,
+      "facts": {
+        "school_year": {
+          "value": 6,
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        },
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        },
+        "rank": {
+          "value": "Émérite",
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        }
+      }
+    },
+    {
+      "name": "Lionel Sykes",
+      "depth": null,
+      "facts": {
+        "school_year": {
+          "value": 6,
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        },
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        },
+        "rank": {
+          "value": "Émérite",
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        }
+      }
+    },
+    {
+      "name": "Alistair Greengrass",
+      "depth": null,
+      "facts": {
+        "school_year": {
+          "value": 5,
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        },
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        },
+        "rank": {
+          "value": "Émérite",
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        }
+      }
+    },
+    {
+      "name": "Phaedra Goyle",
+      "depth": null,
+      "facts": {
+        "school_year": {
+          "value": 5,
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        },
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        },
+        "rank": {
+          "value": "Aspirante",
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        }
+      }
+    },
+    {
+      "name": "Octavius Flint",
+      "depth": null,
+      "facts": {
+        "school_year": {
+          "value": 4,
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        },
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        },
+        "rank": {
+          "value": "Aspirant",
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        }
+      }
+    },
+    {
+      "name": "Tristan Blackthorn",
+      "depth": null,
+      "facts": {
+        "school_year": {
+          "value": 2,
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        },
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        },
+        "rank": {
+          "value": "Aspirant",
+          "as_of": "1983-10-01",
+          "source": "SERPENTARD"
+        }
+      }
+    },
+    {
+      "name": "Dafydd Merriweather",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 6,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Poursuiveur",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Iris Fenwick",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 6,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Poursuiveur",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Benedict Crowhurst",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 4,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Poursuiveur",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Fenella Avery",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 5,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Batteur",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Gethin Blount",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 6,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Batteur",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Keir Hallowes",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 7,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Gardien et capitaine",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Cormac Wylde",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 6,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Attrapeur",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "William Bletchley",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 2,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Réserve P/G",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Théodore Rosier",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 2,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Réserve B",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Iona Darby",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 4,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Réserve A/P",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Charlotte Abbott",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Gryffondor",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 2,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Poursuiveur",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Fergus McBride",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Gryffondor",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 7,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Poursuiveur",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Miriam Fenbrook",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Gryffondor",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 5,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Poursuiveur",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Gavin Rookley",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Gryffondor",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 6,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Batteur",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Jago Wicks",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Gryffondor",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 3,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Batteur",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Fiona Brackenby",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Gryffondor",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 6,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Gardien et capitaine",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Eleri Morgan",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Gryffondor",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 2,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Attrapeur",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Owain Bell",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Gryffondor",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 2,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Réserve A/P",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Tamsin Wrenlow",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Gryffondor",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 1,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Réserve P/B",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Hugh Alderwick",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Gryffondor",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 4,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Réserve G/B",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Cressida Malkin",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serdaigle",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 2,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Poursuiveur",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Hester Marlowby",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serdaigle",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 4,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Poursuiveur",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Jasper Woodmere",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serdaigle",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 5,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Poursuiveur",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Duncan Wellingford",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serdaigle",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 6,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Batteur",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Celia Hartwick",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serdaigle",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 5,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Batteur",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Sabine Fairbairn",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serdaigle",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 7,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Gardien et capitaine",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Agatha Pembroke",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serdaigle",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 3,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Attrapeur",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Lyra Sedgecroft",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serdaigle",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 1,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Réserve A/P",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Rhys Broomfield",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serdaigle",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 4,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Réserve B/G",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Mabel Grimbleby",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serdaigle",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 3,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Réserve P/G",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Kerenza Bolt",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Poufsouffle",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 3,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Poursuiveur",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Felix Applethwaite",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Poufsouffle",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 6,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Poursuiveur",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Rosemary Cottrell",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Poufsouffle",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 4,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Poursuiveur",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Pippa Hazelbrook",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Poufsouffle",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 5,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Batteur",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Bramwell Pike",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Poufsouffle",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 4,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Batteur",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Owen Tanglewood",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Poufsouffle",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 6,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Gardien et capitaine",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Winifred Hatherley",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Poufsouffle",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 7,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Attrapeur",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Verena Ashfold",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Poufsouffle",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 1,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Réserve P/B",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Niamh Pinewick",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Poufsouffle",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 1,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Réserve A/P",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    },
+    {
+      "name": "Arthur Marshwick",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Poufsouffle",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "school_year": {
+          "value": 3,
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        },
+        "quidditch_role": {
+          "value": "Réserve G/B",
+          "as_of": "1983-09-01",
+          "source": "QUIDDITCH"
+        }
+      }
+    }
+  ]
+}
