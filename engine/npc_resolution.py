@@ -10,7 +10,7 @@ def prepare_npc_resolution(initiative, registry, request, *, now, completed,
     if not ready([initiative], registry, now=now, completed=completed,
                  cleared_obstacles=cleared_obstacles):
         raise ValueError("Initiative not ready")
-    if request.get("id") != "npc/" + initiative.id:
+    if request.get("id") != "npc-" + initiative.id:
         raise ValueError("Stable initiative operation ID required")
     if request.get("secret") is not True:
         raise ValueError("NPC autonomous resolution must remain private")
