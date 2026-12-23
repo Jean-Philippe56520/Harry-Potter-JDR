@@ -19,3 +19,13 @@ class DuelTests(unittest.TestCase):
                 initiative(12,"classic",value=v)
     def test_tie(self):
         self.assertEqual(order_key(initiative(12,"classic",value=4)),order_key(initiative(13,"classic",value=3)))
+
+    def test_fougue_initiative(self):
+        from engine.duel import reroll_initiative
+        initial = initiative(12,"classic",value=5)
+        with patch("engine.duel.roll",return_value=1):
+            result, remaining = reroll_initiative(initial,2)
+            self.assertEqual((result.score,result.die,remaining),(15,1,1))
+        with patch("engine.duel.roll",side_effect=AssertionError):
+            with self.assertRaises(ValueError):
+                reroll_initiative(initial,0)
