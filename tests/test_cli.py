@@ -36,3 +36,14 @@ class CliTests(unittest.TestCase):
             self.assertEqual(execute(req,ledger)["score"],55)
             self.assertEqual(execute({"action":"school_period","id":"school","years_taught":3},ledger)["gain"],4)
             self.assertEqual(die.call_count,4)
+
+    def test_health_and_extreme(self):
+        ledger=Ledger()
+        with patch("engine.ledger.roll",return_value=3) as die:
+            req={"action":"weekly_recovery","id":"heal","health":{"maximum":9,"hp":2},"mode":"hospital"}
+            self.assertEqual(execute(req,ledger)["health"]["hp"],8)
+            self.assertEqual(execute(req,ledger)["health"]["hp"],8)
+            self.assertEqual(die.call_count,2)
+            result=execute({"action":"extreme","id":"spell","formula":{"classic":40,"improved":30,"extreme":50},"mastery":{"mastered":True,"extreme":True},"spell":{"skill":70}},ledger)
+            self.assertEqual(result["threshold"],20)
+            self.assertEqual(execute({"action":"protection_duration","id":"shield","extreme":True},ledger)["hours"],7)
