@@ -4,18 +4,40 @@ on:
     branches: [test-gpt-runtime]
     paths: ['runtime/request.json']
 permissions:
-  contents: read
+  contents: write
 jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Execute existing CLI
+      - name: Execute and publish isolated state
         run: |
-          python -m engine.cli < runtime/request.json > /tmp/result.json
           python - <<'PY'
-          import json
-          with open('/tmp/result.json') as f:
-              result = json.load(f)
-          print("GPT_RESULT=" + json.dumps(result["result"]))
+          import json, pathlib
+          from engine.ledger import Ledger
+          from engine.operations import resolve_once
+          from unittest.mock import patch
+          p = pathlib.Path("runtime/state.json")
+          state = json.loads(p.read_text()) if p.exists() else {"revision":0,"ledger":[],"operations":{}}
+          req = json.loads(pathlib.Path("runtime/request.json").read_text())
+          if req["expected_revision"] != state["revision"]:
+              raise ValueError("Revision conflict")
+          ledger = Ledger.load(json.dumps(state["ledger"]))
+          replay = req["request"]["id"] in state["operations"]
+          if replay:
+              with patch("engine.ledger.roll", side_effect=AssertionError("unexpected reroll")):
+                  result = resolve_once(req["request"],ledger,state["operations"])
+          else:
+              result = resolve_once(req["request"],ledger,state["operations"])
+          state["ledger"] = json.loads(ledger.serialize())
+          state["revision"] += 1
+          state["result"] = result
+          state["replay"] = replay
+          p.write_text(json.dumps(state,indent=2)+"\n")
           PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add runtime/state.json
+          git commit -m "Persist isolated runtime result"
+          git push origin HEAD:test-gpt-runtime
+          python -c 'import json; s=json.load(open("runtime/state.json")); print("GPT_RESULT="+json.dumps({"revision":s["revision"],"result":s["result"],"replay":s["replay"]}))'
