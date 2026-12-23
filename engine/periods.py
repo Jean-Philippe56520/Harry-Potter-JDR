@@ -57,3 +57,19 @@ def load_attested_periods(records, as_of):
             raise ValueError("Overlapping periods")
         calendar[key] = dict(entry)
     return calendar
+
+
+def verify_documentary_sources(records, documents):
+    """Require exact documentary excerpts from the same trusted snapshot."""
+    allowed = {"campaign/05_ETAT_ACTUEL.md", "campaign/06_JOURNAL.md",
+               "campaign/09_CHRONIQUE_MJ.md"}
+    for record in records:
+        for field in ("source", "closure_source"):
+            ref = record[field]
+            if not isinstance(ref, dict):
+                raise ValueError("Documentary reference required")
+            path, quote = ref.get("path"), ref.get("quote")
+            if (path not in allowed or not isinstance(quote, str)
+                    or not quote.strip() or quote not in documents.get(path, "")):
+                raise ValueError("Unverified documentary reference")
+    return records
