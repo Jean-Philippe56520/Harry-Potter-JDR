@@ -16,3 +16,8 @@ class CombatTests(unittest.TestCase):
         self.assertEqual(dodge(resolve(58,46),resolve(60,45)),"second")
     def test_knockout(self):
         self.assertEqual(knockout_threshold(7,3),45)
+
+    def test_independent_critical(self):
+        with patch("engine.combat.roll",side_effect=[4,3]) as die:
+            self.assertEqual(brawl_damage(12,11,critical=True),3)
+            self.assertEqual(die.call_count,2)
