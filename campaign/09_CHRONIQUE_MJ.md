@@ -1392,3 +1392,8 @@ MARQUEUR PRIVE HEURES RECETTE
 - learning-routine-1983-10-12-0 | study | 60 min | no roll | Recette fictive uniquement : 60 minutes sans jet
 
 MARQUEUR PRIVE HEURES RECETTE
+
+
+- recette-raccord-public-1 | Recette fictive : echec du test deja resolu, sans nouveau jet.
+
+MARQUEUR PRIVE APPLICATION GENERALE

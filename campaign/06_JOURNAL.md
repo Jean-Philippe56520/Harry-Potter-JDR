@@ -1749,3 +1749,6 @@ RECETTE FICTIVE
 
 
 - learning-routine-1983-10-12-0 | study | 60 min | no roll | Recette fictive uniquement : 60 minutes sans jet
+
+
+- recette-raccord-public-1 | Recette fictive : echec du test deja resolu, sans nouveau jet.
