@@ -1,9 +1,12 @@
 {
-  "mode": "general",
+  "mode": "general_apply",
   "request": {
     "id": "recette-confidentielle-1",
     "action": "check",
     "threshold": 50,
     "secret": true
+  },
+  "options": {
+    "private_consequences": "MARQUEUR FICTIF APPLICATION CONFIDENTIELLE"
   }
 }
