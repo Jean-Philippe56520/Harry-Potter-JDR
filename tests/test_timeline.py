@@ -33,3 +33,9 @@ class TimelineTests(unittest.TestCase):
         self.assertEqual(result["stop"].at,"1983-10-04T17:00:00")
         self.assertEqual(len(result["pending"]),2)
         self.assertEqual(state,before)
+
+    def test_simultaneous_stop_precedes_routine(self):
+        events = [Event("a-routine","1983-10-04T14:00","routine"), Event("z-choice","1983-10-04T14:00","choice",requires_player=True)]
+        planned, stop = plan_window("1983-10-04T12:00","1983-10-04T16:00",events,fougue=0)
+        self.assertEqual(planned, [])
+        self.assertEqual(stop.id, "z-choice")
