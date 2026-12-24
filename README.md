@@ -187,3 +187,5 @@ CI septième lot 51494050580 réussie. Huitième lot : 37 profils, pages 39–40
 CI huitième lot 51494431711 réussie. Neuvième lot : trois dragons, pages imprimées 41–44, total 40 profils, commit 9e4389aabaab4d2b772e5224ac366165011c5d9a, relecture JSON et contrôle visuel de ce lot conformes. Divergence souffle Dent-de-vipère (5d6 tableau, 6d6 description) signalée pour arbitrage MJ. Reprendre Magyar à pointes page 44. CI à confirmer. Aucune bascule.
 
 CI neuvième lot 51494682095 réussie (contrôle précédent). Dixième lot : Magyar à pointes et Noir des Hébrides, pages imprimées 44–45, total 42 profils, commit ec42393299809d0f66b2e23cde1b8dff11872a71, relecture conforme. Divergences souffle tableau/description conservées. Reprendre page 46. CI à confirmer. Aucune bascule.
+
+CI dixième lot 51538244647 réussie. Onzième lot : Norvégien à crête et Opalœil des Antipodes, pages imprimées 46–47, total 44 profils, commit b1378d0e6df5fe7ee87a83526917dff251b9729e, contrôle visuel et relecture conformes. Formule FOR du Norvégien conservée malgré moyenne imprimée incohérente. Reprendre page 48. CI à confirmer. Aucune bascule.
