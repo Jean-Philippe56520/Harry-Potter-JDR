@@ -1,4 +1,368 @@
 {
-  "status": "non_executable",
-  "decisions": []
+  "status": "confirmed_not_applied",
+  "registry_commit": "12a37e2e1cb3595e3c33b10ebfebdafcf29a2baf",
+  "decisions": [
+    {
+      "id": "G2",
+      "ids": [
+        "BEST-012",
+        "BEST-013",
+        "BEST-021",
+        "BEST-029",
+        "BEST-019",
+        "BEST-027"
+      ],
+      "choice": "Privilégier le pourcentage annoncé et recalculer les intervalles D100.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "candidate_rule_requires_tests"
+    },
+    {
+      "id": "G3",
+      "ids": [
+        "BEST-001",
+        "BEST-002",
+        "BEST-004",
+        "BEST-005"
+      ],
+      "choice": "Privilégier la description spécifique de l'effet, après contrôle de la page.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "policy_only_or_requires_specific_evidence"
+    },
+    {
+      "id": "G4",
+      "ids": [
+        "BEST-015",
+        "BEST-020",
+        "BEST-026",
+        "BEST-030"
+      ],
+      "choice": "Conserver les PV imprimés comme exceptions explicites sauf erratum confirmé.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "candidate_rule_requires_tests"
+    },
+    {
+      "id": "G5",
+      "ids": [
+        "CLUB-001",
+        "POTION-002"
+      ],
+      "choice": "Plancher zéro pour les gains et restaurations, sans appliquer aux pénalités explicites.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "candidate_rule_requires_tests"
+    },
+    {
+      "id": "G6",
+      "ids": [
+        "TRAIT-003",
+        "XP-001"
+      ],
+      "choice": "Arrondir à l'entier inférieur en fin de calcul.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "candidate_rule_requires_tests"
+    },
+    {
+      "id": "G8",
+      "ids": [
+        "FAB-001",
+        "POTION-003"
+      ],
+      "choice": "Vérifier la définition commune avant de choisir la caractéristique.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "policy_only_or_requires_specific_evidence"
+    },
+    {
+      "id": "Q-OPPOSITION",
+      "ids": [
+        "SORT-006",
+        "SORT-015",
+        "SORT-020"
+      ],
+      "choice": "Utiliser la table de résistance POU actif contre CON, DEX ou POU passif, sans multiplication des caractéristiques.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "candidate_rule_requires_tests"
+    },
+    {
+      "id": "Q-SCHOOL",
+      "ids": [
+        "ECOLE-001",
+        "ECOLE-002"
+      ],
+      "choice": "Conserver les âges de la chronologie active ; ne pas normaliser les quotas décroissants sans décision explicite.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "policy_only_or_requires_specific_evidence"
+    },
+    {
+      "id": "ECOLE-006",
+      "ids": [
+        "ECOLE-006"
+      ],
+      "choice": "Distinguer création de personnage et progression en jeu ; conserver la règle active jusqu'à validation.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "policy_only_or_requires_specific_evidence"
+    },
+    {
+      "id": "SORT-001",
+      "ids": [
+        "SORT-001"
+      ],
+      "choice": "Interpréter comme perte de 1d2+1 APP, à confirmer.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "candidate_rule_requires_tests"
+    },
+    {
+      "id": "SORT-009",
+      "ids": [
+        "SORT-009"
+      ],
+      "choice": "Conserver cible imprimée et demander validation avant extension aux plantes.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "candidate_rule_requires_tests"
+    },
+    {
+      "id": "SORT-010",
+      "ids": [
+        "SORT-010"
+      ],
+      "choice": "Conserver cible O sauf décision contraire.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "candidate_rule_requires_tests"
+    },
+    {
+      "id": "SORT-016",
+      "ids": [
+        "SORT-016"
+      ],
+      "choice": "Appliquer CHA-2 comme malus explicite si caractéristique définie.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "policy_only_or_requires_specific_evidence"
+    },
+    {
+      "id": "SORT-017",
+      "ids": [
+        "SORT-017"
+      ],
+      "choice": "Conserver 1d4-1, y compris zéro, sauf minimum explicite.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "candidate_rule_requires_tests"
+    },
+    {
+      "id": "SORT-025",
+      "ids": [
+        "SORT-025"
+      ],
+      "choice": "Conserver cible A sauf extension validée.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "candidate_rule_requires_tests"
+    },
+    {
+      "id": "FAB-002",
+      "ids": [
+        "FAB-002"
+      ],
+      "choice": "Conserver le coffret comme support spécifique, sans généralisation.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "candidate_rule_requires_tests"
+    },
+    {
+      "id": "FAB-003",
+      "ids": [
+        "FAB-003"
+      ],
+      "choice": "Exiger une condition explicite de permanence.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "candidate_rule_requires_tests"
+    },
+    {
+      "id": "ECOLE-004",
+      "ids": [
+        "ECOLE-004"
+      ],
+      "choice": "Appliquer le barème imprimé sans cumul automatique non prévu.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "policy_only_or_requires_specific_evidence"
+    },
+    {
+      "id": "ECOLE-005",
+      "ids": [
+        "ECOLE-005"
+      ],
+      "choice": "Distinguer les figures par effet et prérequis.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "policy_only_or_requires_specific_evidence"
+    },
+    {
+      "id": "DUEL-001",
+      "ids": [
+        "DUEL-001"
+      ],
+      "choice": "Respecter les modalités propres à chaque sort.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "policy_only_or_requires_specific_evidence"
+    },
+    {
+      "id": "DUEL-003",
+      "ids": [
+        "DUEL-003"
+      ],
+      "choice": "Traiter les dégâts indirects séparément du type de sort.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "policy_only_or_requires_specific_evidence"
+    },
+    {
+      "id": "DUEL-005",
+      "ids": [
+        "DUEL-005"
+      ],
+      "choice": "Conserver +1 annuel plafonné à +5 plutôt que le barème croissant non validé.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "candidate_rule_requires_tests"
+    },
+    {
+      "id": "SPORT-001",
+      "ids": [
+        "SPORT-001"
+      ],
+      "choice": "Choisir le multiplicateur selon le contexte exact du test.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "policy_only_or_requires_specific_evidence"
+    },
+    {
+      "id": "SPORT-002",
+      "ids": [
+        "SPORT-002"
+      ],
+      "choice": "Plancher zéro pour les dégâts non létaux.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "candidate_rule_requires_tests"
+    },
+    {
+      "id": "CLUB-002",
+      "ids": [
+        "CLUB-002"
+      ],
+      "choice": "Conserver taux et salaires distincts selon activité.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "policy_only_or_requires_specific_evidence"
+    },
+    {
+      "id": "CLUB-003",
+      "ids": [
+        "CLUB-003"
+      ],
+      "choice": "Ne convertir que selon un taux documenté.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "policy_only_or_requires_specific_evidence"
+    },
+    {
+      "id": "POTION-001",
+      "ids": [
+        "POTION-001"
+      ],
+      "choice": "Distinguer rareté de fabrication et disponibilité.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "candidate_rule_requires_tests"
+    },
+    {
+      "id": "TRAIT-002",
+      "ids": [
+        "TRAIT-002"
+      ],
+      "choice": "Appliquer les signes selon le sens explicite de chaque axiome.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "candidate_rule_requires_tests"
+    },
+    {
+      "id": "LIVRE-001",
+      "ids": [
+        "LIVRE-001"
+      ],
+      "choice": "Distinguer bonus et durée de lecture.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "policy_only_or_requires_specific_evidence"
+    },
+    {
+      "id": "BEST-006",
+      "ids": [
+        "BEST-006"
+      ],
+      "choice": "Privilégier la formule du profil classique pour le classique.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "candidate_rule_requires_tests"
+    },
+    {
+      "id": "BEST-008",
+      "ids": [
+        "BEST-008"
+      ],
+      "choice": "Conserver INT 2–3 sans inventer de dé ; armure inconnue si non répétée.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "candidate_rule_requires_tests"
+    },
+    {
+      "id": "BEST-009",
+      "ids": [
+        "BEST-009"
+      ],
+      "choice": "Ne pas cumuler le +25% avec 85% sans preuve.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "candidate_rule_requires_tests"
+    },
+    {
+      "id": "BEST-011",
+      "ids": [
+        "BEST-011"
+      ],
+      "choice": "Ne pas inventer le seuil du dard ; recalculer les moyennes.",
+      "evidence": "Explicit player confirmation of questionnaire recommendation",
+      "status": "confirmed_not_applied",
+      "integration_review": "policy_only_or_requires_specific_evidence"
+    }
+  ],
+  "deferred": [
+    "SORT-002",
+    "SORT-003",
+    "SORT-022",
+    "SORT-024",
+    "SORT-026",
+    "TRAIT-001",
+    "BEST-023",
+    "BEST-024",
+    "BEST-028"
+  ],
+  "counts": {
+    "confirmed": 33,
+    "deferred": 9
+  }
 }

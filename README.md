@@ -534,3 +534,6 @@ Extraction Actions 51626766986 exploitée. Deux sous-types corrigés dans spells
 
 ### Lot 6 — consolidation finale
 Registre de référence du questionnaire : campaign/arbitration_final.json. 42 questions, 31 anomalies sorties du questionnaire, 59 anomalies couvertes par les questions ; 90 identifiants couverts exactement une fois. Les recommandations ne sont pas des décisions. Aucun changement moteur ou campagne. Prochaine étape : questionnaire interactif et confirmation explicite.
+
+### Lot 6 — décisions du joueur
+33 recommandations confirmées, 9 reportées. Registre 12a37e2 vérifié inchangé. Décisions dans campaign/arbitration_decisions.json, non appliquées ; G8 valide une démarche de vérification, pas une caractéristique. Les politiques conditionnelles ne sont pas des règles exécutables sans preuve complémentaire. Prochaine étape : résoudre les reports et préparer intégration testée. Campagne non activée.
