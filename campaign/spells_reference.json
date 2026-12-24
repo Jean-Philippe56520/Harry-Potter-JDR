@@ -453,6 +453,949 @@
       "duration": null,
       "extreme": "Toutes portes dans rayon POU m",
       "subtype": null
+    },
+    {
+      "page": 118,
+      "level": 1,
+      "name": "Dunamis",
+      "type": "E",
+      "incantation": "Dunamis",
+      "targets": [
+        "O"
+      ],
+      "fc": 25,
+      "fe": null,
+      "effect": "Ouvre portes et serrures",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 118,
+      "level": 1,
+      "name": "Éclat lumineux",
+      "type": "S",
+      "incantation": "Luminaria subitus",
+      "targets": [
+        "X"
+      ],
+      "fc": 10,
+      "fe": null,
+      "effect": "Malus 50% toutes actions des témoins du flash",
+      "duration": "1 round",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 118,
+      "level": 1,
+      "name": "Écriture sur tableau noir",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 5,
+      "fe": null,
+      "effect": "Inscrit mots et schémas imaginés",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 118,
+      "level": 1,
+      "name": "Effroi petites créatures",
+      "type": "S",
+      "incantation": "« Nom » pesternomi",
+      "targets": [
+        "A"
+      ],
+      "fc": 20,
+      "fe": [
+        10,
+        25
+      ],
+      "effect": "Repousse vermine fantastique",
+      "duration": "1d4+1 h",
+      "extreme": "2d4+1 h",
+      "subtype": null
+    },
+    {
+      "page": 118,
+      "level": 1,
+      "name": "Étanchéité",
+      "type": "E",
+      "incantation": "Impervius",
+      "targets": [
+        "O"
+      ],
+      "fc": 10,
+      "fe": [
+        0,
+        15
+      ],
+      "effect": "Repousse substances sur surface",
+      "duration": "variable heures",
+      "extreme": "+3 h",
+      "subtype": null
+    },
+    {
+      "page": 118,
+      "level": 1,
+      "name": "Étincelles vertes",
+      "type": "E",
+      "incantation": "Verdimillious",
+      "targets": [
+        "A",
+        "V"
+      ],
+      "fc": 5,
+      "fe": [
+        0,
+        10
+      ],
+      "effect": "1 dégât insectes/plantes; portée 1,5 m",
+      "duration": null,
+      "extreme": "2 dégâts; 3 m",
+      "subtype": null
+    },
+    {
+      "page": 118,
+      "level": 1,
+      "name": "Explosion de serrure",
+      "type": "S",
+      "incantation": "Portaberto",
+      "targets": [
+        "O"
+      ],
+      "fc": 10,
+      "fe": null,
+      "effect": "Détruit serrure",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 118,
+      "level": 1,
+      "name": "Extinction",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 5,
+      "fe": null,
+      "effect": "Éteint feu",
+      "duration": "volontaire",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 118,
+      "level": 1,
+      "name": "Fermeture",
+      "type": "E",
+      "incantation": "Collaporta",
+      "targets": [
+        "O"
+      ],
+      "fc": 15,
+      "fe": [
+        5,
+        25
+      ],
+      "effect": "Scelle serrure non magique",
+      "duration": null,
+      "extreme": "Toutes portes rayon POU m",
+      "subtype": null
+    },
+    {
+      "page": 118,
+      "level": 1,
+      "name": "Finestra",
+      "type": "S",
+      "incantation": "Finestra",
+      "targets": [
+        "O"
+      ],
+      "fc": 5,
+      "fe": null,
+      "effect": "Brise vitre sans bruit",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 118,
+      "level": 1,
+      "name": "Flambois",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "X"
+      ],
+      "fc": 5,
+      "fe": null,
+      "effect": "Lueur rouge pour tracer marque",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 118,
+      "level": 1,
+      "name": "Fleur magique",
+      "type": "M",
+      "incantation": "Orchideus",
+      "targets": [
+        "X"
+      ],
+      "fc": 5,
+      "fe": [
+        0,
+        10
+      ],
+      "effect": "Crée fleurs",
+      "duration": "2d4+2 h",
+      "extreme": "1d4+1 jours",
+      "subtype": null
+    },
+    {
+      "page": 118,
+      "level": 1,
+      "name": "Folleoreille",
+      "type": "S",
+      "incantation": "Folloreille",
+      "targets": [
+        "P"
+      ],
+      "fc": 10,
+      "fe": [
+        0,
+        20
+      ],
+      "effect": "Malus concentration et sorts 5%",
+      "duration": "variable rounds",
+      "extreme": "10%; +1 round",
+      "subtype": "Maléfice"
+    },
+    {
+      "page": 118,
+      "level": 1,
+      "name": "Hydrophobie",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 5,
+      "fe": [
+        0,
+        10
+      ],
+      "effect": "Repousse liquides",
+      "duration": "variable heures",
+      "extreme": "1d2 jours",
+      "subtype": null
+    },
+    {
+      "page": 118,
+      "level": 1,
+      "name": "Lacer",
+      "type": "S",
+      "incantation": "Laqueare",
+      "targets": [
+        "P"
+      ],
+      "fc": 20,
+      "fe": [
+        10,
+        30
+      ],
+      "effect": "Lie lacets; DEX×3 pour rester debout; 1 round pour défaire",
+      "duration": null,
+      "extreme": "DEX×2; 2 rounds",
+      "subtype": null
+    },
+    {
+      "page": 118,
+      "level": 1,
+      "name": "Larmes",
+      "type": "S",
+      "incantation": "Lacrimare",
+      "targets": [
+        "P"
+      ],
+      "fc": 10,
+      "fe": [
+        0,
+        20
+      ],
+      "effect": "Malus vision 20%",
+      "duration": "1d4 h",
+      "extreme": "30%; +1 h",
+      "subtype": null
+    },
+    {
+      "page": 118,
+      "level": 1,
+      "name": "Lévitation d’arbres",
+      "type": "E",
+      "incantation": "Mobiliarbus",
+      "targets": [
+        "V"
+      ],
+      "fc": 0,
+      "fe": null,
+      "effect": "Arbre suit lanceur concentré",
+      "duration": "volontaire",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 118,
+      "level": 1,
+      "name": "Lévitation d’objets",
+      "type": "E",
+      "incantation": "Wingardium leviosa",
+      "targets": [
+        "O"
+      ],
+      "fc": 0,
+      "fe": [
+        0,
+        10
+      ],
+      "effect": "Masse max POU×3 kg",
+      "duration": "volontaire",
+      "extreme": "POU×4 kg",
+      "subtype": null
+    },
+    {
+      "page": 119,
+      "level": 1,
+      "name": "Lévitation de corps",
+      "type": "E",
+      "incantation": "Mobilicorpus",
+      "targets": [
+        "P"
+      ],
+      "fc": 0,
+      "fe": null,
+      "effect": "Personne consciente ou non suit lanceur concentré",
+      "duration": "volontaire",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 119,
+      "level": 1,
+      "name": "Lévitation de personne",
+      "type": "E",
+      "incantation": "Levioso",
+      "targets": [
+        "P"
+      ],
+      "fc": 10,
+      "fe": null,
+      "effect": "Soulève personne de quelques cm",
+      "duration": "volontaire",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 119,
+      "level": 1,
+      "name": "Liberare",
+      "type": "E",
+      "incantation": "Liberare",
+      "targets": [
+        "O"
+      ],
+      "fc": 25,
+      "fe": null,
+      "effect": "Ouvre portes et serrures",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 119,
+      "level": 1,
+      "name": "Liquide vers Liquide",
+      "type": "M",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 10,
+      "fe": null,
+      "effect": "Transforme liquide",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 119,
+      "level": 1,
+      "name": "Lumière/Obscurité",
+      "type": "E",
+      "incantation": "Lumos/Nox",
+      "targets": [
+        "X"
+      ],
+      "fc": 0,
+      "fe": [
+        0,
+        10
+      ],
+      "effect": "Faisceau 5 m",
+      "duration": "volontaire",
+      "extreme": "10 m",
+      "subtype": null
+    },
+    {
+      "page": 119,
+      "level": 1,
+      "name": "Longs ongles de pied",
+      "type": "S",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 10,
+      "fe": null,
+      "effect": "Déplacement -2",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 119,
+      "level": 1,
+      "name": "Maléfice de Doigtencoton",
+      "type": "S",
+      "incantation": "Digitus Wibbly",
+      "targets": [
+        "P"
+      ],
+      "fc": 15,
+      "fe": [
+        5,
+        25
+      ],
+      "effect": "Malus actions mains 50%",
+      "duration": "1d4 h",
+      "extreme": "60%; +1 h",
+      "subtype": "Maléfice"
+    },
+    {
+      "page": 119,
+      "level": 1,
+      "name": "Maléfice de Jambencoton",
+      "type": "S",
+      "incantation": "Locomotor Wibbly",
+      "targets": [
+        "P"
+      ],
+      "fc": 15,
+      "fe": [
+        5,
+        25
+      ],
+      "effect": "Malus actions jambes 50%",
+      "duration": "1d4 h",
+      "extreme": "60%; +1 h",
+      "subtype": "Maléfice"
+    },
+    {
+      "page": 119,
+      "level": 1,
+      "name": "Objet en boîte d’allumettes",
+      "type": "M",
+      "incantation": "Flintifors",
+      "targets": [
+        "O"
+      ],
+      "fc": 15,
+      "fe": null,
+      "effect": "Transforme petit objet",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 119,
+      "level": 1,
+      "name": "Objet en Oiseau",
+      "type": "M",
+      "incantation": "Avifors",
+      "targets": [
+        "O"
+      ],
+      "fc": 10,
+      "fe": null,
+      "effect": "Oiseau de même taille ou volée",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 119,
+      "level": 1,
+      "name": "Objet vers Objet",
+      "type": "M",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 10,
+      "fe": null,
+      "effect": "Transforme objet",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 119,
+      "level": 1,
+      "name": "Objets chantant",
+      "type": "E",
+      "incantation": "Cantis",
+      "targets": [
+        "O"
+      ],
+      "fc": 5,
+      "fe": null,
+      "effect": "Objets enchantés chantent",
+      "duration": "volontaire",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 119,
+      "level": 1,
+      "name": "Oiseaux de lumière",
+      "type": "M",
+      "incantation": null,
+      "targets": [
+        "X"
+      ],
+      "fc": 15,
+      "fe": null,
+      "effect": "Petits oiseaux lumineux",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 119,
+      "level": 1,
+      "name": "Purification",
+      "type": "M",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Sépare substances",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 119,
+      "level": 1,
+      "name": "Quatre-Points",
+      "type": "E",
+      "incantation": "Pointe au nord",
+      "targets": [
+        "X"
+      ],
+      "fc": 10,
+      "fe": null,
+      "effect": "Indique nord",
+      "duration": "1 round",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 119,
+      "level": 1,
+      "name": "Ralentissement",
+      "type": "S",
+      "incantation": "Leniter",
+      "targets": [
+        "A"
+      ],
+      "fc": 15,
+      "fe": [
+        5,
+        25
+      ],
+      "effect": "Créature max 120 cm; vitesse /2; opposition POU/DEX",
+      "duration": "1d4+1 rounds",
+      "extreme": "2d4+2 rounds; vitesse /3",
+      "subtype": null
+    },
+    {
+      "page": 119,
+      "level": 1,
+      "name": "Réchauffement",
+      "type": "M",
+      "incantation": "Calefare",
+      "targets": [
+        "O"
+      ],
+      "fc": 5,
+      "fe": [
+        0,
+        15
+      ],
+      "effect": "Chauffe objet ou fait bouillir 3 L",
+      "duration": null,
+      "extreme": "10 L",
+      "subtype": null
+    },
+    {
+      "page": 119,
+      "level": 1,
+      "name": "Récurage",
+      "type": "E",
+      "incantation": "Récurvite",
+      "targets": [
+        "A",
+        "O",
+        "P"
+      ],
+      "fc": 5,
+      "fe": null,
+      "effect": "Nettoie ou remplit bouche de savon; portée 1,5 m",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 119,
+      "level": 1,
+      "name": "Refroidissement",
+      "type": "M",
+      "incantation": "Frigidus",
+      "targets": [
+        "O"
+      ],
+      "fc": 5,
+      "fe": [
+        0,
+        15
+      ],
+      "effect": "Refroidit à 5°C",
+      "duration": null,
+      "extreme": "0°C",
+      "subtype": null
+    },
+    {
+      "page": 120,
+      "level": 1,
+      "name": "Repousse des cheveux",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 10,
+      "fe": null,
+      "effect": "Repousse rapide",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 120,
+      "level": 1,
+      "name": "Révélation",
+      "type": "E",
+      "incantation": "Aparecium",
+      "targets": [
+        "O"
+      ],
+      "fc": 20,
+      "fe": [
+        10,
+        30
+      ],
+      "effect": "Révèle caché; opposition Niv/Niv",
+      "duration": null,
+      "extreme": "Tous objets cachés rayon POU m",
+      "subtype": null
+    },
+    {
+      "page": 120,
+      "level": 1,
+      "name": "Rotation",
+      "type": "E",
+      "incantation": "Circumrota",
+      "targets": [
+        "O"
+      ],
+      "fc": 10,
+      "fe": null,
+      "effect": "Pivote objet max POU×10 m³",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 120,
+      "level": 1,
+      "name": "Scintillement",
+      "type": "E",
+      "incantation": "« Nom » Corusco",
+      "targets": [
+        "O"
+      ],
+      "fc": 10,
+      "fe": null,
+      "effect": "Fait scintiller objet",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 120,
+      "level": 1,
+      "name": "Sécheresse",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "X"
+      ],
+      "fc": 15,
+      "fe": null,
+      "effect": "Assèche petite étendue d’eau",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 120,
+      "level": 1,
+      "name": "Sortilège d’eau",
+      "type": "E",
+      "incantation": "Aguamenti",
+      "targets": [
+        "X"
+      ],
+      "fc": 5,
+      "fe": null,
+      "effect": "Jet d’eau variable",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 120,
+      "level": 1,
+      "name": "Sortilège de feu",
+      "type": "E",
+      "incantation": "Incendio",
+      "targets": [
+        "A",
+        "O",
+        "P",
+        "V"
+      ],
+      "fc": 15,
+      "fe": [
+        5,
+        25
+      ],
+      "effect": "1d4 dégâts feu; 50% inflammation",
+      "duration": "volontaire",
+      "extreme": "1d4+2 dégâts; 75% inflammation",
+      "subtype": null
+    },
+    {
+      "page": 120,
+      "level": 1,
+      "name": "Sortilège de réparation",
+      "type": "E",
+      "incantation": "« Nom » reparo",
+      "targets": [
+        "O"
+      ],
+      "fc": 10,
+      "fe": [
+        0,
+        20
+      ],
+      "effect": "Répare petits dégâts objet non magique",
+      "duration": "permanente",
+      "extreme": "Dégâts moyens à importants",
+      "subtype": null
+    },
+    {
+      "page": 120,
+      "level": 1,
+      "name": "Souris en tabatière",
+      "type": "M",
+      "incantation": "Buxulafors",
+      "targets": [
+        "A"
+      ],
+      "fc": 10,
+      "fe": null,
+      "effect": "Transforme souris",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 120,
+      "level": 1,
+      "name": "Surface miroir",
+      "type": "E",
+      "incantation": "Mirare",
+      "targets": [
+        "X"
+      ],
+      "fc": 10,
+      "fe": [
+        0,
+        20
+      ],
+      "effect": "Surface réfléchissante",
+      "duration": "2d4+2 h",
+      "extreme": "1d4+1 jours",
+      "subtype": null
+    },
+    {
+      "page": 120,
+      "level": 1,
+      "name": "Tergeo",
+      "type": "E",
+      "incantation": "Tergeo",
+      "targets": [
+        "A",
+        "O",
+        "P",
+        "V"
+      ],
+      "fc": 5,
+      "fe": null,
+      "effect": "Aspire saletés et taches",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 120,
+      "level": 1,
+      "name": "Valise",
+      "type": "E",
+      "incantation": "Failamalle",
+      "targets": [
+        "O"
+      ],
+      "fc": 5,
+      "fe": null,
+      "effect": "Range affaires",
+      "duration": "1 min",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 120,
+      "level": 1,
+      "name": "Ventilation",
+      "type": "E",
+      "incantation": "Anapneo",
+      "targets": [
+        "P"
+      ],
+      "fc": 5,
+      "fe": [
+        0,
+        10
+      ],
+      "effect": "Libère voies respiratoires",
+      "duration": null,
+      "extreme": "Toutes personnes rayon POU m",
+      "subtype": null
+    },
+    {
+      "page": 120,
+      "level": 1,
+      "name": "Vermilious",
+      "type": "E",
+      "incantation": "Vermillious / Vermeil",
+      "targets": [
+        "A",
+        "V"
+      ],
+      "fc": 5,
+      "fe": [
+        0,
+        10
+      ],
+      "effect": "1 dégât insectes/plantes; portée 1,5 m",
+      "duration": null,
+      "extreme": "2 dégâts; 3 m",
+      "subtype": null
+    },
+    {
+      "page": 120,
+      "level": 2,
+      "name": "Alarte Ascendare",
+      "type": "E",
+      "incantation": "Alarte Ascendare",
+      "targets": [
+        "A",
+        "O",
+        "P",
+        "V"
+      ],
+      "fc": 15,
+      "fe": null,
+      "effect": "Projette cible environ 1 m en hauteur; uniquement imprononçable",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 120,
+      "level": 2,
+      "name": "Animal en Animal",
+      "type": "M",
+      "incantation": null,
+      "targets": [
+        "A"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Transforme animal",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 120,
+      "level": 2,
+      "name": "Animal en Objet",
+      "type": "M",
+      "incantation": null,
+      "targets": [
+        "A"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Transforme animal en objet",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
     }
   ]
 }
