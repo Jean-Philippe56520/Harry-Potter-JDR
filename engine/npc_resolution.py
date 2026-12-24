@@ -16,3 +16,14 @@ def prepare_npc_resolution(initiative, registry, request, *, now, completed,
         raise ValueError("NPC autonomous resolution must remain private")
     return prepare_resolution(request, expected_head, documents,
                               old_ledger, old_operations)
+
+
+def prepare_snapshot_npc_resolution(initiative, registry, request, *, sha, read,
+                                    now, completed, cleared_obstacles):
+    """Use one pinned campaign revision for autonomous mechanical resolution."""
+    from .campaign_snapshot import load_snapshot
+    head, documents, ledger, operations = load_snapshot(sha, read)
+    return prepare_npc_resolution(initiative, registry, request, now=now,
+                                  completed=completed, cleared_obstacles=cleared_obstacles,
+                                  expected_head=head, documents=documents,
+                                  old_ledger=ledger, old_operations=operations)
