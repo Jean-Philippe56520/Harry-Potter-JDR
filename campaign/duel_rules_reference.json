@@ -1,0 +1,980 @@
+{
+  "source": "Geek-It v1.12",
+  "pages": [
+    195,
+    196,
+    197,
+    198,
+    199
+  ],
+  "initiative": {
+    "formula": "1d6+DEX+bonus",
+    "priorities": {
+      "innate": 1,
+      "protection": 2,
+      "nonverbal": 3,
+      "classic": 3,
+      "extreme": 4
+    },
+    "nonverbal_bonus": 3,
+    "extreme_penalty": -3,
+    "practice_per_year": 1,
+    "practice_cap": 5,
+    "stacks_creation_advantage": true,
+    "fougue_optional": {
+      "cost": 1,
+      "reroll": "1d6",
+      "bonus": 2,
+      "before_spell_roll": true
+    }
+  },
+  "types": {
+    "a": "premier effet non blessant",
+    "b": "incapacité sans blessure létale",
+    "c": "première perte de PV, sorts mortels interdits",
+    "d": "mort, normalement interdit"
+  },
+  "tournament": {
+    "house_points": 100,
+    "club_from_year": 3
+  },
+  "custom_terms": true,
+  "entries": [
+    {
+      "level": 1,
+      "page": 197,
+      "name": "Combustion",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [
+        "a",
+        "b"
+      ],
+      "nonverbal_only": false
+    },
+    {
+      "level": 1,
+      "page": 197,
+      "name": "Crâne chauve",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 1,
+      "page": 197,
+      "name": "Crâne chauve fluo",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 1,
+      "page": 197,
+      "name": "Croche-pied",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 1,
+      "page": 197,
+      "name": "Folleoreille",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 1,
+      "page": 197,
+      "name": "Jambencoton",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 1,
+      "page": 197,
+      "name": "Lacer",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 1,
+      "page": 197,
+      "name": "Larmes",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 1,
+      "page": 197,
+      "name": "Lévitation de corps",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": true
+    },
+    {
+      "level": 1,
+      "page": 197,
+      "name": "Maléfice de Doigtencoton",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 1,
+      "page": 197,
+      "name": "Sortilège d’eau",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 2,
+      "page": 197,
+      "name": "Ascension",
+      "priority": 2,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 2,
+      "page": 197,
+      "name": "Anti-Sort général",
+      "priority": 2,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 2,
+      "page": 197,
+      "name": "Bloque-Jambe",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 2,
+      "page": 197,
+      "name": "Cheveux drus",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 2,
+      "page": 197,
+      "name": "Colle",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 2,
+      "page": 197,
+      "name": "Confusion",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 2,
+      "page": 197,
+      "name": "Conjonctivite",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 2,
+      "page": 197,
+      "name": "Cuisant",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 2,
+      "page": 198,
+      "name": "Danse endiablée",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 2,
+      "page": 198,
+      "name": "Désarmement",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 2,
+      "page": 198,
+      "name": "Entrave",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 2,
+      "page": 198,
+      "name": "Ficelage",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 2,
+      "page": 198,
+      "name": "Grande-Tête",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 2,
+      "page": 198,
+      "name": "Huile glissante",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 2,
+      "page": 198,
+      "name": "Langue de Plomb",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 2,
+      "page": 198,
+      "name": "Ligotage",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 2,
+      "page": 198,
+      "name": "Renversement",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [
+        "a",
+        "b"
+      ],
+      "nonverbal_only": false
+    },
+    {
+      "level": 2,
+      "page": 198,
+      "name": "Repoustout",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 2,
+      "page": 198,
+      "name": "Spirale de vent",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 2,
+      "page": 198,
+      "name": "Surdité",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 3,
+      "page": 198,
+      "name": "Bouche soudée",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 3,
+      "page": 198,
+      "name": "Chatouillis",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 3,
+      "page": 198,
+      "name": "Chauve-Furie",
+      "priority": 3,
+      "allowed": [
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 3,
+      "page": 198,
+      "name": "Crache-Limace",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 3,
+      "page": 198,
+      "name": "Crottes de nez",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 3,
+      "page": 198,
+      "name": "Découpe",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 3,
+      "page": 198,
+      "name": "Déflexion",
+      "priority": 2,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 3,
+      "page": 198,
+      "name": "Diminution",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 3,
+      "page": 198,
+      "name": "Soins",
+      "priority": 2,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 3,
+      "page": 198,
+      "name": "Furoncles",
+      "priority": 3,
+      "allowed": [
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 3,
+      "page": 198,
+      "name": "Glacius",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 3,
+      "page": 198,
+      "name": "Grandes-Dents",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 3,
+      "page": 198,
+      "name": "Maléfice du saucisson",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 3,
+      "page": 198,
+      "name": "Maléfice des Jambespongieuses",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 3,
+      "page": 198,
+      "name": "Mouche-Sadrines",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 3,
+      "page": 198,
+      "name": "Stupéfixion",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 4,
+      "page": 198,
+      "name": "Annulation de sort",
+      "priority": 2,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 4,
+      "page": 198,
+      "name": "Gèle-Flamme",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 4,
+      "page": 198,
+      "name": "Immobilisation totale",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 4,
+      "page": 198,
+      "name": "Lévitation de corps",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 4,
+      "page": 198,
+      "name": "Maléfice du Cerveau en gelée",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 4,
+      "page": 198,
+      "name": "Maléfice du rire",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 4,
+      "page": 198,
+      "name": "Mutisme",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 4,
+      "page": 198,
+      "name": "Patronus",
+      "priority": 2,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 4,
+      "page": 198,
+      "name": "Protection",
+      "priority": 2,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 5,
+      "page": 198,
+      "name": "Aveuglement",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": 5,
+      "page": 198,
+      "name": "Explosion",
+      "priority": 3,
+      "allowed": [
+        "c",
+        "d"
+      ],
+      "caution": [
+        "c"
+      ],
+      "nonverbal_only": false
+    },
+    {
+      "level": 5,
+      "page": 198,
+      "name": "Expulsion",
+      "priority": 3,
+      "allowed": [
+        "c",
+        "d"
+      ],
+      "caution": [
+        "c"
+      ],
+      "nonverbal_only": false
+    },
+    {
+      "level": 5,
+      "page": 198,
+      "name": "Sectumsempra",
+      "priority": 3,
+      "allowed": [
+        "c",
+        "d"
+      ],
+      "caution": [
+        "c"
+      ],
+      "nonverbal_only": true
+    },
+    {
+      "level": 5,
+      "page": 198,
+      "name": "Soin des blessures",
+      "priority": 2,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": "5+",
+      "page": 198,
+      "name": "Bouclier diabolique",
+      "priority": 3,
+      "allowed": [
+        "c",
+        "d"
+      ],
+      "caution": [
+        "c"
+      ],
+      "nonverbal_only": false
+    },
+    {
+      "level": "5+",
+      "page": 198,
+      "name": "Brèche",
+      "priority": 3,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": "5+",
+      "page": 198,
+      "name": "Doloris",
+      "priority": 3,
+      "allowed": [
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": "5+",
+      "page": 198,
+      "name": "Guérisons magiques",
+      "priority": 2,
+      "allowed": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": "5+",
+      "page": 198,
+      "name": "Imperium",
+      "priority": 3,
+      "allowed": [
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    },
+    {
+      "level": "5+",
+      "page": 198,
+      "name": "Mort",
+      "priority": 3,
+      "allowed": [
+        "d"
+      ],
+      "caution": [],
+      "nonverbal_only": false
+    }
+  ],
+  "arbitrations": [
+    "Informulés sans restriction p195 mais modalités p199 permettent interdiction.",
+    "Lévitation de corps figure à deux niveaux ; conserver les deux entrées.",
+    "Club officiel dès troisième année ; ne pas modifier les pratiques historiques."
+  ]
+}
