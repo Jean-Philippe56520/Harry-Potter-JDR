@@ -156,3 +156,5 @@ Double application consolidée : CI 51490962235 en échec attendu (Invalid pendi
 Audit des gardes : session.py 450ccb6 interdit les identifiants learning- dans la fougue ordinaire, les décisions spend/decision contradictoires et l'application générique d'une opération avec relance -fougue en attente. Compatibilité des anciens identifiants ordinaires conservée. Tests de régression ee5d30f, relectures conformes ; CI non encore disponible. Vérifier CI puis synchroniser la branche isolée et contrôler les gardes avant audit A1-A7 et référentiels. Aucune bascule.
 
 CI des gardes 51491454568 réussie sur ee5d30f. Session synchronisée sur test-recette-finale (274ee47), SHA du blob identique à main testé, diff limité à engine/session.py. Prochaine étape : recette négative distante des gardes puis audit A1-A7 et référentiels. Aucune bascule.
+
+Recette négative distante : décision fougue contradictoire (spend=true, decision=false) déclenchée c9e25ee75357482677f0bf61a3b0fc669adc73c6, requête relue conforme. Vérifier erreur Conflicting fougue decisions et branche inchangée avant poursuite des gardes. Aucune bascule.
