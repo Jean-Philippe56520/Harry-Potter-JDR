@@ -1946,6 +1946,554 @@
       "duration": "1 h",
       "extreme": "2 m; FOR -2; 2 h",
       "subtype": null
+    },
+    {
+      "page": 123,
+      "level": 2,
+      "name": "Empiffrement / Engorgement / Gavage",
+      "type": "E",
+      "incantation": "Amplificatum / Engorgio",
+      "targets": [
+        "A",
+        "O",
+        "V"
+      ],
+      "fc": 15,
+      "fe": [
+        5,
+        25
+      ],
+      "effect": "Taille ×2; opposition POU/POU pour dissipation; contre-sort Ratatinage",
+      "duration": "1d4+2 h",
+      "extreme": "Taille ×3; +2 h",
+      "subtype": null
+    },
+    {
+      "page": 123,
+      "level": 2,
+      "name": "Empoigne",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Facilite la prise",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 123,
+      "level": 2,
+      "name": "Entrave",
+      "type": "S",
+      "incantation": "Impedimenta",
+      "targets": [
+        "A",
+        "O",
+        "P",
+        "V"
+      ],
+      "fc": 20,
+      "fe": [
+        10,
+        30
+      ],
+      "effect": "Mouvement 1; action 3 rounds",
+      "duration": "1d4+1 rounds",
+      "extreme": "Action 4 rounds; +2 rounds",
+      "subtype": null
+    },
+    {
+      "page": 123,
+      "level": 2,
+      "name": "Epoximise",
+      "type": "M",
+      "incantation": "Epoximise",
+      "targets": [
+        "O"
+      ],
+      "fc": 20,
+      "fe": [
+        10,
+        30
+      ],
+      "effect": "Objet collant; libération FOR×2 ou sort",
+      "duration": "permanente",
+      "extreme": "FOR×1",
+      "subtype": null
+    },
+    {
+      "page": 123,
+      "level": 2,
+      "name": "Équilibre",
+      "type": "E",
+      "incantation": "Equilibrium",
+      "targets": [
+        "P"
+      ],
+      "fc": 30,
+      "fe": [
+        15,
+        45
+      ],
+      "effect": "Athlétisme escalade +50%; Acrobatie +40%; stabilité",
+      "duration": "1d4+1 h",
+      "extreme": "+60%/+50%; +1 h",
+      "subtype": null
+    },
+    {
+      "page": 123,
+      "level": 2,
+      "name": "Étincelles blanches",
+      "type": "E",
+      "incantation": "Baubillious",
+      "targets": [
+        "A",
+        "O",
+        "P",
+        "V"
+      ],
+      "fc": 25,
+      "fe": [
+        20,
+        30
+      ],
+      "effect": "1 dégât non létal; opposition POU/POU",
+      "duration": null,
+      "extreme": "2 dégâts non létaux",
+      "subtype": null
+    },
+    {
+      "page": 123,
+      "level": 2,
+      "name": "Ficelage",
+      "type": "M",
+      "incantation": "Fulgaris",
+      "targets": [
+        "P"
+      ],
+      "fc": 10,
+      "fe": [
+        0,
+        20
+      ],
+      "effect": "Immobilise mains; libération opposition POU/DEX",
+      "duration": "permanente",
+      "extreme": "DEX -2",
+      "subtype": null
+    },
+    {
+      "page": 123,
+      "level": 2,
+      "name": "Filet argenté / Corde argentée",
+      "type": "M",
+      "incantation": null,
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Évitement DEX×4; libération DEX×3 chaque round",
+      "duration": "variable rounds",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 123,
+      "level": 2,
+      "name": "Flammes bleues",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 15,
+      "fe": null,
+      "effect": "Flamme transportable résistante à eau; brûlure réduite",
+      "duration": "POU h",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 123,
+      "level": 2,
+      "name": "Flammes en main",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Boule de feu sans brûler le lanceur",
+      "duration": "volontaire",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 123,
+      "level": 2,
+      "name": "Fouet",
+      "type": "M",
+      "incantation": null,
+      "targets": [
+        "A",
+        "O",
+        "P",
+        "V"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Transforme extrémité baguette en fouet",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 123,
+      "level": 2,
+      "name": "Fourrure",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 15,
+      "fe": null,
+      "effect": "Couvre de fourrure",
+      "duration": "POU h",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 123,
+      "level": 2,
+      "name": "Freinage",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Vol en balai +1 à +5%",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 123,
+      "level": 2,
+      "name": "Grande-Tête",
+      "type": "S",
+      "incantation": "Caput augmento",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 20,
+      "fe": [
+        10,
+        30
+      ],
+      "effect": "Tête taille et poids ×2; actions physiques -15%; APP -1; philtre dégonflant",
+      "duration": "1d4+2 h",
+      "extreme": "×2,5; -20%; APP -2; 2d4+2 h",
+      "subtype": "Maléfice"
+    },
+    {
+      "page": 123,
+      "level": 2,
+      "name": "Gicle-pus",
+      "type": "S",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "APP -1; odorat PER×1",
+      "duration": "1d4-1 h",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 124,
+      "level": 2,
+      "name": "Hérisson en pelote à épingles",
+      "type": "M",
+      "incantation": "Hystrifors",
+      "targets": [
+        "A"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "Métamorphose hérisson en pelote",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 124,
+      "level": 2,
+      "name": "Huile glissante",
+      "type": "E",
+      "incantation": "Scandere",
+      "targets": [
+        "O"
+      ],
+      "fc": 25,
+      "fe": [
+        15,
+        35
+      ],
+      "effect": "Surface glissante; déplacement DEX×2",
+      "duration": "variable heures",
+      "extreme": "DEX×1",
+      "subtype": null
+    },
+    {
+      "page": 124,
+      "level": 2,
+      "name": "Illisibilité",
+      "type": "M",
+      "incantation": "Illegibilus",
+      "targets": [
+        "O"
+      ],
+      "fc": 15,
+      "fe": null,
+      "effect": "Texte illisible; Finite Incantatem annule",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 124,
+      "level": 2,
+      "name": "Inversion",
+      "type": "M",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 20,
+      "fe": [
+        10,
+        30
+      ],
+      "effect": "Échange positions de deux objets; portée POU×2 m",
+      "duration": null,
+      "extreme": "POU×3 m",
+      "subtype": null
+    },
+    {
+      "page": 124,
+      "level": 2,
+      "name": "Langue de Plomb",
+      "type": "S",
+      "incantation": "Mimble Wimble / Mutismus",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 30,
+      "fe": [
+        15,
+        45
+      ],
+      "effect": "Empêche parole; magie -80%",
+      "duration": "1d4+1 rounds",
+      "extreme": "+2 rounds",
+      "subtype": "Maléfice"
+    },
+    {
+      "page": 124,
+      "level": 2,
+      "name": "Lapin en pantoufles",
+      "type": "M",
+      "incantation": "Soccusfors",
+      "targets": [
+        "A"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Métamorphose lapin en pantoufles",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 124,
+      "level": 2,
+      "name": "Libération",
+      "type": "S",
+      "incantation": "Lashlabask",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Force lâcher prise ou ouvre liens magiques ou ordinaires",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 124,
+      "level": 2,
+      "name": "Ligotage",
+      "type": "M",
+      "incantation": "Incarcerem",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 15,
+      "fe": [
+        5,
+        25
+      ],
+      "effect": "Cordes; libération opposition POU/DEX",
+      "duration": "permanente",
+      "extreme": "DEX -2",
+      "subtype": null
+    },
+    {
+      "page": 124,
+      "level": 2,
+      "name": "Locomotion",
+      "type": "E",
+      "incantation": "Locomotor",
+      "targets": [
+        "O"
+      ],
+      "fc": 15,
+      "fe": null,
+      "effect": "Déplace objets",
+      "duration": "variable rounds",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 124,
+      "level": 2,
+      "name": "Lumières de détresse",
+      "type": "E",
+      "incantation": "Periculum",
+      "targets": [
+        "X"
+      ],
+      "fc": 10,
+      "fe": [
+        0,
+        15
+      ],
+      "effect": "Signal rouge suspendu",
+      "duration": "variable rounds",
+      "extreme": "variable minutes",
+      "subtype": null
+    },
+    {
+      "page": 124,
+      "level": 2,
+      "name": "Maintien",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Augmente difficulté déplacement/destruction d'un cran (FOR×3 vers FOR×2)",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 124,
+      "level": 2,
+      "name": "Maléfice de Melofors",
+      "type": "S",
+      "incantation": "Melofors",
+      "targets": [
+        "P"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Aveugle; citrouille brisable FOR×1 ou anti-maléfice",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": "Maléfice"
+    },
+    {
+      "page": 124,
+      "level": 2,
+      "name": "Montage",
+      "type": "E",
+      "incantation": "Erigo",
+      "targets": [
+        "O"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Assemble structure démontée",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 124,
+      "level": 2,
+      "name": "Objet en plume",
+      "type": "M",
+      "incantation": "Scribblifors",
+      "targets": [
+        "O"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Transforme objet en plume",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 124,
+      "level": 2,
+      "name": "Objet en Prison",
+      "type": "M",
+      "incantation": "Incarcifos",
+      "targets": [
+        "O"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Transforme objet en prison de même taille",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 124,
+      "level": 2,
+      "name": "Oblitération",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "X"
+      ],
+      "fc": 15,
+      "fe": null,
+      "effect": "Efface traces et taches; portée POU m",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
     }
   ]
 }
