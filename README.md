@@ -574,3 +574,6 @@ Run 51629951399, job 159586552454 : succès. CLI seuil 66, jet 19, rejeu identiq
 
 ### Lot 7 — instructions renforcées
 Instructions projet : 7815 caractères, consultation GitHub obligatoire à chaque tour, routage contextuel, incarnation et autonomie. Index 00 débarrassé des identifiants Bibliothèque obsolètes. Activation inchangée.
+
+## Recette finale — 24/12/2026
+CI 51630838787 réussie. Joueur confirme installation des instructions renforcées. Recette réelle déclenchée depuis GPT sur recette-finale-lot7, commit ef955b8b15e6fb07e0e9800fee1d2ca2818b4d67 : bootstrap rev40, 57 PNJ, 42 arbitrages, résolution publique/privée, rejeu, application atomique et relecture rev41 isolée. Résultat à vérifier. Ne jamais fusionner cette branche. Canal interactif réutilisable non encore validé ; aucune activation de main.

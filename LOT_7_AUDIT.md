@@ -10,3 +10,6 @@ Base auditée : 309fb3cb73f4a2b890f3fa86321de926b7b7abf2. CI 51629634842 réussi
 - Les tests ne prouvent pas la collation exhaustive des PDF ni une session narrative complète. Ne pas fusionner recette-lot5.
 
 Statut : audit initial réalisé, activation NON autorisée. Prochain travail : recette du déclenchement GPT et instructions projet révisées ; validation explicite du joueur après contrôle.
+
+## Recette finale — 24/12/2026
+CI 51630838787 réussie. Joueur confirme installation des instructions renforcées. Recette réelle déclenchée depuis GPT sur recette-finale-lot7, commit ef955b8b15e6fb07e0e9800fee1d2ca2818b4d67 : bootstrap rev40, 57 PNJ, 42 arbitrages, résolution publique/privée, rejeu, application atomique et relecture rev41 isolée. Résultat à vérifier. Ne jamais fusionner cette branche. Canal interactif réutilisable non encore validé ; aucune activation de main.
