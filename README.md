@@ -126,3 +126,5 @@ Tests fougue ordinaire d8c2238 : CI 51487880233 réussie. Passerelle copiée sur
 Recette fougue ordinaire : CI 51488130606 résolution réussie (1,68 s), CI 51488227863 application réussie (2,04 s), sauvegarde 3d208e0, réserve fictive 1/5 vers 0/5, jet inversé 06/50, registre des jets inchangé. Double application déclenchée 948d462f378f81d4835edd0c206333339bf72d65. Restent confirmation du rejet, initiative, audit final. Aucune bascule.
 
 Double application fougue ordinaire : CI 51488320567 en échec attendu, branche isolée identique à 948d462, aucun commit de sauvegarde. Prochaine étape : initiative avec rattachement au jet initial et consommation transactionnelle, puis audit final. Aucune bascule.
+
+Initiative fougue : passerelle transactionnelle 38b82cd, tests de reprise, autorisation, consommation et double application f6620d64, relectures conformes. CI ciblée à confirmer, puis raccord runtime isolé et audit final. Aucune bascule.
