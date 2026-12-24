@@ -4453,6 +4453,497 @@
       "duration": null,
       "extreme": null,
       "subtype": null
+    },
+    {
+      "page": 132,
+      "level": 4,
+      "name": "Anti-scellement de pièce",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "X"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "Dissipe scellement de pièce",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 132,
+      "level": 4,
+      "name": "Antivol",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "Empêche les autres sorciers d'attirer l'objet par magie",
+      "duration": "POU jours",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 132,
+      "level": 4,
+      "name": "Attaque",
+      "type": "S",
+      "incantation": "Oppugno",
+      "targets": [
+        "A",
+        "O"
+      ],
+      "fc": 50,
+      "fe": null,
+      "effect": "Objets ou animaux attaquent cible; 1d4 dégâts; DEX×3 pour moitié, minimum 1",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 132,
+      "level": 4,
+      "name": "Attraction",
+      "type": "E",
+      "incantation": "Accio + « nom »",
+      "targets": [
+        "O"
+      ],
+      "fc": 35,
+      "fe": [
+        25,
+        45
+      ],
+      "effect": "Attire objet; opposition POU/FOR; maximum POU×10 m; protections possibles",
+      "duration": null,
+      "extreme": "Maximum POU×15 m",
+      "subtype": null
+    },
+    {
+      "page": 132,
+      "level": 4,
+      "name": "Beauté",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "Charisme +1d6",
+      "duration": "1d4+1 h",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 132,
+      "level": 4,
+      "name": "Boule de bowling en ballon",
+      "type": "M",
+      "incantation": "Follisfors",
+      "targets": [
+        "O"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "Métamorphose boule de bowling en ballon",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 132,
+      "level": 4,
+      "name": "Boursouf en presse-papier",
+      "type": "M",
+      "incantation": null,
+      "targets": [
+        "A"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "Métamorphose Boursouf en presse-papier pierre ou acier",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 132,
+      "level": 4,
+      "name": "Brume dorée",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "X"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "Impression tête en bas; DEX×3 pour déplacement sans chute; orientation et déplacement magique objets -15% supplémentaire",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 132,
+      "level": 4,
+      "name": "Charme défensif",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 45,
+      "fe": [
+        35,
+        55
+      ],
+      "effect": "Armure réduisant les 2 premiers dégâts normaux létaux ou non",
+      "duration": "POU min",
+      "extreme": "Réduit les 3 premiers dégâts",
+      "subtype": null
+    },
+    {
+      "page": 132,
+      "level": 4,
+      "name": "Confusion",
+      "type": "S",
+      "incantation": "Confundo",
+      "targets": [
+        "A",
+        "O",
+        "P"
+      ],
+      "fc": 45,
+      "fe": [
+        35,
+        55
+      ],
+      "effect": "Réflexion et magie -50%; sensibilité aux suggestions; opposition POU×POU",
+      "duration": "variable min",
+      "extreme": "Malus 70%",
+      "subtype": null
+    },
+    {
+      "page": 132,
+      "level": 4,
+      "name": "Création d’animaux",
+      "type": "M",
+      "incantation": "Animalis creatio",
+      "targets": [
+        "X"
+      ],
+      "fc": 70,
+      "fe": null,
+      "effect": "Crée petits animaux normaux",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 132,
+      "level": 4,
+      "name": "Création d’objets complexes",
+      "type": "M",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "Crée objets complexes depuis matière de base; excellente connaissance interne et visualisation nécessaires",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 132,
+      "level": 4,
+      "name": "Destruction",
+      "type": "E",
+      "incantation": "Destructum",
+      "targets": [
+        "O",
+        "X"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Efface effets de sort et détruit certains objets convoqués",
+      "duration": null,
+      "extreme": null,
+      "subtype": "Contre-sort"
+    },
+    {
+      "page": 132,
+      "level": 4,
+      "name": "Détection",
+      "type": "E",
+      "incantation": "Hominium revelo",
+      "targets": [
+        "X"
+      ],
+      "fc": 40,
+      "fe": [
+        30,
+        50
+      ],
+      "effect": "Révèle personnes vivantes dans zone diamètre POU×2 m",
+      "duration": null,
+      "extreme": "Zone POU×5 m",
+      "subtype": null
+    },
+    {
+      "page": 132,
+      "level": 4,
+      "name": "Disparition de serpent",
+      "type": "M",
+      "incantation": "Vipera Evanesco",
+      "targets": [
+        "X"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "Fait disparaître serpent conjuré",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 133,
+      "level": 4,
+      "name": "Emprisonnement",
+      "type": "E",
+      "incantation": "« Nom » Incarcerare",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 50,
+      "fe": null,
+      "effect": "Enferme cible dans surface solide lisse; visible en transparence, incapable d'agir dehors; nom de surface Muros, Solum, Tabula etc.; briser ou fissurer libère",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 133,
+      "level": 4,
+      "name": "Escargot en théière",
+      "type": "M",
+      "incantation": "Theaollafors",
+      "targets": [
+        "A"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "Métamorphose escargot en théière",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 133,
+      "level": 4,
+      "name": "Faux-Souvenir",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "Modifie ou ajoute faux souvenirs",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 133,
+      "level": 4,
+      "name": "Fidelitas",
+      "type": "E",
+      "incantation": "Fidelitas",
+      "targets": [
+        "P"
+      ],
+      "fc": 50,
+      "fe": null,
+      "effect": "Cache secret dans Gardien du Secret, seul capable de le divulguer",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 133,
+      "level": 4,
+      "name": "Fondant du chaudron en chou",
+      "type": "M",
+      "incantation": "Brasicafors",
+      "targets": [
+        "O"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "Métamorphose fondant en chou",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 133,
+      "level": 4,
+      "name": "Gel",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "Plaque glace diamètre environ 1 m; emprisonne jambes ou pattes au contact; FOR×3 pour libération; 2 dégâts non létaux",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 133,
+      "level": 4,
+      "name": "Gèle-Flamme",
+      "type": "M",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "Rend flammes inoffensives",
+      "duration": "variable jours",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 133,
+      "level": 4,
+      "name": "Grande Explosion d’objets",
+      "type": "E",
+      "incantation": "Explodere",
+      "targets": [
+        "O"
+      ],
+      "fc": 40,
+      "fe": [
+        30,
+        50
+      ],
+      "effect": "Explosion bruyante détruit objet magique ou non; maximum 1 m³",
+      "duration": null,
+      "extreme": "Maximum 10 m³",
+      "subtype": null
+    },
+    {
+      "page": 133,
+      "level": 4,
+      "name": "Grandeur",
+      "type": "S",
+      "incantation": "Magistratus",
+      "targets": [
+        "X"
+      ],
+      "fc": 40,
+      "fe": [
+        30,
+        50
+      ],
+      "effect": "Aura suscitant peur ou attirance au regard; opposition POU/POU",
+      "duration": "1d10+2 h",
+      "extreme": "Durée +1d4+1 h",
+      "subtype": null
+    },
+    {
+      "page": 133,
+      "level": 4,
+      "name": "Humanité",
+      "type": "E",
+      "incantation": "Homomorphus",
+      "targets": [
+        "P"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "Rend forme humaine à garou, animagus ou humain métamorphosé; opposition POU/POU",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 133,
+      "level": 4,
+      "name": "Incassable",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "Rend objet incassable",
+      "duration": "POU h",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 133,
+      "level": 4,
+      "name": "Invocation au serpent",
+      "type": "M",
+      "incantation": "Serpensortia",
+      "targets": [],
+      "fc": 40,
+      "fe": null,
+      "effect": "Conjure serpent vivant",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 133,
+      "level": 4,
+      "name": "Lévitation de corps",
+      "type": "S",
+      "incantation": "Levicorpus/Liberacorpus",
+      "targets": [
+        "P"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "Suspend victime par cheville tête en bas; uniquement informulé",
+      "duration": "volontaire",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 133,
+      "level": 4,
+      "name": "Lumière solaire",
+      "type": "E",
+      "incantation": "Lumos Solem",
+      "targets": [
+        "X"
+      ],
+      "fc": 40,
+      "fe": [
+        30,
+        50
+      ],
+      "effect": "Arc lumineux longueur POU×2 m; éblouit 1 round, actions visuelles -50%; créatures sensibles lumière 1d4+1 dégâts",
+      "duration": null,
+      "extreme": "Longueur POU×3 m et 1d4+2 dégâts",
+      "subtype": null
     }
   ]
 }
