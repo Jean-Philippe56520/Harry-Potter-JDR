@@ -775,6 +775,205 @@
         "blood_drain_CON": "1d4+1",
         "death_at_zero_FOR_or_CON": true
       }
+    },
+    {
+      "name": "Centaure",
+      "pages": [
+        28
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "3d6+6",
+        "CON": "3d6+2",
+        "TAI": "3d6+6",
+        "PER": "3d6+1",
+        "DEX": "3d6+2",
+        "INT": "2d6+2",
+        "APP": "2d6+2",
+        "POU": "2d6+2"
+      },
+      "movement": 12,
+      "hp_reference": "15-16",
+      "attacks": [
+        {
+          "name": "Corps-à-corps",
+          "chance": 90,
+          "damage": "2d6"
+        },
+        {
+          "name": "Arc",
+          "chance": 90,
+          "damage": "1d8+1d6"
+        },
+        {
+          "name": "Épée longue",
+          "chance": 90,
+          "damage": "1d10+1d6"
+        }
+      ],
+      "armor_reduction": 2,
+      "skills": {
+        "Acrobatie": 60,
+        "Artisanat (arc et flèches)": 70,
+        "Athlétisme": 75,
+        "Camouflage": 60,
+        "Commandement": 60,
+        "Discrétion": 60,
+        "Dressage/Soin": 55,
+        "Empathie": 50,
+        "Esquive": 70,
+        "Fouille": 50,
+        "Orientation": 60,
+        "Persuasion/baratin": 60,
+        "Psychologie": 55,
+        "Survie": 75,
+        "Vigilance": 70,
+        "Astronomie": 90,
+        "Connaissance (Nature)": 60,
+        "Connaissance des Moldus": 30,
+        "Connaissance des sorciers": 40,
+        "Divination": 85
+      },
+      "abilities": {
+        "daily_regeneration": 3,
+        "rest_regeneration_multiplier": 2,
+        "archery_in_forest_or_clutter": "facile",
+        "classification_not_danger_rating": true
+      }
+    },
+    {
+      "name": "Abraxan",
+      "pages": [
+        29
+      ],
+      "classification": "2-4",
+      "characteristics": {
+        "FOR": "3d6+18",
+        "CON": "3d6+6",
+        "TAI": "6d6+12",
+        "PER": "3d6+6",
+        "DEX": "3d6+2",
+        "INT": "1d6",
+        "APP": "3d6+6",
+        "POU": "3d6"
+      },
+      "movement": 14,
+      "hp_reference": "25-26",
+      "attacks": [
+        {
+          "name": "Sabots",
+          "chance": 45,
+          "damage": "3d6"
+        }
+      ],
+      "armor_reduction": 1,
+      "skills": {
+        "Acrobatie": 40,
+        "Athlétisme": 80,
+        "Discrétion": 20,
+        "Empathie": 20,
+        "Esquive": 25,
+        "Orientation": 20,
+        "Survie": 25,
+        "Vigilance": 60,
+        "Voler": 80
+      },
+      "abilities": {
+        "flight": true,
+        "mount": true,
+        "trample_charge_damage": "2d6",
+        "exceptional_strength": true
+      }
+    },
+    {
+      "name": "Ethonan",
+      "pages": [
+        29,
+        30
+      ],
+      "classification": "2-4",
+      "characteristics": {
+        "FOR": "3d6+15",
+        "CON": "3d6+8",
+        "TAI": "5d6+10",
+        "PER": "3d6+6",
+        "DEX": "3d6+3",
+        "INT": "1d6",
+        "APP": "3d6+6",
+        "POU": "3d6"
+      },
+      "movement": 12,
+      "hp_reference": "26-27",
+      "attacks": [
+        {
+          "name": "Sabots",
+          "chance": 45,
+          "damage": "3d6"
+        }
+      ],
+      "armor_reduction": 1,
+      "skills": {
+        "Acrobatie": 45,
+        "Athlétisme": 70,
+        "Discrétion": 25,
+        "Empathie": 20,
+        "Esquive": 30,
+        "Orientation": 20,
+        "Survie": 25,
+        "Vigilance": 55,
+        "Voler": 80
+      },
+      "abilities": {
+        "flight": true,
+        "mount": true,
+        "trample_charge_damage": "3d6"
+      }
+    },
+    {
+      "name": "Gronian",
+      "pages": [
+        30
+      ],
+      "classification": "2-4",
+      "characteristics": {
+        "FOR": "3d6+14",
+        "CON": "3d6+9",
+        "TAI": "5d6+9",
+        "PER": "3d6+6",
+        "DEX": "5d6+9",
+        "INT": "1d6",
+        "APP": "3d6+6",
+        "POU": "2d6+2"
+      },
+      "movement": 16,
+      "hp_reference": "26-27",
+      "attacks": [
+        {
+          "name": "Sabots",
+          "chance": 45,
+          "damage": "2d6"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 55,
+        "Athlétisme": 70,
+        "Discrétion": 25,
+        "Empathie": 15,
+        "Esquive": 30,
+        "Orientation": 15,
+        "Survie": 25,
+        "Vigilance": 55,
+        "Voler": 75
+      },
+      "abilities": {
+        "flight": true,
+        "mount": true,
+        "trample_charge_damage": "2d6",
+        "speed_multiplier": 2,
+        "speed_duration_hours": "1d4+1",
+        "rest_hours": 1
+      }
     }
   ]
 }
