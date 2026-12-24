@@ -139,3 +139,28 @@ def annual_growth(attributes, *, completed_year, closed):
     bonus = "0" if total <= 24 else "1d3" if total <= 32 else "1d6" if total <= 40 else "2d6"
     return {"attributes":updated, "max_hp":(updated["CON"]+updated["TAI"]+1)//2,
             "damage_bonus":bonus, "idea":updated["INT"]*5, "luck":updated["POU"]*5}
+
+
+def prepare_sports_season(cup, old_sports, roster, fixtures, *, closure, start, documents, as_of):
+    """A7: archive previous results and prepare an attested new season, without rolls."""
+    from .fougue import scenario_start_reserve
+    from .state_validation import HOUSES
+    from itertools import combinations
+    scenario_start_reserve(0, closure=closure, start=start, documents=documents, as_of=as_of)
+    if set(cup) != HOUSES or any(type(v) is not int or v < 0 for v in cup.values()):
+        raise ValueError("Invalid previous cup")
+    if len({x["name"] for x in roster}) != len(roster) or any(
+            x["house"] not in HOUSES or type(x["reserve"]) is not bool or type(x["captain"]) is not bool
+            or type(x["year"]) is not int or not 1 <= x["year"] <= 7 for x in roster):
+        raise ValueError("Invalid new roster")
+    for house in HOUSES:
+        team = [x for x in roster if x["house"] == house]
+        if (len(team) != 10 or sum(x["reserve"] for x in team) != 3
+                or sum(x["captain"] for x in team) != 1):
+            raise ValueError("Incomplete new team")
+    pairs = [frozenset(pair) for pair in fixtures]
+    if len(pairs) != 6 or set(pairs) != {frozenset(p) for p in combinations(HOUSES,2)}:
+        raise ValueError("Six distinct house pairings required")
+    return {"archive":{"cup":deepcopy(cup),"quidditch":deepcopy(old_sports)},
+            "cup":dict.fromkeys(HOUSES,0),
+            "quidditch":{"roster":deepcopy(roster),"fixtures":[list(p) for p in fixtures],"results":[]}}

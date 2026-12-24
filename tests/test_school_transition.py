@@ -107,3 +107,27 @@ class TransitionTests(unittest.TestCase):
                 annual_allocation(skills, **{**args,**change})
         self.assertEqual(evolving_cap(35,3),55)
         self.assertEqual(evolving_cap(70,7),100)
+
+    def test_sports_season(self):
+        from engine.school_transition import prepare_sports_season
+        from engine.state_validation import HOUSES
+        from itertools import combinations
+        path = "campaign/06_JOURNAL.md"
+        ref = {"path":path,"quote":"Closure and start fixture"}
+        closure = dict(kind="annual",closed=True,date="1984-06-30",school_year=1983,source=ref,closure_source=ref)
+        start = dict(kind="scenario_start",started=True,date="1984-09-01",school_year=1984,source=ref,closure_source=ref)
+        roster = [dict(name=h+str(i),house=h,reserve=i>=7,captain=i==0,year=3) for h in HOUSES for i in range(10)]
+        fixtures = list(combinations(sorted(HOUSES),2))
+        cup = dict.fromkeys(HOUSES,42)
+        old = {"results":[{"score":150}]}
+        args = dict(closure=closure,start=start,documents={path:ref["quote"]},as_of="1984-09-01")
+        result = prepare_sports_season(cup,old,roster,fixtures,**args)
+        self.assertEqual(result["archive"]["quidditch"],old)
+        self.assertEqual(result["cup"],dict.fromkeys(HOUSES,0))
+        self.assertEqual(result["quidditch"]["results"],[])
+        self.assertEqual(cup,dict.fromkeys(HOUSES,42))
+        for team, games in ((roster[:-1],fixtures),(roster,fixtures[:-1])):
+            with self.assertRaises(ValueError):
+                prepare_sports_season(cup,old,team,games,**args)
+        with self.assertRaises(ValueError):
+            prepare_sports_season(cup,old,roster,fixtures,**{**args,"as_of":"1984-08-31"})
