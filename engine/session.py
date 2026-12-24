@@ -15,6 +15,8 @@ def prepare_resolution(request, expected_head, documents, old_ledger, old_operat
 
 def prepare_application(key, expected_head, previous, updated, old_ledger, old_operations):
     validate_operations(old_operations)
+    if key+"-fougue" in old_operations and not old_operations[key+"-fougue"]["applied"]:
+        raise ValueError("Pending fougue reroll must be applied atomically")
     operations = deepcopy(old_operations)
     mark_applied(key, operations)
     if previous == updated:
@@ -47,12 +49,14 @@ def prepare_general_fougue(request, expected_head, documents, old_ledger, old_op
         raise ValueError("Public ordinary fougue required")
     if type(request["threshold"]) is not int:
         raise ValueError("Invalid threshold")
+    if "spend" in request and "decision" in request and request["spend"] is not request["decision"]:
+        raise ValueError("Conflicting fougue decisions")
     points = request["points"]
     if not authorize_decision(points, important=True,
                               decision=request.get("spend", request.get("decision")), authority=request.get("authority")):
         raise ValueError("Explicit spending required")
     key = request["id"]
-    if not key:
+    if not key or key.startswith("learning-"):
         raise ValueError("Invalid fougue operation identity")
     existing = old_operations.get(key)
     if existing is not None:
@@ -79,8 +83,10 @@ def prepare_general_fougue_application(request, expected_head, previous, *,
     validate_operations(old_operations)
     key = request["id"]
     entry = old_operations.get(key)
+    if "spend" in request and "decision" in request and request["spend"] is not request["decision"]:
+        raise ValueError("Conflicting fougue decisions")
     if (request["action"] != "fougue" or request.get("secret") is not False
-            or not key or entry is None
+            or not key or key.startswith("learning-") or entry is None
             or entry["signature"] != signature(request) or entry["applied"]
             or request.get("spend", request.get("decision")) is not True or request.get("authority") != "player"):
         raise ValueError("Invalid pending public fougue operation")
