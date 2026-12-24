@@ -1,0 +1,31 @@
+name: Interactive mechanical gateway
+on:
+  push:
+    branches: [recette-interactive]
+    paths: [runtime/request.json]
+permissions:
+  contents: write
+concurrency:
+  group: recette-interactive
+  cancel-in-progress: false
+jobs:
+  resolve:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from engine.github_transport import GitHubTransport
+          from engine.mj_interface import resolve_for_mj
+          assert os.environ["GITHUB_REF"] == "refs/heads/recette-interactive"
+          t = GitHubTransport(os.environ["GITHUB_REPOSITORY"], "recette-interactive", os.environ["GH_TOKEN"])
+          sha = os.environ["GITHUB_SHA"]
+          req = json.loads(t.read(sha, "runtime/request.json"))
+          assert req["id"].startswith("recette-interactive-")
+          assert req["action"] == "check" and req["secret"] is False
+          result = resolve_for_mj(req, expected_head=sha, **t.callbacks())
+          print("PUBLIC_RESULT", json.dumps(result["player_result"]))
+          PY
