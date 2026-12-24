@@ -38,3 +38,21 @@ def choose(attempt: FougueRoll, threshold: int, invert: bool) -> tuple[Check, bo
 def award(points: int, *, critical: bool, passionate: bool, combat: bool) -> int:
     validate(points)
     return min(5, points + int(critical and passionate and not combat))
+
+
+def scenario_start_reserve(points, *, closure, start, documents, as_of):
+    """A7: reset only at an attested start following an actual annual closure."""
+    from datetime import date
+    from .periods import verify_documentary_sources
+    validate(points)
+    if closure.get("kind") != "annual" or closure.get("closed") is not True:
+        raise ValueError("Annual scenario not closed")
+    if start.get("kind") != "scenario_start" or start.get("started") is not True:
+        raise ValueError("Next scenario not started")
+    year = closure["school_year"]
+    if type(year) is not int or start.get("school_year") != year + 1:
+        raise ValueError("Invalid next scenario identity")
+    if not date.fromisoformat(closure["date"]) <= date.fromisoformat(start["date"]) <= date.fromisoformat(as_of):
+        raise ValueError("Invalid scenario chronology")
+    verify_documentary_sources([closure, start], documents)
+    return 1
