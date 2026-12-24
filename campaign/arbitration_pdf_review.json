@@ -52,7 +52,92 @@
       ],
       "status": "arbitration_required",
       "finding": "Notation APP -1d2+1 confirmée ; parenthésage non résolu."
+    },
+    {
+      "ids": [
+        "COMP-001"
+      ],
+      "status": "source_confirmed",
+      "finding": "Base 0 sauf Enchantement, plafond 0 avant déblocage puis 30 et +15/an ; exemple Métamorphose base 10 après déblocage. Ne pas confondre base et plafond.",
+      "pages": [
+        62
+      ]
+    },
+    {
+      "ids": [
+        "COMP-002"
+      ],
+      "status": "source_confirmed",
+      "finding": "Accès année 3, mentor année 5, 2h/semaine, +5 base et plafond, maximum 95, compétences à plafond fixe approuvées.",
+      "pages": [
+        63
+      ]
+    },
+    {
+      "ids": [
+        "ECOLE-001",
+        "ECOLE-002"
+      ],
+      "status": "arbitration_required",
+      "finding": "Table de création p180 : âges 16/17/18 en années 5/6/7 contre 15/16/17 p179 ; enchantements niv3 4 puis 3, métamorphose niv3 6 puis 3. Conserver valeurs brutes ; normalisation proposée séparément.",
+      "pages": [
+        179,
+        180
+      ]
+    },
+    {
+      "ids": [
+        "ECOLE-006"
+      ],
+      "status": "arbitration_required",
+      "finding": "p179 gains par période 1d6+1 années 1-2, 1d4+1 années 3-4, 1d4 années 5-7 ; p190 décrit 1d6+1 sans cette modulation. Distinguer création et progression en jeu.",
+      "pages": [
+        179,
+        190
+      ]
+    },
+    {
+      "ids": [
+        "SPORT-003"
+      ],
+      "status": "source_typo_confirmed",
+      "finding": "Exemple (4-2)-1 = 3 contredit le calcul ; addition du dégât létal donne 3, conformément au texte. Correction interprétative documentée, pas de changement moteur.",
+      "pages": [
+        205
+      ]
+    },
+    {
+      "ids": [
+        "BEST-018"
+      ],
+      "status": "source_confirmed",
+      "finding": "Profil variante sans classification propre ; index p114 classe III, conserver provenance index distincte.",
+      "pages": [
+        95,
+        114
+      ]
+    },
+    {
+      "ids": [
+        "BEST-025"
+      ],
+      "status": "source_confirmed",
+      "finding": "PV 1 et classe IV explicitement imprimés ; classification liée à protection, non agressivité.",
+      "pages": [
+        109
+      ]
+    },
+    {
+      "ids": [
+        "BEST-031"
+      ],
+      "status": "source_confirmed",
+      "finding": "Profil sans classe propre ; index p114 classe V.",
+      "pages": [
+        78,
+        114
+      ]
     }
   ],
-  "remaining": "Autres contrôles documentaires, rapprochement des cartes et arbitrages mécaniques à poursuivre."
+  "remaining": "SORT-015, SORT-021, ECOLE-003, LIVRE-002 : extraits probants non retrouvés dans cette extraction. Ne pas déclarer vérifiés. Les autres points mécaniques restent à arbitrer."
 }

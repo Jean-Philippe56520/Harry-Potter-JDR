@@ -525,3 +525,6 @@ Voir [recommandations](campaign/arbitration_recommendations.json). 90 entrées r
 
 ### Lot 6 — comparaison PDF, première passe
 Extraction Actions 51626766986 exploitée. Deux sous-types corrigés dans spells_reference.json ; constats et ambiguïtés conservés dans campaign/arbitration_pdf_review.json. Revue partielle, aucune activation ni modification de la révision 40. Prochaine étape : compléter les contrôles documentaires et consolider les cartes d’arbitrage.
+
+### Lot 6 — seconde passe documentaire
+23 anomalies couvertes par les constats cumulés de la revue PDF (dont divergences réelles). Quatre contrôles documentaires ciblés restent sans extrait probant : SORT-015, SORT-021, ECOLE-003, LIVRE-002. CI précédente 51627144553 réussie. Aucun changement de campagne ni activation mécanique.
