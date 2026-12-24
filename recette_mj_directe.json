@@ -1,0 +1,10 @@
+{
+  "mode": "recette_isolee",
+  "id": "recette-20261224-lumos-001",
+  "source_head": "6ba25abd499090528fcc01a02860e027fa9e7f07",
+  "threshold": 32,
+  "roll": 100,
+  "result": "maladresse",
+  "secret": false,
+  "official_effects": false
+}
