@@ -56,3 +56,25 @@ def scenario_start_reserve(points, *, closure, start, documents, as_of):
         raise ValueError("Invalid scenario chronology")
     verify_documentary_sources([closure, start], documents)
     return 1
+
+
+def prepare_scenario_reset(points, *, closure, start, as_of, expected_head,
+                           documents, updated_documents, old_ledger, old_operations):
+    """Prepare a unique, atomic scenario-start reserve reset."""
+    from copy import deepcopy
+    from .operations import signature, validate_operations
+    from .complete_save import prepare_complete
+    from .ledger import Ledger
+    validate_operations(old_operations)
+    result = scenario_start_reserve(points, closure=closure, start=start,
+                                    documents=documents, as_of=as_of)
+    key = "scenario-fougue-" + str(start["school_year"])
+    if key in old_operations:
+        raise ValueError("Scenario reserve already reset")
+    if updated_documents == documents:
+        raise ValueError("Scenario reset must update campaign documents")
+    operations = deepcopy(old_operations)
+    operations[key] = {"signature": signature({"closure":closure,"start":start,"points":points}),
+                       "result":{"fougue":result},"applied":True}
+    return result, prepare_complete(key, expected_head, documents, updated_documents,
+                                    old_ledger, Ledger.load(old_ledger), old_operations, operations)
