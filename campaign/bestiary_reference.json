@@ -4918,6 +4918,472 @@
         "consumed_tentacles_magic_resistance_percent": 25,
         "source_note": "Intervalle imprimé 78–000, pourcentage annoncé 25%."
       }
+    },
+    {
+      "name": "Musard",
+      "pages": [
+        84
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "1d4-1",
+        "CON": "2d6",
+        "TAI": "1d4-1",
+        "PER": "2d4",
+        "DEX": "1d4-1",
+        "INT": "1d4-1",
+        "APP": "2d4",
+        "POU": "2d6"
+      },
+      "movement": 1,
+      "hp_reference": "4-5",
+      "attacks": [],
+      "armor_reduction": 1,
+      "skills": {
+        "Acrobatie": 5,
+        "Athlétisme": 5,
+        "Discrétion": 10,
+        "Esquive": 5,
+        "Orientation": 30,
+        "Survie": 10,
+        "Vigilance": 35
+      },
+      "abilities": {
+        "color_change_hours": 1,
+        "venom_initial_damage": "1d4",
+        "venom_damage_per_minute": 1,
+        "venom_until": "Nettoyage ou destruction de la partie touchée",
+        "healing_time_multiplier": 2
+      }
+    },
+    {
+      "name": "Niffleur",
+      "pages": [
+        84
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "2d6+2",
+        "CON": "2d6+2",
+        "TAI": "2d4+2",
+        "PER": "3d6+8",
+        "DEX": "3d6+2",
+        "INT": "2d4",
+        "APP": "2d6",
+        "POU": "2d6+3"
+      },
+      "movement": 10,
+      "hp_reference": "8",
+      "attacks": [
+        {
+          "name": "Morsure/Griffes",
+          "chance": 30,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 25,
+        "Athlétisme": 50,
+        "Discrétion": 45,
+        "Esquive": 35,
+        "Orientation": 40,
+        "Survie": 30,
+        "Vigilance": 45,
+        "Fouille": 60
+      },
+      "abilities": {
+        "squeeze_gap_mm": "<1",
+        "burrow_check": "Athlétisme",
+        "treasure_detection_per_multiplier": 4,
+        "expanded_pouch": true
+      }
+    },
+    {
+      "name": "Noueux",
+      "pages": [
+        85
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "1d4",
+        "CON": "2d6+2",
+        "TAI": "2d4+2",
+        "PER": "2d6+2",
+        "DEX": "3d6",
+        "INT": "2d4-1",
+        "APP": "2d6-1",
+        "POU": "2d6"
+      },
+      "movement": 4,
+      "hp_reference": "8",
+      "attacks": [
+        {
+          "name": "Morsure/Griffes",
+          "chance": 30,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 1,
+      "skills": {
+        "Acrobatie": 25,
+        "Athlétisme": 30,
+        "Discrétion": 50,
+        "Esquive": 35,
+        "Orientation": 20,
+        "Survie": 20,
+        "Vigilance": 50,
+        "Fouille": 30
+      },
+      "abilities": {
+        "handling_without_gloves_damage": 1,
+        "food_offer_rage": true,
+        "rage_strength_multiplier": 2,
+        "rage_damage": "1d3"
+      }
+    },
+    {
+      "name": "Nundu",
+      "pages": [
+        85,
+        86
+      ],
+      "classification": 5,
+      "characteristics": {
+        "FOR": "4d6+16",
+        "CON": "4d6+2",
+        "TAI": "4d6+16",
+        "PER": "4d6+4",
+        "DEX": "2d6+15",
+        "INT": "2d6+6",
+        "APP": "3d6+5",
+        "POU": "3d6+4"
+      },
+      "movement": 16,
+      "hp_reference": "23",
+      "attacks": [
+        {
+          "name": "Griffes",
+          "chance": 60,
+          "damage": "2d6"
+        },
+        {
+          "name": "Morsure",
+          "chance": 60,
+          "damage": "3d6"
+        }
+      ],
+      "armor_reduction": 8,
+      "skills": {
+        "Acrobatie": 70,
+        "Athlétisme": 70,
+        "Discrétion": 100,
+        "Esquive": 60,
+        "Orientation": 55,
+        "Survie": 55,
+        "Vigilance": 70,
+        "Pistage": 70
+      },
+      "abilities": {
+        "jump_m": 12,
+        "athletics_auto": [
+          "normal",
+          "moyen"
+        ],
+        "athletics_difficult_as": "moyen",
+        "prey_detection_per_multiplier": 5,
+        "exceptional_endurance": true,
+        "regeneration_hp_day": 3,
+        "rest_multiplier": 2,
+        "spell_failure_percent": 95,
+        "spell_effect_multiplier": 0.25,
+        "permanent_spell_duration": "minutes",
+        "breath_cone_length_m": 3,
+        "breath_cone_radius_m": 1.5,
+        "breath_virulence": 25,
+        "bite_virulence": 28,
+        "disease": "Mort en quelques jours, aucun remède connu"
+      }
+    },
+    {
+      "name": "Occamy (petite taille)",
+      "pages": [
+        86,
+        87
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "1d6",
+        "CON": "1d6",
+        "TAI": "1d6",
+        "PER": "3d6+3",
+        "DEX": "2d6+3",
+        "INT": "2d6",
+        "APP": "2d6+6",
+        "POU": "3d6+6"
+      },
+      "movement": 5,
+      "hp_reference": "3-4",
+      "attacks": [
+        {
+          "name": "Bec",
+          "chance": 25,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 1,
+      "skills": {
+        "Acrobatie": 60,
+        "Athlétisme": 40,
+        "Discrétion": 70,
+        "Esquive": 50,
+        "Orientation": 30,
+        "Survie": 15,
+        "Vigilance": 50,
+        "Voler": 40
+      },
+      "abilities": {
+        "size_adapts_to_space": true,
+        "source_note": "Moyenne APP imprimée 12, formule conservée."
+      }
+    },
+    {
+      "name": "Occamy (taille moyenne)",
+      "pages": [
+        87
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "2d6+5",
+        "CON": "2d6+2",
+        "TAI": "2d6+6",
+        "PER": "3d6+5",
+        "DEX": "2d6+5",
+        "INT": "2d6",
+        "APP": "2d6+7",
+        "POU": "3d6+6"
+      },
+      "movement": 12,
+      "hp_reference": "11",
+      "attacks": [
+        {
+          "name": "Bec",
+          "chance": 35,
+          "damage": "1d6"
+        }
+      ],
+      "armor_reduction": 2,
+      "skills": {
+        "Acrobatie": 50,
+        "Athlétisme": 50,
+        "Discrétion": 60,
+        "Esquive": 40,
+        "Orientation": 30,
+        "Survie": 35,
+        "Vigilance": 50,
+        "Voler": 55
+      },
+      "abilities": {
+        "size_adapts_to_space": true
+      }
+    },
+    {
+      "name": "Occamy (grande taille)",
+      "pages": [
+        87
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "3d6+10",
+        "CON": "2d6+6",
+        "TAI": "3d6+10",
+        "PER": "3d6+7",
+        "DEX": "2d6+7",
+        "INT": "2d6",
+        "APP": "2d6+8",
+        "POU": "3d6+6"
+      },
+      "movement": 20,
+      "hp_reference": "18",
+      "attacks": [
+        {
+          "name": "Bec",
+          "chance": 45,
+          "damage": "3d6"
+        }
+      ],
+      "armor_reduction": 3,
+      "skills": {
+        "Acrobatie": 45,
+        "Athlétisme": 60,
+        "Discrétion": 55,
+        "Esquive": 40,
+        "Orientation": 30,
+        "Survie": 45,
+        "Vigilance": 45,
+        "Voler": 65
+      },
+      "abilities": {
+        "size_adapts_to_space": true,
+        "source_note": "PV et moyenne CON imprimés conservés malgré incohérence avec formule."
+      }
+    },
+    {
+      "name": "Oiseau-tonnerre",
+      "pages": [
+        87,
+        88
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "3d6+5",
+        "CON": "3d6+4",
+        "TAI": "4d6+10",
+        "PER": "3d6+6",
+        "DEX": "3d6+4",
+        "INT": "2d6+1",
+        "APP": "3d6+4",
+        "POU": "4d6+4"
+      },
+      "movement": {
+        "ground": 13,
+        "flight": 21
+      },
+      "hp_reference": "19-20",
+      "attacks": [
+        {
+          "name": "Bec",
+          "chance": 45,
+          "damage": "2d6"
+        },
+        {
+          "name": "Serres",
+          "chance": 40,
+          "damage": "1d6"
+        }
+      ],
+      "armor_reduction": 2,
+      "skills": {
+        "Acrobatie": 65,
+        "Athlétisme": 60,
+        "Discrétion": 25,
+        "Esquive": 40,
+        "Orientation": 35,
+        "Survie": 50,
+        "Vigilance": 50,
+        "Voler": 70
+      },
+      "abilities": {
+        "storm_creation": true,
+        "lightning_damage": "non chiffré",
+        "light_creation": true,
+        "regeneration_hp_day": 1,
+        "rest_multiplier": 2,
+        "sight_per_multiplier": 6,
+        "spell_failure_percent": 25,
+        "spell_effect_multiplier": 0.5,
+        "permanent_spell_duration": "minutes",
+        "supernatural_danger_per_multiplier": 3,
+        "flight_auto": [
+          "normal",
+          "moyen"
+        ],
+        "flight_difficult_as": "moyen",
+        "hover": true,
+        "heavy_load_flight": true
+      }
+    },
+    {
+      "name": "Phénix",
+      "pages": [
+        88,
+        89
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "2d6+6",
+        "CON": "2d6+6",
+        "TAI": "3d6+3",
+        "PER": "2d6+6",
+        "DEX": "3d6+6",
+        "INT": "2d6+6",
+        "APP": "3d6+6",
+        "POU": "3d6+12"
+      },
+      "movement": 14,
+      "hp_reference": "13-14",
+      "attacks": [
+        {
+          "name": "Bec/Serres",
+          "chance": 45,
+          "damage": "2d3"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 50,
+        "Athlétisme": 40,
+        "Discrétion": 55,
+        "Esquive": 45,
+        "Orientation": 50,
+        "Survie": 30,
+        "Vigilance": 35,
+        "Chant": 70,
+        "Voler": 60
+      },
+      "abilities": {
+        "song_good_bonus": 25,
+        "song_evil_penalty": 15,
+        "song_duration_hours": 1,
+        "song_temporary_fougue": 1,
+        "rebirth": true,
+        "regeneration_hp_day": 2,
+        "rest_multiplier": 2,
+        "tears": "Guérison des maladies connues et restauration complète des PV, y compris aux portes de la mort",
+        "spell_failure_percent": 50,
+        "spell_effect_multiplier": 0.5,
+        "permanent_spell_duration": "minutes",
+        "danger_per_multiplier": 5,
+        "teleport_at_will": true,
+        "heavy_load_flight": true,
+        "source_note": "Moyenne INT imprimée 12, formule conservée."
+      }
+    },
+    {
+      "name": "Porlock",
+      "pages": [
+        89
+      ],
+      "classification": 2,
+      "characteristics": {
+        "FOR": "1d6+1",
+        "CON": "2d6",
+        "TAI": "1d4+1",
+        "PER": "3d6+6",
+        "DEX": "3d6+4",
+        "INT": "1d4",
+        "APP": "1d4+1",
+        "POU": "2d6"
+      },
+      "movement": 6,
+      "hp_reference": "5-6",
+      "attacks": [],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 50,
+        "Athlétisme": 20,
+        "Discrétion": 60,
+        "Esquive": 45,
+        "Orientation": 30,
+        "Survie": 15,
+        "Vigilance": 55,
+        "Empathie (Chevaux)": 55,
+        "Persuasion (Chevaux)": 50
+      },
+      "abilities": {
+        "herd_stealth_bonus": 25,
+        "herd_danger_per_multiplier": 3
+      }
     }
   ]
 }
