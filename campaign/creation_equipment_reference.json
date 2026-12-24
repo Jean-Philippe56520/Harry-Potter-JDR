@@ -1,0 +1,319 @@
+{
+  "source": "Geek-It v1.12",
+  "status": "partial_not_runtime",
+  "entries": [
+    {
+      "category": "broom",
+      "page": 50,
+      "name": "Maniabilité améliorée",
+      "creation_points": -0.5,
+      "effect": "+5 % vol, cumul maximal +25 %"
+    },
+    {
+      "category": "broom",
+      "page": 50,
+      "name": "Gravures à la mode",
+      "creation_points": -0.5,
+      "effect": "+15 % APP pour frimer"
+    },
+    {
+      "category": "broom",
+      "page": 50,
+      "name": "Enchantement d’accélération",
+      "creation_points": -0.5,
+      "effect": "Mouvement doublé 1 minute, une fois par heure"
+    },
+    {
+      "category": "broom",
+      "page": 50,
+      "name": "Antivol",
+      "creation_points": -0.5,
+      "effect": "Empêche Accio par autrui"
+    },
+    {
+      "category": "broom",
+      "page": 50,
+      "name": "Anti-maléfice",
+      "creation_points": -1,
+      "effect": "25 % échec du maléfice, 76–100"
+    },
+    {
+      "category": "broom",
+      "page": 50,
+      "name": "Renforcement",
+      "creation_points": -0.5,
+      "effect": "Un passager supplémentaire"
+    },
+    {
+      "category": "broom",
+      "page": 50,
+      "name": "Enchantement d’adhérence",
+      "creation_points": -0.5,
+      "effect": "+20 % maintien en déséquilibre"
+    },
+    {
+      "category": "broom",
+      "page": 50,
+      "name": "Enchantement de coussinage",
+      "creation_points": -0.5,
+      "effect": "Confort"
+    },
+    {
+      "category": "broom",
+      "page": 50,
+      "name": "Enchantement de freinage",
+      "creation_points": -0.5,
+      "effect": "Freinage brutal sans chute"
+    },
+    {
+      "category": "broom",
+      "page": 50,
+      "name": "Pilote automatique",
+      "creation_points": -1.5,
+      "effect": "Ordres simples"
+    },
+    {
+      "category": "broom",
+      "page": 50,
+      "name": "Enchantement de désillusion temporaire",
+      "creation_points": -1,
+      "effect": "+75 % discrétion environ 1 minute au décollage ou atterrissage"
+    },
+    {
+      "category": "familiar",
+      "page": 51,
+      "name": "Armure",
+      "creation_points": -1,
+      "effect": "Réduction dégâts 2"
+    },
+    {
+      "category": "familiar",
+      "page": 51,
+      "name": "Capacité physique extraordinaire",
+      "creation_points": -2,
+      "effect": "Action physique exceptionnelle 1/jour"
+    },
+    {
+      "category": "familiar",
+      "page": 51,
+      "name": "Chance extraordinaire",
+      "creation_points": -1,
+      "effect": "Relance échec 1/partie"
+    },
+    {
+      "category": "familiar",
+      "page": 51,
+      "name": "Déplacement rapide",
+      "creation_points": -1,
+      "effect": "Déplacement +3"
+    },
+    {
+      "category": "familiar",
+      "page": 51,
+      "name": "Intelligence humaine",
+      "creation_points": -2,
+      "effect": "INT 3d6+6"
+    },
+    {
+      "category": "familiar",
+      "page": 51,
+      "name": "Insensibilité (poisons)",
+      "creation_points": -2,
+      "effect": "Immunité poisons"
+    },
+    {
+      "category": "familiar",
+      "page": 51,
+      "name": "Lien empathique",
+      "creation_points": -1,
+      "effect": "Émotions à distance, atténuation"
+    },
+    {
+      "category": "familiar",
+      "page": 51,
+      "name": "Lien sensoriel",
+      "creation_points": -1,
+      "effect": "Jets PER via familier, difficulté selon distance"
+    },
+    {
+      "category": "familiar",
+      "page": 51,
+      "name": "Parole",
+      "creation_points": -1,
+      "effect": "Parole humaine"
+    },
+    {
+      "category": "familiar",
+      "page": 51,
+      "name": "Soin",
+      "creation_points": -1,
+      "effect": "1 PV et fermeture blessures graves après 6 h sommeil, 1/jour"
+    },
+    {
+      "category": "items",
+      "page": 52,
+      "name": "Appareil photo magique",
+      "creation_points": -1,
+      "effect": "Photos animées"
+    },
+    {
+      "category": "items",
+      "page": 52,
+      "name": "Cartes de chocogrenouille",
+      "creation_points": -0.5,
+      "effect": "Doubles échangeables"
+    },
+    {
+      "category": "items",
+      "page": 52,
+      "name": "Chaudron à régulation de température",
+      "creation_points": -0.5,
+      "effect": "+5 % fabrication"
+    },
+    {
+      "category": "items",
+      "page": 52,
+      "name": "Chaudron à touillage automatique",
+      "creation_points": -0.5,
+      "effect": "+5 % fabrication"
+    },
+    {
+      "category": "items",
+      "page": 52,
+      "name": "Chaudron en cuivre",
+      "creation_points": -1,
+      "effect": "Temps chauffage étape -25 %"
+    },
+    {
+      "category": "items",
+      "page": 52,
+      "name": "Chaudron en laiton",
+      "creation_points": -0.5,
+      "effect": "Temps chauffage étape -15 %"
+    },
+    {
+      "category": "items",
+      "page": 52,
+      "name": "Chaudron pliable",
+      "creation_points": -0.5,
+      "effect": "Transport facilité"
+    },
+    {
+      "category": "items",
+      "page": 52,
+      "name": "Chocolat",
+      "creation_points": -0.5,
+      "effect": "2 plaques"
+    },
+    {
+      "category": "items",
+      "page": 52,
+      "name": "Ceinture à potions",
+      "creation_points": -1,
+      "effect": "4 fioles, accès phase 2 au lieu de 3"
+    },
+    {
+      "category": "items",
+      "page": 52,
+      "name": "Clé enchantée",
+      "creation_points": -1.5,
+      "effect": "Ouverture serrure même magique 1/trimestre"
+    },
+    {
+      "category": "items",
+      "page": 52,
+      "name": "Encre multicolore",
+      "creation_points": -0.5,
+      "effect": "5 fioles"
+    },
+    {
+      "category": "items",
+      "page": 52,
+      "name": "Jeu d’échecs Sorciers",
+      "creation_points": -1,
+      "effect": "Pièces animées"
+    },
+    {
+      "category": "items",
+      "page": 52,
+      "name": "Jeu de Baveboulles",
+      "creation_points": -0.5,
+      "effect": "Jeu complet"
+    },
+    {
+      "category": "items",
+      "page": 52,
+      "name": "Miroir à double sens",
+      "creation_points": -1.5,
+      "effect": "Communication avec miroir associé"
+    },
+    {
+      "category": "items",
+      "page": 52,
+      "name": "Multiplettes",
+      "creation_points": -1,
+      "effect": "Relecture visuelle Quidditch"
+    },
+    {
+      "category": "items",
+      "page": 52,
+      "name": "Papier à lettre de beuglante",
+      "creation_points": -0.5,
+      "effect": "3 lettres"
+    },
+    {
+      "category": "items",
+      "page": 52,
+      "name": "Parchemins ignifugés",
+      "creation_points": -0.5,
+      "effect": "6 parchemins"
+    },
+    {
+      "category": "items",
+      "page": 52,
+      "name": "Plante carnivore en pot",
+      "creation_points": -1,
+      "effect": "Dévore nuisibles"
+    },
+    {
+      "category": "items",
+      "page": 52,
+      "name": "Poudre de cheminette",
+      "creation_points": -1.5,
+      "effect": "6 utilisations"
+    },
+    {
+      "category": "items",
+      "page": 52,
+      "name": "Rappeltout",
+      "creation_points": -0.5,
+      "effect": "Signale oubli sans le préciser"
+    },
+    {
+      "category": "items",
+      "page": 52,
+      "name": "Sac à capacité étendue",
+      "creation_points": -1.5,
+      "effect": "Contenance accrue, poids réduit"
+    },
+    {
+      "category": "items",
+      "page": 52,
+      "name": "Scutoscope",
+      "creation_points": -2,
+      "effect": "Avertissement danger"
+    },
+    {
+      "category": "items",
+      "page": 52,
+      "name": "Sonde de sincérité",
+      "creation_points": -2,
+      "effect": "Détection objets magiques cachés"
+    }
+  ],
+  "notes": [
+    "Balai de base Brossedur sans bonus; usage personnel interdit en première année, sauf cours selon texte. Familier facultatif. Aucun achat ni attribution rétroactive.",
+    "Baguettes p53 : personnalisation choisie ou aléatoire; tableau continué page suivante. Ne pas recalculer les baguettes existantes.",
+    "Contrôle visuel restant."
+  ]
+}
