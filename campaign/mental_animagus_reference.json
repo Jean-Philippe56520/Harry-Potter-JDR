@@ -1,0 +1,63 @@
+{
+  "source": "Geek-It v1.12",
+  "pages": [
+    155,
+    159
+  ],
+  "mental": {
+    "heredity": {
+      "base": 50,
+      "max": 95,
+      "wand_required": false,
+      "incantation_required": false
+    },
+    "legilimancy": {
+      "uses": [
+        "lecture mentale",
+        "modification de souvenirs",
+        "transmission de pensées ou émotions"
+      ],
+      "factors": [
+        "proximité",
+        "contact visuel",
+        "vigilance de la cible"
+      ],
+      "counter_intrusion_possible": true,
+      "registration": "inconnue"
+    },
+    "occlumancy": {
+      "uses": [
+        "défense mentale"
+      ],
+      "factors": [
+        "calme",
+        "maîtrise émotionnelle"
+      ],
+      "advanced": "compartimentation mentale",
+      "restrictions": "aucune"
+    },
+    "learning": [
+      "cours particuliers",
+      "apprentissage individuel"
+    ]
+  },
+  "animagus": {
+    "base": 10,
+    "max": 80,
+    "form_changeable": false,
+    "ritual_reference": {
+      "page": 157
+    },
+    "personality_test": {
+      "pages": [
+        158,
+        159
+      ],
+      "questions": 14,
+      "categories": 6,
+      "symbol_mapping_verified": false
+    },
+    "preserve_existing_form": true
+  },
+  "status": "partial"
+}
