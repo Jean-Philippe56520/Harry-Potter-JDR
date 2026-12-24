@@ -1897,6 +1897,152 @@
         "flight_movement": 22,
         "source_conflict": "Souffle : tableau 5d6, description 6d6; arbitrage MJ avant usage"
       }
+    },
+    {
+      "name": "Magyar à pointes",
+      "pages": [
+        44
+      ],
+      "classification": 5,
+      "characteristics": {
+        "FOR": "6d6+20",
+        "CON": "5d6+13",
+        "TAI": "6d6+25",
+        "PER": "5d6+4",
+        "DEX": "5d6+1",
+        "INT": "4d6+6",
+        "APP": "4d6+9",
+        "POU": "4d6+12"
+      },
+      "movement": 19,
+      "hp_reference": "38-39",
+      "attacks": [
+        {
+          "name": "Queue",
+          "chance": 60,
+          "damage": "4d6"
+        },
+        {
+          "name": "Griffes",
+          "chance": 60,
+          "damage": "3d6"
+        },
+        {
+          "name": "Morsure",
+          "chance": 60,
+          "damage": "5d6"
+        },
+        {
+          "name": "Souffle",
+          "chance": 65,
+          "damage": "6d6+2"
+        }
+      ],
+      "armor_reduction": 11,
+      "skills": {
+        "Acrobatie": 65,
+        "Athlétisme": 55,
+        "Esquive": 60,
+        "Discrétion": 30,
+        "Orientation": 55,
+        "Survie": 55,
+        "Vigilance": 65,
+        "Voler": 85
+      },
+      "abilities": {
+        "tail_sweep_damage": "1d4",
+        "tail_sweep_fall": "FORx2",
+        "tail_sweep_drop": "POUx3",
+        "regeneration_daily": 2,
+        "rest_regeneration_multiplier": 2,
+        "trample_damage": "1d6",
+        "magic_failure_percent": 50,
+        "magic_effect": "moitié ou moins; yeux exceptés; permanent devient variable en minutes",
+        "breath_length_m": 15,
+        "breath_radius_m": 6,
+        "breath_damage": "6d6",
+        "ignition_avoidance": "POUx2",
+        "burn_damage_per_round": "1d6+1",
+        "asphyxia_risk": true,
+        "venom_virulence": "14-20",
+        "venom_incubation_rounds": 3,
+        "venom_damage_hour": "1d4",
+        "flight": true,
+        "source_note": "Divergence souffle tableau/description à arbitrer"
+      }
+    },
+    {
+      "name": "Noir des Hébrides",
+      "pages": [
+        45
+      ],
+      "classification": 5,
+      "characteristics": {
+        "FOR": "4d6+18",
+        "CON": "5d6+10",
+        "TAI": "6d6+20",
+        "PER": "5d6+2",
+        "DEX": "4d6+5",
+        "INT": "3d6+6",
+        "APP": "3d6+9",
+        "POU": "3d6+10"
+      },
+      "movement": 18,
+      "hp_reference": "33-34",
+      "attacks": [
+        {
+          "name": "Queue",
+          "chance": 50,
+          "damage": "3d6"
+        },
+        {
+          "name": "Griffes",
+          "chance": 50,
+          "damage": "3d6"
+        },
+        {
+          "name": "Morsure",
+          "chance": 50,
+          "damage": "4d6"
+        },
+        {
+          "name": "Souffle",
+          "chance": 60,
+          "damage": "6d6"
+        }
+      ],
+      "armor_reduction": 10,
+      "skills": {
+        "Acrobatie": 55,
+        "Athlétisme": 60,
+        "Esquive": 50,
+        "Discrétion": 20,
+        "Orientation": 40,
+        "Survie": 55,
+        "Vigilance": 60,
+        "Voler": 80
+      },
+      "abilities": {
+        "tail_sweep_damage": "3d4",
+        "tail_sweep_fall": "FORx2",
+        "tail_sweep_drop": "POUx3",
+        "regeneration_daily": 2,
+        "rest_regeneration_multiplier": 2,
+        "trample_damage": "4d6",
+        "magic_failure_percent": 50,
+        "magic_effect": "moitié ou moins; yeux exceptés; permanent devient variable en minutes",
+        "breath_length_m": 18,
+        "breath_radius_m": 7,
+        "breath_damage": "6d6+2",
+        "ignition_avoidance": "POUx2",
+        "burn_damage_per_round": "1d6+1",
+        "asphyxia_risk": true,
+        "venom_virulence": "14-20",
+        "venom_incubation_rounds": 3,
+        "venom_damage_hour": "1d4",
+        "flight": true,
+        "source_note": "Divergence souffle tableau/description à arbitrer"
+      }
     }
   ]
 }
