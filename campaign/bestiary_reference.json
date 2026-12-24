@@ -220,6 +220,264 @@
         "virulence": 12,
         "secondary": "vive douleur"
       }
+    },
+    {
+      "name": "Augurey",
+      "pages": [
+        20
+      ],
+      "classification": 2,
+      "characteristics": {
+        "FOR": "2d6+2",
+        "CON": "1d6+2",
+        "TAI": "3d6+3",
+        "PER": "2d6",
+        "DEX": "3d6",
+        "INT": "1d6",
+        "APP": "3d6",
+        "POU": "1d6"
+      },
+      "movement": 10,
+      "hp_reference": "10-11",
+      "attacks": [
+        {
+          "name": "Bec/Serres",
+          "chance": 30,
+          "damage": "1d4"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 60,
+        "Athlétisme": 45,
+        "Discrétion": 70,
+        "Esquive": 40,
+        "Orientation": 50,
+        "Vigilance": 40,
+        "Voler": 80
+      },
+      "abilities": {
+        "perception_bonus": 20
+      }
+    },
+    {
+      "name": "Bandimon",
+      "pages": [
+        20
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "1",
+        "CON": "1d6",
+        "TAI": "1",
+        "PER": "1d6",
+        "DEX": "2d6",
+        "INT": "1",
+        "APP": "1",
+        "POU": "1"
+      },
+      "movement": 5,
+      "hp_reference": "2-3",
+      "attacks": [],
+      "armor_reduction": 0,
+      "skills": {
+        "Discrétion": 40,
+        "Esquive": 15,
+        "Orientation": 20,
+        "Survie": 20,
+        "Vigilance": 20
+      },
+      "abilities": {
+        "fast_movement": 10,
+        "foundation_decay": true
+      }
+    },
+    {
+      "name": "Basilic",
+      "pages": [
+        21
+      ],
+      "classification": 5,
+      "characteristics": {
+        "FOR": "3d6+12",
+        "CON": "2d6+6",
+        "TAI": "4d6+10",
+        "PER": "3d6+6",
+        "DEX": "2d6+6",
+        "INT": "2d6+2",
+        "APP": "3d6+8",
+        "POU": "2d6+6"
+      },
+      "movement": 20,
+      "hp_reference": "18-19",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 40,
+          "damage": "3d6"
+        }
+      ],
+      "armor_reduction": 3,
+      "skills": {
+        "Acrobatie": 65,
+        "Athlétisme": 55,
+        "Discrétion": 70,
+        "Esquive": 40,
+        "Fouille": 30,
+        "Orientation": 65,
+        "Psychologie": 15,
+        "Survie": 65,
+        "Vigilance": 60
+      },
+      "abilities": {
+        "constriction_damage_per_round": "1d6",
+        "constriction_difficulty_penalty": 1,
+        "moving_spell_avoidance_percent": 10,
+        "crushing_damage": "2d6+1",
+        "daily_regeneration": 1,
+        "rest_regeneration_multiplier": 2,
+        "direct_gaze": "mort sans sauvegarde",
+        "indirect_gaze": "pétrification sans sauvegarde",
+        "rooster_crow": "mort sans sauvegarde",
+        "venom_antidote": "larmes de phénix"
+      }
+    },
+    {
+      "name": "Bicorne",
+      "pages": [
+        22
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "3d6+7",
+        "CON": "3d6+2",
+        "TAI": "3d6+6",
+        "PER": "2d6+6",
+        "DEX": "2d6+5",
+        "INT": "2d6",
+        "APP": "2d6",
+        "POU": "3d6+2"
+      },
+      "movement": 13,
+      "hp_reference": "14-15",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 40,
+          "damage": "2d6"
+        },
+        {
+          "name": "Cornes",
+          "chance": 50,
+          "damage": "2d4"
+        }
+      ],
+      "armor_reduction": 2,
+      "skills": {
+        "Acrobatie": 55,
+        "Athlétisme": 50,
+        "Discrétion": 30,
+        "Esquive": 30,
+        "Fouille": 20,
+        "Orientation": 40,
+        "Psychologie": 10,
+        "Survie": 35,
+        "Vigilance": 50
+      },
+      "abilities": {
+        "daily_regeneration": 1,
+        "rest_regeneration_multiplier": 2,
+        "fidelity_detection": "PER x 4",
+        "detection_radius_km": 5,
+        "trampling_damage": "2d4",
+        "spell_failure_percent": 5,
+        "permanent_spell_duration": "variable (minutes)",
+        "territorial_vigilance_bonus": 20
+      }
+    },
+    {
+      "name": "Billywig",
+      "pages": [
+        23
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "1d4",
+        "CON": "1",
+        "TAI": "1",
+        "PER": "2d6",
+        "DEX": "4d6",
+        "INT": "1",
+        "APP": "2d6",
+        "POU": "1d6"
+      },
+      "movement": 15,
+      "hp_reference": "1",
+      "attacks": [
+        {
+          "name": "Piqûre",
+          "chance": 30,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 60,
+        "Athlétisme": 25,
+        "Discrétion": 80,
+        "Esquive": 60,
+        "Orientation": 25,
+        "Survie": 20,
+        "Vigilance": 20
+      },
+      "abilities": {
+        "detection": "PER x 1",
+        "venom": {
+          "virulence": 11,
+          "levitation_days": "1d4+1",
+          "resistance": "CON contre poison"
+        }
+      }
+    },
+    {
+      "name": "Botruc",
+      "pages": [
+        23
+      ],
+      "classification": 2,
+      "characteristics": {
+        "FOR": "1",
+        "CON": "1d4",
+        "TAI": "1",
+        "PER": "1d6",
+        "DEX": "2d6",
+        "INT": "1d6",
+        "APP": "1",
+        "POU": "1d6"
+      },
+      "movement": 2,
+      "hp_reference": "2-3",
+      "attacks": [
+        {
+          "name": "Morsure/Griffe",
+          "chance": 25,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 50,
+        "Athlétisme": 30,
+        "Discrétion": 60,
+        "Esquive": 50,
+        "Orientation": 30,
+        "Survie": 20,
+        "Vigilance": 20
+      },
+      "abilities": {
+        "stationary_tree_stealth_bonus": 20,
+        "trained_lockpicking": 50
+      }
     }
   ]
 }
