@@ -35,3 +35,15 @@ def prepare_attested_npc(expected_head, documents, old_ledger, old_operations,
     return prepare_calendar_resolution(expected_head, documents, old_ledger, old_operations,
                                        calendar=load_attested_periods(records, as_of),
                                        as_of=as_of, period=period, evidence=evidence, **kwargs)
+
+
+def prepare_snapshot_progression(request, sha, read, **kwargs):
+    """Prepare a player progression from a pinned campaign snapshot."""
+    from .campaign_snapshot import load_snapshot
+    return prepare_attested_progression(request, *load_snapshot(sha, read), **kwargs)
+
+
+def prepare_snapshot_npc(sha, read, **kwargs):
+    """Prepare an NPC progression from the same pinned transaction inputs."""
+    from .campaign_snapshot import load_snapshot
+    return prepare_attested_npc(*load_snapshot(sha, read), **kwargs)
