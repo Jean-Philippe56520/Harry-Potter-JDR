@@ -1,0 +1,17 @@
+name: Audit arbitrages final
+on:
+  push:
+    branches: [audit-arbitrages-final]
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - run: |
+          p=sources/manuels/Harry-Potter-JdR-v1.12.pdf
+          for n in 51 128 151 152 164; do
+            echo "=== PDF PAGE $n ==="
+            pdftotext -layout -f "$n" -l "$n" "$p" -
+          done
+          pdftotext -layout -f 7 -l 7 sources/manuels/Grimoire-sortileges-potions-ingredients.pdf -
