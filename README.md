@@ -305,3 +305,5 @@ Lot 3 ingrédients p96–99 (PDF103–106) : campaign/ingredients_reference.json
 Lot 3 ingrédients p100–103 (PDF107–110) : 73 noms et raretés ajoutés, total 116 distincts, commit b18e5ada262717683adc4fd3f3ca6bb933b3a4e9, relecture exacte. CI précédente 51552155815 réussie ; nouvelle CI []. Index nominal uniquement, associations, propriétés, prix et contrôle visuel restant à intégrer. Reprendre p104 (PDF111). Campagne inchangée.
 
 Lot 3 ingrédients p104–107 (PDF111–114) : 69 noms et raretés ajoutés, total 185 distincts, commit 6e1e248f916ef8da6d3adc64c677cc5d9e2f054b, relecture exacte. CI précédente 51552357972 réussie ; nouvelle CI []. Lewisie : rareté imprimée « Rares » normalisée R. Associations, propriétés, prix et contrôle visuel restant à intégrer. Reprendre p108 (PDF115). Campagne inchangée.
+
+Lot 3 ingrédients p108–111 (PDF115–118) : 74 noms et raretés ajoutés, total 259 distincts, commit 05f41772f493992039f34db99fc116272aaca27a, relecture exacte. CI précédente 51552526933 réussie ; nouvelle CI []. Rareté « Rares » normalisée R. Associations, propriétés, prix et contrôle visuel restant à intégrer. Reprendre p112 (PDF119). Campagne inchangée.
