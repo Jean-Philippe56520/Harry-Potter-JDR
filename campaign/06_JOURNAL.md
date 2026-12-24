@@ -1755,3 +1755,6 @@ RECETTE FICTIVE
 
 
 - learning-routine-1983-10-19-0 | study | 60 min | d100 5 / 80 | critical | Fougue 1/5 -> 0/5; raw 5; invert False; aggravated False; Recette fictive uniquement : choix brut et depense unique.
+
+
+- recette-fougue-ordinaire-1 | Fougue 1/5 -> 0/5 | raw 60 | invert True | {'threshold': 50, 'roll': 6, 'outcome': 'success'} | aggravated False | Recette fictive uniquement : inversion du jet et consommation unique.
