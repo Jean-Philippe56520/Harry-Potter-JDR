@@ -2043,6 +2043,151 @@
         "flight": true,
         "source_note": "Divergence souffle tableau/description à arbitrer"
       }
+    },
+    {
+      "name": "Norvégien à crête",
+      "pages": [
+        46
+      ],
+      "classification": 5,
+      "characteristics": {
+        "FOR": "4d6+26",
+        "CON": "5d6+10",
+        "TAI": "6d6+20",
+        "PER": "5d6+2",
+        "DEX": "4d6+3",
+        "INT": "3d6+6",
+        "APP": "3d6+9",
+        "POU": "4d6+10"
+      },
+      "movement": 17,
+      "hp_reference": "33-34",
+      "attacks": [
+        {
+          "name": "Queue",
+          "chance": 50,
+          "damage": "3d6"
+        },
+        {
+          "name": "Griffes",
+          "chance": 50,
+          "damage": "3d6"
+        },
+        {
+          "name": "Morsure",
+          "chance": 50,
+          "damage": "4d6"
+        },
+        {
+          "name": "Souffle",
+          "chance": 60,
+          "damage": "6d6"
+        }
+      ],
+      "armor_reduction": 10,
+      "skills": {
+        "Acrobatie": 50,
+        "Athlétisme": 60,
+        "Esquive": 50,
+        "Discrétion": 25,
+        "Orientation": 35,
+        "Survie": 55,
+        "Vigilance": 60,
+        "Voler": 80
+      },
+      "abilities": {
+        "tail_sweep_damage": "2d4",
+        "tail_sweep_fall": "FORx2",
+        "tail_sweep_drop": "POUx3",
+        "regeneration_daily": 2,
+        "rest_regeneration_multiplier": 2,
+        "trample_damage": "3d6",
+        "magic_failure_percent": 50,
+        "magic_effect": "moitié ou moins; yeux exceptés; permanent devient variable en minutes",
+        "breath_length_m": 15,
+        "breath_radius_m": 6,
+        "breath_damage": "6d6",
+        "ignition_avoidance": "POUx2",
+        "burn_damage_per_round": "1d6+1",
+        "asphyxia_risk": true,
+        "venom_virulence": "14-20",
+        "venom_incubation_rounds": 3,
+        "venom_damage_hour": "1d4",
+        "flight": true,
+        "source_note": "FOR : formule publiée 4d6+26, moyenne imprimée 30 incohérente"
+      }
+    },
+    {
+      "name": "Opalœil des Antipodes",
+      "pages": [
+        47
+      ],
+      "classification": 5,
+      "characteristics": {
+        "FOR": "4d6+15",
+        "CON": "5d6+10",
+        "TAI": "6d6+20",
+        "PER": "5d6+4",
+        "DEX": "4d6+3",
+        "INT": "3d6+6",
+        "APP": "4d6+20",
+        "POU": "4d6+10"
+      },
+      "movement": 18,
+      "hp_reference": "34-35",
+      "attacks": [
+        {
+          "name": "Queue",
+          "chance": 50,
+          "damage": "3d6"
+        },
+        {
+          "name": "Griffes",
+          "chance": 50,
+          "damage": "3d6"
+        },
+        {
+          "name": "Morsure",
+          "chance": 50,
+          "damage": "4d6"
+        },
+        {
+          "name": "Souffle",
+          "chance": 60,
+          "damage": "6d6"
+        }
+      ],
+      "armor_reduction": 10,
+      "skills": {
+        "Acrobatie": 55,
+        "Athlétisme": 60,
+        "Esquive": 50,
+        "Discrétion": 15,
+        "Orientation": 45,
+        "Survie": 55,
+        "Vigilance": 60,
+        "Voler": 80
+      },
+      "abilities": {
+        "tail_sweep_damage": "2d4",
+        "tail_sweep_fall": "FORx2",
+        "tail_sweep_drop": "POUx3",
+        "regeneration_daily": 2,
+        "rest_regeneration_multiplier": 2,
+        "trample_damage": "3d6",
+        "magic_failure_percent": 50,
+        "magic_effect": "moitié ou moins; yeux exceptés; permanent devient variable en minutes",
+        "breath_length_m": 15,
+        "breath_radius_m": 6,
+        "breath_damage": "6d6",
+        "ignition_avoidance": "POUx2",
+        "burn_damage_per_round": "1d6+1",
+        "asphyxia_risk": true,
+        "venom_virulence": "14-20",
+        "venom_incubation_rounds": 3,
+        "venom_damage_hour": "1d4",
+        "flight": true
+      }
     }
   ]
 }
