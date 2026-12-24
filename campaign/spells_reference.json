@@ -1,0 +1,458 @@
+{
+  "source": "Harry Potter JdR Geek-It v1.12",
+  "status": "partial",
+  "entries": [
+    {
+      "page": 116,
+      "level": 0,
+      "name": "Air Chaud",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "A",
+        "O",
+        "P",
+        "V"
+      ],
+      "fc": 5,
+      "fe": null,
+      "effect": "Séchage instantané",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 116,
+      "level": 0,
+      "name": "Boule de neige",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 5,
+      "fe": null,
+      "effect": "Portée POU m; opposition POU×DEX",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 116,
+      "level": 0,
+      "name": "Bulles",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "X"
+      ],
+      "fc": 0,
+      "fe": null,
+      "effect": "Bulles flottantes résistantes",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 116,
+      "level": 0,
+      "name": "Chauffe-boisson",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 0,
+      "fe": null,
+      "effect": "Réchauffe une boisson",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 116,
+      "level": 0,
+      "name": "Création temporaire",
+      "type": "M",
+      "incantation": null,
+      "targets": [
+        "X"
+      ],
+      "fc": 5,
+      "fe": null,
+      "effect": "Petits objets temporaires",
+      "duration": "2d4 min",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 116,
+      "level": 0,
+      "name": "Flocon de neige",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "X"
+      ],
+      "fc": 5,
+      "fe": null,
+      "effect": "Neige rayon POU m",
+      "duration": "POU min",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 116,
+      "level": 0,
+      "name": "Magie domestique",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 10,
+      "fe": null,
+      "effect": "Tâches ménagères",
+      "duration": "1d4+1 h",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 117,
+      "level": 0,
+      "name": "Nettoyage",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 5,
+      "fe": null,
+      "effect": "Objets ménagers autonomes",
+      "duration": "1 h",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 117,
+      "level": 0,
+      "name": "Parapluie",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "X"
+      ],
+      "fc": 5,
+      "fe": null,
+      "effect": "Dôme protecteur contre pluie",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 117,
+      "level": 0,
+      "name": "Ruban",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "X"
+      ],
+      "fc": 5,
+      "fe": null,
+      "effect": "Apparition de rubans",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 117,
+      "level": 0,
+      "name": "Tricot",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 5,
+      "fe": null,
+      "effect": "Aiguilles autonomes",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Allumette en aiguille",
+      "type": "M",
+      "incantation": "Acusfors",
+      "targets": [
+        "O"
+      ],
+      "fc": 5,
+      "fe": null,
+      "effect": "Transformation allumette en aiguille",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Annihilare",
+      "type": "E",
+      "incantation": "Annihilare",
+      "targets": [
+        "O"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Ouverture portes et serrures",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Anti-maléfice de Crâne-Chauve",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 5,
+      "fe": null,
+      "effect": "Annule Crâne-Chauve",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Anti-maléfice de Doigtencoton",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 15,
+      "fe": null,
+      "effect": "Annule Doigtencoton",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Anti-maléfice de Foloreille",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 10,
+      "fe": null,
+      "effect": "Annule Folloreille",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Anti-maléfice de Jambencoton",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 15,
+      "fe": null,
+      "effect": "Annule Jambencoton",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Arrache-gonds",
+      "type": "E",
+      "incantation": "Open Sesame",
+      "targets": [
+        "O"
+      ],
+      "fc": 10,
+      "fe": null,
+      "effect": "Dégonde une porte",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Attelle",
+      "type": "E",
+      "incantation": "Ferula",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 15,
+      "fe": [
+        5,
+        20
+      ],
+      "effect": "Stabilise fracture; +1 PV",
+      "duration": null,
+      "extreme": "+2 PV",
+      "subtype": null
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Charme de coussinage",
+      "type": "E",
+      "incantation": "Molliare",
+      "targets": [
+        "O"
+      ],
+      "fc": 10,
+      "fe": null,
+      "effect": "Confort balai; dégâts chute divisés par 2",
+      "duration": "variable (heures)",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Combustion",
+      "type": "S",
+      "incantation": "Lacarnum Inflamarae",
+      "targets": [
+        "O"
+      ],
+      "fc": 15,
+      "fe": null,
+      "effect": "Enflamme objet combustible",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Crâne chauve",
+      "type": "S",
+      "incantation": "Calvorio",
+      "targets": [
+        "P"
+      ],
+      "fc": 0,
+      "fe": [
+        0,
+        5
+      ],
+      "effect": "Perte cheveux; APP -1",
+      "duration": null,
+      "extreme": "APP -2",
+      "subtype": "Maléfice"
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Crâne chauve fluo",
+      "type": "S",
+      "incantation": "Capilum",
+      "targets": [
+        "P"
+      ],
+      "fc": 5,
+      "fe": [
+        0,
+        10
+      ],
+      "effect": "Perte pilosité; crâne fluorescent; APP -2",
+      "duration": "immédiate (poils), variable heures (fluorescence)",
+      "extreme": "APP -1d2+1 (notation imprimée); durée +1 h",
+      "subtype": null
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Croche-pied",
+      "type": "S",
+      "incantation": "Lapsus",
+      "targets": [
+        "P"
+      ],
+      "fc": 10,
+      "fe": [
+        0,
+        15
+      ],
+      "effect": "Chute sauf DEX×3",
+      "duration": null,
+      "extreme": "DEX×2 pour rester debout",
+      "subtype": null
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Déliage",
+      "type": "E",
+      "incantation": "Emancipare",
+      "targets": [
+        "P"
+      ],
+      "fc": 10,
+      "fe": null,
+      "effect": "Libère liens magiques ou ordinaires; annule Ficelage",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Détonation",
+      "type": "E",
+      "incantation": "Badabam",
+      "targets": [
+        "X"
+      ],
+      "fc": 5,
+      "fe": null,
+      "effect": "Détonation sonore",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Déverrouillage",
+      "type": "E",
+      "incantation": "Alohomora",
+      "targets": [
+        "O"
+      ],
+      "fc": 15,
+      "fe": [
+        5,
+        25
+      ],
+      "effect": "Ouvre serrure non magique",
+      "duration": null,
+      "extreme": "Toutes portes dans rayon POU m",
+      "subtype": null
+    }
+  ]
+}
