@@ -92,3 +92,18 @@ class TransitionTests(unittest.TestCase):
         self.assertEqual(new["a"]["max_hp"],12)
         self.assertEqual(new["a"]["hp"],8)
         self.assertEqual(attrs["FOR"],12)
+
+    def test_annual_allocation(self):
+        from engine.progression import annual_allocation, evolving_cap
+        skills = {"library":{"score":50,"cap":60},"potions":{"score":20,"cap":45}}
+        args = dict(budget=8, allocations={"library":3}, unlocks=["Latin"], confirmed=True, eligible=["library"])
+        result = annual_allocation(skills, **args)
+        self.assertEqual(result["spent"],8)
+        self.assertEqual(result["remaining"],0)
+        self.assertEqual(result["skills"]["library"]["score"],53)
+        self.assertEqual(skills["library"]["score"],50)
+        for change in ({"budget":7},{"confirmed":False},{"allocations":{"potions":1}},{"allocations":{"library":11}},{"unlocks":["Latin","Latin"]}):
+            with self.assertRaises(ValueError):
+                annual_allocation(skills, **{**args,**change})
+        self.assertEqual(evolving_cap(35,3),55)
+        self.assertEqual(evolving_cap(70,7),100)
