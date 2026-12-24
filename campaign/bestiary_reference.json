@@ -1330,6 +1330,192 @@
         "omnivorous_scavenger": true,
         "pet_requires_permit": true
       }
+    },
+    {
+      "name": "Curupira",
+      "pages": [
+        36
+      ],
+      "classification": 2,
+      "characteristics": {
+        "FOR": "2d6",
+        "CON": "2d6",
+        "TAI": "1d4+1",
+        "PER": "3d6+3",
+        "DEX": "3d6+3",
+        "INT": "2d6",
+        "APP": "1d4+1",
+        "POU": "2d6"
+      },
+      "movement": 8,
+      "hp_reference": "5-6",
+      "attacks": [
+        {
+          "name": "Bâton",
+          "chance": 30,
+          "damage": "1d4+1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 55,
+        "Artisanat (création de pièges)": 45,
+        "Camouflage": 35,
+        "Connaissance (forêt)": 55,
+        "Discrétion": 60,
+        "Empathie": 50,
+        "Équitation": 50,
+        "Esquive": 50,
+        "Fouille": 35,
+        "Imitation": 55,
+        "Orientation": 55,
+        "Vigilance": 65
+      },
+      "abilities": {
+        "tracking_difficulty": "difficult",
+        "animal_interaction_bonus": 25,
+        "mounted_movement": "monture",
+        "traps": true
+      }
+    },
+    {
+      "name": "Demiguise",
+      "pages": [
+        37
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "2d6+3",
+        "CON": "2d6+3",
+        "TAI": "3d6+2",
+        "PER": "4d6+2",
+        "DEX": "2d6+1",
+        "INT": "2d4",
+        "APP": "2d4",
+        "POU": "3d6+3"
+      },
+      "movement": 6,
+      "hp_reference": "11-12",
+      "attacks": [
+        {
+          "name": "Morsure/Griffes",
+          "chance": 15,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 15,
+        "Athlétisme": 15,
+        "Discrétion": 65,
+        "Empathie": 25,
+        "Esquive": 30,
+        "Fouille": 20,
+        "Orientation": 40,
+        "Survie": 15,
+        "Vigilance": 60
+      },
+      "abilities": {
+        "probable_future_perception": true,
+        "invisibility": "automatique en danger, cesse en sécurité",
+        "trained_wizard_detection": "PERx1"
+      }
+    },
+    {
+      "name": "Démonzémerveille",
+      "pages": [
+        37,
+        38
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "4d6+8",
+        "CON": "5d6",
+        "TAI": "4d6+10",
+        "PER": "4d6+2",
+        "DEX": "4d6+1",
+        "INT": "2d6+3",
+        "APP": "2d6+6",
+        "POU": "2d6+3"
+      },
+      "movement": 13,
+      "hp_reference": "20-21",
+      "attacks": [
+        {
+          "name": "Morsure/griffe",
+          "chance": 60,
+          "damage": "3d6"
+        }
+      ],
+      "armor_reduction": 3,
+      "skills": {
+        "Acrobatie": 65,
+        "Athlétisme": 60,
+        "Discrétion": 35,
+        "Esquive": 40,
+        "Orientation": 50,
+        "Survie": 45,
+        "Vigilance": 55,
+        "Voler": 65
+      },
+      "abilities": {
+        "memory_drain_resistance": "Occlumancie",
+        "shell_armor_reduction": 10,
+        "shell_handling_damage": "1d4",
+        "shell_handling_check": "DEXx3",
+        "regeneration_hp_per_day": 2,
+        "rest_regeneration_multiplier": 2,
+        "spell_failure_percent": 50,
+        "remaining_spell_effect_multiplier": 0.5,
+        "permanent_spell_duration": "variable en minutes",
+        "venom_virulence": 18,
+        "venom_duration_rounds": "environ 10",
+        "venom_bad_memory_days_per_round": "10d6",
+        "venom_antidote": true
+      }
+    },
+    {
+      "name": "Diablotin",
+      "pages": [
+        38
+      ],
+      "classification": 2,
+      "characteristics": {
+        "FOR": "2d6",
+        "CON": "2d6",
+        "TAI": "2d4",
+        "PER": "3d6+4",
+        "DEX": "3d6+4",
+        "INT": "1d4",
+        "APP": "1d4",
+        "POU": "2d4"
+      },
+      "movement": 6,
+      "hp_reference": "6",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 20,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 50,
+        "Artisanat (création de pièges)": 35,
+        "Athlétisme": 40,
+        "Camouflage": 35,
+        "Discrétion": 60,
+        "Esquive": 35,
+        "Fouille": 30,
+        "Orientation": 20,
+        "Survie": 30,
+        "Vigilance": 60
+      },
+      "abilities": {
+        "non_injurious_traps": true,
+        "flight": false
+      }
     }
   ]
 }
