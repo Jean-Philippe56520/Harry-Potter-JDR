@@ -1,0 +1,215 @@
+{
+  "source": {
+    "title": "Bestiaire Geek-It v1.2",
+    "pages": [
+      57,
+      114
+    ]
+  },
+  "familiar_options": [
+    {
+      "name": "Armure",
+      "cost": 1,
+      "effect": {
+        "armor_bonus": 2
+      }
+    },
+    {
+      "name": "Capacité physique extraordinaire",
+      "cost": 2,
+      "effect": {
+        "uses_per_day": 1,
+        "effect": "Exploit physique exceptionnel adapté au familier."
+      }
+    },
+    {
+      "name": "Chance extraordinaire",
+      "cost": 1,
+      "effect": {
+        "uses_per_session": 1,
+        "effect": "Retenter un jet de compétence ou caractéristique raté."
+      }
+    },
+    {
+      "name": "Déplacement rapide",
+      "cost": 1,
+      "effect": {
+        "movement_bonus": 3
+      }
+    },
+    {
+      "name": "Intelligence humaine",
+      "cost": 2,
+      "effect": {
+        "INT": "3d6+6"
+      }
+    },
+    {
+      "name": "Insensibilité (poisons)",
+      "cost": 2,
+      "effect": {
+        "poison_immunity": true
+      }
+    },
+    {
+      "name": "Lien empathique",
+      "cost": 1,
+      "effect": {
+        "effect": "Transmission des émotions au maître, atténuée par la distance."
+      }
+    },
+    {
+      "name": "Lien sensoriel",
+      "cost": 1,
+      "effect": {
+        "effect": "Jets de PER du maître via le familier, difficulté croissante avec la distance."
+      }
+    },
+    {
+      "name": "Parole",
+      "cost": 1,
+      "effect": {
+        "human_speech": true
+      }
+    },
+    {
+      "name": "Soin",
+      "cost": 1,
+      "effect": {
+        "uses_per_day": 1,
+        "healing_hp": 1,
+        "requires_sleep": true,
+        "closes_serious_wounds": true
+      }
+    }
+  ],
+  "danger_index": {
+    "1": [
+      "Animaux domestiques moldus",
+      "Matago (non-attaqué)",
+      "Horglup",
+      "Veracrasse",
+      "Ver luisant"
+    ],
+    "2": [
+      "Araignée agrandie magiquement",
+      "Augurey",
+      "Botruc",
+      "Bousier Géant",
+      "Chartier",
+      "Cheval ailé",
+      "Ciseburine",
+      "Clabbert",
+      "Diablotin",
+      "Dirico",
+      "Dragfeu",
+      "Fée",
+      "Fléreur",
+      "Hybride Chat-Fléreur",
+      "Gnome",
+      "Goule",
+      "Goule caméléon",
+      "Jobarbille",
+      "Leucrotta",
+      "Prolock",
+      "Remora",
+      "Strangulot",
+      "Vampirmite",
+      "Veaudelune"
+    ],
+    "3": [
+      "Bandimon",
+      "Billiwig",
+      "Boullu",
+      "Boursouf",
+      "Boursoufflet",
+      "Cheval ailé",
+      "Chupacabra",
+      "Crabe de feu",
+      "Croup",
+      "Doxy",
+      "Fangieux",
+      "Farfadet",
+      "Focifère",
+      "Grinchebourdon",
+      "Hippocampe",
+      "Hodag",
+      "Jackalope",
+      "Licheur",
+      "Limace de feu",
+      "Lutin de Cornouaille",
+      "Malagrif tacheté",
+      "Moke",
+      "Murlap",
+      "Musard",
+      "Noueux",
+      "Povrebine",
+      "Salamandre",
+      "Salamandre géante d’Amazonie",
+      "Serpent de mer",
+      "Sharak",
+      "Verlieu",
+      "Qilin",
+      "Zouwu"
+    ],
+    "4": [
+      "Araignée venimeuse",
+      "Bicorne",
+      "Centaure",
+      "Cheval ailé",
+      "Chien à trois têtes",
+      "Demiguise",
+      "Démonzémerveille",
+      "Dukuwaka",
+      "Erkling",
+      "Eruptif",
+      "Goule meurtrière",
+      "Grapcorne",
+      "Griffon",
+      "Hippogriffe",
+      "Kappa",
+      "Kelpie",
+      "Manticore",
+      "Matago (non-attaqué)",
+      "Merrow",
+      "Occamy",
+      "Oiseau-tempête",
+      "Phénix",
+      "Re’em",
+      "Runespoor",
+      "Selkie",
+      "Selma",
+      "Scroutt à pétard",
+      "Sirènes",
+      "Sombral",
+      "Snallygaster",
+      "Sphinx",
+      "Tébo",
+      "Tritons",
+      "Troll des forêts",
+      "Troll des montagnes",
+      "Troll des rivières",
+      "Vivet doré",
+      "Yéti"
+    ],
+    "5": [
+      "Acromentule",
+      "Basilic",
+      "Chimère",
+      "Dragons",
+      "Loup Garou",
+      "Louveteau de Loup-garou",
+      "Moremplis",
+      "Nundu",
+      "Rougarou",
+      "Scroutt à pétard",
+      "Serpent cornu",
+      "Vouivre",
+      "Womatou"
+    ]
+  },
+  "notes": [
+    "Index indépendant des profils; graphies et doublons conservés.",
+    "Matago non-attaqué figure aux classes 1 et 4; arbitrage différé."
+  ]
+}
