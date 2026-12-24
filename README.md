@@ -63,4 +63,6 @@ Le raccord temporel minimal est terminé au niveau des modules et tests unitaire
 
 Confidentialité : sortie CLI complète exclusivement MJ ; champ public_result filtré (jets secrets et planification exclus). Test de séparation ajouté, CI 51479335443 réussie. Les conséquences documentaires doivent être explicitement publiques dans 05/06 ; détails privés uniquement en 09. Recette de bout en bout encore requise.
 
-Séparation documentaire des apprentissages : consequences désigne uniquement les faits publics validés par le MJ ; private_consequences est ajouté exclusivement à 09. Les jets secrets sont refusés par la passerelle publique d'application. Test de non-divulgation ajouté ; CI à confirmer. Le MJ reste responsable de la classification des textes libres. Aucun document de campagne modifié.
+Séparation documentaire des apprentissages : consequences désigne uniquement les faits publics validés par le MJ ; private_consequences est ajouté exclusivement à 09. Les jets secrets sont refusés par la passerelle publique d'application. Test de non-divulgation ajouté ; CI 51479722460 réussie. Le MJ reste responsable de la classification des textes libres. Aucun document de campagne modifié.
+
+Confidentialité : tests CLI avec rechargement et rejeu des registres, filtrage public et séparation documentaire validés par CI 51479722460 sur 2ee0ee7. Chantier mécanique ciblé terminé ; contrôle de restitution GPT en session isolée maintenu dans la recette globale. Prochaine priorité : délégation de fougue A6, puis contrôle annuel A7. Aucune activation de campagne.
