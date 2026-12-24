@@ -242,3 +242,5 @@ CI registre 51544834476 réussie. Objectif indicatif : dix lots, sous réserve d
 Plan accéléré accepté par Go. Lot 1 : audit de routage des 36 chapitres du manuel v1.12 (sommaire p1–8), arborescence, règles rapides et CLI. Matrice campaign/rules_coverage_v112.md, commit 70f37fe9e2736353148f3177f5699973b6e593e1, relue. Pas de nouveau moteur requis par cet audit ; conformité détaillée des règles spécifiques à vérifier aux lots 2–6 ou avant usage. Prochain lot 2 : sorts. Aucune bascule ni modification de campagne.
 
 Lot 2 entamé : campaign/spells_reference.json, 27 sorts p.116–117, contrôlés sur PDF (pagination +7), commit 52f983c52acc1b89b0bd3084477f39517ee419e1. FC/FE conservés comme malus imprimés, notation Capilum à arbitrer. Reprendre p.118 (PDF 125). CI à confirmer. Aucune bascule.
+
+CI sorts 51545868697 réussie. Lot 2 : 54 sorts supplémentaires p.118–120, total 81, commit 8ca6913cc74edcfa85664b7b484985d2dd17e3d9, JSON relu. Niveaux 0 et 1 couverts, niveau 2 entamé. Reprendre p.121 (PDF 128). CI à confirmer. Aucune bascule ni modification de campagne.
