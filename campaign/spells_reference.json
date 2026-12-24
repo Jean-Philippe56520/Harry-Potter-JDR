@@ -2761,6 +2761,545 @@
       "duration": "permanente",
       "extreme": null,
       "subtype": null
+    },
+    {
+      "page": 126,
+      "level": 2,
+      "name": "Surdité",
+      "type": "S",
+      "incantation": "Assurdiato",
+      "targets": [
+        "P"
+      ],
+      "fc": 20,
+      "fe": [
+        10,
+        30
+      ],
+      "effect": "Bourdonnement; malus 50% perception écoute; opposition POU/POU",
+      "duration": "1d4 h",
+      "extreme": "Malus 60%; +1 h",
+      "subtype": null
+    },
+    {
+      "page": 126,
+      "level": 2,
+      "name": "Têtenbulle",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 15,
+      "fe": [
+        0,
+        20
+      ],
+      "effect": "Bulle air pur; respiration sous eau et protection mauvaises odeurs",
+      "duration": "1d4+1 h",
+      "extreme": "+1 h",
+      "subtype": null
+    },
+    {
+      "page": 126,
+      "level": 2,
+      "name": "Tortue en tasse à thé",
+      "type": "M",
+      "incantation": null,
+      "targets": [
+        "A"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Métamorphose tortue en tasse",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 126,
+      "level": 2,
+      "name": "Videntraille",
+      "type": "S",
+      "incantation": "Laxativus",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Oblige à vider intestins rapidement; POU×CON (notation imprimée)",
+      "duration": null,
+      "extreme": null,
+      "subtype": "Maléfice"
+    },
+    {
+      "page": 126,
+      "level": 2,
+      "name": "Virage",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Bonus vol en balai 1 à 5% selon maîtrise",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 126,
+      "level": 3,
+      "name": "Agrandissement",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 30,
+      "fe": [
+        20,
+        40
+      ],
+      "effect": "Double taille cible",
+      "duration": "POU min",
+      "extreme": "Triple taille; POU×2 min",
+      "subtype": null
+    },
+    {
+      "page": 126,
+      "level": 3,
+      "name": "Allégresse",
+      "type": "E",
+      "incantation": "Felicitas",
+      "targets": [
+        "P"
+      ],
+      "fc": 25,
+      "fe": [
+        10,
+        35
+      ],
+      "effect": "Bonheur intense sans inquiétude; opposition POU/POU",
+      "duration": "1d4+1 h",
+      "extreme": "+2 h",
+      "subtype": null
+    },
+    {
+      "page": 126,
+      "level": 3,
+      "name": "Anti-hoquet",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Annule hoquet ordinaire ou magique",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 126,
+      "level": 3,
+      "name": "Anti-maléfice de Crache-Limaces",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Annule Crache-Limaces",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 126,
+      "level": 3,
+      "name": "Anti-maléfice de Crottes-de-nez",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 25,
+      "fe": null,
+      "effect": "Annule Crottes-de-nez",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 126,
+      "level": 3,
+      "name": "Anti-maléfice de Furoncles",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 25,
+      "fe": null,
+      "effect": "Annule Furoncles",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 126,
+      "level": 3,
+      "name": "Anti-maléfice de Gemino",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 35,
+      "fe": null,
+      "effect": "Annule Gemino",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 126,
+      "level": 3,
+      "name": "Anti-maléfice de Jambespongieuses",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Annule Jambespongieuses",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 126,
+      "level": 3,
+      "name": "Anti-Maléfice de la peau en cornflakes",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 25,
+      "fe": null,
+      "effect": "Annule peau en cornflakes",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 126,
+      "level": 3,
+      "name": "Anti-maléfice de Mouche-Sardine",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Annule Mouche-Sardine",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 126,
+      "level": 3,
+      "name": "Anti-maléfice de Saucisson",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Annule Saucisson",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 126,
+      "level": 3,
+      "name": "Anti-triche",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Objet empêche son utilisateur de tricher",
+      "duration": "1 jour",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 126,
+      "level": 3,
+      "name": "Blocage",
+      "type": "E",
+      "incantation": "Immobulus",
+      "targets": [
+        "A",
+        "O",
+        "P"
+      ],
+      "fc": 40,
+      "fe": [
+        30,
+        50
+      ],
+      "effect": "Immobilise jusqu'à POU créatures ou objets en mouvement; arrête alarmes moldues",
+      "duration": "variable h",
+      "extreme": "POU×2 créatures/objets",
+      "subtype": null
+    },
+    {
+      "page": 126,
+      "level": 3,
+      "name": "Boomerang",
+      "type": "E",
+      "incantation": "Cateia",
+      "targets": [
+        "O"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Objet lancé revient à position d'origine avec même puissance; certains cognards d'entraînement",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 127,
+      "level": 3,
+      "name": "Bouche soudée",
+      "type": "S",
+      "incantation": "Oscausi",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 30,
+      "fe": [
+        20,
+        35
+      ],
+      "effect": "Disparition bouche; mutisme",
+      "duration": "variable h",
+      "extreme": "+2 h",
+      "subtype": null
+    },
+    {
+      "page": 127,
+      "level": 3,
+      "name": "Carpe Retractum",
+      "type": "E",
+      "incantation": "Carpe Retractum",
+      "targets": [
+        "O"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Corde magique rétractable; tire objet ou lanceur si cible fixe; portée POU m; FOR nécessaire pour tirer",
+      "duration": "volontaire",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 127,
+      "level": 3,
+      "name": "Catapultage",
+      "type": "S",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 15,
+      "fe": [
+        0,
+        20
+      ],
+      "effect": "Objet repousse qui tente de le saisir; opposition FOR×2",
+      "duration": null,
+      "extreme": "Opposition FOR×1",
+      "subtype": null
+    },
+    {
+      "page": 127,
+      "level": 3,
+      "name": "Chaise en chat",
+      "type": "M",
+      "incantation": "Felifors",
+      "targets": [
+        "O"
+      ],
+      "fc": 35,
+      "fe": null,
+      "effect": "Métamorphose chaise en chat",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 127,
+      "level": 3,
+      "name": "Chance",
+      "type": "E",
+      "incantation": "Felixempra",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Chance +30%; dernière étape potion Felix Felicis",
+      "duration": "POU min",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 127,
+      "level": 3,
+      "name": "Chatouillis",
+      "type": "E",
+      "incantation": "Rictusempera",
+      "targets": [
+        "P"
+      ],
+      "fc": 30,
+      "fe": [
+        20,
+        40
+      ],
+      "effect": "Rire incontrôlé; malus 60% toutes actions y compris magie",
+      "duration": "variable rounds",
+      "extreme": "Malus 70%; +2 rounds",
+      "subtype": null
+    },
+    {
+      "page": 127,
+      "level": 3,
+      "name": "Chauve-Furie",
+      "type": "S",
+      "incantation": null,
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 30,
+      "fe": [
+        20,
+        40
+      ],
+      "effect": "POU chauves-furies au visage; entrave mouvements, griffures/morsures dont traces disparaissent à la fin",
+      "duration": "variable rounds",
+      "extreme": "2 adversaires; +2 rounds",
+      "subtype": null
+    },
+    {
+      "page": 127,
+      "level": 3,
+      "name": "Contre-Enchantement",
+      "type": "E",
+      "incantation": "Surgito",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Annule immédiatement enchantement ou envoûtement",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 127,
+      "level": 3,
+      "name": "Copie illusoire",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 20,
+      "fe": [
+        10,
+        30
+      ],
+      "effect": "Illusion copie personne/animal; distance max POU×10 m; PER×1 pour percer",
+      "duration": "variable h",
+      "extreme": "Distance POU×25 m",
+      "subtype": null
+    },
+    {
+      "page": 127,
+      "level": 3,
+      "name": "Correcteur de trajectoire",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Stabilise balai; vol en balai +10%",
+      "duration": "1d4+1 h",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 127,
+      "level": 3,
+      "name": "Crache-Limace",
+      "type": "S",
+      "incantation": "Limacius Eructo",
+      "targets": [
+        "P"
+      ],
+      "fc": 30,
+      "fe": [
+        20,
+        40
+      ],
+      "effect": "Vomissement limaces, douleurs; magie -50%; CON×3 pour effort",
+      "duration": "1d6+2 h",
+      "extreme": "Magie -70%; +2 h",
+      "subtype": "Maléfice"
+    },
+    {
+      "page": 127,
+      "level": 3,
+      "name": "Création d’objets simples",
+      "type": "M",
+      "incantation": null,
+      "targets": [
+        "X"
+      ],
+      "fc": 25,
+      "fe": null,
+      "effect": "Crée objets simples ou composants à partir de matière; connaissance et visualisation nécessaires",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
     }
   ]
 }
