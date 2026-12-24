@@ -237,7 +237,11 @@
       "recipe_page": 83,
       "review_candidate": "Ciguë aquatique",
       "candidate_catalogue_page": 101,
-      "review_evidence": "recipe_and_catalogue_text_index_only"
+      "review_evidence": "recipe_and_catalogue_text_index_only",
+      "pdf_text_review": {
+        "pdf_page": 108,
+        "note": "Doxycide listé; essence explicitement décrite; variante Doxicide à vérifier."
+      }
     },
     {
       "potion": "Doxicide",
@@ -271,7 +275,11 @@
       "recipe_page": 83,
       "review_candidate": "Algue séchée",
       "candidate_catalogue_page": 98,
-      "review_evidence": "recipe_and_catalogue_text_index_only"
+      "review_evidence": "recipe_and_catalogue_text_index_only",
+      "pdf_text_review": {
+        "pdf_page": 105,
+        "note": "Engrais magiques explicitement listé; préparation séchée."
+      }
     },
     {
       "potion": "Engrais magiques",
@@ -1102,7 +1110,11 @@
       "recipe_index_checked": true,
       "recipe_page": 84,
       "candidate_catalogue_page": 102,
-      "review_evidence": "recipe_and_catalogue_text_index_only"
+      "review_evidence": "recipe_and_catalogue_text_index_only",
+      "pdf_text_review": {
+        "pdf_page": 109,
+        "note": "Antidote aux poisons rares, Doigts agiles et Potion de l’Œil Vif explicitement listés."
+      }
     },
     {
       "potion": "Doigts agiles",
@@ -2353,7 +2365,11 @@
       "recipe_index_checked": true,
       "recipe_page": 88,
       "candidate_catalogue_page": 102,
-      "review_evidence": "recipe_and_catalogue_text_index_only"
+      "review_evidence": "recipe_and_catalogue_text_index_only",
+      "pdf_text_review": {
+        "pdf_page": 109,
+        "note": "Antidote aux poisons rares, Doigts agiles et Potion de l’Œil Vif explicitement listés."
+      }
     },
     {
       "potion": "Potion de l’œil-vif",
@@ -2735,7 +2751,11 @@
       "recipe_index_checked": true,
       "recipe_page": 89,
       "candidate_catalogue_page": 100,
-      "review_evidence": "recipe_and_catalogue_text_index_only"
+      "review_evidence": "recipe_and_catalogue_text_index_only",
+      "pdf_text_review": {
+        "pdf_page": 107,
+        "note": "Antidote aux poisons rares explicitement listé."
+      }
     },
     {
       "potion": "Antidote aux poisons rares",
@@ -2755,7 +2775,11 @@
       "recipe_index_checked": true,
       "recipe_page": 89,
       "candidate_catalogue_page": 102,
-      "review_evidence": "recipe_and_catalogue_text_index_only"
+      "review_evidence": "recipe_and_catalogue_text_index_only",
+      "pdf_text_review": {
+        "pdf_page": 109,
+        "note": "Antidote aux poisons rares, Doigts agiles et Potion de l’Œil Vif explicitement listés."
+      }
     },
     {
       "potion": "Antidote aux poisons rares",
@@ -3004,7 +3028,11 @@
       "recipe_page": 89,
       "review_candidate": "Armoise",
       "candidate_catalogue_page": 98,
-      "review_evidence": "recipe_and_catalogue_text_index_only"
+      "review_evidence": "recipe_and_catalogue_text_index_only",
+      "pdf_text_review": {
+        "pdf_page": 105,
+        "note": "Occulus non listé; Oculi cura listé, ne pas confondre."
+      }
     },
     {
       "potion": "Occulus",
@@ -3408,7 +3436,11 @@
       "recipe_page": 90,
       "review_candidate": "Cristal de roche",
       "candidate_catalogue_page": 102,
-      "review_evidence": "recipe_and_catalogue_text_index_only"
+      "review_evidence": "recipe_and_catalogue_text_index_only",
+      "pdf_text_review": {
+        "pdf_page": 109,
+        "note": "Remède à la Dragoncelle explicitement listé; poudre non précisée dans cette table."
+      }
     },
     {
       "potion": "Remède à la Dragoncelle",
@@ -3788,7 +3820,11 @@
       "recipe_index_checked": true,
       "recipe_page": 91,
       "candidate_catalogue_page": 103,
-      "review_evidence": "recipe_and_catalogue_text_index_only"
+      "review_evidence": "recipe_and_catalogue_text_index_only",
+      "pdf_text_review": {
+        "pdf_page": 110,
+        "note": "Conscience non listée dans la table inverse; divergence à conserver."
+      }
     },
     {
       "potion": "Conscience",
