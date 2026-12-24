@@ -1,0 +1,149 @@
+{
+  "source": "Geek-It v1.12",
+  "pages": [
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217
+  ],
+  "clubs": [
+    {
+      "name": "Bavboules",
+      "tournament": "annuel ouvert à tous"
+    },
+    {
+      "name": "Botanique",
+      "xp": "1d4-2",
+      "period": "scolaire",
+      "access": "serres, plantes, ouvrages rares"
+    },
+    {
+      "name": "Farces et Facéties",
+      "legal": false,
+      "skills": [
+        "Fouille",
+        "Discrétion",
+        "Vigilance"
+      ],
+      "risks": "punitions et pertes de points"
+    },
+    {
+      "name": "Duel",
+      "entry": "examen de capacité",
+      "tournament": "fin année, trois récompensés",
+      "organization": "généralement par maison"
+    },
+    {
+      "name": "Lecture",
+      "xp_die_bonus": 1,
+      "cap": "maximum du dé de lecture"
+    },
+    {
+      "name": "Magizoologie",
+      "xp": "1d4-2",
+      "period": "scolaire",
+      "access": "ouvrages et terrain"
+    },
+    {
+      "name": "Sortilèges",
+      "xp": "1d4-2",
+      "skill": "Enchantements",
+      "period": "scolaire"
+    },
+    {
+      "name": "CCC",
+      "meetings_per_month": [
+        1,
+        2
+      ]
+    },
+    {
+      "name": "MMM",
+      "access": "ouvrages ésotériques, prophéties, alchimie, magie mentale"
+    },
+    {
+      "name": "Potions",
+      "learning_penalty_multiplier": 0.5,
+      "xp": "1d4-2",
+      "period": "scolaire"
+    },
+    {
+      "name": "Quidditch",
+      "access": "équipements, produits dérivés, entraînements éventuels"
+    },
+    {
+      "name": "Jeux",
+      "xp_single": "1d4+1",
+      "xp_both_each": "1d4-1",
+      "period": "scolaire",
+      "tournament": "fin année"
+    }
+  ],
+  "custom_club": [
+    "type",
+    "légalité",
+    "avantages",
+    "désavantages",
+    "organisation",
+    "tournois",
+    "nom",
+    "réputation",
+    "remarques"
+  ],
+  "currency": {
+    "noise_per_mornille": 29,
+    "mornille_per_gallion": 17,
+    "noise_per_gallion": 493,
+    "other": [
+      "Dragot",
+      "Bezant"
+    ],
+    "exchange_approx": {
+      "GBP": [
+        5.12,
+        0.3,
+        0.01
+      ],
+      "EUR": [
+        8.08,
+        0.48,
+        0.02
+      ],
+      "CAD": [
+        8.86,
+        0.52,
+        0.03
+      ],
+      "CHF": [
+        6.14,
+        0.36,
+        0.024
+      ]
+    },
+    "monthly_salary_gallions": {
+      "dragon": 28,
+      "artisan": 185,
+      "teacher": [
+        253,
+        370
+      ]
+    },
+    "ancient": {
+      "approx_modern": 6500,
+      "alternative_ratio": "150 anciens pour 1000000 modernes",
+      "molines": 250,
+      "picots_per_moline": 40
+    },
+    "gemino": "copies sans valeur et temporaires"
+  },
+  "arbitrations": [
+    "minimum XP 1d4-2 non précisé",
+    "équivalences salaires GBP incohérentes avec taux imprimé",
+    "ancien Gallion approximations divergentes"
+  ],
+  "status": "partial"
+}
