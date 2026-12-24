@@ -110,3 +110,5 @@ Correctif identifiant : CI 51485415215 réussie sur cafb312, identifiant canoniq
 Application générale publique : raccord prepare_application sur branche isolée 581ec53, signature de la requête persistée contrôlée, conséquences explicites, extrait unique, séparation journal/chronique. Application secrète exclue de cette passerelle publique. Recette 027035bd0ba923b3cda3cf1852da07b0e419a590 déclenchée, CI et diff à contrôler avant fougue. Aucun changement de campagne.
 
 Recette general_apply : CI 51485656276 réussie sur 027035b, sauvegarde c7466ed, identifiant correct, sortie publique null, 1,61 s. Diff contrôlé : 05/06/09 et registre des opérations uniquement, aucun nouveau jet, marqueur privé exclusivement en 09. Restent rejet du double apply en recette distante, opérations confidentielles, fougue, audit et validation finale. Aucune bascule.
+
+Recette double general_apply : CI 51485897023 sur 1357b82 en échec attendu (Operation deja appliquee). Comparaison GitHub identique, aucun commit de sauvegarde ni modification des registres. Prochaine étape : opérations confidentielles et fougue, puis audit final. Aucune bascule.
