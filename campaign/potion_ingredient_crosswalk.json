@@ -8,9 +8,8 @@
   "counts": {
     "exact": 486,
     "unresolved": 62,
-    "lexical_text_checked": 43,
-    "normalized": 37,
-    "lexical_candidate": 7
+    "lexical_text_checked": 50,
+    "normalized": 37
   },
   "rows": [
     {
@@ -104,8 +103,9 @@
       "potion": "Anti-furoncle",
       "index": 1,
       "mention": "Épines de porc-épic",
-      "status": "lexical_candidate",
-      "ingredient": "Épine de porc-épic"
+      "status": "lexical_text_checked",
+      "ingredient": "Épine de porc-épic",
+      "ingredient_source_page": 104
     },
     {
       "potion": "Anti-furoncle",
@@ -374,8 +374,9 @@
       "potion": "Furoncle",
       "index": 1,
       "mention": "Épines de porc-épic",
-      "status": "lexical_candidate",
-      "ingredient": "Épine de porc-épic"
+      "status": "lexical_text_checked",
+      "ingredient": "Épine de porc-épic",
+      "ingredient_source_page": 104
     },
     {
       "potion": "Furoncle",
@@ -453,8 +454,9 @@
       "potion": "Herbicide",
       "index": 0,
       "mention": "Épines de poisson-diable",
-      "status": "lexical_candidate",
-      "ingredient": "Épine de poisson-diable"
+      "status": "lexical_text_checked",
+      "ingredient": "Épine de poisson-diable",
+      "ingredient_source_page": 103
     },
     {
       "potion": "Herbicide",
@@ -810,8 +812,9 @@
       "potion": "Aliments magiques",
       "index": 4,
       "mention": "Eau standard pour potions",
-      "status": "lexical_candidate",
-      "ingredient": "Eau standard pour potion"
+      "status": "lexical_text_checked",
+      "ingredient": "Eau standard pour potion",
+      "ingredient_source_page": 103
     },
     {
       "potion": "Aliments magiques",
@@ -2547,8 +2550,9 @@
       "potion": "Verni protecteur",
       "index": 2,
       "mention": "Écailles de dragon",
-      "status": "lexical_candidate",
-      "ingredient": "Écaille de dragon"
+      "status": "lexical_text_checked",
+      "ingredient": "Écaille de dragon",
+      "ingredient_source_page": 103
     },
     {
       "potion": "Verni protecteur",
@@ -3703,8 +3707,9 @@
       "potion": "Elixir d’Euphorie",
       "index": 0,
       "mention": "Épines de porc-épic",
-      "status": "lexical_candidate",
-      "ingredient": "Épine de porc-épic"
+      "status": "lexical_text_checked",
+      "ingredient": "Épine de porc-épic",
+      "ingredient_source_page": 104
     },
     {
       "potion": "Elixir d’Euphorie",
@@ -4267,8 +4272,9 @@
       "potion": "Wiggenweld",
       "index": 9,
       "mention": "Épines de poisson-diable",
-      "status": "lexical_candidate",
-      "ingredient": "Épine de poisson-diable"
+      "status": "lexical_text_checked",
+      "ingredient": "Épine de poisson-diable",
+      "ingredient_source_page": 103
     },
     {
       "potion": "Wiggenweld",
