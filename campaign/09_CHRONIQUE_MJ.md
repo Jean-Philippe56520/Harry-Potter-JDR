@@ -1397,3 +1397,6 @@ MARQUEUR PRIVE HEURES RECETTE
 - recette-raccord-public-1 | Recette fictive : echec du test deja resolu, sans nouveau jet.
 
 MARQUEUR PRIVE APPLICATION GENERALE
+
+
+- recette-confidentielle-1 | MARQUEUR FICTIF APPLICATION CONFIDENTIELLE
