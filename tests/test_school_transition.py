@@ -31,3 +31,22 @@ class TransitionTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 plan_attested_transition(old,closure={**closure,**invalid},**args)
         self.assertEqual(old["a"]["school_year"],2)
+
+    def test_annual_transaction_once(self):
+        import json
+        from engine.school_transition import prepare_annual_transition
+        from engine.persistence import PATHS
+        from engine.complete_save import OPERATIONS_PATH
+        docs=dict.fromkeys(PATHS,"Annual closure fixture")
+        ref={"path":PATHS[1],"quote":"Annual closure fixture"}
+        closure={"kind":"annual","closed":True,"date":"1984-06-30","school_year":1983,"source":ref,"closure_source":ref}
+        updated={k:v+"\nTransition fixture" for k,v in docs.items()}
+        args=dict(decisions={"a":"promote"},closure=closure,as_of="1984-07-01",expected_head="a"*40,documents=docs,updated_documents=updated,old_ledger="[]",old_operations={})
+        old={"a":{"school_year":2}}
+        result,tx=prepare_annual_transition(old,**args)
+        self.assertEqual(result["a"]["school_year"],3)
+        ops=json.loads(tx.files[OPERATIONS_PATH])
+        self.assertTrue(ops["annual-transition-1983"]["applied"])
+        with self.assertRaises(ValueError):
+            prepare_annual_transition(old,**{**args,"old_operations":ops})
+        self.assertEqual(old["a"]["school_year"],2)
