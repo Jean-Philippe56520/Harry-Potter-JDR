@@ -1,5 +1,5 @@
 {
-  "mode": "initiative_fougue",
+  "mode": "initiative_fougue_apply",
   "original": {
     "id": "recette-initiative-1",
     "action": "initiative",
@@ -22,5 +22,10 @@
     "points": 1,
     "spend": true,
     "authority": "player"
+  },
+  "options": {
+    "state_before": "fougue1/5",
+    "state_after": "fougue0/5",
+    "consequences": "Recette fictive uniquement : initiative relancee, bonus +2 et consommation unique."
   }
 }
