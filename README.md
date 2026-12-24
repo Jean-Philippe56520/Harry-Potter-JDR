@@ -209,3 +209,5 @@ CI lot 17 51540697652 réussie. Lot 18 : cinq profils pages imprimées 80–83, 
 CI lot 18 51540896504 réussie. Lot 19 : dix profils pages imprimées 84–89, total 112, commit 9a4e73713bc2aa9c7f9ad36211c1e7b1cbe8737b, relecture JSON conforme. Trois tailles Occamy distinctes; moyennes incohérentes et dégâts non chiffrés conservés. Contrôle visuel restant. Reprendre p.90. CI à confirmer. Aucune bascule.
 
 CI lot 19 51541125128 réussie. Lot 20 : dix profils pages imprimées 90–96, total 122, commit 2ec50eb14eae77d0285200171e9d36a70a9febd3, relecture JSON conforme. Classification propre salamandre géante non publiée : null ; moyennes Qilin divergentes conservées en note. Contrôle visuel restant. Reprendre Scroutt à pétard p.96–97. CI à confirmer. Aucune bascule.
+
+CI lot 20 51541373379 réussie. Lot 21 : dix profils pages imprimées 96–103, total 132, commit 196f3e147b3d3e7ecac230e2f1fbae159cb82b0c, relecture JSON conforme. Intervalles de résistance Scroutt et Snallygaster divergents, PV Serpent de mer conservés tels qu'imprimés. Contrôle visuel restant. Reprendre Troll des montagnes p.103–104. CI à confirmer. Aucune bascule.
