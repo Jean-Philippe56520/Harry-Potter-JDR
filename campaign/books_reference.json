@@ -625,6 +625,174 @@
       "bonus": "Empathie:1d4/2; Psychologie:1d4/2",
       "price": null,
       "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 72,
+      "name": "Les Sorciers viennent de Neptune et les sorcières de Saturne",
+      "hours": 33,
+      "bonus": "Empathie:1d4/2; Psychologie:1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 72,
+      "name": "Premier amour, premier chagrin",
+      "hours": 32,
+      "bonus": "Empathie:1d4/2; Psychologie:1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 72,
+      "name": "Animaux fantômes de Grande-Bretagne",
+      "hours": 40,
+      "bonus": "Connaissance (Être et non-Êtres):1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 72,
+      "name": "Anthologie des enchantements au XVIIIe siècle",
+      "hours": 58,
+      "bonus": "Enchantements:1d4; apprentissage enchantements",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 72,
+      "name": "Les hommes qui aimaient trop les dragons",
+      "hours": 58,
+      "bonus": "Enchantements:1d4/2; Connaissance (Dragons):1d4+1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 72,
+      "name": "Magie maboule pour Sorciers sonnés",
+      "hours": 48,
+      "bonus": "Enchantements, Mauvais sorts et Métamorphose:1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 72,
+      "name": "Sortilèges de Chadwick",
+      "hours": 35,
+      "bonus": "Enchantements, Mauvais sorts et Métamorphose:1d4/2; apprentissage enchantements; 7 livres, durée par livre + temps par sort",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 72,
+      "name": "Charmes d’encouragement",
+      "hours": 37,
+      "bonus": "Enchantements:1d4; apprentissage enchantements; temps supplémentaire par sort",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 72,
+      "name": "Le livre des charmes et des sorts",
+      "hours": 38,
+      "bonus": "Enchantements:1d4; apprentissage enchantements; temps supplémentaire par sort",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 72,
+      "name": "Réussir ses sortilèges",
+      "hours": 40,
+      "bonus": "Enchantements:1d4; apprentissage enchantements; temps supplémentaire par sort",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 72,
+      "name": "Sortilèges de défense et de dissuasion",
+      "hours": 42,
+      "bonus": "Enchantements:1d4; DCFM:1; apprentissage enchantements; temps supplémentaire par sort",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 72,
+      "name": "Mes sorts favoris",
+      "hours": 40,
+      "bonus": "Enchantements et Mauvais sorts:1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 72,
+      "name": "Sortilèges malicieux pour Sorciers farceurs",
+      "hours": 38,
+      "bonus": "Enchantements et Mauvais sorts:1d4/2; apprentissage des deux; temps supplémentaire par sort",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 72,
+      "name": "Sorts de Sorciers Volume 1 à 3",
+      "hours": 38,
+      "bonus": "Enchantements et Mauvais sorts:1d4/2 par volume; durée par volume",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 72,
+      "name": "Hiéroglyphes et logogrammes magiques",
+      "hours": 45,
+      "bonus": "Étude des runes:1d4+1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 72,
+      "name": "Études magiques",
+      "hours": 42,
+      "bonus": "Étude des runes:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 72,
+      "name": "Dictionnaire de runes",
+      "hours": 50,
+      "bonus": "Étude des runes:1d4; apprentissage Runes",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 72,
+      "name": "Air Force Hibou",
+      "hours": 30,
+      "bonus": "Histoire de la magie:1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 72,
+      "name": "Moi le magicien",
+      "hours": 30,
+      "bonus": "Histoire de la magie:1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 72,
+      "name": "Sorts simples pour tromper les Moldus",
+      "hours": 30,
+      "bonus": "Histoire de la magie:1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 72,
+      "name": "Tour d’horizon du Kent",
+      "hours": 31,
+      "bonus": "Histoire de la magie:1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
     }
   ],
   "notes": [
