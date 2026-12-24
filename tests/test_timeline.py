@@ -39,3 +39,22 @@ class TimelineTests(unittest.TestCase):
         planned, stop = plan_window("1983-10-04T12:00","1983-10-04T16:00",events,fougue=0)
         self.assertEqual(planned, [])
         self.assertEqual(stop.id, "z-choice")
+
+
+    def test_calendar_and_quidditch_references_never_execute(self):
+        import json
+        from pathlib import Path
+        from copy import deepcopy
+        from engine.timeline import campaign_window
+        root = Path(__file__).resolve().parents[1] / "campaign"
+        state = json.loads((root / "state_candidate.json").read_text(encoding="utf-8"))
+        calendar = json.loads((root / "school_calendar_reference.json").read_text(encoding="utf-8"))
+        before = deepcopy((state, calendar))
+        result = campaign_window(state,"1983-11-05T00:00","1983-12-23T23:59",calendar=calendar)
+        refs = {item["id"]:item for item in result["pending"] if "kind" in item}
+        self.assertEqual(refs["first-match"]["status"],"prepared_not_announced")
+        self.assertEqual(refs["xp-16"]["status"],"requires_attested_closure")
+        self.assertEqual(refs["christmas"]["status"],"planning_only")
+        self.assertNotIn("xp-31",refs)
+        self.assertTrue(all(event.kind not in ("quidditch","experience","holiday") for event in result["planned"]))
+        self.assertEqual((state,calendar),before)
