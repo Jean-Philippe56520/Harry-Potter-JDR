@@ -50,7 +50,7 @@ jobs:
           if head()!=os.environ['GITHUB_SHA']:
               raise RuntimeError('Requete obsolete')
           req=envelope['request']
-          if req['action'] not in ('check','roll'):
+          if req['action'] not in ('check','roll','spell','opposition','innate','silent','resistance','initiative','extreme','damage','recover','weekly_recovery','protection_duration','brawl_damage'):
               raise ValueError('Action hors recette')
           if type(req.get('secret')) is not bool:
               raise ValueError('Classification obligatoire')
