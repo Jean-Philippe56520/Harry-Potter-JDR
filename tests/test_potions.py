@@ -25,3 +25,10 @@ class PotionTests(unittest.TestCase):
         self.assertEqual(eternal_malus(3), -60)
         with self.assertRaises(ValueError):
             eternal_malus(0)
+
+    def test_perfect_variable(self):
+        from engine.potions import perfect_variable
+        self.assertEqual(perfect_variable(1, 6, 2), 8)
+        self.assertEqual(perfect_variable(2, 4, -2), 6)
+        with self.assertRaises(ValueError):
+            perfect_variable(0, 6)
