@@ -8,8 +8,9 @@
   "counts": {
     "exact": 486,
     "unresolved": 62,
-    "lexical_candidate": 50,
-    "normalized": 37
+    "lexical_text_checked": 10,
+    "normalized": 37,
+    "lexical_candidate": 40
   },
   "rows": [
     {
@@ -51,15 +52,17 @@
       "potion": "Amnésie",
       "index": 0,
       "mention": "Baies de gui",
-      "status": "lexical_candidate",
-      "ingredient": "Baie de gui"
+      "status": "lexical_text_checked",
+      "ingredient": "Baie de gui",
+      "ingredient_source_page": 98
     },
     {
       "potion": "Amnésie",
       "index": 1,
       "mention": "Brins de valériane",
-      "status": "lexical_candidate",
-      "ingredient": "Brin de valériane"
+      "status": "lexical_text_checked",
+      "ingredient": "Brin de valériane",
+      "ingredient_source_page": 99
     },
     {
       "potion": "Amnésie",
@@ -1535,8 +1538,9 @@
       "potion": "Antidote aux poisons courants",
       "index": 0,
       "mention": "Baies de gui",
-      "status": "lexical_candidate",
-      "ingredient": "Baie de gui"
+      "status": "lexical_text_checked",
+      "ingredient": "Baie de gui",
+      "ingredient_source_page": 98
     },
     {
       "potion": "Antidote aux poisons courants",
@@ -2011,8 +2015,9 @@
       "potion": "Poison d’Actée en épi",
       "index": 0,
       "mention": "Baies d’Actée en épi",
-      "status": "lexical_candidate",
-      "ingredient": "Baie d’Actée en épi"
+      "status": "lexical_text_checked",
+      "ingredient": "Baie d’Actée en épi",
+      "ingredient_source_page": 99
     },
     {
       "potion": "Poison de raisin de couleuvre",
@@ -2284,8 +2289,9 @@
       "potion": "Potion fortifiante",
       "index": 0,
       "mention": "Aile de fée",
-      "status": "lexical_candidate",
-      "ingredient": "Ailes de fée"
+      "status": "lexical_text_checked",
+      "ingredient": "Ailes de fée",
+      "ingredient_source_page": 98
     },
     {
       "potion": "Potion fortifiante",
@@ -2620,8 +2626,9 @@
       "potion": "Crache-Flammes",
       "index": 0,
       "mention": "Brins de valériane",
-      "status": "lexical_candidate",
-      "ingredient": "Brin de valériane"
+      "status": "lexical_text_checked",
+      "ingredient": "Brin de valériane",
+      "ingredient_source_page": 99
     },
     {
       "potion": "Crache-Flammes",
@@ -2739,8 +2746,9 @@
       "potion": "Énergie magique",
       "index": 0,
       "mention": "Algues séchées",
-      "status": "lexical_candidate",
-      "ingredient": "Algue séchée"
+      "status": "lexical_text_checked",
+      "ingredient": "Algue séchée",
+      "ingredient_source_page": 98
     },
     {
       "potion": "Énergie magique",
@@ -3026,8 +3034,9 @@
       "potion": "Potion d’hilarité",
       "index": 0,
       "mention": "Ailes de Billywig",
-      "status": "lexical_candidate",
-      "ingredient": "Aile de Billywig"
+      "status": "lexical_text_checked",
+      "ingredient": "Aile de Billywig",
+      "ingredient_source_page": 98
     },
     {
       "potion": "Potion d’hilarité",
@@ -3075,8 +3084,9 @@
       "potion": "Poison de mélancolie",
       "index": 0,
       "mention": "Ailes de Billywig",
-      "status": "lexical_candidate",
-      "ingredient": "Aile de Billywig"
+      "status": "lexical_text_checked",
+      "ingredient": "Aile de Billywig",
+      "ingredient_source_page": 98
     },
     {
       "potion": "Poison de mélancolie",
@@ -4076,8 +4086,9 @@
       "potion": "Solution scintillante",
       "index": 0,
       "mention": "Ailes de fées",
-      "status": "lexical_candidate",
-      "ingredient": "Ailes de fée"
+      "status": "lexical_text_checked",
+      "ingredient": "Ailes de fée",
+      "ingredient_source_page": 98
     },
     {
       "potion": "Solution scintillante",
@@ -4458,5 +4469,5 @@
       "ingredient": null
     }
   ],
-  "lexical_review": "Candidats lexicaux explicites, non validés sur PDF ; aucun usage moteur. Mention originale conservée."
+  "lexical_review": "Contrôle textuel des intitulés du catalogue, distinct du contrôle visuel et des associations par potion. Aucun usage moteur."
 }
