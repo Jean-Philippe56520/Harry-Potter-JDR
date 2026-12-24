@@ -71,3 +71,34 @@ class SessionTests(unittest.TestCase):
             return result,tx
         with self.assertRaises(RuntimeError):
             run_transaction(concurrent,**kwargs)
+
+
+    def test_general_fougue_roundtrip(self):
+        from engine.session import prepare_general_fougue, prepare_general_fougue_application
+        from engine.save import LEDGER_PATH
+        docs = dict.fromkeys(PATHS, "old")
+        docs[PATHS[0]] = "Fougue 2/5"
+        req = dict(id="fougue-fixture", action="fougue", secret=False,
+                   threshold=50, points=2, spend=True, authority="player")
+        with patch("engine.ledger.roll", return_value=82) as die:
+            result, tx = prepare_general_fougue(req, "a"*40, docs, "[]", {})
+            ledger = tx.files[LEDGER_PATH]
+            ops = json.loads(tx.files[OPERATIONS_PATH])
+            again, _ = prepare_general_fougue(req, "b"*40, docs, ledger, ops)
+            self.assertEqual(result, again)
+            options = dict(state_before="Fougue 2/5", state_after="Fougue 1/5",
+                           consequences="fixture", private_consequences="private-marker",
+                           old_ledger=ledger, old_operations=ops, invert=True)
+            check, applied = prepare_general_fougue_application(req, "b"*40, docs, **options)
+            self.assertEqual(check["roll"], 28)
+            self.assertEqual(applied.files[LEDGER_PATH], ledger)
+            self.assertNotIn("private-marker", applied.files[PATHS[1]])
+            self.assertIn("private-marker", applied.files[PATHS[2]])
+            self.assertTrue(json.loads(applied.files[OPERATIONS_PATH])[req["id"]]["applied"])
+            with self.assertRaises(ValueError):
+                prepare_general_fougue_application(req, "c"*40, docs,
+                    **dict(options, old_operations=json.loads(applied.files[OPERATIONS_PATH])))
+            with self.assertRaises(ValueError):
+                prepare_general_fougue_application(req, "b"*40, docs,
+                    **dict(options, state_after="Fougue 0/5"))
+            die.assert_called_once_with(100)
