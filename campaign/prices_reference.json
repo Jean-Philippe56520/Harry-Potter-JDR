@@ -11,253 +11,295 @@
       "category": "apothecary",
       "name": "Yeux d’insectes (paquet)",
       "printed_amount": 5,
-      "currency": null
+      "currency": "noise",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Rate de chauve-souris",
       "printed_amount": 1,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Œil d’anguille",
       "printed_amount": 1,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Mucus de Veracrasse",
       "printed_amount": 1,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Limaces cornues",
       "printed_amount": 1,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Infusion d’armoise",
       "printed_amount": 1,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Boules de gui",
       "printed_amount": 1,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Racine d’aconit",
       "printed_amount": 1,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Extrait de lavande",
       "printed_amount": 1,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Valériane",
       "printed_amount": 1,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Aconit",
       "printed_amount": 1,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Thorax de libellule",
       "printed_amount": 2,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Chrysope",
       "printed_amount": 2,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Tête de coquelicot",
       "printed_amount": 2,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Épine de porc-épic",
       "printed_amount": 2,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Sang de Salamandre",
       "printed_amount": 2,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Croc de serpent",
       "printed_amount": 2,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Épine de poisson-diable",
       "printed_amount": 2,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Foie de dragon",
       "printed_amount": 3,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Jus de Horglup",
       "printed_amount": 3,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Champignon vénéneux sauteur",
       "printed_amount": 3,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Menthe poivrée",
       "printed_amount": 3,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Épines de rose",
       "printed_amount": 3,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Figuier d’Abyssinie",
       "printed_amount": 3,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Huile de castor",
       "printed_amount": 4,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Miel",
       "printed_amount": 4,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Eau du fleuve Léthé",
       "printed_amount": 4,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Ailes de chauve-souris",
       "printed_amount": 5,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Plume de Jobarbille",
       "printed_amount": 5,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Polygonum",
       "printed_amount": 5,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Œil de poisson-ballon",
       "printed_amount": 5,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Sangsues",
       "printed_amount": 6,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Dards de Billiwig",
       "printed_amount": 7,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Huile de rose",
       "printed_amount": 8,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Bezoar",
       "printed_amount": 10,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Crin de licorne",
       "printed_amount": 10,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Sang de dragon",
       "printed_amount": 12,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Corne de licorne",
       "printed_amount": 21,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Venin d’Acromentule",
       "printed_amount": 100,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Set commun",
       "printed_amount": 10,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Set rare",
       "printed_amount": 25,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "apothecary",
       "name": "Set très rare",
       "printed_amount": 60,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 218
     },
     {
       "category": "cauldrons",
@@ -491,6 +533,7 @@
   "notes": [
     "Symboles monétaires absents de l'extraction textuelle : ne pas utiliser les montants pour débiter avant vérification visuelle.",
     "Autres catégories et prix composés à compléter.",
-    "Disponibilité historique des balais à vérifier indépendamment du prix."
+    "Disponibilité historique des balais à vérifier indépendamment du prix.",
+    "P218 vérifiée visuellement : yeux d’insectes 5 Noises, 41 autres tarifs en Gallions. Autres catégories non vérifiées."
   ]
 }
