@@ -4670,6 +4670,254 @@
         "luck_percent": 5,
         "automatic_random_target": true
       }
+    },
+    {
+      "name": "Manticore",
+      "pages": [
+        80
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "3d6+6",
+        "CON": "3d6+6",
+        "TAI": "4d6+6",
+        "PER": "2d6+6",
+        "DEX": "3d6+6",
+        "INT": "3d6+6",
+        "APP": "2d6+6",
+        "POU": "2d6+2"
+      },
+      "movement": 15,
+      "hp_reference": "18-19",
+      "attacks": [
+        {
+          "name": "Morsure/Griffes",
+          "chance": 50,
+          "damage": "2d6"
+        },
+        {
+          "name": "Dard",
+          "chance": null,
+          "damage": "1d6"
+        }
+      ],
+      "armor_reduction": 8,
+      "skills": {
+        "Acrobatie": 50,
+        "Athlétisme": 65,
+        "Discrétion": 45,
+        "Esquive": 30,
+        "Orientation": 50,
+        "Survie": 60,
+        "Vigilance": 55
+      },
+      "abilities": {
+        "prey_restraint_pou_multiplier": 1,
+        "jump_m": 9,
+        "athletics_auto": [
+          "normal",
+          "moyen"
+        ],
+        "athletics_difficult_as": "moyen",
+        "regeneration_hp_day": 1,
+        "rest_multiplier": 2,
+        "own_venom_immunity": true,
+        "human_speech": true,
+        "spell_failure_percent": 90,
+        "spell_effect_multiplier": 0.25,
+        "permanent_spell_duration": "minutes",
+        "venom_virulence": 22,
+        "venom_effect": "Mort immédiate si résistance échouée",
+        "source_note": "Seuil du dard non indiqué; PER et APP moyennes imprimées incohérentes."
+      }
+    },
+    {
+      "name": "Matagot",
+      "pages": [
+        81
+      ],
+      "classification": "1-4",
+      "characteristics": {
+        "FOR": "2d6+2",
+        "CON": "2d6+3",
+        "TAI": "2d6+1",
+        "PER": "3d6+5",
+        "DEX": "4d6+2",
+        "INT": "2d6+2",
+        "APP": "3d6",
+        "POU": "3d6+3"
+      },
+      "movement": 9,
+      "hp_reference": "8",
+      "attacks": [
+        {
+          "name": "Griffes/Morsure",
+          "chance": 55,
+          "damage": "1/1d4"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 55,
+        "Athlétisme": 55,
+        "Discrétion": 60,
+        "Esquive": 35,
+        "Orientation": 35,
+        "Survie": 45,
+        "Vigilance": 75,
+        "Fouille": 50
+      },
+      "abilities": {
+        "pack_tracking_bonus": "non chiffré",
+        "ordinary_cat_outside_protected_place": true,
+        "hostile_if_attacked": true,
+        "acrobatics_jump_auto": [
+          "normal",
+          "moyen"
+        ],
+        "acrobatics_jump_difficult_as": "moyen",
+        "vigilance_critical_max": 10,
+        "regeneration_hp_day": 1,
+        "rest_multiplier": 2,
+        "replicas_on_failed_offensive_spell": 2,
+        "spell_failure_percent": 80,
+        "permanent_spell_duration": "minutes",
+        "fall_damage": "1 par tranche de 3 m à partir de 6 m",
+        "night_vision": true,
+        "source_note": "Intervalle imprimé 020–000, pourcentage annoncé 80%."
+      }
+    },
+    {
+      "name": "Moke",
+      "pages": [
+        82
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "1d4+1",
+        "CON": "1d6",
+        "TAI": "1d6",
+        "PER": "2d6+6",
+        "DEX": "2d6+6",
+        "INT": "1d4",
+        "APP": "2d6",
+        "POU": "2d6"
+      },
+      "movement": 2,
+      "hp_reference": "3-4",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 50,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 1,
+      "skills": {
+        "Acrobatie": 60,
+        "Athlétisme": 35,
+        "Discrétion": 60,
+        "Esquive": 50,
+        "Orientation": 25,
+        "Survie": 25,
+        "Vigilance": 45
+      },
+      "abilities": {
+        "size_when_threatened": 0,
+        "normal_size_after_danger": true
+      }
+    },
+    {
+      "name": "Morenplis",
+      "pages": [
+        82,
+        83
+      ],
+      "classification": 5,
+      "characteristics": {
+        "FOR": "2d6+6",
+        "CON": "2d6+6",
+        "TAI": "1d6",
+        "PER": "2d6+6",
+        "DEX": "3d6+6",
+        "INT": "2d6",
+        "APP": "2d6",
+        "POU": "3d6+6"
+      },
+      "movement": 12,
+      "hp_reference": "7-8",
+      "attacks": [
+        {
+          "name": "Étreinte",
+          "chance": 55,
+          "damage": "-"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 40,
+        "Athlétisme": 15,
+        "Discrétion": 60,
+        "Esquive": 40,
+        "Orientation": 35,
+        "Survie": 25,
+        "Vigilance": 35
+      },
+      "abilities": {
+        "shadow_stealth_bonus": 25,
+        "hearing_penalty": 25,
+        "sleeping_target_no_defense": true,
+        "wake_on_failed_grapple_percent": 50,
+        "grapple_effect": "Immobilisation, impossibilité de parler, suffocation; magie informulée possible",
+        "spell_failure_percent": 80,
+        "spell_effect_multiplier": 0.5,
+        "permanent_spell_duration": "minutes",
+        "patronus_exception": true
+      }
+    },
+    {
+      "name": "Murlap",
+      "pages": [
+        83
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "2d4+1",
+        "CON": "2d6+6",
+        "TAI": "2d6",
+        "PER": "3d6+3",
+        "DEX": "3d6+2",
+        "INT": "1d4+1",
+        "APP": "2d4",
+        "POU": "2d6"
+      },
+      "movement": 2,
+      "hp_reference": "10",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 30,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 1,
+      "skills": {
+        "Acrobatie": 45,
+        "Athlétisme": 40,
+        "Discrétion": 50,
+        "Esquive": 45,
+        "Orientation": 30,
+        "Survie": 40,
+        "Vigilance": 55
+      },
+      "abilities": {
+        "escape_bonus": 10,
+        "spell_failure_percent": 25,
+        "permanent_spell_duration": "minutes",
+        "poison_disease_virulence_modifier": -2,
+        "consumed_tentacles_magic_resistance_percent": 25,
+        "source_note": "Intervalle imprimé 78–000, pourcentage annoncé 25%."
+      }
     }
   ]
 }
