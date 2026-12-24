@@ -1758,3 +1758,6 @@ RECETTE FICTIVE
 
 
 - recette-fougue-ordinaire-1 | Fougue 1/5 -> 0/5 | raw 60 | invert True | {'threshold': 50, 'roll': 6, 'outcome': 'success'} | aggravated False | Recette fictive uniquement : inversion du jet et consommation unique.
+
+
+- recette-opposition-1 | Recette fictive : second gagnant, resultat deja persiste.
