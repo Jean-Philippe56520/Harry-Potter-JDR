@@ -249,7 +249,44 @@
         112,
         113
       ],
-      "issue": "Moyennes FOR/PER/DEX divergentes; intervalle résistance 025–000.",
+      "issue": "Moyennes FOR/PER/DEX divergentes ; résistance 75% annoncée, intervalle 025–000 (76 résultats).",
+      "decision": null
+    },
+    {
+      "id": "BEST-028",
+      "subject": "Index de dangerosité — Matago",
+      "pages": [
+        114
+      ],
+      "issue": "Même condition non-attaqué indiquée aux classes 1 et 4.",
+      "decision": null
+    },
+    {
+      "id": "BEST-029",
+      "subject": "Manticore",
+      "pages": [
+        80
+      ],
+      "issue": "Résistance annoncée 90 %, intervalle 010–000 (91 résultats).",
+      "decision": null
+    },
+    {
+      "id": "BEST-030",
+      "subject": "Goule",
+      "pages": [
+        66
+      ],
+      "issue": "PV imprimés 13–14 malgré formule CON/TAI.",
+      "decision": null
+    },
+    {
+      "id": "BEST-031",
+      "subject": "Louveteau de loup-garou",
+      "pages": [
+        78,
+        114
+      ],
+      "issue": "Classification propre absente du profil ; index classe 5.",
       "decision": null
     }
   ]
