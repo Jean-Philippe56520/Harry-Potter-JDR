@@ -966,6 +966,158 @@
       "price": null,
       "availability": "requires_chronological_confirmation",
       "chronology_note": "Ne pas proposer en 1982–1983 sans confirmation; contenu potentiellement postérieur."
+    },
+    {
+      "page": 74,
+      "name": "Cracheurs de feu célèbres",
+      "hours": 32,
+      "bonus": "Histoire de la magie:1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 74,
+      "name": "Nobles par nature : une généalogie des Sorciers",
+      "hours": 62,
+      "bonus": "Histoire de la magie:1d4/2; Culture générale des Sorciers (S):1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 74,
+      "name": "Les noms célèbres du monde magique contemporain",
+      "hours": 61,
+      "bonus": "Histoire de la magie:1d4/2; Culture générale des Sorciers (S):1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 74,
+      "name": "La domination des Détraqueurs : l'histoire véritable d'Azkaban",
+      "hours": 59,
+      "bonus": "Histoire de la magie:1d4/2; Culture générale des Sorciers (S):1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 74,
+      "name": "L'histoire de Poudlard",
+      "hours": 60,
+      "bonus": "Histoire de la magie:1d4/2; Connaissances scolaires:1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 74,
+      "name": "Tragédies des Trois Sorciers",
+      "hours": 58,
+      "bonus": "Histoire de la magie:1d4/2; Culture générale des Sorciers (S):1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 74,
+      "name": "Registre des Sang-Pur",
+      "hours": 61,
+      "bonus": "Histoire de la magie:1d4/2; Mythes et légendes sorciers (S):1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 74,
+      "name": "Grandeur et décadence de la magie noire",
+      "hours": 36,
+      "bonus": "Histoire de la magie:1d4+1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 74,
+      "name": "Magie en Amérique du Nord",
+      "hours": 37,
+      "bonus": "Histoire de la magie:1d4+1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 74,
+      "name": "Vivre avec la Legilimancie : choisir vos esprits judicieusement",
+      "hours": 41,
+      "bonus": "Legilimancie:1d4+2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 74,
+      "name": "Maléfices de base pour Sorciers pressés et contrariés",
+      "hours": 32,
+      "bonus": "Mauvais Sorts:1d4; apprentissage de Mauvais Sorts; +Xh/sortilège appris",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 74,
+      "name": "Roueries et fourberies pour Sorciers hardis",
+      "hours": 62,
+      "bonus": "Mauvais sorts:1d4/2; Triche:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 74,
+      "name": "Sorts et contre-sorts",
+      "hours": 31,
+      "bonus": "Mauvais Sorts:1d4/2; apprentissage de Mauvais Sorts; +Xh/sortilège appris",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 74,
+      "name": "La métamorphose au cours des Âges",
+      "hours": 56,
+      "bonus": "Métamorphose:1d4; Histoire de la magie:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 74,
+      "name": "Théories de la métamorphose transsubstantielle",
+      "hours": 41,
+      "bonus": "Métamorphose:1d4; apprentissage de sorts de métamorphose; +Xh/sortilège appris",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 74,
+      "name": "Urban Music College d’Utrecht : une contribution à l'histoire des œuvres musicales aux Pays-Bas",
+      "hours": 60,
+      "bonus": "Musique moldue:1d4; Musique magique:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 74,
+      "name": "Les pouvoirs que vous avez toujours eus sans le savoir et comment les utiliser maintenant que vous êtes un peu plus sage",
+      "hours": 60,
+      "bonus": "Mythes et légendes des Sorciers (S):1d4; Pouvoir (si présent dans l’ouvrage):1d4+2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 74,
+      "name": "Celle qui faisait tomber la neige",
+      "hours": 55,
+      "bonus": "Mythes et légendes sorciers:1d4; Connaissances (mythes et légendes):1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 74,
+      "name": "Les contes de Beedle le Barde",
+      "hours": 33,
+      "bonus": "Mythes et légendes sorciers (S):1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
     }
   ],
   "notes": [
