@@ -165,3 +165,16 @@ class TransitionTests(unittest.TestCase):
         for invalid in ({},final):
             with self.assertRaises(ValueError):
                 prepare_new_year(**{**args,"old_operations":invalid})
+
+        from unittest.mock import patch
+        from engine.ledger import Ledger
+        prodigies = dict(present=dict.fromkeys(HOUSES,0),
+                        eligible={h:{1:[],7:[]} for h in HOUSES})
+        with patch("engine.ledger.roll", return_value=1):
+            result, saved = prepare_new_year(**args, prodigies=prodigies)
+        self.assertEqual(set(result["prodigies"]),set(HOUSES))
+        final = json.loads(saved.files[OPERATIONS_PATH])
+        self.assertEqual(final["new-year-1984"]["result"],result)
+        self.assertEqual(final["annual-transition-1983"],ops["annual-transition-1983"])
+        with self.assertRaises(ValueError):
+            prepare_new_year(**{**args,"old_operations":final},prodigies=prodigies)
