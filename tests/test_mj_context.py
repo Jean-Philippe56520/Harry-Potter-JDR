@@ -12,6 +12,8 @@ class MJContextTests(unittest.TestCase):
         self.files = dict.fromkeys((*PATHS, *CONTEXT_PATHS, *SCENARIOS.values()), "fixture")
         self.files[PATHS[0]] = "# Etat\n**STATUT : ACTIF — révision de continuité 40, consolidation.** scénario annuel 2"
         self.files[PATHS[2]] = "secret fixture"
+        self.files["campaign/arbitration_decisions.json"] = json.dumps({"decisions": [{"id":"test","choice":"rule","status":"confirmed_not_applied"}], "deferred":[]})
+        self.files["campaign/arbitration_implementation.json"] = json.dumps({"decisions":[{"id":"test","choice":"rule","implementation":"MJ"}]})
         self.files[LEDGER_PATH] = "[]"
         self.files[OPERATIONS_PATH] = "{}"
         raw = self.files[PATHS[0]].encode("utf-8")
@@ -27,6 +29,8 @@ class MJContextTests(unittest.TestCase):
     def test_pinned_context_and_public_allowlist(self):
         ctx = load_mj_context(self.sha, self.read)
         self.assertEqual(ctx["revision"], 40)
+        self.assertEqual(ctx["arbitrations"]["decisions"]["test"]["choice"], "rule")
+        self.assertFalse(ctx["arbitrations"]["activation"])
         self.assertEqual(ctx["npc_registry"].get("test_npc").current("fact"), 1)
         self.assertEqual(ctx["scenario"], SCENARIOS[2])
         self.assertEqual(ctx["documents"][PATHS[2]], "secret fixture")
@@ -49,5 +53,10 @@ class MJContextTests(unittest.TestCase):
 
     def test_registry_source_mismatch(self):
         self.files[PATHS[0]] += "\nchanged"
+        with self.assertRaises(ValueError):
+            load_mj_context(self.sha, self.read)
+
+    def test_arbitration_mismatch(self):
+        self.files["campaign/arbitration_implementation.json"] = '{"decisions":[]}'
         with self.assertRaises(ValueError):
             load_mj_context(self.sha, self.read)
