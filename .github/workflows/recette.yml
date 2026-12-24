@@ -1,0 +1,64 @@
+name: Recette MJ isolee
+on:
+  push:
+    branches: [test-recette-finale]
+    paths: ['.github/workflows/recette.yml']
+permissions:
+  contents: write
+jobs:
+  recette:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          git config user.name recette
+          git config user.email recette@example.invalid
+          python - <<'PY'
+          import subprocess as s, json, time
+          from engine.session import run_transaction, prepare_resolution, prepare_application
+          from engine.persistence import PATHS
+          from engine.save import LEDGER_PATH
+          from engine.complete_save import OPERATIONS_PATH
+          from engine.cli import public_result
+          from engine.ledger import Ledger
+          def git(*args):
+              return s.check_output(['git',*args],text=True).strip()
+          branch='test-recette-finale'
+          assert git('branch','--show-current')==branch
+          def head():
+              return git('ls-remote','origin','refs/heads/'+branch).split()[0]
+          def read(ref,path):
+              return s.check_output(['git','show',ref+':'+path],text=True)
+          def tree(parent,entries):
+              git('read-tree',parent)
+              for e in entries:
+                  from pathlib import Path
+                  Path(e['path']).write_text(e['content'])
+                  git('add',e['path'])
+              return git('write-tree')
+          def commit(tree,parent,message):
+              return git('commit-tree',tree,'-p',parent,'-m',message)
+          def move(sha,expected):
+              return s.run(['git','push','--force-with-lease=refs/heads/'+branch+':'+expected,'origin',sha+':refs/heads/'+branch],capture_output=True).returncode==0
+          kw=dict(head=head,read=read,tree=tree,commit=commit,move=move)
+          start=time.monotonic()
+          req=dict(id='recette-finale-secret',action='check',threshold=50,secret=True)
+          def prepare(*args): return prepare_resolution(req,*args)
+          result,sha=run_transaction(prepare,**kw)
+          assert public_result(req,result,Ledger.load(read(sha,LEDGER_PATH))) is None
+          again,sha2=run_transaction(prepare,**kw)
+          assert again==result and read(sha,LEDGER_PATH)==read(sha2,LEDGER_PATH)
+          def apply(ref,docs,ledger,ops):
+              return None,prepare_application(req['id'],ref,docs,{p:v+'\nRECETTE FICTIVE\n' for p,v in docs.items()},ledger,ops)
+          _,saved=run_transaction(apply,**kw)
+          assert json.loads(read(saved,OPERATIONS_PATH))[req['id']]['applied']
+          try: run_transaction(apply,**kw)
+          except ValueError: pass
+          else: raise AssertionError('duplicate')
+          assert head()==saved
+          assert not move(sha,saved if False else sha)
+          print('RECETTE OK; seconds:',round(time.monotonic()-start,2))
+          PY
