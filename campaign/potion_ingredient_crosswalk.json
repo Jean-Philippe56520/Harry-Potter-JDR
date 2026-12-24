@@ -39,7 +39,12 @@
       "mention": "Ortie",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "generic_or_missing"
+      "review_category": "generic_or_missing",
+      "pdf_text_review": {
+        "pdf_page": 90,
+        "note": "Mention présente dans le texte imprimé de la recette; aucune équivalence automatique avec une préparation ou un ingrédient voisin."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Acné",
@@ -169,7 +174,12 @@
       "mention": "Cire",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "generic_or_missing"
+      "review_category": "generic_or_missing",
+      "pdf_text_review": {
+        "pdf_page": 90,
+        "note": "Mention présente dans le texte imprimé de la recette; aucune équivalence automatique avec une préparation ou un ingrédient voisin."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Cirassure",
@@ -241,7 +251,12 @@
       "review_category": "preparation",
       "recipe_index_checked": true,
       "recipe_page": 83,
-      "review_evidence": "no_unique_catalogue_candidate"
+      "review_evidence": "no_unique_catalogue_candidate",
+      "pdf_text_review": {
+        "pdf_page": 90,
+        "note": "Mention présente dans le texte imprimé de la recette; aucune équivalence automatique avec une préparation ou un ingrédient voisin."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Doxicide",
@@ -528,7 +543,12 @@
       "mention": "Eau",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "generic_or_missing"
+      "review_category": "generic_or_missing",
+      "pdf_text_review": {
+        "pdf_page": 90,
+        "note": "Mention présente dans le texte imprimé de la recette; aucune équivalence automatique avec une préparation ou un ingrédient voisin."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Glue",
@@ -621,7 +641,12 @@
       "mention": "Mauve",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "generic_or_missing"
+      "review_category": "generic_or_missing",
+      "pdf_text_review": {
+        "pdf_page": 90,
+        "note": "Mention présente dans le texte imprimé de la recette; aucune équivalence automatique avec une préparation ou un ingrédient voisin."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Langue de miel",
@@ -699,7 +724,12 @@
       "mention": "Soufre",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "generic_or_missing"
+      "review_category": "generic_or_missing",
+      "pdf_text_review": {
+        "pdf_page": 91,
+        "note": "Mention présente dans le texte imprimé de la recette; aucune équivalence automatique avec une préparation ou un ingrédient voisin."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Lumière aveuglante",
@@ -707,7 +737,12 @@
       "mention": "Phosphore",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "generic_or_missing"
+      "review_category": "generic_or_missing",
+      "pdf_text_review": {
+        "pdf_page": 91,
+        "note": "Mention présente dans le texte imprimé de la recette; aucune équivalence automatique avec une préparation ou un ingrédient voisin."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Nettoie-Tout magique",
@@ -776,7 +811,12 @@
       "mention": "Mauve",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "generic_or_missing"
+      "review_category": "generic_or_missing",
+      "pdf_text_review": {
+        "pdf_page": 91,
+        "note": "Mention présente dans le texte imprimé de la recette; aucune équivalence automatique avec une préparation ou un ingrédient voisin."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Phéromones",
@@ -832,7 +872,12 @@
       "mention": "Ortie",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "generic_or_missing"
+      "review_category": "generic_or_missing",
+      "pdf_text_review": {
+        "pdf_page": 91,
+        "note": "Mention présente dans le texte imprimé de la recette; aucune équivalence automatique avec une préparation ou un ingrédient voisin."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Philtre dégonflant",
@@ -1231,7 +1276,12 @@
       "mention": "Verrues de crapaud violet géant",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "generic_or_missing"
+      "review_category": "generic_or_missing",
+      "pdf_text_review": {
+        "pdf_page": 91,
+        "note": "Mention présente dans le texte imprimé de la recette; aucune équivalence automatique avec une préparation ou un ingrédient voisin."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Enflure",
@@ -1587,7 +1637,12 @@
       "mention": "Poils de rat",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "generic_or_missing"
+      "review_category": "generic_or_missing",
+      "pdf_text_review": {
+        "pdf_page": 93,
+        "note": "Mention présente dans le texte imprimé de la recette; aucune équivalence automatique avec une préparation ou un ingrédient voisin."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Raconfortant",
@@ -1595,7 +1650,12 @@
       "mention": "Verrues de crapaud violet géant",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "generic_or_missing"
+      "review_category": "generic_or_missing",
+      "pdf_text_review": {
+        "pdf_page": 93,
+        "note": "Mention présente dans le texte imprimé de la recette; aucune équivalence automatique avec une préparation ou un ingrédient voisin."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Regermination",
@@ -2359,7 +2419,12 @@
       "mention": "Poivre",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "generic_or_missing"
+      "review_category": "generic_or_missing",
+      "pdf_text_review": {
+        "pdf_page": 95,
+        "note": "Mention présente dans le texte imprimé de la recette; aucune équivalence automatique avec une préparation ou un ingrédient voisin."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Potion à priser",
@@ -2751,7 +2816,12 @@
       "mention": "Cire",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "generic_or_missing"
+      "review_category": "generic_or_missing",
+      "pdf_text_review": {
+        "pdf_page": 95,
+        "note": "Mention présente dans le texte imprimé de la recette; aucune équivalence automatique avec une préparation ou un ingrédient voisin."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Verni protecteur",
@@ -2774,7 +2844,12 @@
       "mention": "Sève de Verni du Japon",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "generic_or_missing"
+      "review_category": "generic_or_missing",
+      "pdf_text_review": {
+        "pdf_page": 95,
+        "note": "Mention présente dans le texte imprimé de la recette; aucune équivalence automatique avec une préparation ou un ingrédient voisin."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Aiguise méninges",
@@ -3088,7 +3163,12 @@
       "mention": "Filet du diable",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "generic_or_missing"
+      "review_category": "generic_or_missing",
+      "pdf_text_review": {
+        "pdf_page": 96,
+        "note": "Mention présente dans le texte imprimé de la recette; aucune équivalence automatique avec une préparation ou un ingrédient voisin."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Gaz étrangleur",
@@ -3545,7 +3625,12 @@
       "mention": "Pierre de lune",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "generic_or_missing"
+      "review_category": "generic_or_missing",
+      "pdf_text_review": {
+        "pdf_page": 97,
+        "note": "Mention présente dans le texte imprimé de la recette; aucune équivalence automatique avec une préparation ou un ingrédient voisin."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Remède à la Dragoncelle",
@@ -3586,7 +3671,12 @@
       "mention": "Verrues de crapaud violet géant",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "generic_or_missing"
+      "review_category": "generic_or_missing",
+      "pdf_text_review": {
+        "pdf_page": 97,
+        "note": "Mention présente dans le texte imprimé de la recette; aucune équivalence automatique avec une préparation ou un ingrédient voisin."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Sommeil sans rêve",
@@ -3749,7 +3839,12 @@
       "mention": "Cire",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "generic_or_missing"
+      "review_category": "generic_or_missing",
+      "pdf_text_review": {
+        "pdf_page": 97,
+        "note": "Mention présente dans le texte imprimé de la recette; aucune équivalence automatique avec une préparation ou un ingrédient voisin."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Transfert",
@@ -4116,7 +4211,12 @@
       "mention": "Œil d’insecte",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "special_or_variable"
+      "review_category": "special_or_variable",
+      "pdf_text_review": {
+        "pdf_page": 98,
+        "note": "Mention présente dans le texte imprimé de la recette; aucune équivalence automatique avec une préparation ou un ingrédient voisin."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Essence de folie",
