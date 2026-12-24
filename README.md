@@ -507,3 +507,6 @@ CI 4D réussie. Tests transverses ajoutés dans `tests/test_lot4e_integration.py
 
 ## Point de reprise prioritaire — lot 5
 Recette REST réelle réussie (CI 51624781070), non-régression 51624780852 réussie. Voir [clôture technique](LOT_5_CLOSURE.md). Rev40 intacte ; branche recette-lot5 non canonique, ne jamais fusionner. Prochain Go : lot 6, individualiser et dédupliquer les arbitrages, présenter les choix au joueur sans décision automatique. Lot 7 : vérifier déclenchement GPT, latence interactive et limites de couverture, validation explicite avant reprise.
+
+## Lot 6 — préparation des arbitrages
+90 entrées rapprochées en 87 fiches provisoires, trois liens explicites ou thématiques (lévitation, INT Conscience, arrondis XP). Les liens thématiques doivent être confirmés avant décision ; scinder les fiches composites et vérifier les sources. Module engine/arbitration.py : enregistrement explicite non exécutable. Aucun choix enregistré, aucune règle modifiée. Prochain Go : revue des sources et préparation des options par groupes, puis validation interactive.
