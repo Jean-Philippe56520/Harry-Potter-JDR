@@ -128,3 +128,5 @@ Recette fougue ordinaire : CI 51488130606 résolution réussie (1,68 s), CI 5148
 Double application fougue ordinaire : CI 51488320567 en échec attendu, branche isolée identique à 948d462, aucun commit de sauvegarde. Prochaine étape : initiative avec rattachement au jet initial et consommation transactionnelle, puis audit final. Aucune bascule.
 
 Initiative fougue : passerelle transactionnelle 38b82cd, tests de reprise, autorisation, consommation et double application f6620d64, relectures conformes. CI ciblée à confirmer, puis raccord runtime isolé et audit final. Aucune bascule.
+
+Initiative fougue : CI 51488626271 réussie sur f6620d64. Passerelle copiée sur branche isolée 40ae6ad, modes initiative_fougue et initiative_fougue_apply raccordés 77e2a6b, relectures conformes. Recette distante à déclencher avec réserve fictive et initiative initiale persistée, puis audit final. Aucune bascule.
