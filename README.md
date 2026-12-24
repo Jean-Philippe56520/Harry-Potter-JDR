@@ -116,3 +116,5 @@ Recette double general_apply : CI 51485897023 sur 1357b82 en échec attendu (Ope
 Recette confidentielle : CI 51486072993 réussie (bd2132c, résolution, 1,93 s), puis CI 51486166023 réussie (266dfb5, application, 2,04 s). Sauvegarde 2600033, sortie publique null, diff limité à 09 et au registre des opérations, aucun nouveau jet. Prochaine étape : fougue, audit et validation finale. Aucune bascule.
 
 Recette fougue apprentissage : CI 51486706519 réussie sur a6f86ac, sauvegarde 0e7e4a9, réserve fictive 1/5 vers 0/5, registre des jets inchangé, sortie publique null, 2,07 s. Rejeu 3219e12 déclenché pour vérifier le refus de double application. Restent contrôle CI, raccord fougue hors apprentissage, audit et validation finale. Aucune bascule.
+
+Double application fougue apprentissage : CI 51486802200 en échec attendu (Missing, mismatched or applied learning operation), branche identique à 3219e12, aucun commit ni nouveau jet. Prochaine étape : raccord fougue hors apprentissage. Aucune bascule.
