@@ -100,3 +100,5 @@ CI opposition 51484127643 réussie, sauvegarde b2cdee3, transaction 2,25 s. Rout
 Runtime isolé : modes learning_apply et study_hours raccordés aux fonctions existantes, recette learning fictive déclenchée. CI et application distante à confirmer. Principe : aucune liste fermée d'actions narratives, aucun scénario ni comportement PNJ prédéterminé par le moteur ; les garde-fous portent sur les mécaniques et la persistance. Aucun changement de campagne.
 
 Recette learning : CI 51484387337 réussie, sauvegarde 9383d1f, 1,93 s, public_result null. Application fictive déclenchée avec marqueur privé distinct, contrôle de persistance et confidentialité à suivre. Aucun changement de campagne.
+
+Recette learning_apply : CI 51484488171 réussie sur 87889ca ; sauvegarde 6974bfe contrôlée par diff GitHub. Jet initial conservé, registre de dés inchangé, opération appliquée, 05 modifié et 06/09 append-only sur branche fictive uniquement. Marqueur privé exclusivement en 09, sortie publique null. Transaction 2,11 s. Prochaine recette : study_hours puis routage des applications générales et de la fougue, audit sémantique rev40 et validation finale. Aucune bascule.
