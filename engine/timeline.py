@@ -52,7 +52,8 @@ def recurring_windows(schedule, start, end):
             if lower <= begin <= upper:
                 result.append({"id":f"routine-{day.isoformat()}-{index}",
                                "start":begin.isoformat(),"end":finish.isoformat(),
-                               "activity":item["activity"],"status":item["status"]})
+                               "activity":item["activity"],"status":item["status"],
+                               "learning_tracks":list(item.get("learning_tracks", []))})
         day += timedelta(days=1)
     return sorted(result,key=lambda item:(item["start"],item["id"]))
 
@@ -65,7 +66,7 @@ def campaign_window(state, start, end, *, confirmed_events=(), calendar=None):
     pending = []
     for item in routine:
         if item["status"] == "habitual_adjustable":
-            events.append(Event(item["id"], item["start"], "routine", requires_player=True))
+            events.append(Event(item["id"], item["start"], "learning" if item.get("learning_tracks") else "routine", requires_player=True))
         else:
             pending.append(item)
     for index, item in enumerate(schedule["deadlines"]):
@@ -78,7 +79,7 @@ def campaign_window(state, start, end, *, confirmed_events=(), calendar=None):
     pending.extend(reference_windows(state, calendar, start, end))
     planned, stop = plan_window(start, end, events, fougue=state["lucius"]["fougue"])
     return {"planned": planned, "stop": stop, "pending": pending,
-            "routine": routine}
+            "routine": routine, "learning": learning_opportunities(routine, end)}
 
 
 def reference_windows(state, calendar, start, end):
@@ -113,3 +114,18 @@ def school_participation(state):
     """Expose documented participation without inferring attendance."""
     from copy import deepcopy
     return deepcopy(state["schedule"].get("school_participation", []))
+
+
+def learning_opportunities(routine, end):
+    """Offer study slots, not completed hours or authorized learning rolls."""
+    limit = datetime.fromisoformat(end)
+    result = []
+    for item in routine:
+        if not item.get("learning_tracks"):
+            continue
+        begin = datetime.fromisoformat(item["start"])
+        finish = min(datetime.fromisoformat(item["end"]), limit)
+        result.append({"id": item["id"], "tracks": list(item["learning_tracks"]),
+                       "available_minutes": int((finish-begin).total_seconds() // 60),
+                       "status": item["status"], "requires_resolution": True})
+    return result

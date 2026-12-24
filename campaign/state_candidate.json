@@ -979,7 +979,10 @@
         ],
         "start": "17:00",
         "end": "18:00",
-        "status": "habitual_adjustable"
+        "status": "habitual_adjustable",
+        "learning_tracks": [
+          "supervised_study"
+        ]
       },
       {
         "activity": "Wren",
@@ -988,7 +991,11 @@
         ],
         "start": "14:00",
         "end": "15:00",
-        "status": "habitual_adjustable"
+        "status": "habitual_adjustable",
+        "learning_tracks": [
+          "supervised_study",
+          "ancrage"
+        ]
       },
       {
         "activity": "Ancrage de conscience",
@@ -999,7 +1006,10 @@
         ],
         "start": "20:00",
         "end": "21:00",
-        "status": "habitual_adjustable"
+        "status": "habitual_adjustable",
+        "learning_tracks": [
+          "ancrage"
+        ]
       },
       {
         "activity": "Cornelius",
@@ -1008,7 +1018,10 @@
         ],
         "start": "17:00",
         "end": "18:00",
-        "status": "habitual_adjustable"
+        "status": "habitual_adjustable",
+        "learning_tracks": [
+          "supervised_study"
+        ]
       },
       {
         "activity": "Flitwick",
@@ -1017,7 +1030,10 @@
         ],
         "start": "16:00",
         "end": "16:45",
-        "status": "habitual_adjustable"
+        "status": "habitual_adjustable",
+        "learning_tracks": [
+          "supervised_study"
+        ]
       },
       {
         "activity": "Cecily recherche et BUSE",
@@ -1027,7 +1043,10 @@
         ],
         "start": "17:00",
         "end": "19:00",
-        "status": "habitual_adjustable"
+        "status": "habitual_adjustable",
+        "learning_tracks": [
+          "research"
+        ]
       },
       {
         "activity": "Rogue / Cecily",
@@ -1036,7 +1055,10 @@
         ],
         "start": "17:00",
         "end": "19:00",
-        "status": "conditional"
+        "status": "conditional",
+        "learning_tracks": [
+          "supervised_study"
+        ]
       },
       {
         "activity": "Phaedra entraînement",
@@ -1055,7 +1077,10 @@
         ],
         "start": "20:00",
         "end": "21:00",
-        "status": "habitual_adjustable"
+        "status": "habitual_adjustable",
+        "learning_tracks": [
+          "contre_maledictions"
+        ]
       },
       {
         "activity": "Nouveaux sorts",
@@ -1065,7 +1090,10 @@
         ],
         "start": "21:00",
         "end": "22:00",
-        "status": "habitual_adjustable"
+        "status": "habitual_adjustable",
+        "learning_tracks": [
+          "nouveaux_sorts"
+        ]
       },
       {
         "activity": "Animagus",
@@ -1074,7 +1102,10 @@
         ],
         "start": "10:00",
         "end": "11:00",
-        "status": "habitual_adjustable"
+        "status": "habitual_adjustable",
+        "learning_tracks": [
+          "gift_practice"
+        ]
       },
       {
         "activity": "Fourchelangue",
@@ -1083,7 +1114,10 @@
         ],
         "start": "10:00",
         "end": "10:30",
-        "status": "habitual_adjustable"
+        "status": "habitual_adjustable",
+        "learning_tracks": [
+          "gift_practice"
+        ]
       },
       {
         "activity": "Coordination groupe",

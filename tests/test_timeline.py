@@ -87,3 +87,29 @@ class StructuredSchoolParticipationTest(unittest.TestCase):
         result[0]["status"] = "changed"
         self.assertEqual(state["schedule"]["school_participation"][0]["status"], "pending")
         self.assertEqual(school_participation({"schedule": {}}), [])
+
+
+class LearningTimelineTests(unittest.TestCase):
+    def test_candidate_learning_slots(self):
+        import json
+        from pathlib import Path
+        from copy import deepcopy
+        from engine.timeline import campaign_window
+        state = json.loads((Path(__file__).resolve().parents[1] / "campaign/state_candidate.json").read_text(encoding="utf-8"))
+        before = deepcopy(state)
+        result = campaign_window(state, "1983-10-10T00:00", "1983-10-16T23:59")
+        slots = result["learning"]
+        for track, minutes in (("ancrage",240),("contre_maledictions",120),("nouveaux_sorts",120)):
+            self.assertEqual(sum(x["available_minutes"] for x in slots if track in x["tracks"]), minutes)
+        self.assertEqual(len({x["id"] for x in slots}),len(slots))
+        self.assertTrue(all(x["requires_resolution"] for x in slots))
+        self.assertEqual(state,before)
+
+    def test_partial_slot_and_stop(self):
+        from engine.timeline import campaign_window
+        state = {"lucius":{"fougue":0},"schedule":{"deadlines":[],"recurring":[
+            {"activity":"study","days":[2],"start":"17:00","end":"18:00",
+             "status":"habitual_adjustable","learning_tracks":["study"]}]}}
+        result = campaign_window(state,"1983-10-04T16:00","1983-10-04T17:30")
+        self.assertEqual(result["stop"].kind,"learning")
+        self.assertEqual(result["learning"][0]["available_minutes"],30)
