@@ -479,3 +479,7 @@ Lots 2A–2D réalisés dans leur périmètre ciblé. [File préparatoire](campa
 ## Point de reprise prioritaire — lot 3E (24/12/2026)
 
 Consolidation documentaire du lot 3 : [LOT_3_CLOSURE.md](LOT_3_CLOSURE.md). Réserves PNJ conservées sans invention ; rapprochement des deux noms complets via 08. CI de consolidation à vérifier avant clôture technique. Prochain Go : vérifier CI, puis lot 4 (interface MJ, chargement actif exhaustif et sauvegarde réelle). Rev40 inchangée, candidats non autoritatifs, aucun jeu avant validation explicite.
+
+## Lot 4A — chargement MJ (24/12/2026)
+
+Ajout de engine/mj_context.py et tests/test_mj_context.py : lecture des documents de base et transactionnels au même SHA, contrôle du statut actif et de la révision, aucun candidat activé, checkpoint joueur minimal. CI à vérifier. Prochain Go : 4B, registre PNJ actif (aucun fichier npc_records actuellement présent), provenance et ambiguïtés ; puis 4C–4E. Le scénario actif doit encore être raccordé. Rev40 inchangée.

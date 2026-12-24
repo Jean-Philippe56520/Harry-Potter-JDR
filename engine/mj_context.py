@@ -1,0 +1,31 @@
+"""Read-only MJ bootstrap from a single immutable campaign revision."""
+import re
+from .campaign_snapshot import load_snapshot
+from .persistence import PATHS
+
+CONTEXT_PATHS = (
+    "campaign/00_INDEX.md",
+    "campaign/01_INSTRUCTIONS_PROJET.md",
+    "campaign/02_REGLES_RAPIDES.md",
+    "campaign/03_LUCIUS_ASHCROFT.md",
+    "campaign/04_CAMPAGNE.md",
+    "campaign/07_SOURCES_COMPLEMENTAIRES.md",
+    "campaign/08_REFERENTIEL_PNJ.md",
+)
+
+def load_mj_context(sha, read):
+    """Keep source documents distinct; never activate candidate JSON."""
+    sha, documents, ledger, operations = load_snapshot(sha, read)
+    state = documents[PATHS[0]]
+    revisions = re.findall(r"révision de continuité (\d+)", state.splitlines()[1] if len(state.splitlines()) > 1 else "")
+    if len(revisions) != 1 or "STATUT : ACTIF" not in state.splitlines()[1]:
+        raise ValueError("Active revision not established")
+    context = {path: read(path, sha) for path in CONTEXT_PATHS}
+    if any(not isinstance(v, str) or not v.strip() for v in context.values()):
+        raise ValueError("Incomplete MJ context")
+    return {"sha": sha, "revision": int(revisions[0]), "sources": context,
+            "documents": documents, "ledger": ledger, "operations": operations}
+
+def player_checkpoint(context):
+    """Explicit allowlist: no narrative, source documents or secret rolls."""
+    return {"revision": context["revision"], "sha": context["sha"]}
