@@ -413,3 +413,16 @@ Lot 4 : contrôle structurel du référentiel potions existant : 139 entrées, r
 Lot 4 : audit statique engine/prodigies.py et tests/test_prodigies.py contre 09 §17.1 : seuils d100, exception Gryffondor, cible totale, places max(0,cible-présents), transition confirmée et d2 conformes. Le module pur ne garantit pas seul unicité des tirages, effectifs compatibles, activation à rentrée effective ni persistance : contrôler ces raccords en audit runtime sans rejouer les tirages historiques. CI du commit documentaire 2f26813 : aucun run, README hors filtres tests.yml. Prochaine étape audit moteur et raccords transactionnels. Aucun changement rev40 ni arbitrage.
 
 Audit moteur transactionnel (partie 1) : operations, complete_save, save, session, git_publish et school_transition relus. Identité/signature, conservation des jets et opérations, marqueur d'application, contrôle HEAD et relecture commit présents. prepare_new_year ne raccorde pas prodigies ; prévoir raccord explicite avec cohortes et registre, sans tirage historique. Vérifier également l'adaptateur réel de publication et le parcours runtime, pas seulement les fonctions injectées. Prochaine étape : audit CLI/cohortes/prodigies et tests d'intégration, puis correction ciblée. Audit statique partiel, aucun nouveau test exécuté, rev40 inchangée.
+
+## Plan de finalisation consolidé — 24/12/2026
+
+Ordre de reprise prioritaire (remplace les anciens points de reprise, sans effacer leur historique) :
+1. Raccord transactionnel prodiges/cohortes/transition annuelle, puis autres manques mécaniques bloquants. Prochain Go : implémenter et tester, pas répéter l'audit statique. Aucun tirage historique.
+2. Contrôle ciblé des référentiels officiels existants, compléter les lacunes utiles, centraliser les divergences ; ne pas reconstruire les catalogues.
+3. Comparaison sémantique intégrale rev40 et candidats PJ/PNJ, échéances et registres ; inconnues conservées.
+4. Interface MJ unifiée et sauvegarde réelle, réutiliser les modules existants.
+5. Recette isolée de sessions complètes, reprise, concurrence, confidentialité, latence et Instant.
+6. Arbitrages interactifs utilisateur, corrections et tests associés.
+7. Audit final, CI, validation explicite utilisateur, instructions projet et bascule.
+
+Dernières CI consultées : 51576912715, 51576883090, 51576649885, toutes réussies. Les audits documentaires ultérieurs ne déclenchent pas la CI. Aucun raccord prodiges supplémentaire encore implémenté. Chaque lot doit produire un résultat vérifiable, commits et tests lorsque du code change. Aucun changement de fiction ni activation rev40. Pas de suringénierie : GPT arbitre et raconte, Python calcule et persiste.
