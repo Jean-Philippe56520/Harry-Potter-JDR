@@ -461,6 +461,920 @@
       ],
       "name": "Poussos",
       "malus": -20
+    },
+    {
+      "page": 86,
+      "level": 2,
+      "rarity": "R",
+      "targets": [
+        "A"
+      ],
+      "name": "Raconfortant",
+      "malus": -20
+    },
+    {
+      "page": 86,
+      "level": 2,
+      "rarity": "R",
+      "targets": [
+        "V"
+      ],
+      "name": "Regermination",
+      "malus": -20
+    },
+    {
+      "page": 86,
+      "level": 2,
+      "rarity": "C",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Remontant de Pomfresh",
+      "malus": -20
+    },
+    {
+      "page": 86,
+      "level": 2,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Volubilis",
+      "malus": -20
+    },
+    {
+      "page": 86,
+      "level": 3,
+      "rarity": "RR",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Antidote aux poisons courants",
+      "malus": -30
+    },
+    {
+      "page": 86,
+      "level": 3,
+      "rarity": "R",
+      "targets": [
+        "A"
+      ],
+      "name": "Apocyn",
+      "malus": -30
+    },
+    {
+      "page": 86,
+      "level": 3,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Baume d'asclépiade tubéreuse",
+      "malus": -30
+    },
+    {
+      "page": 86,
+      "level": 3,
+      "rarity": "RR",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Baume de lewisie brûlante",
+      "malus": -30
+    },
+    {
+      "page": 86,
+      "level": 3,
+      "rarity": "RR",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Beauté",
+      "malus": -30
+    },
+    {
+      "page": 86,
+      "level": 3,
+      "rarity": "RR",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Beauté illusoire",
+      "malus": -30
+    },
+    {
+      "page": 86,
+      "level": 3,
+      "rarity": "RR",
+      "targets": [
+        "P"
+      ],
+      "name": "Brume de Pensine",
+      "malus": -30
+    },
+    {
+      "page": 86,
+      "level": 3,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "O",
+        "V"
+      ],
+      "name": "Duplication",
+      "malus": -30
+    },
+    {
+      "page": 86,
+      "level": 3,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Essence de trompettes d’anges",
+      "malus": -30
+    },
+    {
+      "page": 86,
+      "level": 3,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Infusion infecte",
+      "malus": -30
+    },
+    {
+      "page": 87,
+      "level": 3,
+      "rarity": "R",
+      "targets": [
+        "P"
+      ],
+      "name": "Mémoire",
+      "malus": -30
+    },
+    {
+      "page": 87,
+      "level": 3,
+      "rarity": "RR",
+      "targets": [
+        "O"
+      ],
+      "name": "Neutralisation",
+      "malus": -30
+    },
+    {
+      "page": 87,
+      "level": 3,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Philtre calmant",
+      "malus": -30
+    },
+    {
+      "page": 87,
+      "level": 3,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Philtre d’Embrouille",
+      "malus": -30
+    },
+    {
+      "page": 87,
+      "level": 3,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Philtre de confusion",
+      "malus": -30
+    },
+    {
+      "page": 87,
+      "level": 3,
+      "rarity": "R",
+      "targets": [
+        "A"
+      ],
+      "name": "Philtre calmant pour Chartier",
+      "malus": -30
+    },
+    {
+      "page": 87,
+      "level": 3,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Poison d’Actée en épi",
+      "malus": -30
+    },
+    {
+      "page": 87,
+      "level": 3,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Poison de raisin de couleuvre",
+      "malus": -30
+    },
+    {
+      "page": 87,
+      "level": 3,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P",
+        "V"
+      ],
+      "name": "Poison de vieillissement",
+      "malus": -30
+    },
+    {
+      "page": 87,
+      "level": 3,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Poison pernicieux",
+      "malus": -30
+    },
+    {
+      "page": 87,
+      "level": 3,
+      "rarity": "RR",
+      "targets": [
+        "P"
+      ],
+      "name": "Pommade pommadante Grégoire",
+      "malus": -30
+    },
+    {
+      "page": 88,
+      "level": 3,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Potion à priser",
+      "malus": -30
+    },
+    {
+      "page": 88,
+      "level": 3,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Potion d’ataraxie",
+      "malus": -30
+    },
+    {
+      "page": 88,
+      "level": 3,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Potion de l’œil-vif",
+      "malus": -30
+    },
+    {
+      "page": 88,
+      "level": 3,
+      "rarity": "C",
+      "targets": [
+        "P"
+      ],
+      "name": "Potion de restauration n°1",
+      "malus": -30
+    },
+    {
+      "page": 88,
+      "level": 3,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Potion de vieillissement",
+      "malus": -30
+    },
+    {
+      "page": 88,
+      "level": 3,
+      "rarity": "RR",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Potion fortifiante",
+      "malus": -30
+    },
+    {
+      "page": 88,
+      "level": 3,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Potion n°7",
+      "malus": -30
+    },
+    {
+      "page": 88,
+      "level": 3,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "O",
+        "P",
+        "V"
+      ],
+      "name": "Ratatinage",
+      "malus": -30
+    },
+    {
+      "page": 88,
+      "level": 3,
+      "rarity": "RR",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Régénération sanguine",
+      "malus": -30
+    },
+    {
+      "page": 88,
+      "level": 3,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Somnifère",
+      "malus": -30
+    },
+    {
+      "page": 88,
+      "level": 3,
+      "rarity": "R",
+      "targets": [
+        "A"
+      ],
+      "name": "Somnifère pour Croup",
+      "malus": -30
+    },
+    {
+      "page": 88,
+      "level": 3,
+      "rarity": "C",
+      "targets": [
+        "X"
+      ],
+      "name": "Vérification",
+      "malus": -30
+    },
+    {
+      "page": 88,
+      "level": 3,
+      "rarity": "R",
+      "targets": [
+        "O"
+      ],
+      "name": "Verni protecteur",
+      "malus": -30
+    },
+    {
+      "page": 89,
+      "level": 4,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Aiguise méninges",
+      "malus": -40
+    },
+    {
+      "page": 89,
+      "level": 4,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Antidote aux philtres d’amour",
+      "malus": -40
+    },
+    {
+      "page": 89,
+      "level": 4,
+      "rarity": "RR",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Antidote aux poisons rares",
+      "malus": -40
+    },
+    {
+      "page": 89,
+      "level": 4,
+      "rarity": "RR",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Crache-Flammes",
+      "malus": -40
+    },
+    {
+      "page": 89,
+      "level": 4,
+      "rarity": "RR",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Élixir malveillant",
+      "malus": -40
+    },
+    {
+      "page": 89,
+      "level": 4,
+      "rarity": "RR",
+      "targets": [
+        "P"
+      ],
+      "name": "Encre magique",
+      "malus": -40
+    },
+    {
+      "page": 89,
+      "level": 4,
+      "rarity": "R",
+      "targets": [
+        "O"
+      ],
+      "name": "Énergie magique",
+      "malus": -40
+    },
+    {
+      "page": 89,
+      "level": 4,
+      "rarity": "RR",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Gaz étrangleur",
+      "malus": -40
+    },
+    {
+      "page": 89,
+      "level": 4,
+      "rarity": "RR",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Occulus",
+      "malus": -40
+    },
+    {
+      "page": 89,
+      "level": 4,
+      "rarity": "RR",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Philtre d’amour avancé",
+      "malus": -40
+    },
+    {
+      "page": 89,
+      "level": 4,
+      "rarity": "RR",
+      "targets": [
+        "P"
+      ],
+      "name": "Polynectar",
+      "malus": -40
+    },
+    {
+      "page": 89,
+      "level": 4,
+      "rarity": "RR",
+      "targets": [
+        "P"
+      ],
+      "name": "Potion contre la toux",
+      "malus": -40
+    },
+    {
+      "page": 90,
+      "level": 4,
+      "rarity": "RR",
+      "targets": [
+        "P"
+      ],
+      "name": "Potion d’atténuation",
+      "malus": -40
+    },
+    {
+      "page": 90,
+      "level": 4,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Potion d’hilarité",
+      "malus": -40
+    },
+    {
+      "page": 90,
+      "level": 4,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Poison de mélancolie",
+      "malus": -40
+    },
+    {
+      "page": 90,
+      "level": 4,
+      "rarity": "R",
+      "targets": [
+        "P"
+      ],
+      "name": "Potion de restauration n°2",
+      "malus": -40
+    },
+    {
+      "page": 90,
+      "level": 4,
+      "rarity": "RR",
+      "targets": [
+        "P"
+      ],
+      "name": "Potion Exstimulo",
+      "malus": -40
+    },
+    {
+      "page": 90,
+      "level": 4,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Potion laxative",
+      "malus": -40
+    },
+    {
+      "page": 90,
+      "level": 4,
+      "rarity": "RR",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Potion n°86",
+      "malus": -40
+    },
+    {
+      "page": 90,
+      "level": 4,
+      "rarity": "RR",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Remède à la Dragoncelle",
+      "malus": -40
+    },
+    {
+      "page": 90,
+      "level": 4,
+      "rarity": "R",
+      "targets": [
+        "P"
+      ],
+      "name": "Sommeil sans rêve",
+      "malus": -40
+    },
+    {
+      "page": 90,
+      "level": 4,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Traitement des morsures de chiens fous",
+      "malus": -40
+    },
+    {
+      "page": 90,
+      "level": 4,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "O",
+        "V"
+      ],
+      "name": "Transfert",
+      "malus": -40
+    },
+    {
+      "page": 91,
+      "level": 5,
+      "rarity": "RR",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Amortentia",
+      "malus": -50
+    },
+    {
+      "page": 91,
+      "level": 5,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Babillage",
+      "malus": -30
+    },
+    {
+      "page": 91,
+      "level": 5,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Baume des pâquerettes",
+      "malus": -50
+    },
+    {
+      "page": 91,
+      "level": 5,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Breuvage de champignons mortels",
+      "malus": -50
+    },
+    {
+      "page": 91,
+      "level": 5,
+      "rarity": "R",
+      "targets": [
+        "O"
+      ],
+      "name": "Combinaison",
+      "malus": -60
+    },
+    {
+      "page": 91,
+      "level": 5,
+      "rarity": "R",
+      "targets": [
+        "O"
+      ],
+      "name": "Conscience",
+      "malus": -50
+    },
+    {
+      "page": 91,
+      "level": 5,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Décoction hoqueteuse",
+      "malus": -50
+    },
+    {
+      "page": 91,
+      "level": 5,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Elixir cérébral de Baruffio",
+      "malus": -50
+    },
+    {
+      "page": 91,
+      "level": 5,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Elixir d’Euphorie",
+      "malus": -50
+    },
+    {
+      "page": 91,
+      "level": 5,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "V",
+        "P"
+      ],
+      "name": "Essence de dictame",
+      "malus": -50
+    },
+    {
+      "page": 91,
+      "level": 5,
+      "rarity": "RR",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Essence de folie",
+      "malus": -50
+    },
+    {
+      "page": 91,
+      "level": 5,
+      "rarity": "RR",
+      "targets": [
+        "P"
+      ],
+      "name": "Felix Felicis",
+      "malus": -50
+    },
+    {
+      "page": 92,
+      "level": 5,
+      "rarity": "RR",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Onguent d'amnésie du Dr Oubbly",
+      "malus": -50
+    },
+    {
+      "page": 92,
+      "level": 5,
+      "rarity": "RR",
+      "targets": [
+        "P"
+      ],
+      "name": "Philtre de Paix",
+      "malus": -50
+    },
+    {
+      "page": 92,
+      "level": 5,
+      "rarity": "C",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Philtre de mandragore",
+      "malus": -50
+    },
+    {
+      "page": 92,
+      "level": 5,
+      "rarity": "RR",
+      "targets": [
+        "P"
+      ],
+      "name": "Philtre de Mort Vivante",
+      "malus": -50
+    },
+    {
+      "page": 92,
+      "level": 5,
+      "rarity": "R",
+      "targets": [
+        "P"
+      ],
+      "name": "Philtre revigorant",
+      "malus": -50
+    },
+    {
+      "page": 92,
+      "level": 5,
+      "rarity": "RR",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Potion de cautérisation",
+      "malus": -50
+    },
+    {
+      "page": 92,
+      "level": 5,
+      "rarity": "RR",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Potion de haine",
+      "malus": -50
+    },
+    {
+      "page": 92,
+      "level": 5,
+      "rarity": "RR",
+      "targets": [
+        "P"
+      ],
+      "name": "Potion de restauration n°3",
+      "malus": -50
+    },
+    {
+      "page": 92,
+      "level": 5,
+      "rarity": "RR",
+      "targets": [
+        "A",
+        "O",
+        "P",
+        "V"
+      ],
+      "name": "Potion jaillissante",
+      "malus": -50
+    },
+    {
+      "page": 92,
+      "level": 5,
+      "rarity": "R",
+      "targets": [
+        "P"
+      ],
+      "name": "Potion Tue-Loup",
+      "malus": -50
+    },
+    {
+      "page": 92,
+      "level": 5,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Solution de force",
+      "malus": -50
+    },
+    {
+      "page": 92,
+      "level": 5,
+      "rarity": "R",
+      "targets": [
+        "P"
+      ],
+      "name": "Solution scintillante",
+      "malus": -50
     }
   ],
   "notes": [
