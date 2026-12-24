@@ -73,6 +73,15 @@ def prepare_scenario_reset(points, *, closure, start, as_of, expected_head,
         raise ValueError("Scenario reserve already reset")
     if updated_documents == documents:
         raise ValueError("Scenario reset must update campaign documents")
+    import re
+    from .persistence import PATHS
+    def reserve(text):
+        values = re.findall(r"\bfougue\s*([0-5])/5\b", text, flags=re.IGNORECASE)
+        if len(values) != 1:
+            raise ValueError("Unique active reserve required")
+        return int(values[0])
+    if reserve(documents[PATHS[0]]) != points or reserve(updated_documents[PATHS[0]]) != result:
+        raise ValueError("Active reserve does not match scenario reset")
     operations = deepcopy(old_operations)
     operations[key] = {"signature": signature({"closure":closure,"start":start,"points":points}),
                        "result":{"fougue":result},"applied":True}
