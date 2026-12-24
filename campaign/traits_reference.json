@@ -2,11 +2,253 @@
   "source": "Geek-It v1.12",
   "status": "partial_reference_not_runtime",
   "pages": [
+    43,
+    44,
+    45,
+    46,
     47,
     48,
     49
   ],
   "entries": [
+    {
+      "page": 44,
+      "name": "Affinité avec…",
+      "creation_points": -1,
+      "effect": "Interactions avec créatures choisies +15 %"
+    },
+    {
+      "page": 44,
+      "name": "Ami(e) d’une année supérieure",
+      "creation_points": -1,
+      "effect": "Soutien d'un élève plus âgé"
+    },
+    {
+      "page": 44,
+      "name": "Amoureux collant",
+      "creation_points": 1,
+      "effect": "Attention non réciproque et surveillance involontaire"
+    },
+    {
+      "page": 44,
+      "name": "Animagus",
+      "creation_points": -2,
+      "effect": "Compétence initiale 20 %, plafond 90 %, déclaration facultative"
+    },
+    {
+      "page": 44,
+      "name": "Apathique",
+      "creation_points": 0.5,
+      "effect": "Initiative -2"
+    },
+    {
+      "page": 44,
+      "name": "Baguette bruyante",
+      "creation_points": 0.5,
+      "effect": "Discrétion -15 % lors des sorts"
+    },
+    {
+      "page": 44,
+      "name": "Bavard",
+      "creation_points": 0.5,
+      "effect": "Difficulté à interrompre une conversation"
+    },
+    {
+      "page": 44,
+      "name": "Benjamin de la famille",
+      "creation_points": 0.5,
+      "effect": "Matériel hérité usé"
+    },
+    {
+      "page": 44,
+      "name": "Bête noire d’un professeur",
+      "creation_points": 1,
+      "effect": "Sanctions injustes possibles"
+    },
+    {
+      "page": 44,
+      "name": "Bouc émissaire",
+      "creation_points": 0.5,
+      "effect": "Sanctions injustes fréquentes"
+    },
+    {
+      "page": 45,
+      "name": "Cérébral",
+      "creation_points": 0.5,
+      "effect": "Initiative -1"
+    },
+    {
+      "page": 45,
+      "name": "Chanceux",
+      "creation_points": -2,
+      "effect": "Critique 1–10"
+    },
+    {
+      "page": 45,
+      "name": "Charismatique",
+      "creation_points": -0.5,
+      "effect": "APP séduction ou intimidation +15 %"
+    },
+    {
+      "page": 45,
+      "name": "Chouchou d’un professeur",
+      "creation_points": -1,
+      "effect": "Favoritisme scolaire"
+    },
+    {
+      "page": 45,
+      "name": "Code moral",
+      "creation_points": 0.5,
+      "effect": "Code convenu avec MJ"
+    },
+    {
+      "page": 45,
+      "name": "Communicatif",
+      "creation_points": -1.5,
+      "effect": "Interactions sociales +10 %"
+    },
+    {
+      "page": 45,
+      "name": "Courageux",
+      "creation_points": -0.5,
+      "effect": "Une fois par scénario, actions +30 % durant acte courageux"
+    },
+    {
+      "page": 45,
+      "name": "Défaut psychologique",
+      "creation_points": 0.5,
+      "effect": "Limitation sociale choisie"
+    },
+    {
+      "page": 45,
+      "name": "Dernier de la classe",
+      "creation_points": 2,
+      "effect": "Difficultés scolaires"
+    },
+    {
+      "page": 45,
+      "name": "Doué pour…",
+      "creation_points": -1,
+      "effect": "Domaine extrascolaire +10 %, XP +1/3"
+    },
+    {
+      "page": 45,
+      "name": "Endormi",
+      "creation_points": 0.5,
+      "effect": "Besoin accru de sommeil"
+    },
+    {
+      "page": 45,
+      "name": "Éducation mixte",
+      "creation_points": -1.5,
+      "effect": "Accès aux compétences des deux milieux, bases d'un seul"
+    },
+    {
+      "page": 45,
+      "name": "Empathie",
+      "creation_points": -1,
+      "effect": "Psychologie humaine +15 %, XP +1/3"
+    },
+    {
+      "page": 45,
+      "name": "Érudition",
+      "creation_points": -1,
+      "effect": "Compétence intellectuelle choisie +15 %, dépassement possible du bonus initial 50 %, XP +1/3"
+    },
+    {
+      "page": 46,
+      "name": "Excellent joueur de…",
+      "creation_points": -0.5,
+      "effect": "Jeu choisi +20 %"
+    },
+    {
+      "page": 46,
+      "name": "Facilités en…",
+      "creation_points": -1,
+      "effect": "Matière scolaire +10 %, XP +1/3"
+    },
+    {
+      "page": 46,
+      "name": "Faiblesse immunitaire",
+      "creation_points": 0.5,
+      "effect": "Virulence +2"
+    },
+    {
+      "page": 46,
+      "name": "Famille influente",
+      "creation_points": -1,
+      "effect": "Notoriété familiale"
+    },
+    {
+      "page": 46,
+      "name": "Fauché",
+      "creation_points": 0.5,
+      "effect": "8 gallions annuels au lieu de 15"
+    },
+    {
+      "page": 46,
+      "name": "Force d’âme",
+      "creation_points": -1,
+      "effect": "Résistance peur +25 %"
+    },
+    {
+      "page": 46,
+      "name": "Formule extrême",
+      "creation_points": -1,
+      "effect": "Formule extrême du sort gratuit niveau 1, incompatible Milieu Moldu"
+    },
+    {
+      "page": 46,
+      "name": "Fortuné",
+      "creation_points": -0.5,
+      "effect": "Environ 50 gallions annuels"
+    },
+    {
+      "page": 46,
+      "name": "Fourberie",
+      "creation_points": -0.5,
+      "effect": "Une fois par scénario, +30 % durant préparation d'un plan nuisible ou interdit"
+    },
+    {
+      "page": 46,
+      "name": "Fourchelangue",
+      "creation_points": -1,
+      "effect": "Langue initiale 20 %, plafond 80 %"
+    },
+    {
+      "page": 46,
+      "name": "Hybride",
+      "creation_points": [
+        -2,
+        -1.5,
+        -1
+      ],
+      "effect": "Coût selon génération, voir chapitre hybrides"
+    },
+    {
+      "page": 46,
+      "name": "Impulsif",
+      "creation_points": 0.5,
+      "effect": "Résistance stress -10 %"
+    },
+    {
+      "page": 46,
+      "name": "Incapable d’aimer",
+      "creation_points": 1,
+      "effect": "Incapacité à éprouver amour"
+    },
+    {
+      "page": 46,
+      "name": "Initié au duel",
+      "creation_points": -0.5,
+      "effect": "Initiative +2 pour attaque par sort classique"
+    },
+    {
+      "page": 46,
+      "name": "Justicier",
+      "creation_points": -0.5,
+      "effect": "Une fois par scénario, +30 % durant acte empêchant malveillance"
+    },
     {
       "page": 47,
       "name": "Lacunes en…",
@@ -261,6 +503,33 @@
     }
   ],
   "notes": [
-    "Coûts signés tels qu'imprimés. Aucun recalcul des acquis. Arrondis XP à arbitrer. Contrôle visuel restant."
-  ]
+    "Coûts signés tels qu'imprimés. Aucun recalcul des acquis. Arrondis XP à arbitrer. Contrôle visuel restant.",
+    "Axiomes p43 : signes inversés par rapport aux coûts personnels, conservés séparément. Animagus exemple p44 -1, tableau -2 : divergence à arbitrer sans recalcul historique."
+  ],
+  "creation": {
+    "points": 6,
+    "house_axioms_excluded": true,
+    "house_axioms_printed": {
+      "Gryffondor": {
+        "Courageux": 0.5,
+        "Force d’âme": 1,
+        "Téméraire": -0.5
+      },
+      "Poufsouffle": {
+        "Justicier": 0.5,
+        "Code moral": -0.5,
+        "Patience": 1
+      },
+      "Serdaigle": {
+        "Cérébral": -0.5,
+        "Érudition": 1,
+        "Sagesse": 0.5
+      },
+      "Serpentard": {
+        "Défaut psychologique": -0.5,
+        "Fourberie": 0.5,
+        "Sur le qui-vive": 1
+      }
+    }
+  }
 }
