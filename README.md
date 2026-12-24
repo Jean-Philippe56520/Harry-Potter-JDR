@@ -436,3 +436,5 @@ Lot 1 : contrôle obligatoire des identités et cohortes actives pour les candid
 Lot 1 : CI 51580786042 réussie. Séparation du résultat général de rentrée et du résultat prodiges conservé exclusivement dans les opérations privées ; test de non-divulgation ajouté. Reste raccord du registre immuable et justification des effectifs, puis CI. Rev40 inchangée.
 
 Lot 1 : provenance SHA du registre actif contrôlée à la rentrée, rejet des registres non chargés ou issus d'un autre HEAD avant tirage. Tests synthétiques ajoutés ; CI à confirmer. La complétude du registre et la justification des effectifs restent à traiter. Rev40 inchangée.
+
+Lot 1 : éligibilité explicite des candidats exigée via le fait actif prodigy_eligible=true, avec test de rejet si absent. Commit f7e955b relu exactement. CI [[51581657420,"queued",null]]. Reste justification des effectifs incluant PJ, complétude du registre et recette runtime. Rev40 inchangée.
