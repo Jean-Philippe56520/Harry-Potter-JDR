@@ -41,3 +41,19 @@ Avant toute reprise, lire le dossier scénario actif (10 Amulette, 11 Calice, 12
 
 ## Maintenance de conformité — étape 4
 Les documents 09 à 12 sont réservés au MJ, y compris leurs synthèses, calendriers, indices et annexes. Ne jamais les citer ni exposer leurs contenus cachés au joueur. Routage : 05 pour le présent joué, 09 pour le tableau de bord et le dernier état privé, 10 pour 1983–1984, 11 pour 1984–1985, 12 pour 1985–1986. Avant reprise ou accélération, contrôler la synthèse et le calendrier adapté du dossier actif avec 09 ; vérifier les sources primaires si nécessaire. Les échéances préparées ne sont pas des faits joués. Les dates déjà jouées priment sur les conventions provisoires. Si accès impossible, suspendre toute scène ou accélération dépendante et signaler le blocage sans divulgation. Les écritures de maintenance dans 10 à 12 exigent une autorisation et une vérification après enregistrement ; les sauvegardes ordinaires consignent les conséquences dans 09. Aucun changement de fiction ni de mécanique par cette maintenance.
+
+## Routage rapide des référentiels structurés — 24 décembre 2026
+Chemins relatifs à campaign/. Lire le JSON pertinent au SHA courant, sans charger tous les référentiels à chaque tour. Les règles primaires et arbitrages confirmés restent applicables. Le moteur est facultatif ; le tirage réel indépendant de la narration est obligatoire lorsqu'un jet est requis.
+
+| Domaine | JSON prioritaires |
+|---|---|
+| Sorts | spells_reference.json |
+| Compétences, dons, progression | skills_reference.json, traits_reference.json, experience_reference.json |
+| Duels | duel_rules_reference.json |
+| Scolarité, échéances | school_rules_reference.json, school_calendar_reference.json |
+| Recherche, enchantements, potions | magical_crafting_reference.json, potions_reference.json |
+| Livres, clubs, achats | books_reference.json, clubs_currency_reference.json, prices_reference.json |
+| Quidditch | quidditch_rules_reference.json |
+| Arbitrages | arbitration_decisions.json, arbitration_implementation.json |
+
+Le contrôle syntaxique des 14 référentiels prioritaires a réussi. Il ne vaut pas validation exhaustive des règles. Ne pas utiliser les anciens candidats d'arbitrage comme décisions actives.
