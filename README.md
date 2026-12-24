@@ -185,3 +185,5 @@ CI sixième lot 51493887548 réussie. Septième lot : Curupira, Demiguise, Démo
 CI septième lot 51494050580 réussie. Huitième lot : 37 profils, pages 39–40 ajoutées, commit 7c5c53ba384039d8da461aab4048624aba69b693. Dragons pages 41–50 à intégrer séparément, formules publiées prioritaires sur moyennes incohérentes, contrôle visuel requis. Aucune bascule.
 
 CI huitième lot 51494431711 réussie. Neuvième lot : trois dragons, pages imprimées 41–44, total 40 profils, commit 9e4389aabaab4d2b772e5224ac366165011c5d9a, relecture JSON et contrôle visuel de ce lot conformes. Divergence souffle Dent-de-vipère (5d6 tableau, 6d6 description) signalée pour arbitrage MJ. Reprendre Magyar à pointes page 44. CI à confirmer. Aucune bascule.
+
+CI neuvième lot 51494682095 réussie (contrôle précédent). Dixième lot : Magyar à pointes et Noir des Hébrides, pages imprimées 44–45, total 42 profils, commit ec42393299809d0f66b2e23cde1b8dff11872a71, relecture conforme. Divergences souffle tableau/description conservées. Reprendre page 46. CI à confirmer. Aucune bascule.
