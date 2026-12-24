@@ -13,3 +13,6 @@ Statut : audit initial réalisé, activation NON autorisée. Prochain travail : 
 
 ## Recette finale — 24/12/2026
 CI 51630838787 réussie. Joueur confirme installation des instructions renforcées. Recette réelle déclenchée depuis GPT sur recette-finale-lot7, commit ef955b8b15e6fb07e0e9800fee1d2ca2818b4d67 : bootstrap rev40, 57 PNJ, 42 arbitrages, résolution publique/privée, rejeu, application atomique et relecture rev41 isolée. Résultat à vérifier. Ne jamais fusionner cette branche. Canal interactif réutilisable non encore validé ; aucune activation de main.
+
+## Résultat final de la recette
+Run 51631048745, job 159590146727 : succès de la transaction réelle isolée. Run 51631048553 : 209 tests réussis. Les trois blobs canoniques 05/06/09 sont identiques à la révision 40. Recette technique validée. Réserve : le connecteur ne fournit pas de déclenchement workflow réutilisable direct ; les tests ont été déclenchés par commit sur branche isolée. Un canal interactif de production reste à établir, notamment pour la confidentialité des résultats et la latence. Ne pas activer main ni fusionner les branches de recette. Ne pas assimiler cette validation technique à une session narrative complète.
