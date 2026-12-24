@@ -244,3 +244,5 @@ Plan accéléré accepté par Go. Lot 1 : audit de routage des 36 chapitres du m
 Lot 2 entamé : campaign/spells_reference.json, 27 sorts p.116–117, contrôlés sur PDF (pagination +7), commit 52f983c52acc1b89b0bd3084477f39517ee419e1. FC/FE conservés comme malus imprimés, notation Capilum à arbitrer. Reprendre p.118 (PDF 125). CI à confirmer. Aucune bascule.
 
 CI sorts 51545868697 réussie. Lot 2 : 54 sorts supplémentaires p.118–120, total 81, commit 8ca6913cc74edcfa85664b7b484985d2dd17e3d9, JSON relu. Niveaux 0 et 1 couverts, niveau 2 entamé. Reprendre p.121 (PDF 128). CI à confirmer. Aucune bascule ni modification de campagne.
+
+CI sorts 51546117668 réussie. Lot 2 : 31 sorts supplémentaires p.121–122, total 112, commit b99d9680c804c35c4c575d89a9524fc7b4ed6e2c, JSON relu. Divergences à arbitrer : Colle extrême FOR×4 au lieu de ×3 (plus facile), Brouillard FE 10/20 imprimé et cible non renseignée, Cuisant décrit comme maléfice sans sous-type explicite. Reprendre p.123 (PDF 130). CI à confirmer. Aucune bascule ni modification de campagne.
