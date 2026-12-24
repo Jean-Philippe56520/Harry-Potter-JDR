@@ -14,7 +14,7 @@ Les 13 documents importés sont dans `campaign/`. `campaign/05_ETAT_ACTUEL.md` r
 
 ## Avancement de la migration — 24 décembre 2026
 
-Dernier contrôle CI confirmé : 51478363595, succès sur e449ccf. Test distant GPT/Python : exécution 51457930788, succès sur test-gpt-runtime (734255f). Le raccord PNJ utilise désormais des identifiants compatibles avec le registre transactionnel.
+Dernier contrôle CI confirmé : 51482461438, succès sur 47da398. Test distant GPT/Python : exécution 51457930788, succès sur test-gpt-runtime (734255f). Le raccord PNJ utilise désormais des identifiants compatibles avec le registre transactionnel.
 
 | Chantier | État | Reste à faire |
 |---|---|---|
@@ -80,3 +80,5 @@ A7 : CI 51481527911 réussie. Validation des allocations de fin d'année ajouté
 A7 : CI 51481865315 réussie. Préparation sportive ajoutée dans school_transition.py : clôture et rentrée attestées, archivage par copie des anciens compteurs et résultats, quatre équipes de 7 titulaires et 3 réservistes avec capitaine, six paires distinctes, Coupe à zéro et aucun résultat nouveau. Les disponibilités et choix de composition restent validés par le MJ. Tests ajoutés, CI à confirmer. Reste recette transactionnelle transversale A7 (dont allocations et archivage effectif), puis interface MJ.
 
 A7 : CI 51482054262 réussie. Transaction de rentrée ajoutée : promotion annuelle préalablement enregistrée, allocation validée, archive sportive dans le registre d'opérations, remise à zéro de fougue attestée, marqueurs uniques. Test transversal fictif et refus de rejeu. CI à confirmer. Le MJ reste responsable du report exact des allocations et résultats sportifs dans les documents actifs. Prochaine priorité après CI : interface MJ unifiée et recette globale.
+
+A7 : CI 51482461438 réussie sur 47da398. Recette transactionnelle transversale validée sur données fictives. Priorité suivante : interface MJ unifiée, puis recette isolée globale. Le report documentaire sémantique reste sous responsabilité MJ. Aucune bascule autorisée.
