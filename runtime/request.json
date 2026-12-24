@@ -1,21 +1,15 @@
 {
-  "mode": "fougue_apply",
+  "mode": "fougue",
   "request": {
-    "id": "fougue-consolidation-recette",
+    "id": "recette-garde-contradiction",
     "action": "fougue",
     "secret": false,
     "points": 1,
     "important": true,
     "risky": false,
     "spend": true,
+    "decision": false,
     "authority": "player",
     "threshold": 50
-  },
-  "options": {
-    "invert": true,
-    "state_before": "fougue1/5",
-    "state_after": "fougue0/5",
-    "consequences": "Recette fictive de la passerelle consolidée."
   }
 }
-
