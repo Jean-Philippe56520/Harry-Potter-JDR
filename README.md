@@ -568,3 +568,6 @@ Statut : audit initial réalisé, activation NON autorisée. Prochain travail : 
 
 ### Lot 7 — instructions et déclenchement
 Instructions GitHub révisées dans campaign/01_INSTRUCTIONS_PROJET.md. Sonde CLI déclenchée depuis GPT sur recette-lot7, commit a11e583191229ae218ba2b95dfb15749fb3a696c ; résultat à contrôler. Aucune activation.
+
+### Lot 7 — résultat de la sonde
+Run 51629951399, job 159586552454 : succès. CLI seuil 66, jet 19, rejeu identique. Sonde isolée sans écriture de campagne. Reste à valider un canal transactionnel interactif utilisable en partie ; la sonde ne le remplace pas. Instructions courtes à coller : INSTRUCTIONS_CHATGPT.md. Activation non autorisée.
