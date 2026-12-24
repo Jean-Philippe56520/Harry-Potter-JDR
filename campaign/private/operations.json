@@ -1,1 +1,1 @@
-{"recette-finale-secret": {"applied": false, "result": {"outcome": "success", "roll": 14, "threshold": 50}, "signature": "80b7d1f4bf1c85b5057f652991a5706ee49e3069fcab8a7e9e85fefbd51f31e3"}}
+{"recette-finale-secret": {"applied": true, "result": {"outcome": "success", "roll": 14, "threshold": 50}, "signature": "80b7d1f4bf1c85b5057f652991a5706ee49e3069fcab8a7e9e85fefbd51f31e3"}}

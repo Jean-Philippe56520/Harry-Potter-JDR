@@ -170,3 +170,4 @@ Solution de développement N1 maîtrisée depuis le 7 avril (§9.8 p94), anti-fu
 
 ## CONTINUITÉ — contrôles à la prochaine sauvegarde
 Aucune clôture de période ni changement mécanique réalisé lors de la maintenance. Tenir à jour les sections REPRISE, SERPENTARD, LUCIUS, COUPE, QUIDDITCH, PLANNING, PROJETS, CONNAISSANCES, INVENTAIRE et SORTS ; remplacer l’ancienne valeur plutôt que l’additionner. La chronique privée suit son dernier bloc d’actualisation, non la transition annuelle archivée. 06 = preuves datées et historique append-only. Toute ancienne référence à « 05 §… » concerne la révision indiquée (rev21 : annexe 06 ; rev31 : ancienne version de 05 et annexe de migration 06), pas un autre état actif.
+RECETTE FICTIVE
