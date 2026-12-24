@@ -602,6 +602,351 @@
       "page": 103,
       "name": "Épine de poisson-diable",
       "rarity": "C"
+    },
+    {
+      "page": 104,
+      "name": "Épine de porc-épic",
+      "rarity": "C"
+    },
+    {
+      "page": 104,
+      "name": "Épine de rose",
+      "rarity": "C"
+    },
+    {
+      "page": 104,
+      "name": "Épine de Sharak",
+      "rarity": "R"
+    },
+    {
+      "page": 104,
+      "name": "Éponge",
+      "rarity": "C"
+    },
+    {
+      "page": 104,
+      "name": "Essence de Consoude",
+      "rarity": "R"
+    },
+    {
+      "page": 104,
+      "name": "Essence de Demiguise",
+      "rarity": "RR"
+    },
+    {
+      "page": 104,
+      "name": "Essence de myrrhe",
+      "rarity": "R"
+    },
+    {
+      "page": 104,
+      "name": "Essence de rue",
+      "rarity": "C"
+    },
+    {
+      "page": 104,
+      "name": "Essence d’écorce d’agrume",
+      "rarity": "C"
+    },
+    {
+      "page": 104,
+      "name": "Extrait 63 de cloporte",
+      "rarity": "C"
+    },
+    {
+      "page": 104,
+      "name": "Extrait de Ravegourde",
+      "rarity": "R"
+    },
+    {
+      "page": 104,
+      "name": "Farine",
+      "rarity": "C"
+    },
+    {
+      "page": 104,
+      "name": "Fécule",
+      "rarity": "C"
+    },
+    {
+      "page": 104,
+      "name": "Feuille de figuier d’Abyssinie",
+      "rarity": "R"
+    },
+    {
+      "page": 104,
+      "name": "Feuille de mandragore",
+      "rarity": "R"
+    },
+    {
+      "page": 104,
+      "name": "Feuille de Tentacula vénéneuse",
+      "rarity": "R"
+    },
+    {
+      "page": 104,
+      "name": "Feuilles d’Alihotsy",
+      "rarity": "R"
+    },
+    {
+      "page": 104,
+      "name": "Fèves sopophoriques",
+      "rarity": "RR"
+    },
+    {
+      "page": 105,
+      "name": "Figue de figuier d’Abyssinie",
+      "rarity": "R"
+    },
+    {
+      "page": 105,
+      "name": "Filet d’un serpent des marais",
+      "rarity": "R"
+    },
+    {
+      "page": 105,
+      "name": "Fines herbes",
+      "rarity": "C"
+    },
+    {
+      "page": 105,
+      "name": "Fluide explosif",
+      "rarity": "RR"
+    },
+    {
+      "page": 105,
+      "name": "Foie de chauve-souris",
+      "rarity": "C"
+    },
+    {
+      "page": 105,
+      "name": "Foie de dragon",
+      "rarity": "RR"
+    },
+    {
+      "page": 105,
+      "name": "Fougère",
+      "rarity": "C"
+    },
+    {
+      "page": 105,
+      "name": "Galanthus Nivalis",
+      "rarity": "C"
+    },
+    {
+      "page": 105,
+      "name": "Ganglion de sorcière",
+      "rarity": "RR"
+    },
+    {
+      "page": 105,
+      "name": "Gelée de pétrole",
+      "rarity": "C"
+    },
+    {
+      "page": 105,
+      "name": "Géranium Dentu",
+      "rarity": "R"
+    },
+    {
+      "page": 105,
+      "name": "Gingembre",
+      "rarity": "C"
+    },
+    {
+      "page": 105,
+      "name": "Gomas Barbadensis",
+      "rarity": "R"
+    },
+    {
+      "page": 105,
+      "name": "Goudron",
+      "rarity": "R"
+    },
+    {
+      "page": 105,
+      "name": "Graines de café",
+      "rarity": "R"
+    },
+    {
+      "page": 105,
+      "name": "Graine de feu",
+      "rarity": "RR"
+    },
+    {
+      "page": 105,
+      "name": "Griffe de dragon",
+      "rarity": "C"
+    },
+    {
+      "page": 105,
+      "name": "Griffes de griffon",
+      "rarity": "RR"
+    },
+    {
+      "page": 105,
+      "name": "Guarana",
+      "rarity": "R"
+    },
+    {
+      "page": 106,
+      "name": "Herbedargen",
+      "rarity": "R"
+    },
+    {
+      "page": 106,
+      "name": "Herbe des chantres",
+      "rarity": "RR"
+    },
+    {
+      "page": 106,
+      "name": "Hippocampe volant",
+      "rarity": "R"
+    },
+    {
+      "page": 106,
+      "name": "Huile de Neem",
+      "rarity": "R"
+    },
+    {
+      "page": 106,
+      "name": "Huile de ricin",
+      "rarity": "C"
+    },
+    {
+      "page": 106,
+      "name": "Huile de rose",
+      "rarity": "C"
+    },
+    {
+      "page": 106,
+      "name": "Hyposulfite de sodium",
+      "rarity": "C"
+    },
+    {
+      "page": 106,
+      "name": "Impatiente du Cap",
+      "rarity": "R"
+    },
+    {
+      "page": 106,
+      "name": "Infusion d’absinthe",
+      "rarity": "C"
+    },
+    {
+      "page": 106,
+      "name": "Infusion de verveine",
+      "rarity": "C"
+    },
+    {
+      "page": 106,
+      "name": "Ingrédients standards",
+      "rarity": "C"
+    },
+    {
+      "page": 106,
+      "name": "Jus d’araignée sauteuse",
+      "rarity": "R"
+    },
+    {
+      "page": 106,
+      "name": "Jus d’oignon",
+      "rarity": "C"
+    },
+    {
+      "page": 106,
+      "name": "Jus de grenade",
+      "rarity": "C"
+    },
+    {
+      "page": 106,
+      "name": "Jus de Horglup",
+      "rarity": "R"
+    },
+    {
+      "page": 106,
+      "name": "Jus de sangsues",
+      "rarity": "C"
+    },
+    {
+      "page": 106,
+      "name": "Kelp",
+      "rarity": "C"
+    },
+    {
+      "page": 107,
+      "name": "Langue de Boursouf",
+      "rarity": "R"
+    },
+    {
+      "page": 107,
+      "name": "Langue de chien",
+      "rarity": "C"
+    },
+    {
+      "page": 107,
+      "name": "Larme de phénix",
+      "rarity": "RR"
+    },
+    {
+      "page": 107,
+      "name": "Lavande",
+      "rarity": "C"
+    },
+    {
+      "page": 107,
+      "name": "Lewisie",
+      "rarity": "R"
+    },
+    {
+      "page": 107,
+      "name": "Liane de Filet du Diable",
+      "rarity": "RR"
+    },
+    {
+      "page": 107,
+      "name": "Limace à cornes",
+      "rarity": "C"
+    },
+    {
+      "page": 107,
+      "name": "Limace de feu",
+      "rarity": "R"
+    },
+    {
+      "page": 107,
+      "name": "Livèche",
+      "rarity": "C"
+    },
+    {
+      "page": 107,
+      "name": "Lotos",
+      "rarity": "R"
+    },
+    {
+      "page": 107,
+      "name": "Luciole",
+      "rarity": "R"
+    },
+    {
+      "page": 107,
+      "name": "Mandragore cuite",
+      "rarity": "C"
+    },
+    {
+      "page": 107,
+      "name": "Mauve douce",
+      "rarity": "C"
+    },
+    {
+      "page": 107,
+      "name": "Mélisse",
+      "rarity": "C"
+    },
+    {
+      "page": 107,
+      "name": "Menthe",
+      "rarity": "C"
     }
   ],
   "notes": [
