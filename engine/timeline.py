@@ -74,6 +74,8 @@ def campaign_window(state, start, end, *, confirmed_events=(), calendar=None):
                                 "deadline", requires_player=True))
         else:
             pending.append(item)
+    if "source_text" in schedule:
+        pending.extend(school_participation(state, routine))
     pending.extend(reference_windows(state, calendar, start, end))
     planned, stop = plan_window(start, end, events, fougue=state["lucius"]["fougue"])
     return {"planned": planned, "stop": stop, "pending": pending,
@@ -106,3 +108,14 @@ def reference_windows(state, calendar, start, end):
         add("quidditch","first-match",[match["date"]]*2,
             "date_only_announced" if match["announced"] else "prepared_not_announced")
     return result
+
+
+def school_participation(state, routine):
+    """Revision-40 school obligations without invented timetable or attendance."""
+    pending = [
+        {"id":"ordinary-classes","kind":"course","status":"timetable_unattested",
+         "source":"campaign/05_ETAT_ACTUEL.md#planning"},
+        {"id":"mmm-membership","kind":"club","status":"member_session_reconfirm"},
+        {"id":"duel-membership","kind":"club","status":"not_admitted"},
+    ]
+    return pending
