@@ -5451,6 +5451,556 @@
       "duration": "permanente",
       "extreme": null,
       "subtype": null
+    },
+    {
+      "page": 136,
+      "level": 5,
+      "name": "Corde de flammes",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 55,
+      "fe": null,
+      "effect": "Immobilise cible; opposition POU/DEX pour libération; 2 dégâts par round",
+      "duration": "volontaire",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 136,
+      "level": 5,
+      "name": "Crapaud en amanite",
+      "type": "M",
+      "incantation": "Amanitafors",
+      "targets": [
+        "A"
+      ],
+      "fc": 45,
+      "fe": null,
+      "effect": "Métamorphose crapaud en amanite tue-mouches",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 136,
+      "level": 5,
+      "name": "Dé à coudre en Sombral",
+      "type": "M",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 60,
+      "fe": null,
+      "effect": "Réplique miniature de Sombral",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 136,
+      "level": 5,
+      "name": "Éveil d’objets",
+      "type": "M",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 100,
+      "fe": null,
+      "effect": "Anime objet conscient INT 6 obéissant au lanceur",
+      "duration": "variable",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 136,
+      "level": 5,
+      "name": "Expulsion",
+      "type": "S",
+      "incantation": "Expulso",
+      "targets": [
+        "A",
+        "O",
+        "P",
+        "V"
+      ],
+      "fc": 55,
+      "fe": null,
+      "effect": "Explosion; détruit petits objets, endommage grands; 1d4+1 dégâts aux êtres vivants",
+      "duration": null,
+      "extreme": null,
+      "subtype": "Maléfice"
+    },
+    {
+      "page": 136,
+      "level": 5,
+      "name": "Extension",
+      "type": "E",
+      "incantation": "Capacious extremis",
+      "targets": [
+        "O"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "Augmente capacité intérieure sans modifier extérieur; contenu allégé",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 136,
+      "level": 5,
+      "name": "Feu de Sempremais",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 50,
+      "fe": null,
+      "effect": "Objet brûle indéfiniment",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 136,
+      "level": 5,
+      "name": "Flagrance",
+      "type": "S",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 45,
+      "fe": [
+        30,
+        55
+      ],
+      "effect": "Protection antivol; 1d4 dégâts de brûlure à qui saisit objet sans lever sort; objet intact",
+      "duration": "permanente",
+      "extreme": "2d4 dégâts",
+      "subtype": "Maléfice"
+    },
+    {
+      "page": 136,
+      "level": 5,
+      "name": "Fondant féerique en fée",
+      "type": "M",
+      "incantation": "Fatafors",
+      "targets": [
+        "O"
+      ],
+      "fc": 50,
+      "fe": null,
+      "effect": "Métamorphose fondant en fée",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 136,
+      "level": 5,
+      "name": "Furet en plumeau",
+      "type": "M",
+      "incantation": "Peniculusfors",
+      "targets": [
+        "A"
+      ],
+      "fc": 50,
+      "fe": null,
+      "effect": "Métamorphose furet en plumeau",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 136,
+      "level": 5,
+      "name": "Gnome en nain de jardin",
+      "type": "M",
+      "incantation": "Gnomusfors",
+      "targets": [
+        "A"
+      ],
+      "fc": 50,
+      "fe": null,
+      "effect": "Métamorphose gnome en nain de jardin",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 136,
+      "level": 5,
+      "name": "Humain en animal",
+      "type": "M",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 45,
+      "fe": null,
+      "effect": "Métamorphose humain en animal; interdit dans plupart des écoles",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 136,
+      "level": 5,
+      "name": "Inanimatus Conjurus",
+      "type": "M",
+      "incantation": "Inanimatus Conjurus",
+      "targets": [
+        "O"
+      ],
+      "fc": 50,
+      "fe": null,
+      "effect": "Reconfigure pièce, murs, mobilier, fenêtres, escaliers",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 136,
+      "level": 5,
+      "name": "Legilimens",
+      "type": "E",
+      "incantation": "Legilimens",
+      "targets": [
+        "P"
+      ],
+      "fc": 80,
+      "fe": null,
+      "effect": "Lecture pensées et souvenirs; opposition POU/(POU×1)",
+      "duration": "volontaire",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 136,
+      "level": 5,
+      "name": "Maléfice explosif",
+      "type": "S",
+      "incantation": "Confringo",
+      "targets": [
+        "A",
+        "O",
+        "P",
+        "V"
+      ],
+      "fc": 40,
+      "fe": [
+        30,
+        50
+      ],
+      "effect": "Explosion détruit objets magiques ou non; 1d6+1 dégâts aux êtres vivants",
+      "duration": null,
+      "extreme": "2d4+2 dégâts",
+      "subtype": "Maléfice"
+    },
+    {
+      "page": 136,
+      "level": 5,
+      "name": "Ordure en chien viverrin",
+      "type": "M",
+      "incantation": "Nycterofors",
+      "targets": [
+        "O"
+      ],
+      "fc": 55,
+      "fe": null,
+      "effect": "Métamorphose ordures en chien viverrin",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 136,
+      "level": 5,
+      "name": "Plumeau en furet",
+      "type": "M",
+      "incantation": "Furofors",
+      "targets": [
+        "A"
+      ],
+      "fc": 50,
+      "fe": null,
+      "effect": "Métamorphose plumeau en furet",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 137,
+      "level": 5,
+      "name": "Position initiale",
+      "type": "E",
+      "incantation": "Offero",
+      "targets": [
+        "O"
+      ],
+      "fc": 60,
+      "fe": [
+        50,
+        70
+      ],
+      "effect": "Restaure position et répare objets dans zone POU/2 mètres",
+      "duration": null,
+      "extreme": "POU mètres",
+      "subtype": null
+    },
+    {
+      "page": 137,
+      "level": 5,
+      "name": "Régénération corporelle",
+      "type": "E",
+      "incantation": "Revigore Vulnera Sanentur",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 70,
+      "fe": null,
+      "effect": "Efface blessures d'un corps mort",
+      "duration": "volontaire / jusqu'à disparition complète des blessures",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 137,
+      "level": 5,
+      "name": "Remontée des sortilèges / Priori Incantatum",
+      "type": "E",
+      "incantation": "Prior Incanto",
+      "targets": [
+        "X"
+      ],
+      "fc": 50,
+      "fe": null,
+      "effect": "Révèle derniers sorts de baguette en ordre inverse; spontané si baguettes jumelles lancent un sort l'une contre l'autre",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 137,
+      "level": 5,
+      "name": "Roi en corbeau",
+      "type": "M",
+      "incantation": "Corvusfors",
+      "targets": [
+        "O"
+      ],
+      "fc": 55,
+      "fe": null,
+      "effect": "Métamorphose roi d'échecs en corbeau",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 137,
+      "level": 5,
+      "name": "Sectumsempra",
+      "type": "S",
+      "incantation": "Sectumsempra",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 70,
+      "fe": null,
+      "effect": "1d4+1 PV perdus puis 1 PV par round; anti-maléfice Soin des blessures",
+      "duration": null,
+      "extreme": null,
+      "subtype": "Maléfice"
+    },
+    {
+      "page": 137,
+      "level": 5,
+      "name": "Soin des blessures",
+      "type": "E",
+      "incantation": "Vulnera Sanentur",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 60,
+      "fe": null,
+      "effect": "Restaure 1 PV par round jusqu'à 3/4 du maximum; concentration nécessaire pour éviter aggravation",
+      "duration": "volontaire",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 137,
+      "level": 5,
+      "name": "Tasse en gerbille",
+      "type": "M",
+      "incantation": "Gerbillafors",
+      "targets": [
+        "O"
+      ],
+      "fc": 50,
+      "fe": null,
+      "effect": "Métamorphose tasse en gerbille",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 137,
+      "level": 5,
+      "name": "Tasse en rat",
+      "type": "M",
+      "incantation": "Rattusfors",
+      "targets": [
+        "O"
+      ],
+      "fc": 50,
+      "fe": null,
+      "effect": "Métamorphose tasse en rat",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 137,
+      "level": 5,
+      "name": "Tatou en coussin",
+      "type": "M",
+      "incantation": "Coxinusfors",
+      "targets": [
+        "A"
+      ],
+      "fc": 50,
+      "fe": null,
+      "effect": "Métamorphose tatou en coussin",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 137,
+      "level": 5,
+      "name": "Tempête",
+      "type": "M",
+      "incantation": "Meteorribilis",
+      "targets": [
+        "X"
+      ],
+      "fc": 60,
+      "fe": [
+        50,
+        70
+      ],
+      "effect": "Tempête pluie ou neige de rayon POU mètres autour du lanceur; peut blesser, immobiliser, endommager",
+      "duration": "POU min",
+      "extreme": "Portée POU×2 mètres; durée POU×2 min",
+      "subtype": null
+    },
+    {
+      "page": 137,
+      "level": 5,
+      "name": "Tourtereau en lettre d’amour",
+      "type": "M",
+      "incantation": null,
+      "targets": [
+        "A"
+      ],
+      "fc": 45,
+      "fe": null,
+      "effect": "Métamorphose tourtereau en lettre d'amour parlante",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 137,
+      "level": 5,
+      "name": "Transplanage",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 60,
+      "fe": null,
+      "effect": "Téléportation lieu connu non protégé; portée POU×10 km",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 137,
+      "level": 5,
+      "name": "Vinaigre en Vin",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "X"
+      ],
+      "fc": 50,
+      "fe": null,
+      "effect": "Transmute vinaigre en vin; qualité selon marge de réussite en métamorphose",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 137,
+      "level": 5,
+      "name": "Voleur",
+      "type": "S",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 60,
+      "fe": null,
+      "effect": "Punit qui conserve objet trop longtemps sans achat; effets selon volonté lanceur",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 137,
+      "level": "5+",
+      "name": "Anti-maléfice de Feudeymon",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 75,
+      "fe": null,
+      "effect": "Contre Feudeymon",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 137,
+      "level": "5+",
+      "name": "Anti-maléfice du Supplice de Métamorphose",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 75,
+      "fe": null,
+      "effect": "Contre Supplice de Métamorphose",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
     }
   ]
 }
