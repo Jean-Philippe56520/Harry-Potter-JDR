@@ -1,6 +1,6 @@
 {
   "status": "provisional_non_executable",
-  "source_commit": "e08c9872619e34fbb87969ec70bec920e95b5f67",
+  "source_commit": "65cad2bac1c1d63c949801084371b5424b85e9c3",
   "source_review": "Référentiels extraits uniquement ; contrôle PDF direct restant.",
   "groups": [
     {
@@ -98,7 +98,6 @@
     }
   ],
   "individual": [
-    "SORT-001",
     "SORT-002",
     "SORT-003",
     "SORT-009",
@@ -111,7 +110,6 @@
     "SORT-026",
     "FAB-002",
     "FAB-003",
-    "ECOLE-003",
     "ECOLE-004",
     "ECOLE-005",
     "DUEL-001",
@@ -119,34 +117,27 @@
     "DUEL-005",
     "SPORT-001",
     "SPORT-002",
-    "SPORT-003",
     "CLUB-002",
     "CLUB-003",
     "POTION-001",
     "TRAIT-001",
     "TRAIT-002",
-    "COMP-001",
-    "COMP-002",
     "LIVRE-001",
-    "LIVRE-002",
     "BEST-006",
     "BEST-008",
     "BEST-009",
     "BEST-011",
-    "BEST-018",
     "BEST-019",
     "BEST-023",
     "BEST-024",
-    "BEST-025",
     "BEST-027",
-    "BEST-028",
-    "BEST-031"
+    "BEST-028"
   ],
   "counts": {
     "original": 90,
-    "proposed_questions": 51,
+    "proposed_questions": 42,
     "existing": 2,
-    "documentary_review_groups": 6
+    "documentary_review_groups": 15
   },
   "documentary_review": [
     {
@@ -208,6 +199,78 @@
         "ECOLE-002",
         "ECOLE-006"
       ]
+    },
+    {
+      "id": "DOC-BEST-018",
+      "title": "Classification propre non indiquée.",
+      "ids": [
+        "BEST-018"
+      ],
+      "recommendation": "Contrôler la source et le référentiel ; conserver inconnu ou réintroduire en arbitrage si contradiction réelle."
+    },
+    {
+      "id": "DOC-BEST-025",
+      "title": "Classification liée à la protection; PV imprimés 1.",
+      "ids": [
+        "BEST-025"
+      ],
+      "recommendation": "Contrôler la source et le référentiel ; conserver inconnu ou réintroduire en arbitrage si contradiction réelle."
+    },
+    {
+      "id": "DOC-BEST-031",
+      "title": "Classification propre absente du profil ; index classe 5.",
+      "ids": [
+        "BEST-031"
+      ],
+      "recommendation": "Contrôler la source et le référentiel ; conserver inconnu ou réintroduire en arbitrage si contradiction réelle."
+    },
+    {
+      "id": "DOC-LIVRE-002",
+      "title": "Disponibilité chronologique",
+      "ids": [
+        "LIVRE-002"
+      ],
+      "recommendation": "Contrôler la source et le référentiel ; conserver inconnu ou réintroduire en arbitrage si contradiction réelle."
+    },
+    {
+      "id": "DOC-COMP-001",
+      "title": "Base scolaire p62",
+      "ids": [
+        "COMP-001"
+      ],
+      "recommendation": "Contrôler la source et le référentiel ; conserver inconnu ou réintroduire en arbitrage si contradiction réelle."
+    },
+    {
+      "id": "DOC-COMP-002",
+      "title": "Mentorat p63",
+      "ids": [
+        "COMP-002"
+      ],
+      "recommendation": "Contrôler la source et le référentiel ; conserver inconnu ou réintroduire en arbitrage si contradiction réelle."
+    },
+    {
+      "id": "DOC-ECOLE-003",
+      "title": "Plage 081-000",
+      "ids": [
+        "ECOLE-003"
+      ],
+      "recommendation": "Contrôler la source et le référentiel ; conserver inconnu ou réintroduire en arbitrage si contradiction réelle."
+    },
+    {
+      "id": "DOC-SPORT-003",
+      "title": "Signe exemple p205",
+      "ids": [
+        "SPORT-003"
+      ],
+      "recommendation": "Contrôler la source et le référentiel ; conserver inconnu ou réintroduire en arbitrage si contradiction réelle."
+    },
+    {
+      "id": "DOC-SORT-001",
+      "title": "Capilum : notation",
+      "ids": [
+        "SORT-001"
+      ],
+      "recommendation": "Contrôler la source et le référentiel ; conserver inconnu ou réintroduire en arbitrage si contradiction réelle."
     }
   ]
 }

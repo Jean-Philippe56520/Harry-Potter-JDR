@@ -519,3 +519,6 @@ Voir [recommandations](campaign/arbitration_recommendations.json). 90 entrées r
 
 ### Lot 6 — séparation des contrôles documentaires
 51 questions provisoires, 6 groupes transférés en contrôle documentaire (non résolus, à réintroduire si ambiguïté réelle). Fonction duel_practice_eligible et tests ajoutés ; aucun bonus appliqué, raccord transactionnel et barème restant.
+
+### Lot 6 — quatrième tri
+42 questions provisoires ; 9 entrées supplémentaires orientées vers contrôle documentaire (classification, chronologie, transcription, règles scolaires). Aucun arbitrage validé automatiquement. CI du commit 65cad2b réussie (51626415833). Les contrôles PDF restent ouverts.
