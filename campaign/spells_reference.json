@@ -4944,6 +4944,513 @@
       "duration": null,
       "extreme": "Longueur POU×3 m et 1d4+2 dégâts",
       "subtype": null
+    },
+    {
+      "page": 134,
+      "level": 4,
+      "name": "Maléfice de chatouille",
+      "type": "S",
+      "incantation": "Titillando",
+      "targets": [
+        "P"
+      ],
+      "fc": 40,
+      "fe": [
+        30,
+        50
+      ],
+      "effect": "Mains fantomatiques; toutes actions -60%, magie comprise; 2 dégâts non létaux",
+      "duration": "variable min",
+      "extreme": "Malus 70%; 3 dégâts létaux",
+      "subtype": null
+    },
+    {
+      "page": 134,
+      "level": 4,
+      "name": "Maléfice du Cerveau-en-gelée",
+      "type": "S",
+      "incantation": null,
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "INT×1; sorts avec malus maximal",
+      "duration": "variable h",
+      "extreme": null,
+      "subtype": "Maléfice"
+    },
+    {
+      "page": 134,
+      "level": 4,
+      "name": "Maléfice du rire",
+      "type": "S",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "Toutes actions -50%, magie comprise; 1 dégât non létal par heure jusqu'à 0 PV et coma",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": "Maléfice"
+    },
+    {
+      "page": 134,
+      "level": 4,
+      "name": "Marque des ténèbres",
+      "type": "E",
+      "incantation": "Morsmordre",
+      "targets": [
+        "P"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "Fait apparaître marque des ténèbres",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 134,
+      "level": 4,
+      "name": "Mimétisme",
+      "type": "M",
+      "incantation": "Mimesis",
+      "targets": [
+        "P"
+      ],
+      "fc": 50,
+      "fe": null,
+      "effect": "Peau adaptée à environnement; discrétion +50%",
+      "duration": "1d10+1 h",
+      "extreme": "Bonus 75%; +3 h",
+      "subtype": null
+    },
+    {
+      "page": 134,
+      "level": 4,
+      "name": "Mutisme",
+      "type": "E",
+      "incantation": "Silencio",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 45,
+      "fe": null,
+      "effect": "Mutisme; seuls informulés possibles",
+      "duration": "1 mois",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 134,
+      "level": 4,
+      "name": "Patronus",
+      "type": "E",
+      "incantation": "Expecto Patronum / Spero patronum",
+      "targets": [
+        "X"
+      ],
+      "fc": 50,
+      "fe": null,
+      "effect": "Patronus protecteur ou messager; opposition POU×2/POU; si cœur impur asticots lumineux dévorent lanceur",
+      "duration": "volontaire",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 134,
+      "level": 4,
+      "name": "Pintade en cochon d'Inde",
+      "type": "M",
+      "incantation": "Caviidafors",
+      "targets": [
+        "A"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "Métamorphose pintade en cochon d'Inde",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 134,
+      "level": 4,
+      "name": "Pion en reine",
+      "type": "M",
+      "incantation": "Reginafors",
+      "targets": [
+        "O"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Métamorphose pion d'échec en reine",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 134,
+      "level": 4,
+      "name": "Protection",
+      "type": "S",
+      "incantation": "Protego",
+      "targets": [
+        "P"
+      ],
+      "fc": 40,
+      "fe": [
+        30,
+        50
+      ],
+      "effect": "POU assaillant divisé par 2; opposition POU/POU même si normalement absente; dégâts physiques -2; exception Avada kedavra",
+      "duration": "1d8+2 h",
+      "extreme": "+2 h; dégâts physiques -3",
+      "subtype": null
+    },
+    {
+      "page": 134,
+      "level": 4,
+      "name": "Réduction",
+      "type": "S",
+      "incantation": "Reducto",
+      "targets": [
+        "O"
+      ],
+      "fc": 35,
+      "fe": null,
+      "effect": "Détruit objets solides en poussière",
+      "duration": null,
+      "extreme": null,
+      "subtype": "Maléfice"
+    },
+    {
+      "page": 134,
+      "level": 4,
+      "name": "Renforcement",
+      "type": "E",
+      "incantation": "Fianto Duri",
+      "targets": [
+        "X"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "Applique effets extrêmes à protection magique existante",
+      "duration": "durée de formule extrême du sort renforcé",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 134,
+      "level": 4,
+      "name": "Révélasort de Scarpin",
+      "type": "E",
+      "incantation": "Specialis revelio",
+      "targets": [
+        "A",
+        "O",
+        "P",
+        "V"
+      ],
+      "fc": 45,
+      "fe": null,
+      "effect": "Identifie sorts sur objet ou ingrédients potion; second lancement vérifie préparation",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 134,
+      "level": 4,
+      "name": "Reviviscence",
+      "type": "E",
+      "incantation": "Revigor",
+      "targets": [
+        "P"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "Rend énergie à personne affaiblie, étourdie ou inconsciente; peu concluant contre magie noire",
+      "duration": "volontaire",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 135,
+      "level": 4,
+      "name": "Sécurité",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 35,
+      "fe": null,
+      "effect": "Avertit lanceur d'effraction dans lieu",
+      "duration": "12 h",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 135,
+      "level": 4,
+      "name": "Séduction",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 40,
+      "fe": [
+        30,
+        50
+      ],
+      "effect": "Charme amoureux; opposition APP/POU; délai de relance égal au charme; absence de souvenir; antidotes aux philtres d'amour peuvent dissiper effet",
+      "duration": "1d6+1 h",
+      "extreme": "2d6+2 h",
+      "subtype": null
+    },
+    {
+      "page": 135,
+      "level": 4,
+      "name": "Sortilège de disparition",
+      "type": "M",
+      "incantation": "Evanesco",
+      "targets": [
+        "A",
+        "O",
+        "V",
+        "X"
+      ],
+      "fc": 50,
+      "fe": null,
+      "effect": "Disparition objet ou être vivant dans néant; opposition POU/POU",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 135,
+      "level": 4,
+      "name": "Sortilège de transfert",
+      "type": "M",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 50,
+      "fe": null,
+      "effect": "Intervertit deux objets en les métamorphosant l'un en l'autre",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 135,
+      "level": 4,
+      "name": "Super-sensoriel",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 35,
+      "fe": null,
+      "effect": "PER×5; sensibilité accrue lumière, bruit et mauvaises odeurs",
+      "duration": "variable min",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 135,
+      "level": 4,
+      "name": "Tortue en trompette",
+      "type": "M",
+      "incantation": "Bucinafors",
+      "targets": [
+        "A"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "Métamorphose tortue en trompette",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 135,
+      "level": 4,
+      "name": "Veracrasse en beignet",
+      "type": "M",
+      "incantation": "Laganumfors",
+      "targets": [
+        "A"
+      ],
+      "fc": 35,
+      "fe": null,
+      "effect": "Métamorphose Veracrasse en beignet",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 135,
+      "level": 5,
+      "name": "Altération météorologique",
+      "type": "M",
+      "incantation": "Meteorribilis recanto",
+      "targets": [
+        "X"
+      ],
+      "fc": 65,
+      "fe": null,
+      "effect": "Rétablit conditions atmosphériques normales; contre Meteorribilis",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 135,
+      "level": 5,
+      "name": "Anti-Apparition",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 60,
+      "fe": [
+        40,
+        70
+      ],
+      "effect": "Empêche apparition par transplanage dans pièce",
+      "duration": "variable h",
+      "extreme": "variable jours",
+      "subtype": null
+    },
+    {
+      "page": 135,
+      "level": 5,
+      "name": "Anti-maléfice de Flagrance",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 45,
+      "fe": null,
+      "effect": "Contre maléfice de Flagrance",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 135,
+      "level": 5,
+      "name": "Anti-maléfice du Voleur",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 60,
+      "fe": null,
+      "effect": "Contre maléfice du Voleur",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 135,
+      "level": 5,
+      "name": "Anti-Transplanage",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 60,
+      "fe": [
+        40,
+        70
+      ],
+      "effect": "Empêche transplanage",
+      "duration": "variable h",
+      "extreme": "variable jours",
+      "subtype": null
+    },
+    {
+      "page": 135,
+      "level": 5,
+      "name": "Aveuglement",
+      "type": "S",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 60,
+      "fe": [
+        40,
+        70
+      ],
+      "effect": "Invisibilité; discrétion +60%",
+      "duration": "1d4+1 h",
+      "extreme": "Discrétion +75%; 2d4+2 h",
+      "subtype": null
+    },
+    {
+      "page": 135,
+      "level": 5,
+      "name": "Brasier obscur",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "X"
+      ],
+      "fc": 60,
+      "fe": null,
+      "effect": "Barrière flammes noires; 1d4+1 dégâts par round de traversée; seul lanceur retire; dissipation inefficace; sauvegarde potion protection feu",
+      "duration": "POU jours",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 135,
+      "level": 5,
+      "name": "Chardonnet en vif d’or",
+      "type": "M",
+      "incantation": null,
+      "targets": [
+        "A"
+      ],
+      "fc": 50,
+      "fe": null,
+      "effect": "Métamorphose chardonnet en vif d'or",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 135,
+      "level": 5,
+      "name": "Chaudron en blaireau",
+      "type": "M",
+      "incantation": "Melesfors",
+      "targets": [
+        "O"
+      ],
+      "fc": 45,
+      "fe": null,
+      "effect": "Métamorphose chaudron en blaireau",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
     }
   ]
 }
