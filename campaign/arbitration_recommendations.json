@@ -1,6 +1,6 @@
 {
   "status": "provisional_non_executable",
-  "source_commit": "e6223860d9ec7e6a1403555225afe60e23fcce71",
+  "source_commit": "e08c9872619e34fbb87969ec70bec920e95b5f67",
   "source_review": "Référentiels extraits uniquement ; contrôle PDF direct restant.",
   "groups": [
     {
@@ -85,7 +85,70 @@
         "FAB-001",
         "POTION-003"
       ]
+    }
+  ],
+  "existing": [
+    {
+      "id": "DUEL-004",
+      "recommendation": "Club officiel dès troisième année. La préparation des première et deuxième années est théorique et ne suffit pas au +1 annuel d’initiative. Une pratique personnelle effective (entraînement pratique ou duels personnels) est nécessaire ; le MJ apprécie la régularité pour PJ et PNJ. Aucun bonus automatique ni changement rétroactif. Le barème croissant reste à arbitrer séparément."
     },
+    {
+      "id": "ECOLE-007",
+      "recommendation": "Conserver chronologie active sans réécriture."
+    }
+  ],
+  "individual": [
+    "SORT-001",
+    "SORT-002",
+    "SORT-003",
+    "SORT-009",
+    "SORT-010",
+    "SORT-016",
+    "SORT-017",
+    "SORT-022",
+    "SORT-024",
+    "SORT-025",
+    "SORT-026",
+    "FAB-002",
+    "FAB-003",
+    "ECOLE-003",
+    "ECOLE-004",
+    "ECOLE-005",
+    "DUEL-001",
+    "DUEL-003",
+    "DUEL-005",
+    "SPORT-001",
+    "SPORT-002",
+    "SPORT-003",
+    "CLUB-002",
+    "CLUB-003",
+    "POTION-001",
+    "TRAIT-001",
+    "TRAIT-002",
+    "COMP-001",
+    "COMP-002",
+    "LIVRE-001",
+    "LIVRE-002",
+    "BEST-006",
+    "BEST-008",
+    "BEST-009",
+    "BEST-011",
+    "BEST-018",
+    "BEST-019",
+    "BEST-023",
+    "BEST-024",
+    "BEST-025",
+    "BEST-027",
+    "BEST-028",
+    "BEST-031"
+  ],
+  "counts": {
+    "original": 90,
+    "proposed_questions": 51,
+    "existing": 2,
+    "documentary_review_groups": 6
+  },
+  "documentary_review": [
     {
       "id": "G9",
       "title": "Cibles absentes",
@@ -146,65 +209,5 @@
         "ECOLE-006"
       ]
     }
-  ],
-  "existing": [
-    {
-      "id": "DUEL-004",
-      "recommendation": "Club officiel dès troisième année. La préparation des première et deuxième années est théorique et ne suffit pas au +1 annuel d’initiative. Une pratique personnelle effective (entraînement pratique ou duels personnels) est nécessaire ; le MJ apprécie la régularité pour PJ et PNJ. Aucun bonus automatique ni changement rétroactif. Le barème croissant reste à arbitrer séparément."
-    },
-    {
-      "id": "ECOLE-007",
-      "recommendation": "Conserver chronologie active sans réécriture."
-    }
-  ],
-  "individual": [
-    "SORT-001",
-    "SORT-002",
-    "SORT-003",
-    "SORT-009",
-    "SORT-010",
-    "SORT-016",
-    "SORT-017",
-    "SORT-022",
-    "SORT-024",
-    "SORT-025",
-    "SORT-026",
-    "FAB-002",
-    "FAB-003",
-    "ECOLE-003",
-    "ECOLE-004",
-    "ECOLE-005",
-    "DUEL-001",
-    "DUEL-003",
-    "DUEL-005",
-    "SPORT-001",
-    "SPORT-002",
-    "SPORT-003",
-    "CLUB-002",
-    "CLUB-003",
-    "POTION-001",
-    "TRAIT-001",
-    "TRAIT-002",
-    "COMP-001",
-    "COMP-002",
-    "LIVRE-001",
-    "LIVRE-002",
-    "BEST-006",
-    "BEST-008",
-    "BEST-009",
-    "BEST-011",
-    "BEST-018",
-    "BEST-019",
-    "BEST-023",
-    "BEST-024",
-    "BEST-025",
-    "BEST-027",
-    "BEST-028",
-    "BEST-031"
-  ],
-  "counts": {
-    "original": 90,
-    "proposed_questions": 57,
-    "existing": 2
-  }
+  ]
 }

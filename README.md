@@ -516,3 +516,6 @@ Voir [recommandations](campaign/arbitration_recommendations.json). 90 entrées r
 
 ### Lot 6 — deuxième regroupement
 57 questions provisoires. Clarification joueur DUEL-004 : La préparation des première et deuxième années est théorique et ne suffit pas au +1 annuel d’initiative. Une pratique personnelle effective (entraînement pratique ou duels personnels) est nécessaire ; le MJ apprécie la régularité pour PJ et PNJ. Aucun bonus automatique ni changement rétroactif. Le barème croissant reste à arbitrer séparément. Contrôle PDF et raccord moteur restant ; aucune modification de l’état actif.
+
+### Lot 6 — séparation des contrôles documentaires
+51 questions provisoires, 6 groupes transférés en contrôle documentaire (non résolus, à réintroduire si ambiguïté réelle). Fonction duel_practice_eligible et tests ajoutés ; aucun bonus appliqué, raccord transactionnel et barème restant.

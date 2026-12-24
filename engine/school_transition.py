@@ -208,3 +208,14 @@ def prepare_new_year(*, closure, start, as_of, expected_head, documents, updated
                        "result":private_result,"applied":True}
     return result, prepare_complete(key,expected_head,documents,updated_documents,
                                     old_ledger,ledger,old_operations,operations)
+
+
+def duel_practice_eligible(*, school_year, closed, personal_practice, official_club_practice, mj_confirmed):
+    """Annual eligibility only; the cumulative bonus schedule is separate."""
+    if type(school_year) is not int or not 1 <= school_year <= 7:
+        raise ValueError("Invalid school year")
+    if any(type(v) is not bool for v in (closed, personal_practice, official_club_practice, mj_confirmed)):
+        raise ValueError("Explicit practice assessment required")
+    if school_year < 3 and official_club_practice:
+        raise ValueError("Official duel club starts in year three")
+    return closed and mj_confirmed and (personal_practice or official_club_practice)
