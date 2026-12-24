@@ -1761,3 +1761,6 @@ RECETTE FICTIVE
 
 
 - recette-opposition-1 | Recette fictive : second gagnant, resultat deja persiste.
+
+
+- recette-initiative-1-fougue | Initiative {'die': 6, 'priority': 3, 'score': 18} -> {'priority': 3, 'score': 18, 'die': 4} | Fougue 1/5 -> 0/5 | Recette fictive uniquement : initiative relancee, bonus +2 et consommation unique.
