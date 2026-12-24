@@ -35,3 +35,48 @@ def prepare_learning(state, start, end, expected_head, documents,
     request = learning_request(state, start, end, **kwargs)
     return prepare_resolution(request, expected_head, documents,
                               old_ledger, old_operations)
+
+
+def prepare_learning_application(request, expected_head, previous, *,
+                                 state_before, state_after, consequences,
+                                 old_ledger, old_operations):
+    """Prepare five-file save from a persisted attempt; never roll again.
+
+    The GM supplies the exact state excerpt replacement after rule validation.
+    Mechanical domain-specific effects remain subject to that validation.
+    """
+    import json
+    from .operations import signature, validate_operations
+    from .session import prepare_application
+    from .persistence import PATHS
+    from .ledger import Ledger
+    from .progression import learning
+    from dataclasses import asdict
+
+    validate_operations(old_operations)
+    key = request["id"]
+    if request["action"] != "learning" or not key.startswith("learning-"):
+        raise ValueError("Not a learning operation")
+    entry = old_operations.get(key)
+    if entry is None or entry["signature"] != signature(request) or entry["applied"]:
+        raise ValueError("Missing, mismatched or applied learning operation")
+    rolls = [item for item in json.loads(Ledger.load(old_ledger).serialize())
+             if item["id"] == key]
+    if len(rolls) != 1 or entry["result"] != asdict(
+            learning(**request["learning"], value=rolls[0]["result"])):
+        raise ValueError("Learning result does not match persisted roll")
+    if not all(isinstance(v, str) and v.strip()
+               for v in (state_before, state_after, consequences)):
+        raise ValueError("Explicit documented consequences required")
+    if state_before == state_after or previous[PATHS[0]].count(state_before) != 1:
+        raise ValueError("State excerpt missing, ambiguous or unchanged")
+    updated = dict(previous)
+    updated[PATHS[0]] = previous[PATHS[0]].replace(state_before, state_after, 1)
+    result = entry["result"]
+    note = (f"\n\n- {key} | {request['study']['track']} | "
+            f"{request['study']['minutes']} min | d100 {result['roll']} / "
+            f"{result['threshold']} | {result['outcome']} | {consequences}\n")
+    for path in PATHS[1:]:
+        updated[path] += note
+    return prepare_application(key, expected_head, previous, updated,
+                               old_ledger, old_operations)

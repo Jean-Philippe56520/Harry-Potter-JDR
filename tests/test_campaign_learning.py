@@ -37,3 +37,39 @@ class CampaignLearningTests(unittest.TestCase):
         self.state["lucius"]["fougue"]=1
         with self.assertRaises(ValueError):
             self.request()
+
+
+    def test_document_application(self):
+        import json
+        from unittest.mock import patch
+        from engine.campaign_learning import prepare_learning_application
+        from engine.persistence import PATHS
+        from engine.complete_save import OPERATIONS_PATH
+        from engine.save import LEDGER_PATH
+        from engine.session import prepare_resolution
+        docs = dict.fromkeys(PATHS, "old state")
+        req = self.request()
+        with patch("engine.ledger.roll", return_value=42) as die:
+            result, tx = prepare_resolution(req, "a"*40, docs, "[]", {})
+            ops = json.loads(tx.files[OPERATIONS_PATH])
+            ledger = tx.files[LEDGER_PATH]
+            args = dict(state_before="old state", state_after="new state",
+                        consequences="Validated fictional study", old_ledger=ledger,
+                        old_operations=ops)
+            applied = prepare_learning_application(req, "b"*40, docs, **args)
+            self.assertEqual(applied.files[PATHS[0]], "new state")
+            self.assertTrue(applied.files[PATHS[1]].startswith(docs[PATHS[1]]))
+            self.assertIn(req["id"], applied.files[PATHS[2]])
+            self.assertEqual(applied.files[LEDGER_PATH], ledger)
+            self.assertFalse(ops[req["id"]]["applied"])
+            new_ops = json.loads(applied.files[OPERATIONS_PATH])
+            self.assertTrue(new_ops[req["id"]]["applied"])
+            with self.assertRaises(ValueError):
+                prepare_learning_application(req, "c"*40, docs,
+                    **{**args, "old_operations":new_ops})
+            with self.assertRaises(ValueError):
+                prepare_learning_application(self.request(minutes=30), "b"*40, docs, **args)
+            with self.assertRaises(ValueError):
+                prepare_learning_application(req, "b"*40, docs,
+                    **{**args, "state_before":"absent"})
+            die.assert_called_once_with(100)
