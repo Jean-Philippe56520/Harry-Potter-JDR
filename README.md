@@ -458,3 +458,7 @@ Lot 1 : raccord prodiges validé par CI 51582188069 ; exhaustivité du chargemen
 - Prochain Go : contrôler les 144 prix et devises existants contre les pages imprimées 218–220 (PDF225–227), corriger uniquement les écarts attestés, puis clôturer le contrôle ciblé des référentiels en distinguant les lacunes non bloquantes à consulter à l'usage.
 - Ensuite : lot 3 comparaison sémantique rev40 et candidats ; lot 4 interface MJ et sauvegarde réelle ; lot 5 recette isolée ; lot 6 arbitrages interactifs ; lot 7 audit final et validation explicite.
 - Lire ce README à chaque reprise, travailler directement sur main, vérifier écritures et CI. Aucun tirage historique, changement de fiction ou activation de la révision 40. PDF officiels en Bibliothèque ChatGPT. GPT MJ, Python mécaniques et persistance. Ne pas reprendre le jeu avant validation explicite.
+
+
+## Sources PDF centralisées — 24/12/2026
+12 PDF importés et rangés dans [sources/INDEX.md](sources/INDEX.md). Consulter cet index en priorité pour localiser les originaux ; Bibliothèque ChatGPT en repli si lecture binaire impossible. Écart de 1 document avec l'inventaire initial à vérifier. Le lot 2B reste à valider ; aucune modification de l'état actif.
