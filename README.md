@@ -181,3 +181,5 @@ CI quatrième lot 51493414130 réussie. Cinquième lot : Sombral, Chaporouge, Ch
 CI cinquième lot 51493687924 réussie. Sixième lot : Ciseburine, Clabbert, Crabe de feu, Croup (pages imprimées 33–35), total 29 profils, commit bcaaae50292cc332a2097e7a7ffa5f20f04aef6c, relecture JSON conforme. Chance du jet de flamme non indiquée : null, sans invention. Contrôle visuel et recoupement officiel encore requis ; CI à confirmer. Reprendre page imprimée 36. Aucune bascule.
 
 CI sixième lot 51493887548 réussie. Septième lot : Curupira, Demiguise, Démonzémerveille, Diablotin (pages imprimées 36–38), total 33 profils, commit 1ba93440453939973d7a48cac4372fbb27b3ade8, relecture JSON conforme. Bonus animal Curupira séparé du seuil de base pour éviter le double comptage. Contrôle visuel et recoupement officiel encore requis ; CI à confirmer. Reprendre page imprimée 39. Aucune bascule.
+
+CI septième lot 51494050580 réussie. Huitième lot : 37 profils, pages 39–40 ajoutées, commit 7c5c53ba384039d8da461aab4048624aba69b693. Dragons pages 41–50 à intégrer séparément, formules publiées prioritaires sur moyennes incohérentes, contrôle visuel requis. Aucune bascule.
