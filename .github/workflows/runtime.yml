@@ -85,6 +85,14 @@ jobs:
                   updated[PATHS[1]]+=entry
                   updated[PATHS[2]]+=entry+('\n'+private+'\n' if private else '')
                   return None,prepare_application(key,ref,docs,updated,ledger,ops)
+              if mode=='fougue':
+                  from engine.campaign_fougue import prepare_fougue
+                  return prepare_fougue(req,ref,docs,ledger,ops)
+              if mode=='fougue_apply':
+                  from engine.campaign_fougue import apply_fougue
+                  result,tx=apply_fougue(req,ref,docs,ledger,ops,**envelope['options'])
+                  from dataclasses import asdict
+                  return asdict(result),tx
               if mode=='learning':
                   from engine.campaign_learning import prepare_learning
                   return prepare_learning(envelope['state'],envelope['start'],envelope['end'],ref,docs,ledger,ops,**envelope['options'])
@@ -101,7 +109,7 @@ jobs:
                   raise ValueError('Mode inconnu')
               return prepare_resolution(req,ref,docs,ledger,ops)
           result,sha=run_transaction(prepare,**kw)
-          public=public_result(req,result,Ledger.load(read(sha,LEDGER_PATH))) if mode=='general' else None
+          public=public_result(req,result,Ledger.load(read(sha,LEDGER_PATH))) if mode in ('general','fougue','fougue_apply') else None
           operation_id = 'learning-' + envelope['options']['slot_id'] if mode in ('study_hours', 'learning') else req.get('id')
           print(json.dumps(dict(id=operation_id,mode=mode,saved=sha,public_result=public,seconds=round(time.monotonic()-start,2))))
           PY
