@@ -61,6 +61,12 @@ jobs:
               if mode=='learning':
                   from engine.campaign_learning import prepare_learning
                   return prepare_learning(envelope['state'],envelope['start'],envelope['end'],ref,docs,ledger,ops,**envelope['options'])
+              if mode=='learning_apply':
+                  from engine.campaign_learning import prepare_learning_application
+                  return None,prepare_learning_application(req,ref,docs,old_ledger=ledger,old_operations=ops,**envelope['options'])
+              if mode=='study_hours':
+                  from engine.campaign_learning import prepare_study_hours
+                  return None,prepare_study_hours(envelope['state'],envelope['start'],envelope['end'],ref,docs,old_ledger=ledger,old_operations=ops,**envelope['options'])
               if mode=='progression':
                   from engine.campaign_progression import prepare_attested_progression
                   return prepare_attested_progression(req,ref,docs,ledger,ops,**envelope['options'])
