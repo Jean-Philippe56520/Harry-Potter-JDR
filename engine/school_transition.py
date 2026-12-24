@@ -58,6 +58,8 @@ def prepare_annual_transition(records, *, decisions, closure, as_of,
                                       documents=documents, as_of=as_of)
     if updated_documents == documents:
         raise ValueError("Annual transition must update campaign documents")
+    from .persistence import PATHS
+    verify_transition_rosters(records, result, documents[PATHS[0]], updated_documents[PATHS[0]])
     operations = deepcopy(old_operations)
     operations[key] = {"signature": signature({"closure":closure,"decisions":decisions}),
                        "result":result,"applied":True}
@@ -98,6 +100,9 @@ def documented_school_years(text):
 def verify_transition_rosters(records, result, before, after):
     """Cross-check known roster identities without inventing missing pupils."""
     old, new = documented_school_years(before), documented_school_years(after)
+    names = [record["name"].casefold() for record in records.values()]
+    if len(set(names)) != len(names) or not set(old) <= set(names):
+        raise ValueError("Incomplete or duplicate roster identities")
     for key, record in records.items():
         name = record["name"].casefold()
         if name in old and old[name] != record["school_year"]:
