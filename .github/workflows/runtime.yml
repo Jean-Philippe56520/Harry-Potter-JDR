@@ -66,14 +66,19 @@ jobs:
                   if type(req.get('secret')) is not bool or ops[key]['signature']!=signature(req):
                       raise ValueError('Requete non conforme')
                   opt=envelope['options']
+                  if req['secret']:
+                      private=opt.get('private_consequences')
+                      if set(opt)!={'private_consequences'} or not isinstance(private,str) or not private.strip():
+                          raise ValueError('Consequences exclusivement privees requises')
+                      updated=dict(docs)
+                      updated[PATHS[2]]+='\n\n- '+key+' | '+private+'\n'
+                      return None,prepare_application(key,ref,docs,updated,ledger,ops)
                   before,after,note=(opt[k] for k in ('state_before','state_after','consequences'))
                   private=opt.get('private_consequences','')
                   if not all(isinstance(v,str) and v.strip() for v in (before,after,note)) or not isinstance(private,str):
                       raise ValueError('Consequences explicites requises')
                   if before==after or docs[PATHS[0]].count(before)!=1:
                       raise ValueError('Extrait ambigu ou inchange')
-                  if req['secret']:
-                      raise ValueError('Application secrete hors recette publique')
                   updated=dict(docs)
                   updated[PATHS[0]]=docs[PATHS[0]].replace(before,after,1)
                   entry='\n\n- '+key+' | '+note+'\n'
