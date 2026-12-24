@@ -38,7 +38,8 @@
       "index": 3,
       "mention": "Ortie",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "generic_or_missing"
     },
     {
       "potion": "Acné",
@@ -97,7 +98,8 @@
       "index": 0,
       "mention": "Crochets de serpent (ou épine de Sharak)",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "alternative"
     },
     {
       "potion": "Anti-furoncle",
@@ -127,7 +129,9 @@
       "index": 4,
       "mention": "Oignon de Pungous (facultatif)",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "candidate_to_verify",
+      "review_candidate": "Oignon de Pungous"
     },
     {
       "potion": "Anti-furoncle",
@@ -149,7 +153,8 @@
       "index": 1,
       "mention": "Cire",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "generic_or_missing"
     },
     {
       "potion": "Cirassure",
@@ -191,7 +196,8 @@
       "index": 3,
       "mention": "Sécrétions de Bandimon (très diluées)",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "preparation"
     },
     {
       "potion": "Doxicide",
@@ -205,14 +211,16 @@
       "index": 1,
       "mention": "Essence de ciguë",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "preparation"
     },
     {
       "potion": "Doxicide",
       "index": 2,
       "mention": "Essence de ciguë aquatique",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "preparation"
     },
     {
       "potion": "Doxicide",
@@ -240,7 +248,8 @@
       "index": 0,
       "mention": "Algue sèche",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "preparation"
     },
     {
       "potion": "Engrais magiques",
@@ -254,7 +263,8 @@
       "index": 2,
       "mention": "Cervelle de paresseux (ou de macaque)",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "alternative"
     },
     {
       "potion": "Engrais magiques",
@@ -269,7 +279,8 @@
       "index": 4,
       "mention": "Mandragore cuite liquéfiée",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "preparation"
     },
     {
       "potion": "Engrais magiques",
@@ -298,7 +309,8 @@
       "index": 8,
       "mention": "Thorax de libellule grillés en poudre",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "preparation"
     },
     {
       "potion": "Fergus Fungal Budge",
@@ -368,7 +380,8 @@
       "index": 0,
       "mention": "Crochets de serpent (ou épine de Sharak)",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "alternative"
     },
     {
       "potion": "Furoncle",
@@ -398,7 +411,9 @@
       "index": 4,
       "mention": "Oignon de Pungous (facultatif)",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "candidate_to_verify",
+      "review_candidate": "Oignon de Pungous"
     },
     {
       "potion": "Furoncle",
@@ -420,7 +435,8 @@
       "index": 1,
       "mention": "Eau",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "generic_or_missing"
     },
     {
       "potion": "Glue",
@@ -512,7 +528,8 @@
       "index": 4,
       "mention": "Mauve",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "generic_or_missing"
     },
     {
       "potion": "Langue de miel",
@@ -589,14 +606,16 @@
       "index": 4,
       "mention": "Soufre",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "generic_or_missing"
     },
     {
       "potion": "Lumière aveuglante",
       "index": 5,
       "mention": "Phosphore",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "generic_or_missing"
     },
     {
       "potion": "Nettoie-Tout magique",
@@ -624,7 +643,8 @@
       "index": 3,
       "mention": "Sécrétions de Bandimon (très diluée)",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "preparation"
     },
     {
       "potion": "Phéromones",
@@ -652,7 +672,8 @@
       "index": 3,
       "mention": "Mauve",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "generic_or_missing"
     },
     {
       "potion": "Phéromones",
@@ -680,7 +701,8 @@
       "index": 7,
       "mention": "Sécrétions de l’insecte à attirer (spécial)",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "special_or_variable"
     },
     {
       "potion": "Philtre dégonflant",
@@ -701,14 +723,17 @@
       "index": 2,
       "mention": "Ortie",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "generic_or_missing"
     },
     {
       "potion": "Philtre dégonflant",
       "index": 3,
       "mention": "Venin de raie des rivières",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "candidate_to_verify",
+      "review_candidate": "Venin de raie des rivière"
     },
     {
       "potion": "Rejutage",
@@ -828,7 +853,8 @@
       "index": 6,
       "mention": "Fruits/Viande selon l’animal (spécial)",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "alternative"
     },
     {
       "potion": "Baume à bec",
@@ -1025,7 +1051,9 @@
       "index": 1,
       "mention": "Dards de Bilyvig",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "candidate_to_verify",
+      "review_candidate": "Dard de Billywig"
     },
     {
       "potion": "Doigts agiles",
@@ -1069,7 +1097,8 @@
       "index": 2,
       "mention": "Verrues de crapaud violet géant",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "generic_or_missing"
     },
     {
       "potion": "Enflure",
@@ -1424,14 +1453,16 @@
       "index": 2,
       "mention": "Poils de rat",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "generic_or_missing"
     },
     {
       "potion": "Raconfortant",
       "index": 3,
       "mention": "Verrues de crapaud violet géant",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "generic_or_missing"
     },
     {
       "potion": "Regermination",
@@ -1762,7 +1793,9 @@
       "index": 2,
       "mention": "Fèves sopoporifiques",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "candidate_to_verify",
+      "review_candidate": "Fèves sopophoriques"
     },
     {
       "potion": "Brume de Pensine",
@@ -1874,7 +1907,9 @@
       "index": 0,
       "mention": "Galantus Nivalis",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "candidate_to_verify",
+      "review_candidate": "Galanthus Nivalis"
     },
     {
       "potion": "Mémoire",
@@ -2170,7 +2205,8 @@
       "index": 2,
       "mention": "Poivre",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "generic_or_missing"
     },
     {
       "potion": "Potion à priser",
@@ -2254,7 +2290,9 @@
       "index": 2,
       "mention": "Dards Billywig",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "candidate_to_verify",
+      "review_candidate": "Dard de Billywig"
     },
     {
       "potion": "Potion de l’œil-vif",
@@ -2523,7 +2561,9 @@
       "index": 5,
       "mention": "Mauve douche",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "candidate_to_verify",
+      "review_candidate": "Mauve douce"
     },
     {
       "potion": "Vérification",
@@ -2537,7 +2577,8 @@
       "index": 0,
       "mention": "Cire",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "generic_or_missing"
     },
     {
       "potion": "Verni protecteur",
@@ -2559,7 +2600,8 @@
       "index": 3,
       "mention": "Sève de Verni du Japon",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "generic_or_missing"
     },
     {
       "potion": "Aiguise méninges",
@@ -2622,7 +2664,9 @@
       "index": 0,
       "mention": "Carapaces de Ciseburine",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "candidate_to_verify",
+      "review_candidate": "Carapace de Cisburine"
     },
     {
       "potion": "Antidote aux poisons rares",
@@ -2636,7 +2680,9 @@
       "index": 2,
       "mention": "Dars de Billywig",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "candidate_to_verify",
+      "review_candidate": "Dard de Billywig"
     },
     {
       "potion": "Antidote aux poisons rares",
@@ -2764,7 +2810,8 @@
       "index": 6,
       "mention": "Spécial : Sang des deux contractants",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "special_or_variable"
     },
     {
       "potion": "Énergie magique",
@@ -2842,7 +2889,8 @@
       "index": 2,
       "mention": "Filet du diable",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "generic_or_missing"
     },
     {
       "potion": "Gaz étrangleur",
@@ -2877,7 +2925,8 @@
       "index": 2,
       "mention": "Infusion d'armoise",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "preparation"
     },
     {
       "potion": "Occulus",
@@ -2891,7 +2940,8 @@
       "index": 4,
       "mention": "Mandragore cuite liquéfiée",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "preparation"
     },
     {
       "potion": "Philtre d’amour avancé",
@@ -2984,7 +3034,8 @@
       "index": 6,
       "mention": "Spécial : Élément du corps de la personne dont on souhaite prendre l'apparence",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "special_or_variable"
     },
     {
       "potion": "Potion contre la toux",
@@ -3107,7 +3158,8 @@
       "index": 6,
       "mention": "Spécial : des rires",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "special_or_variable"
     },
     {
       "potion": "Poison de mélancolie",
@@ -3188,7 +3240,8 @@
       "index": 0,
       "mention": "Crin de Licorne, Gronian ou d’Abraxan",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "alternative"
     },
     {
       "potion": "Potion Exstimulo",
@@ -3202,7 +3255,9 @@
       "index": 2,
       "mention": "Galantus nivalis",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "candidate_to_verify",
+      "review_candidate": "Galanthus Nivalis"
     },
     {
       "potion": "Potion Exstimulo",
@@ -3245,7 +3300,8 @@
       "index": 1,
       "mention": "Pierre de lune",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "generic_or_missing"
     },
     {
       "potion": "Remède à la Dragoncelle",
@@ -3259,7 +3315,8 @@
       "index": 1,
       "mention": "Cristal de roche en poudre",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "preparation"
     },
     {
       "potion": "Remède à la Dragoncelle",
@@ -3273,7 +3330,8 @@
       "index": 3,
       "mention": "Verrues de crapaud violet géant",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "generic_or_missing"
     },
     {
       "potion": "Sommeil sans rêve",
@@ -3435,7 +3493,8 @@
       "index": 0,
       "mention": "Cire",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "generic_or_missing"
     },
     {
       "potion": "Transfert",
@@ -3631,7 +3690,9 @@
       "index": 4,
       "mention": "Eau de fleuve Lethé",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "candidate_to_verify",
+      "review_candidate": "Eau du fleuve Lethé"
     },
     {
       "potion": "Conscience",
@@ -3687,7 +3748,8 @@
       "index": 1,
       "mention": "Cervelle de crapaud (ou de grenouille)",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "alternative"
     },
     {
       "potion": "Elixir cérébral de Baruffio",
@@ -3730,14 +3792,16 @@
       "index": 3,
       "mention": "Infusion d’armoise (ou d’absinthe)",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "alternative"
     },
     {
       "potion": "Elixir d’Euphorie",
       "index": 4,
       "mention": "Menthe (ou menthe poivrée)",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "alternative"
     },
     {
       "potion": "Essence de dictame",
@@ -3772,7 +3836,8 @@
       "index": 3,
       "mention": "Œil d’insecte",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "special_or_variable"
     },
     {
       "potion": "Essence de folie",
@@ -3928,7 +3993,8 @@
       "index": 2,
       "mention": "Infusion d’armoise (ou d’absinthe)",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "alternative"
     },
     {
       "potion": "Philtre de Mort Vivante",
@@ -3970,7 +4036,8 @@
       "index": 2,
       "mention": "Infusion de vervaine",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "preparation"
     },
     {
       "potion": "Philtre revigorant",
@@ -4330,7 +4397,8 @@
       "index": 0,
       "mention": "Pierre philosophale",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "special_or_variable"
     },
     {
       "potion": "Élixirs éternels",
@@ -4379,7 +4447,8 @@
       "index": 0,
       "mention": "Sel",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "generic_or_missing"
     },
     {
       "potion": "Panacée",
@@ -4477,36 +4546,48 @@
       "index": 3,
       "mention": "Spécial : sort des flammes noires",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "special_or_variable"
     },
     {
       "potion": "Potion de régénération",
       "index": 0,
       "mention": "Chair d’un serviteur",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "special_or_variable"
     },
     {
       "potion": "Potion de régénération",
       "index": 1,
       "mention": "Os du père",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "special_or_variable"
     },
     {
       "potion": "Potion de régénération",
       "index": 2,
       "mention": "Sang d’un ennemi",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "special_or_variable"
     },
     {
       "potion": "Recherches en potions",
       "index": 0,
       "mention": "Variable",
       "status": "unresolved",
-      "ingredient": null
+      "ingredient": null,
+      "review_category": "special_or_variable"
     }
   ],
-  "lexical_review": "Contrôle textuel des intitulés du catalogue, distinct du contrôle visuel et des associations par potion. Aucun usage moteur."
+  "lexical_review": "Contrôle textuel des intitulés du catalogue, distinct du contrôle visuel et des associations par potion. Aucun usage moteur.",
+  "unresolved_review_counts": {
+    "generic_or_missing": 19,
+    "alternative": 9,
+    "candidate_to_verify": 12,
+    "preparation": 11,
+    "special_or_variable": 11
+  }
 }
