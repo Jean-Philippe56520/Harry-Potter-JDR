@@ -15,3 +15,10 @@ def eternal_malus(level):
     if type(level) is not int or level < 1:
         raise ValueError("Niveau entier positif requis")
     return -20 * level
+
+
+def perfect_variable(count, sides, offset=0):
+    """Maximum d'une expression additive NdM+K, meme pour un effet negatif."""
+    if any(type(v) is not int for v in (count, sides, offset)) or count < 1 or sides < 1:
+        raise ValueError("Expression de des invalide")
+    return count * sides + offset
