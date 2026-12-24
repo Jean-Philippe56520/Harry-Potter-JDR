@@ -6329,6 +6329,637 @@
         "invisibility_persists_attacking": true,
         "skin_clothing_armor": "1-3"
       }
+    },
+    {
+      "name": "Troll des montagnes",
+      "pages": [
+        103,
+        104
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "4d6+14",
+        "CON": "4d6+6",
+        "TAI": "4d6+14",
+        "PER": "3d6+5",
+        "DEX": "2d6+6",
+        "INT": "1d6",
+        "APP": "1d6",
+        "POU": "1d6+2"
+      },
+      "movement": 17,
+      "hp_reference": "24",
+      "attacks": [
+        {
+          "name": "Gourdin",
+          "chance": 50,
+          "damage": "3d6"
+        },
+        {
+          "name": "Armes de jet",
+          "chance": 45,
+          "damage": "variable"
+        }
+      ],
+      "armor_reduction": 4,
+      "skills": {
+        "Acrobatie": 50,
+        "Athlétisme": 50,
+        "Discrétion": 60,
+        "Esquive": 45,
+        "Orientation": 35,
+        "Survie": 25,
+        "Vigilance": 50
+      },
+      "abilities": {
+        "strength_bonus": 6,
+        "strength_duration_minutes": "POU",
+        "rest_required_hours": 1,
+        "strength_uses_day": 3,
+        "improvised_weapon_no_penalty": true,
+        "rotation_attack_multiple_targets": true,
+        "endurance": true,
+        "regeneration_hp_day": 3,
+        "rest_multiplier": 3,
+        "rudimentary_language": true,
+        "smell_detection_easier": 1,
+        "trample_damage": "2d6+2"
+      }
+    },
+    {
+      "name": "Troll des forêts",
+      "pages": [
+        104,
+        105
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "4d6+10",
+        "CON": "4d6+4",
+        "TAI": "4d6+10",
+        "PER": "3d6+6",
+        "DEX": "2d6+7",
+        "INT": "1d6",
+        "APP": "1d6",
+        "POU": "1d6+2"
+      },
+      "movement": 17,
+      "hp_reference": "21",
+      "attacks": [
+        {
+          "name": "Gourdin",
+          "chance": 50,
+          "damage": "3d6"
+        },
+        {
+          "name": "Armes de jet",
+          "chance": 45,
+          "damage": "variable"
+        }
+      ],
+      "armor_reduction": 4,
+      "skills": {
+        "Acrobatie": 50,
+        "Athlétisme": 50,
+        "Discrétion": 60,
+        "Esquive": 40,
+        "Orientation": 30,
+        "Survie": 30,
+        "Vigilance": 40
+      },
+      "abilities": {
+        "strength_bonus": 6,
+        "strength_duration_minutes": "POU",
+        "rest_required_hours": 1,
+        "strength_uses_day": 3,
+        "improvised_weapon_no_penalty": true,
+        "rotation_attack_multiple_targets": true,
+        "endurance": true,
+        "regeneration_hp_day": 3,
+        "rest_multiplier": 3,
+        "rudimentary_language": true,
+        "smell_detection_easier": 1,
+        "trample_damage": "2d6+1",
+        "stationary_vegetation_stealth_bonus": 20
+      }
+    },
+    {
+      "name": "Troll des rivières",
+      "pages": [
+        105,
+        106
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "4d6+9",
+        "CON": "4d6+5",
+        "TAI": "4d6+8",
+        "PER": "3d6+7",
+        "DEX": "2d6+8",
+        "INT": "1d6+1",
+        "APP": "1d6",
+        "POU": "1d6+2"
+      },
+      "movement": 16,
+      "hp_reference": "20-21",
+      "attacks": [
+        {
+          "name": "Gourdin",
+          "chance": 50,
+          "damage": "3d6"
+        },
+        {
+          "name": "Armes de jet",
+          "chance": 45,
+          "damage": "variable"
+        }
+      ],
+      "armor_reduction": 4,
+      "skills": {
+        "Acrobatie": 55,
+        "Athlétisme": 50,
+        "Discrétion": 60,
+        "Esquive": 40,
+        "Orientation": 30,
+        "Survie": 30,
+        "Vigilance": 40
+      },
+      "abilities": {
+        "strength_bonus": 6,
+        "strength_duration_minutes": "POU",
+        "rest_required_hours": 1,
+        "strength_uses_day": 3,
+        "improvised_weapon_no_penalty": true,
+        "rotation_attack_multiple_targets": true,
+        "endurance": true,
+        "regeneration_hp_day": 3,
+        "rest_multiplier": 3,
+        "rudimentary_language": true,
+        "smell_detection_easier": 1,
+        "trample_damage": "2d6+1",
+        "swimming_bonus": 10
+      }
+    },
+    {
+      "name": "Vampirmite",
+      "pages": [
+        106
+      ],
+      "classification": 2,
+      "characteristics": {
+        "FOR": "1d4",
+        "CON": "1d6",
+        "TAI": "1",
+        "PER": "2d6",
+        "DEX": "3d6+2",
+        "INT": "1",
+        "APP": "2d6",
+        "POU": "1d6"
+      },
+      "movement": 6,
+      "hp_reference": "2-3",
+      "attacks": [
+        {
+          "name": "Dards",
+          "chance": 15,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 1,
+      "skills": {
+        "Acrobatie": 60,
+        "Athlétisme": 25,
+        "Discrétion": 80,
+        "Esquive": 50,
+        "Orientation": 25,
+        "Survie": 20,
+        "Vigilance": 20,
+        "Voler": 45
+      },
+      "abilities": {
+        "nectar_healing_hp": "1-3",
+        "source_note": "Moyenne FOR imprimée 2–4."
+      }
+    },
+    {
+      "name": "Veaudelune",
+      "pages": [
+        107
+      ],
+      "classification": 2,
+      "characteristics": {
+        "FOR": "3d6+2",
+        "CON": "2d6+3",
+        "TAI": "3d6+4",
+        "PER": "3d6+6",
+        "DEX": "3d6+4",
+        "INT": "2d4",
+        "APP": "2d6+1",
+        "POU": "3d6+2"
+      },
+      "movement": 10,
+      "hp_reference": "12-13",
+      "attacks": [
+        {
+          "name": "Sabots",
+          "chance": 5,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 55,
+        "Athlétisme": 35,
+        "Discrétion": 70,
+        "Esquive": 45,
+        "Orientation": 35,
+        "Survie": 20,
+        "Vigilance": 60,
+        "Danse": 55
+      },
+      "abilities": {
+        "full_moon_dance": true,
+        "lunar_per_multiplier": 4
+      }
+    },
+    {
+      "name": "Ver luisant",
+      "pages": [
+        107
+      ],
+      "classification": 1,
+      "characteristics": {
+        "FOR": "1d4",
+        "CON": "1",
+        "TAI": "1",
+        "PER": "2d6",
+        "DEX": "4d6",
+        "INT": "1d4+1",
+        "APP": "2d6",
+        "POU": "1d6+2"
+      },
+      "movement": 5,
+      "hp_reference": "1",
+      "attacks": [],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 60,
+        "Athlétisme": 20,
+        "Discrétion": 40,
+        "Esquive": 60,
+        "Orientation": 50,
+        "Survie": 25,
+        "Vigilance": 25,
+        "Voler": 60
+      },
+      "abilities": {
+        "light_radius_m": 3,
+        "diffuse_additional_m": 1.5,
+        "flashing_light": true
+      }
+    },
+    {
+      "name": "Verlieu",
+      "pages": [
+        108
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "1d4-1",
+        "CON": "1",
+        "TAI": "1",
+        "PER": "2d6",
+        "DEX": "4d6",
+        "INT": "1",
+        "APP": "1d6",
+        "POU": "1d4"
+      },
+      "movement": 2,
+      "hp_reference": "1",
+      "attacks": [],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 35,
+        "Athlétisme": 15,
+        "Discrétion": 40,
+        "Esquive": 25,
+        "Orientation": 15,
+        "Survie": 10,
+        "Vigilance": 20
+      },
+      "abilities": {
+        "venom_damage": "1d4+1",
+        "venom_virulence": 17,
+        "suffocation_delay_rounds": 2,
+        "source_note": "FOR peut donner 0 selon formule; moyenne imprimée 1–2."
+      }
+    },
+    {
+      "name": "Veracrasse",
+      "pages": [
+        108
+      ],
+      "classification": 1,
+      "characteristics": {
+        "FOR": "1d4",
+        "CON": "1d4",
+        "TAI": "1",
+        "PER": "1d6",
+        "DEX": "1d6",
+        "INT": "1",
+        "APP": "1d4",
+        "POU": "1d4-1"
+      },
+      "movement": 2,
+      "hp_reference": "2-3",
+      "attacks": [],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 15,
+        "Athlétisme": 5,
+        "Discrétion": 10,
+        "Esquive": 5,
+        "Orientation": 5,
+        "Survie": 5,
+        "Vigilance": 10
+      },
+      "abilities": {
+        "secretion_harmless_to_animals": true,
+        "source_note": "PV imprimés conservés; POU formule peut donner 0."
+      }
+    },
+    {
+      "name": "Vivet doré",
+      "pages": [
+        109
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "1d4",
+        "CON": "1d6",
+        "TAI": "1",
+        "PER": "3d6+3",
+        "DEX": "4d6+6",
+        "INT": "1d4",
+        "APP": "2d6+3",
+        "POU": "2d6"
+      },
+      "movement": 12,
+      "hp_reference": "1",
+      "attacks": [],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 65,
+        "Athlétisme": 35,
+        "Discrétion": 40,
+        "Esquive": 55,
+        "Orientation": 25,
+        "Survie": 15,
+        "Vigilance": 50,
+        "Voler": 90
+      },
+      "abilities": {
+        "protected_species": true,
+        "acrobatics_flight": true,
+        "source_note": "Classification liée à la protection; PV imprimés 1."
+      }
+    },
+    {
+      "name": "Vouivre",
+      "pages": [
+        109,
+        110
+      ],
+      "classification": 5,
+      "characteristics": {
+        "FOR": "4d6+15",
+        "CON": "4d6+10",
+        "TAI": "2d6+10",
+        "PER": "2d6+10",
+        "DEX": "4d6+1",
+        "INT": "3d6+5",
+        "APP": "3d6+8",
+        "POU": "3d6+12"
+      },
+      "movement": 20,
+      "hp_reference": "34-35",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 50,
+          "damage": "4d6"
+        },
+        {
+          "name": "Griffes",
+          "chance": 50,
+          "damage": "3d6"
+        },
+        {
+          "name": "Souffle",
+          "chance": 60,
+          "damage": "6d6"
+        }
+      ],
+      "armor_reduction": 7,
+      "skills": {
+        "Acrobatie": 40,
+        "Athlétisme": 70,
+        "Discrétion": 10,
+        "Esquive": 50,
+        "Orientation": 40,
+        "Survie": 60,
+        "Vigilance": 65,
+        "Voler": 70
+      },
+      "abilities": {
+        "prehensile_tail": true,
+        "inflated_size_multiplier": 2,
+        "inflated_hp_multiplier": 1.25,
+        "regeneration_hp_day": 2,
+        "rest_multiplier": 2,
+        "spell_failure_percent": 50,
+        "spell_effect_multiplier": 0.5,
+        "eye_spell_exception": true,
+        "permanent_spell_duration": "minutes",
+        "breath_length_m": 15,
+        "breath_radius_m": 6,
+        "ignite_pou_multiplier": 2,
+        "burning_damage_round": "1d6+1",
+        "venom_incubation_rounds": 3,
+        "venom_damage_hour": "1d4",
+        "venom_virulence": "14-20",
+        "source_note": "PV imprimés 34–35 malgré CON/TAI."
+      }
+    },
+    {
+      "name": "Womatou",
+      "pages": [
+        110,
+        111
+      ],
+      "classification": 5,
+      "characteristics": {
+        "FOR": "3d6+9",
+        "CON": "3d6+5",
+        "TAI": "5d6+6",
+        "PER": "3d6+5",
+        "DEX": "3d6+6",
+        "INT": "3d6+5",
+        "APP": "3d6+5",
+        "POU": "3d6+6"
+      },
+      "movement": 18,
+      "hp_reference": "19-20",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 60,
+          "damage": "3d6"
+        },
+        {
+          "name": "Griffes",
+          "chance": 60,
+          "damage": "2d6"
+        }
+      ],
+      "armor_reduction": 2,
+      "skills": {
+        "Acrobatie": 70,
+        "Athlétisme": 70,
+        "Discrétion": 60,
+        "Esquive": 40,
+        "Orientation": 45,
+        "Survie": 55,
+        "Vigilance": 60
+      },
+      "abilities": {
+        "minimum_claw_attacks_round": 4,
+        "jump_m": 12,
+        "athletics_auto": [
+          "normal",
+          "moyen"
+        ],
+        "athletics_difficult_as": "moyen",
+        "speed_multiplier": 2,
+        "speed_duration_rounds": "1d4+1",
+        "regeneration_hp_day": 1,
+        "rest_multiplier": 2,
+        "hypnosis_pou_multiplier": 1,
+        "hypnosis_immunity_hours": 1,
+        "legilimency_pou_multiplier": 4,
+        "legilimency_defense": "Occlumentie",
+        "memory_modification": true,
+        "spell_failure_percent": 25,
+        "spell_effect_multiplier": 0.5,
+        "permanent_spell_duration": "minutes"
+      }
+    },
+    {
+      "name": "Yéti",
+      "pages": [
+        111,
+        112
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "4d6+9",
+        "CON": "4d6+10",
+        "TAI": "4d6+9",
+        "PER": "3d6+5",
+        "DEX": "2d6+8",
+        "INT": "1d6+1",
+        "APP": "1d6",
+        "POU": "1d6+2"
+      },
+      "movement": 16,
+      "hp_reference": "23-24",
+      "attacks": [
+        {
+          "name": "Morsure/Griffes",
+          "chance": 50,
+          "damage": "3d6"
+        }
+      ],
+      "armor_reduction": 3,
+      "skills": {
+        "Acrobatie": 55,
+        "Athlétisme": 60,
+        "Discrétion": 50,
+        "Esquive": 40,
+        "Orientation": 40,
+        "Survie": 40,
+        "Vigilance": 40
+      },
+      "abilities": {
+        "bestiality_pou_multiplier": 1,
+        "snow_stealth_bonus": 20,
+        "snowstorm_moving_camouflage": true,
+        "fire_damage_multiplier": 2,
+        "cold_immunity": true,
+        "regeneration_hp_day": 2,
+        "rest_multiplier": 2,
+        "trample_damage": "2d6+1",
+        "endurance": true
+      }
+    },
+    {
+      "name": "Zouwu",
+      "pages": [
+        112,
+        113
+      ],
+      "classification": "1-3",
+      "characteristics": {
+        "FOR": "3d6+6",
+        "CON": "3d6+5",
+        "TAI": "5d6+4",
+        "PER": "2d6+8",
+        "DEX": "2d6+8",
+        "INT": "2d4",
+        "APP": "2d6+6",
+        "POU": "3d6+7"
+      },
+      "movement": 18,
+      "hp_reference": "20-21",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 35,
+          "damage": "3d6"
+        },
+        {
+          "name": "Griffes",
+          "chance": 25,
+          "damage": "2d6"
+        }
+      ],
+      "armor_reduction": 4,
+      "skills": {
+        "Acrobatie": 55,
+        "Athlétisme": 70,
+        "Discrétion": 60,
+        "Esquive": 45,
+        "Orientation": 40,
+        "Survie": 45,
+        "Vigilance": 60,
+        "Fouille": 50
+      },
+      "abilities": {
+        "nonlethal_defense": true,
+        "travel_miles_day": 1000,
+        "passengers": true,
+        "strength_bonus": "2d4+2",
+        "strength_duration_hours": 1,
+        "endurance": true,
+        "regeneration_hp_day": 1,
+        "rest_multiplier": 2,
+        "intimidation_critical_range": "001-010",
+        "spell_failure_percent": 75,
+        "spell_failure_printed_range": "025–000",
+        "permanent_spell_duration": "minutes",
+        "toy_weakness": true,
+        "source_note": "Moyennes FOR/PER/DEX divergentes; intervalle résistance 025–000."
+      }
     }
   ]
 }
