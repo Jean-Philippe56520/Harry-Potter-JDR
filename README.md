@@ -450,3 +450,11 @@ Lot 2 : introduction potions p81–82 (PDF88–89) vérifiée visuellement et in
 ## Point de reprise prioritaire — 24/12/2026
 
 Lot 1 : raccord prodiges validé par CI 51582188069 ; exhaustivité du chargement actif à vérifier au lot 4. Lot 2 en cours : index arbitrages (31 cas bestiaire, 11 autres domaines), introduction potions p81–82 indexée, 139 recettes conservées, 144 prix déjà structurés. Dernier commit de données dc44b3461c2b9695c7cf2fa8d4f2237f49256eb3 ; CI [[51582657117,"completed","success"]]. Prochain Go : contrôler les prix/devises et lacunes contre les PDF officiels, sans reconstruire les catalogues, puis comparer intégralement rev40 aux candidats structurés (lot 3). Ensuite interface MJ et sauvegarde réelle (4), recette isolée (5), arbitrages interactifs (6), audit et validation explicite (7). Lire README et vérifier HEAD/CI à chaque reprise ; produire des modifications vérifiables plutôt que répéter les audits. GPT narrateur/MJ, Python mécaniques et persistance. Aucun changement de fiction, aucun tirage historique, aucune reprise du jeu avant validation explicite. Rev40 autoritative.
+
+## Point de reprise prioritaire — 24/12/2026
+
+- Lot 1 : raccord mécanique prodiges terminé, CI 51582188069 réussie ; exhaustivité du registre actif et recette réelle reportées aux lots 4–5.
+- Lot 2 en cours : index arbitrages créé (31 cas bestiaire, 11 autres domaines), CI 51582446041 réussie ; introduction potions p81–82 indexée, commit dc44b3461c2b9695c7cf2fa8d4f2237f49256eb3, CI [[51582657117,"completed","success"]].
+- Prochain Go : contrôler les 144 prix et devises existants contre les pages imprimées 218–220 (PDF225–227), corriger uniquement les écarts attestés, puis clôturer le contrôle ciblé des référentiels en distinguant les lacunes non bloquantes à consulter à l'usage.
+- Ensuite : lot 3 comparaison sémantique rev40 et candidats ; lot 4 interface MJ et sauvegarde réelle ; lot 5 recette isolée ; lot 6 arbitrages interactifs ; lot 7 audit final et validation explicite.
+- Lire ce README à chaque reprise, travailler directement sur main, vérifier écritures et CI. Aucun tirage historique, changement de fiction ou activation de la révision 40. PDF officiels en Bibliothèque ChatGPT. GPT MJ, Python mécaniques et persistance. Ne pas reprendre le jeu avant validation explicite.
