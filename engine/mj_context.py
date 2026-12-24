@@ -3,6 +3,8 @@ import re
 from .campaign_snapshot import load_snapshot
 from .persistence import PATHS
 
+SCENARIOS = {2: "campaign/10_SCENARIO_AMULETTE.md", 3: "campaign/11_SCENARIO_CALICE.md", 4: "campaign/12_SCENARIO_SPECTRES.md"}
+
 CONTEXT_PATHS = (
     "campaign/00_INDEX.md",
     "campaign/01_INSTRUCTIONS_PROJET.md",
@@ -20,10 +22,14 @@ def load_mj_context(sha, read):
     revisions = re.findall(r"révision de continuité (\d+)", state.splitlines()[1] if len(state.splitlines()) > 1 else "")
     if len(revisions) != 1 or "STATUT : ACTIF" not in state.splitlines()[1]:
         raise ValueError("Active revision not established")
-    context = {path: read(path, sha) for path in CONTEXT_PATHS}
+    annual = re.search(r"scénario annuel (\d+)", state.splitlines()[1])
+    if not annual or int(annual.group(1)) not in SCENARIOS:
+        raise ValueError("Active scenario not established")
+    scenario = SCENARIOS[int(annual.group(1))]
+    context = {path: read(path, sha) for path in (*CONTEXT_PATHS, scenario)}
     if any(not isinstance(v, str) or not v.strip() for v in context.values()):
         raise ValueError("Incomplete MJ context")
-    return {"sha": sha, "revision": int(revisions[0]), "sources": context,
+    return {"sha": sha, "revision": int(revisions[0]), "sources": context, "scenario": scenario,
             "documents": documents, "ledger": ledger, "operations": operations}
 
 def player_checkpoint(context):

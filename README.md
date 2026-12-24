@@ -483,3 +483,6 @@ Consolidation documentaire du lot 3 : [LOT_3_CLOSURE.md](LOT_3_CLOSURE.md). Rés
 ## Lot 4A — chargement MJ (24/12/2026)
 
 Ajout de engine/mj_context.py et tests/test_mj_context.py : lecture des documents de base et transactionnels au même SHA, contrôle du statut actif et de la révision, aucun candidat activé, checkpoint joueur minimal. CI à vérifier. Prochain Go : 4B, registre PNJ actif (aucun fichier npc_records actuellement présent), provenance et ambiguïtés ; puis 4C–4E. Le scénario actif doit encore être raccordé. Rev40 inchangée.
+
+## Lots 4A–4B — raccord documentaire (24/12/2026)
+4A : scénario annuel sélectionné depuis l'en-tête actif, chargé au même SHA, test de source manquante ajouté. 4B : index privé documentaire de 57 identités, citations vérifiées dans 05/09, blobs enregistrés, identifiants distincts. Les 57 profondeurs sont non établies : aucune activation mécanique ni attribution arbitraire de profondeur. Le registre runtime et son exhaustivité restent à finaliser après qualification des profils, sans inventer de valeurs. CI non vérifiée. Rev40 inchangée.

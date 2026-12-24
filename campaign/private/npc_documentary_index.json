@@ -1,0 +1,1922 @@
+{
+  "schema_version": 1,
+  "status": "documentary_index_not_runtime",
+  "revision": 40,
+  "source_blobs": {
+    "campaign/05_ETAT_ACTUEL.md": "9167e9db2c182c458561d9417a22c5caeef4db73",
+    "campaign/09_CHRONIQUE_MJ.md": "b6d57b569e2b3c1becf9902ffe23b9286984812f"
+  },
+  "records": [
+    {
+      "id": "victoria_burke",
+      "name": "Victoria Burke",
+      "depth": null,
+      "facts": {
+        "school_year": {
+          "value": 7,
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Victoria Burke | 7e | Préfète | Autorité officielle sous Rogue |"
+          }
+        },
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Victoria Burke | 7e | Préfète | Autorité officielle sous Rogue |"
+          }
+        },
+        "rank": {
+          "value": "Préfète",
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Victoria Burke | 7e | Préfète | Autorité officielle sous Rogue |"
+          }
+        }
+      }
+    },
+    {
+      "id": "marcus_avery",
+      "name": "Marcus Avery",
+      "depth": null,
+      "facts": {
+        "school_year": {
+          "value": 7,
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Marcus Avery | 7e | Préfet | Autorité officielle sous Rogue |"
+          }
+        },
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Marcus Avery | 7e | Préfet | Autorité officielle sous Rogue |"
+          }
+        },
+        "rank": {
+          "value": "Préfet",
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Marcus Avery | 7e | Préfet | Autorité officielle sous Rogue |"
+          }
+        }
+      }
+    },
+    {
+      "id": "taliesin_warrington",
+      "name": "Taliesin Warrington",
+      "depth": null,
+      "facts": {
+        "school_year": {
+          "value": 7,
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Taliesin Warrington | 7e | Primus (unique) | Conseil et coordination interne |"
+          }
+        },
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Taliesin Warrington | 7e | Primus (unique) | Conseil et coordination interne |"
+          }
+        },
+        "rank": {
+          "value": "Primus (unique)",
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Taliesin Warrington | 7e | Primus (unique) | Conseil et coordination interne |"
+          }
+        },
+        "mj_continuity_1376": {
+          "value": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur."
+          }
+        },
+        "position:lucius_promotion": {
+          "value": "Favorable au retour de Lucius parmi les Émérites ; décision non acquise.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "- Réforme : Davenant, Farrow, Sykes et Rookwood soutiennent le texte au 4 octobre ; Greengrass reste à consulter par Davenant. Aucune adoption. Excellence individuelle, concours et défis, abandon du barème fixe, devoir ordinaire sans mérite automatique. Taliesin favorable au retour de Lucius parmi les Émérites après entretiens des 3 et 4 octobre ; décision et répartition attendues le 5 octobre. Davenant doit présenter les candidatures de Phaedra, Flint et Tristan ; marques proposées non créditées, promotions non acquises. Derniers comptes historiques évoqués : Phaedra 13, Flint 3, Tristan 4 ; totaux courants inconnus. Edmund ou Cassandre évoqués comme autres rattachements possibles, aucun changement."
+          }
+        }
+      }
+    },
+    {
+      "id": "alistair_davenant",
+      "name": "Alistair Davenant",
+      "depth": null,
+      "facts": {
+        "school_year": {
+          "value": 7,
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Alistair Davenant | 7e | Émérite | Supérieur direct de Lucius ; diplomatie, influence/coopération intermaisons ; à la réunion |"
+          }
+        },
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Alistair Davenant | 7e | Émérite | Supérieur direct de Lucius ; diplomatie, influence/coopération intermaisons ; à la réunion |"
+          }
+        },
+        "rank": {
+          "value": "Émérite",
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Alistair Davenant | 7e | Émérite | Supérieur direct de Lucius ; diplomatie, influence/coopération intermaisons ; à la réunion |"
+          }
+        },
+        "mj_continuity_1375": {
+          "value": "- Occasion hebdomadaire S du 2 octobre clôturée par désescalade de Flint au déjeuner du 3, aucun point perdu. Bevis Trask ensuite neutralisé et menacé par Lucius en salle commune ; libéré sans blessure constatée. Témoins Flint, Phaedra, Dorian et Catrin (partie avant la fin) ; suites éventuelles non établies, respecter leurs profils et savoirs. Alistair prévenu ; aucune sanction ni réaction de Calista acquise.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Occasion hebdomadaire S du 2 octobre clôturée par désescalade de Flint au déjeuner du 3, aucun point perdu. Bevis Trask ensuite neutralisé et menacé par Lucius en salle commune ; libéré sans blessure constatée. Témoins Flint, Phaedra, Dorian et Catrin (partie avant la fin) ; suites éventuelles non établies, respecter leurs profils et savoirs. Alistair prévenu ; aucune sanction ni réaction de Calista acquise."
+          }
+        },
+        "mj_continuity_1376": {
+          "value": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur."
+          }
+        },
+        "position:house_reform": {
+          "value": "Soutient le texte de réforme ; adoption non acquise.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "- Réforme : Davenant, Farrow, Sykes et Rookwood soutiennent le texte au 4 octobre ; Greengrass reste à consulter par Davenant. Aucune adoption. Excellence individuelle, concours et défis, abandon du barème fixe, devoir ordinaire sans mérite automatique. Taliesin favorable au retour de Lucius parmi les Émérites après entretiens des 3 et 4 octobre ; décision et répartition attendues le 5 octobre. Davenant doit présenter les candidatures de Phaedra, Flint et Tristan ; marques proposées non créditées, promotions non acquises. Derniers comptes historiques évoqués : Phaedra 13, Flint 3, Tristan 4 ; totaux courants inconnus. Edmund ou Cassandre évoqués comme autres rattachements possibles, aucun changement."
+          }
+        },
+        "objective:consultation": {
+          "value": "Doit consulter Greengrass au sujet de la réforme.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "- Réforme : Davenant, Farrow, Sykes et Rookwood soutiennent le texte au 4 octobre ; Greengrass reste à consulter par Davenant. Aucune adoption. Excellence individuelle, concours et défis, abandon du barème fixe, devoir ordinaire sans mérite automatique. Taliesin favorable au retour de Lucius parmi les Émérites après entretiens des 3 et 4 octobre ; décision et répartition attendues le 5 octobre. Davenant doit présenter les candidatures de Phaedra, Flint et Tristan ; marques proposées non créditées, promotions non acquises. Derniers comptes historiques évoqués : Phaedra 13, Flint 3, Tristan 4 ; totaux courants inconnus. Edmund ou Cassandre évoqués comme autres rattachements possibles, aucun changement."
+          }
+        },
+        "objective:candidatures": {
+          "value": "Doit présenter les candidatures de Phaedra, Flint et Tristan ; promotions non acquises.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "- Réforme : Davenant, Farrow, Sykes et Rookwood soutiennent le texte au 4 octobre ; Greengrass reste à consulter par Davenant. Aucune adoption. Excellence individuelle, concours et défis, abandon du barème fixe, devoir ordinaire sans mérite automatique. Taliesin favorable au retour de Lucius parmi les Émérites après entretiens des 3 et 4 octobre ; décision et répartition attendues le 5 octobre. Davenant doit présenter les candidatures de Phaedra, Flint et Tristan ; marques proposées non créditées, promotions non acquises. Derniers comptes historiques évoqués : Phaedra 13, Flint 3, Tristan 4 ; totaux courants inconnus. Edmund ou Cassandre évoqués comme autres rattachements possibles, aucun changement."
+          }
+        }
+      }
+    },
+    {
+      "id": "delyth_rookwood",
+      "name": "Delyth Rookwood",
+      "depth": null,
+      "facts": {
+        "school_year": {
+          "value": 7,
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Delyth Rookwood | 7e | Émérite | Potions médicinales ; soutient la réforme |"
+          }
+        },
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Delyth Rookwood | 7e | Émérite | Potions médicinales ; soutient la réforme |"
+          }
+        },
+        "rank": {
+          "value": "Émérite",
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Delyth Rookwood | 7e | Émérite | Potions médicinales ; soutient la réforme |"
+          }
+        },
+        "mj_continuity_1376": {
+          "value": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur."
+          }
+        },
+        "position:house_reform": {
+          "value": "Soutient le texte de réforme au 4 octobre ; adoption non acquise.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "- Réforme : Davenant, Farrow, Sykes et Rookwood soutiennent le texte au 4 octobre ; Greengrass reste à consulter par Davenant. Aucune adoption. Excellence individuelle, concours et défis, abandon du barème fixe, devoir ordinaire sans mérite automatique. Taliesin favorable au retour de Lucius parmi les Émérites après entretiens des 3 et 4 octobre ; décision et répartition attendues le 5 octobre. Davenant doit présenter les candidatures de Phaedra, Flint et Tristan ; marques proposées non créditées, promotions non acquises. Derniers comptes historiques évoqués : Phaedra 13, Flint 3, Tristan 4 ; totaux courants inconnus. Edmund ou Cassandre évoqués comme autres rattachements possibles, aucun changement."
+          }
+        }
+      }
+    },
+    {
+      "id": "calista_farrow",
+      "name": "Calista Farrow",
+      "depth": null,
+      "facts": {
+        "school_year": {
+          "value": 6,
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Calista Farrow | 6e | Émérite | Organisation et excellence scolaire ; à la réunion |"
+          }
+        },
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Calista Farrow | 6e | Émérite | Organisation et excellence scolaire ; à la réunion |"
+          }
+        },
+        "rank": {
+          "value": "Émérite",
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Calista Farrow | 6e | Émérite | Organisation et excellence scolaire ; à la réunion |"
+          }
+        },
+        "mj_continuity_1375": {
+          "value": "- Occasion hebdomadaire S du 2 octobre clôturée par désescalade de Flint au déjeuner du 3, aucun point perdu. Bevis Trask ensuite neutralisé et menacé par Lucius en salle commune ; libéré sans blessure constatée. Témoins Flint, Phaedra, Dorian et Catrin (partie avant la fin) ; suites éventuelles non établies, respecter leurs profils et savoirs. Alistair prévenu ; aucune sanction ni réaction de Calista acquise.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Occasion hebdomadaire S du 2 octobre clôturée par désescalade de Flint au déjeuner du 3, aucun point perdu. Bevis Trask ensuite neutralisé et menacé par Lucius en salle commune ; libéré sans blessure constatée. Témoins Flint, Phaedra, Dorian et Catrin (partie avant la fin) ; suites éventuelles non établies, respecter leurs profils et savoirs. Alistair prévenu ; aucune sanction ni réaction de Calista acquise."
+          }
+        },
+        "position:house_reform": {
+          "value": "Soutient le texte de réforme au 4 octobre ; adoption non acquise.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "- Réforme : Davenant, Farrow, Sykes et Rookwood soutiennent le texte au 4 octobre ; Greengrass reste à consulter par Davenant. Aucune adoption. Excellence individuelle, concours et défis, abandon du barème fixe, devoir ordinaire sans mérite automatique. Taliesin favorable au retour de Lucius parmi les Émérites après entretiens des 3 et 4 octobre ; décision et répartition attendues le 5 octobre. Davenant doit présenter les candidatures de Phaedra, Flint et Tristan ; marques proposées non créditées, promotions non acquises. Derniers comptes historiques évoqués : Phaedra 13, Flint 3, Tristan 4 ; totaux courants inconnus. Edmund ou Cassandre évoqués comme autres rattachements possibles, aucun changement."
+          }
+        }
+      }
+    },
+    {
+      "id": "lionel_sykes",
+      "name": "Lionel Sykes",
+      "depth": null,
+      "facts": {
+        "school_year": {
+          "value": 6,
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Lionel Sykes | 6e | Émérite | Duels et entraînement ; à la réunion |"
+          }
+        },
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Lionel Sykes | 6e | Émérite | Duels et entraînement ; à la réunion |"
+          }
+        },
+        "rank": {
+          "value": "Émérite",
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Lionel Sykes | 6e | Émérite | Duels et entraînement ; à la réunion |"
+          }
+        },
+        "position:house_reform": {
+          "value": "Soutient le texte de réforme au 4 octobre ; adoption non acquise.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "- Réforme : Davenant, Farrow, Sykes et Rookwood soutiennent le texte au 4 octobre ; Greengrass reste à consulter par Davenant. Aucune adoption. Excellence individuelle, concours et défis, abandon du barème fixe, devoir ordinaire sans mérite automatique. Taliesin favorable au retour de Lucius parmi les Émérites après entretiens des 3 et 4 octobre ; décision et répartition attendues le 5 octobre. Davenant doit présenter les candidatures de Phaedra, Flint et Tristan ; marques proposées non créditées, promotions non acquises. Derniers comptes historiques évoqués : Phaedra 13, Flint 3, Tristan 4 ; totaux courants inconnus. Edmund ou Cassandre évoqués comme autres rattachements possibles, aucun changement."
+          }
+        }
+      }
+    },
+    {
+      "id": "alistair_greengrass",
+      "name": "Alistair Greengrass",
+      "depth": null,
+      "facts": {
+        "school_year": {
+          "value": 5,
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Alistair Greengrass | 5e | Émérite | Enchantements avancés ; à solliciter |"
+          }
+        },
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Alistair Greengrass | 5e | Émérite | Enchantements avancés ; à solliciter |"
+          }
+        },
+        "rank": {
+          "value": "Émérite",
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Alistair Greengrass | 5e | Émérite | Enchantements avancés ; à solliciter |"
+          }
+        },
+        "mj_continuity_1376": {
+          "value": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur."
+          }
+        }
+      }
+    },
+    {
+      "id": "phaedra_goyle",
+      "name": "Phaedra Goyle",
+      "depth": null,
+      "facts": {
+        "school_year": {
+          "value": 5,
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Phaedra Goyle | 5e | Aspirante | Sous Lucius ; entraînements du groupe |"
+          }
+        },
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Phaedra Goyle | 5e | Aspirante | Sous Lucius ; entraînements du groupe |"
+          }
+        },
+        "rank": {
+          "value": "Aspirante",
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Phaedra Goyle | 5e | Aspirante | Sous Lucius ; entraînements du groupe |"
+          }
+        },
+        "mj_continuity_1375": {
+          "value": "- Occasion hebdomadaire S du 2 octobre clôturée par désescalade de Flint au déjeuner du 3, aucun point perdu. Bevis Trask ensuite neutralisé et menacé par Lucius en salle commune ; libéré sans blessure constatée. Témoins Flint, Phaedra, Dorian et Catrin (partie avant la fin) ; suites éventuelles non établies, respecter leurs profils et savoirs. Alistair prévenu ; aucune sanction ni réaction de Calista acquise.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Occasion hebdomadaire S du 2 octobre clôturée par désescalade de Flint au déjeuner du 3, aucun point perdu. Bevis Trask ensuite neutralisé et menacé par Lucius en salle commune ; libéré sans blessure constatée. Témoins Flint, Phaedra, Dorian et Catrin (partie avant la fin) ; suites éventuelles non établies, respecter leurs profils et savoirs. Alistair prévenu ; aucune sanction ni réaction de Calista acquise."
+          }
+        },
+        "mj_continuity_1376": {
+          "value": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur."
+          }
+        },
+        "objective:rank": {
+          "value": "Souhaite remonter dans la hiérarchie.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "- Phaedra veut remonter ; Alistair soutient son retour sous conditions de résultats. Flint reconnaît publiquement la supériorité au combat de Lucius, s’engage à essayer jusqu’à Noël et à ne plus provoquer de bagarres ; aucune loyauté acquise. Ses proches sont en partie réservés ; poignée non dénombrée. Tristan souhaite éviter les sanctions injustes. Phaedra a averti Lucius de l’intérêt des proches de Flint pour ses innés. Aucune modification de rang/points/mérite liée au duel du 23 septembre. Flint a repris les cours ; PV exact non observé, effet Digitus expiré. Aucun ancien subordonné non listé n’est encore sous Lucius par présomption."
+          }
+        }
+      }
+    },
+    {
+      "id": "octavius_flint",
+      "name": "Octavius Flint",
+      "depth": null,
+      "facts": {
+        "school_year": {
+          "value": 4,
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Octavius Flint | 4e | Aspirant | Sous Lucius ; auteur du projet de réforme |"
+          }
+        },
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Octavius Flint | 4e | Aspirant | Sous Lucius ; auteur du projet de réforme |"
+          }
+        },
+        "rank": {
+          "value": "Aspirant",
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Octavius Flint | 4e | Aspirant | Sous Lucius ; auteur du projet de réforme |"
+          }
+        },
+        "mj_continuity_1375": {
+          "value": "- Occasion hebdomadaire S du 2 octobre clôturée par désescalade de Flint au déjeuner du 3, aucun point perdu. Bevis Trask ensuite neutralisé et menacé par Lucius en salle commune ; libéré sans blessure constatée. Témoins Flint, Phaedra, Dorian et Catrin (partie avant la fin) ; suites éventuelles non établies, respecter leurs profils et savoirs. Alistair prévenu ; aucune sanction ni réaction de Calista acquise.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Occasion hebdomadaire S du 2 octobre clôturée par désescalade de Flint au déjeuner du 3, aucun point perdu. Bevis Trask ensuite neutralisé et menacé par Lucius en salle commune ; libéré sans blessure constatée. Témoins Flint, Phaedra, Dorian et Catrin (partie avant la fin) ; suites éventuelles non établies, respecter leurs profils et savoirs. Alistair prévenu ; aucune sanction ni réaction de Calista acquise."
+          }
+        },
+        "mj_continuity_1376": {
+          "value": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur."
+          }
+        }
+      }
+    },
+    {
+      "id": "tristan_blackthorn",
+      "name": "Tristan Blackthorn",
+      "depth": null,
+      "facts": {
+        "school_year": {
+          "value": 2,
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Tristan Blackthorn | 2e | Aspirant | Sous Lucius |"
+          }
+        },
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Tristan Blackthorn | 2e | Aspirant | Sous Lucius |"
+          }
+        },
+        "rank": {
+          "value": "Aspirant",
+          "as_of": "1983-10-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Tristan Blackthorn | 2e | Aspirant | Sous Lucius |"
+          }
+        },
+        "mj_continuity_1376": {
+          "value": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur."
+          }
+        },
+        "objective:fairness": {
+          "value": "Souhaite éviter les sanctions injustes.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "- Phaedra veut remonter ; Alistair soutient son retour sous conditions de résultats. Flint reconnaît publiquement la supériorité au combat de Lucius, s’engage à essayer jusqu’à Noël et à ne plus provoquer de bagarres ; aucune loyauté acquise. Ses proches sont en partie réservés ; poignée non dénombrée. Tristan souhaite éviter les sanctions injustes. Phaedra a averti Lucius de l’intérêt des proches de Flint pour ses innés. Aucune modification de rang/points/mérite liée au duel du 23 septembre. Flint a repris les cours ; PV exact non observé, effet Digitus expiré. Aucun ancien subordonné non listé n’est encore sous Lucius par présomption."
+          }
+        }
+      }
+    },
+    {
+      "id": "dafydd_merriweather",
+      "name": "Dafydd Merriweather",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Poursuiveur | Dafydd Merriweather | 6 |"
+          }
+        },
+        "school_year": {
+          "value": 6,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Poursuiveur | Dafydd Merriweather | 6 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Poursuiveur",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Poursuiveur | Dafydd Merriweather | 6 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "iris_fenwick",
+      "name": "Iris Fenwick",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Poursuiveur | Iris Fenwick | 6 |"
+          }
+        },
+        "school_year": {
+          "value": 6,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Poursuiveur | Iris Fenwick | 6 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Poursuiveur",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Poursuiveur | Iris Fenwick | 6 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "benedict_crowhurst",
+      "name": "Benedict Crowhurst",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Poursuiveur | Benedict Crowhurst | 4 |"
+          }
+        },
+        "school_year": {
+          "value": 4,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Poursuiveur | Benedict Crowhurst | 4 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Poursuiveur",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Poursuiveur | Benedict Crowhurst | 4 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "fenella_avery",
+      "name": "Fenella Avery",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Batteur | Fenella Avery | 5 |"
+          }
+        },
+        "school_year": {
+          "value": 5,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Batteur | Fenella Avery | 5 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Batteur",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Batteur | Fenella Avery | 5 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "gethin_blount",
+      "name": "Gethin Blount",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Batteur | Gethin Blount | 6 |"
+          }
+        },
+        "school_year": {
+          "value": 6,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Batteur | Gethin Blount | 6 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Batteur",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Batteur | Gethin Blount | 6 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "keir_hallowes",
+      "name": "Keir Hallowes",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Gardien et capitaine | Keir Hallowes | 7 |"
+          }
+        },
+        "school_year": {
+          "value": 7,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Gardien et capitaine | Keir Hallowes | 7 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Gardien et capitaine",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Gardien et capitaine | Keir Hallowes | 7 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "cormac_wylde",
+      "name": "Cormac Wylde",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Attrapeur | Cormac Wylde | 6 |"
+          }
+        },
+        "school_year": {
+          "value": 6,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Attrapeur | Cormac Wylde | 6 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Attrapeur",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Attrapeur | Cormac Wylde | 6 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "william_bletchley",
+      "name": "William Bletchley",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Réserve P/G | William Bletchley | 2 |"
+          }
+        },
+        "school_year": {
+          "value": 2,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Réserve P/G | William Bletchley | 2 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Réserve P/G",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Réserve P/G | William Bletchley | 2 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "theodore_rosier",
+      "name": "Théodore Rosier",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Réserve B | Théodore Rosier | 2 |"
+          }
+        },
+        "school_year": {
+          "value": 2,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Réserve B | Théodore Rosier | 2 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Réserve B",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Réserve B | Théodore Rosier | 2 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "iona_darby",
+      "name": "Iona Darby",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serpentard",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Réserve A/P | Iona Darby | 4 |"
+          }
+        },
+        "school_year": {
+          "value": 4,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Réserve A/P | Iona Darby | 4 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Réserve A/P",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Réserve A/P | Iona Darby | 4 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "charlotte_abbott",
+      "name": "Charlotte Abbott",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Gryffondor",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Poursuiveur | Charlotte Abbott | 2 |"
+          }
+        },
+        "school_year": {
+          "value": 2,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Poursuiveur | Charlotte Abbott | 2 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Poursuiveur",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Poursuiveur | Charlotte Abbott | 2 |"
+          }
+        },
+        "objective:mobilicorpus": {
+          "value": "Volontaire pour l'essai supervisé de Mobilicorpus multiple.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "- Jeudi 16h : essai Mobilicorpus multiple supervisé par Flitwick, Charlotte et Edmund volontaires. Mercredi préparer notes avec Cecily puis fixer rendez-vous Flitwick. Prochain DCFM : relancer Calder pour rapport et directives du gardien, dernière rencontre Marius. Avant Toussaint : rapport Béatrix. Noël : restituer Abracadabra, bilan règlement. Wycliffe : offre écrite attendue, aucune acceptation ni retrait formel. Deux options scolaires en deuxième période. Quidditch : calendrier à annoncer, premier match prévu S/G 5 novembre."
+          }
+        }
+      }
+    },
+    {
+      "id": "fergus_mcbride",
+      "name": "Fergus McBride",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Gryffondor",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Poursuiveur | Fergus McBride | 7 |"
+          }
+        },
+        "school_year": {
+          "value": 7,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Poursuiveur | Fergus McBride | 7 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Poursuiveur",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Poursuiveur | Fergus McBride | 7 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "miriam_fenbrook",
+      "name": "Miriam Fenbrook",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Gryffondor",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Poursuiveur | Miriam Fenbrook | 5 |"
+          }
+        },
+        "school_year": {
+          "value": 5,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Poursuiveur | Miriam Fenbrook | 5 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Poursuiveur",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Poursuiveur | Miriam Fenbrook | 5 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "gavin_rookley",
+      "name": "Gavin Rookley",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Gryffondor",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Batteur | Gavin Rookley | 6 |"
+          }
+        },
+        "school_year": {
+          "value": 6,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Batteur | Gavin Rookley | 6 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Batteur",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Batteur | Gavin Rookley | 6 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "jago_wicks",
+      "name": "Jago Wicks",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Gryffondor",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Batteur | Jago Wicks | 3 |"
+          }
+        },
+        "school_year": {
+          "value": 3,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Batteur | Jago Wicks | 3 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Batteur",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Batteur | Jago Wicks | 3 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "fiona_brackenby",
+      "name": "Fiona Brackenby",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Gryffondor",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Gardien et capitaine | Fiona Brackenby | 6 |"
+          }
+        },
+        "school_year": {
+          "value": 6,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Gardien et capitaine | Fiona Brackenby | 6 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Gardien et capitaine",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Gardien et capitaine | Fiona Brackenby | 6 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "eleri_morgan",
+      "name": "Eleri Morgan",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Gryffondor",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Attrapeur | Eleri Morgan | 2 |"
+          }
+        },
+        "school_year": {
+          "value": 2,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Attrapeur | Eleri Morgan | 2 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Attrapeur",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Attrapeur | Eleri Morgan | 2 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "owain_bell",
+      "name": "Owain Bell",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Gryffondor",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Réserve A/P | Owain Bell | 2 |"
+          }
+        },
+        "school_year": {
+          "value": 2,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Réserve A/P | Owain Bell | 2 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Réserve A/P",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Réserve A/P | Owain Bell | 2 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "tamsin_wrenlow",
+      "name": "Tamsin Wrenlow",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Gryffondor",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Réserve P/B | Tamsin Wrenlow | 1 |"
+          }
+        },
+        "school_year": {
+          "value": 1,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Réserve P/B | Tamsin Wrenlow | 1 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Réserve P/B",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Réserve P/B | Tamsin Wrenlow | 1 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "hugh_alderwick",
+      "name": "Hugh Alderwick",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Gryffondor",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Réserve G/B | Hugh Alderwick | 4 |"
+          }
+        },
+        "school_year": {
+          "value": 4,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Réserve G/B | Hugh Alderwick | 4 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Réserve G/B",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Réserve G/B | Hugh Alderwick | 4 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "cressida_malkin",
+      "name": "Cressida Malkin",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serdaigle",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Poursuiveur | Cressida Malkin | 2 |"
+          }
+        },
+        "school_year": {
+          "value": 2,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Poursuiveur | Cressida Malkin | 2 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Poursuiveur",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Poursuiveur | Cressida Malkin | 2 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "hester_marlowby",
+      "name": "Hester Marlowby",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serdaigle",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Poursuiveur | Hester Marlowby | 4 |"
+          }
+        },
+        "school_year": {
+          "value": 4,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Poursuiveur | Hester Marlowby | 4 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Poursuiveur",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Poursuiveur | Hester Marlowby | 4 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "jasper_woodmere",
+      "name": "Jasper Woodmere",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serdaigle",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Poursuiveur | Jasper Woodmere | 5 |"
+          }
+        },
+        "school_year": {
+          "value": 5,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Poursuiveur | Jasper Woodmere | 5 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Poursuiveur",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Poursuiveur | Jasper Woodmere | 5 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "duncan_wellingford",
+      "name": "Duncan Wellingford",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serdaigle",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Batteur | Duncan Wellingford | 6 |"
+          }
+        },
+        "school_year": {
+          "value": 6,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Batteur | Duncan Wellingford | 6 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Batteur",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Batteur | Duncan Wellingford | 6 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "celia_hartwick",
+      "name": "Celia Hartwick",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serdaigle",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Batteur | Celia Hartwick | 5 |"
+          }
+        },
+        "school_year": {
+          "value": 5,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Batteur | Celia Hartwick | 5 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Batteur",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Batteur | Celia Hartwick | 5 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "sabine_fairbairn",
+      "name": "Sabine Fairbairn",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serdaigle",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Gardien et capitaine | Sabine Fairbairn | 7 |"
+          }
+        },
+        "school_year": {
+          "value": 7,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Gardien et capitaine | Sabine Fairbairn | 7 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Gardien et capitaine",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Gardien et capitaine | Sabine Fairbairn | 7 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "agatha_pembroke",
+      "name": "Agatha Pembroke",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serdaigle",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Attrapeur | Agatha Pembroke | 3 |"
+          }
+        },
+        "school_year": {
+          "value": 3,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Attrapeur | Agatha Pembroke | 3 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Attrapeur",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Attrapeur | Agatha Pembroke | 3 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "lyra_sedgecroft",
+      "name": "Lyra Sedgecroft",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serdaigle",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Réserve A/P | Lyra Sedgecroft | 1 |"
+          }
+        },
+        "school_year": {
+          "value": 1,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Réserve A/P | Lyra Sedgecroft | 1 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Réserve A/P",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Réserve A/P | Lyra Sedgecroft | 1 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "rhys_broomfield",
+      "name": "Rhys Broomfield",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serdaigle",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Réserve B/G | Rhys Broomfield | 4 |"
+          }
+        },
+        "school_year": {
+          "value": 4,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Réserve B/G | Rhys Broomfield | 4 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Réserve B/G",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Réserve B/G | Rhys Broomfield | 4 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "mabel_grimbleby",
+      "name": "Mabel Grimbleby",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Serdaigle",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Réserve P/G | Mabel Grimbleby | 3 |"
+          }
+        },
+        "school_year": {
+          "value": 3,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Réserve P/G | Mabel Grimbleby | 3 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Réserve P/G",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Réserve P/G | Mabel Grimbleby | 3 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "kerenza_bolt",
+      "name": "Kerenza Bolt",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Poufsouffle",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Poursuiveur | Kerenza Bolt | 3 |"
+          }
+        },
+        "school_year": {
+          "value": 3,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Poursuiveur | Kerenza Bolt | 3 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Poursuiveur",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Poursuiveur | Kerenza Bolt | 3 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "felix_applethwaite",
+      "name": "Felix Applethwaite",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Poufsouffle",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Poursuiveur | Felix Applethwaite | 6 |"
+          }
+        },
+        "school_year": {
+          "value": 6,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Poursuiveur | Felix Applethwaite | 6 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Poursuiveur",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Poursuiveur | Felix Applethwaite | 6 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "rosemary_cottrell",
+      "name": "Rosemary Cottrell",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Poufsouffle",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Poursuiveur | Rosemary Cottrell | 4 |"
+          }
+        },
+        "school_year": {
+          "value": 4,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Poursuiveur | Rosemary Cottrell | 4 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Poursuiveur",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Poursuiveur | Rosemary Cottrell | 4 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "pippa_hazelbrook",
+      "name": "Pippa Hazelbrook",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Poufsouffle",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Batteur | Pippa Hazelbrook | 5 |"
+          }
+        },
+        "school_year": {
+          "value": 5,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Batteur | Pippa Hazelbrook | 5 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Batteur",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Batteur | Pippa Hazelbrook | 5 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "bramwell_pike",
+      "name": "Bramwell Pike",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Poufsouffle",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Batteur | Bramwell Pike | 4 |"
+          }
+        },
+        "school_year": {
+          "value": 4,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Batteur | Bramwell Pike | 4 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Batteur",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Batteur | Bramwell Pike | 4 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "owen_tanglewood",
+      "name": "Owen Tanglewood",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Poufsouffle",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Gardien et capitaine | Owen Tanglewood | 6 |"
+          }
+        },
+        "school_year": {
+          "value": 6,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Gardien et capitaine | Owen Tanglewood | 6 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Gardien et capitaine",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Gardien et capitaine | Owen Tanglewood | 6 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "winifred_hatherley",
+      "name": "Winifred Hatherley",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Poufsouffle",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Attrapeur | Winifred Hatherley | 7 |"
+          }
+        },
+        "school_year": {
+          "value": 7,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Attrapeur | Winifred Hatherley | 7 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Attrapeur",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Attrapeur | Winifred Hatherley | 7 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "verena_ashfold",
+      "name": "Verena Ashfold",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Poufsouffle",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Réserve P/B | Verena Ashfold | 1 |"
+          }
+        },
+        "school_year": {
+          "value": 1,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Réserve P/B | Verena Ashfold | 1 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Réserve P/B",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Réserve P/B | Verena Ashfold | 1 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "niamh_pinewick",
+      "name": "Niamh Pinewick",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Poufsouffle",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Réserve A/P | Niamh Pinewick | 1 |"
+          }
+        },
+        "school_year": {
+          "value": 1,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Réserve A/P | Niamh Pinewick | 1 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Réserve A/P",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Réserve A/P | Niamh Pinewick | 1 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "arthur_marshwick",
+      "name": "Arthur Marshwick",
+      "depth": null,
+      "facts": {
+        "house": {
+          "value": "Poufsouffle",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Réserve G/B | Arthur Marshwick | 3 |"
+          }
+        },
+        "school_year": {
+          "value": 3,
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Réserve G/B | Arthur Marshwick | 3 |"
+          }
+        },
+        "quidditch_role": {
+          "value": "Réserve G/B",
+          "as_of": "1983-09-01",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Réserve G/B | Arthur Marshwick | 3 |"
+          }
+        }
+      }
+    },
+    {
+      "id": "neal_johnson",
+      "name": "Neal Johnson",
+      "depth": null,
+      "facts": {
+        "identity": {
+          "value": "- Identité attestée : Neal Johnson, première année de Poufsouffle, sang-mêlé, originaire de Greenock. Ses progrès récents suscitent des commentaires. Ne pas confondre réputation et aptitude permanente.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Identité attestée : Neal Johnson, première année de Poufsouffle, sang-mêlé, originaire de Greenock. Ses progrès récents suscitent des commentaires. Ne pas confondre réputation et aptitude permanente."
+          }
+        },
+        "appearance": {
+          "value": "- Apparence (création MJ) : silhouette menue, cheveux châtains courts, tenue scolaire soignée mais sans recherche de distinction.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Apparence (création MJ) : silhouette menue, cheveux châtains courts, tenue scolaire soignée mais sans recherche de distinction."
+          }
+        },
+        "personality": {
+          "value": "- Personnalité (création MJ) : appliqué, sensible au jugement de ses camarades, réservé avec les inconnus, plus disert lorsqu’il parle de ses études. Apprécie les encouragements sincères ; se ferme face aux interrogatoires insistants ou aux humiliations. Ni naïveté ni loyauté automatique envers Lucius.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Personnalité (création MJ) : appliqué, sensible au jugement de ses camarades, réservé avec les inconnus, plus disert lorsqu’il parle de ses études. Apprécie les encouragements sincères ; se ferme face aux interrogatoires insistants ou aux humiliations. Ni naïveté ni loyauté automatique envers Lucius."
+          }
+        },
+        "objectives": {
+          "value": "- Objectifs ordinaires : réussir sa première année, être reconnu pour ses efforts et trouver sa place parmi ses camarades. Les objectifs et comportements spécifiques du scénario restent prioritaires.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Objectifs ordinaires : réussir sa première année, être reconnu pour ses efforts et trouver sa place parmi ses camarades. Les objectifs et comportements spécifiques du scénario restent prioritaires."
+          }
+        },
+        "relations": {
+          "value": "- Relations : fréquente naturellement les élèves de sa promotion à Poufsouffle ; aucun ami intime nommé ni lien privilégié avec Thomas Whitmore ou Lucius n’est établi. Thomas peut faciliter une présentation, sans présumer de son succès. Construire les relations en jeu selon les rencontres effectives.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Relations : fréquente naturellement les élèves de sa promotion à Poufsouffle ; aucun ami intime nommé ni lien privilégié avec Thomas Whitmore ou Lucius n’est établi. Thomas peut faciliter une présentation, sans présumer de son succès. Construire les relations en jeu selon les rencontres effectives."
+          }
+        },
+        "constraints": {
+          "value": "- Ressources et limites : accès ordinaire d’un élève de première année aux cours et à la bibliothèque. Aucun don, sort, score, équipement exceptionnel ou connaissance supplémentaire attribué par cette maintenance. Pour toute résolution chiffrée, consulter la source officielle et le dossier 10 ; si une valeur manque, appliquer le protocole de création PNJ avant le jet, sans ajustement en fonction de Lucius.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Ressources et limites : accès ordinaire d’un élève de première année aux cours et à la bibliothèque. Aucun don, sort, score, équipement exceptionnel ou connaissance supplémentaire attribué par cette maintenance. Pour toute résolution chiffrée, consulter la source officielle et le dossier 10 ; si une valeur manque, appliquer le protocole de création PNJ avant le jet, sans ajustement en fonction de Lucius."
+          }
+        },
+        "knowledge_constraints": {
+          "value": "- Savoir : distinguer strictement ses connaissances personnelles, les rumeurs publiques et les informations confidentielles du scénario. Ne pas transformer une rumeur en fait avéré. Réactions autonomes et proportionnées ; aucune rencontre ni issue imposée.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Savoir : distinguer strictement ses connaissances personnelles, les rumeurs publiques et les informations confidentielles du scénario. Ne pas transformer une rumeur en fait avéré. Réactions autonomes et proportionnées ; aucune rencontre ni issue imposée."
+          }
+        }
+      }
+    },
+    {
+      "id": "edmund_selwyn",
+      "name": "Edmund Selwyn",
+      "depth": null,
+      "facts": {
+        "pending_initiative": {
+          "value": "Mettre le projet au propre et le présenter à Éléonore et aux préfets avant Flitwick ; aucun accord acquis.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "Lucius termine sa discussion avec Edmund sur le tournoi des quatre reliques ; Edmund doit mettre le projet au propre et le présenter à Éléonore et aux préfets avant Flitwick. Thomas Whitmore doit parler à Neal Johnson, première année de Poufsouffle, au sujet du concours ; aucune rencontre directe avec Neal encore jouée. Reprise au déjeuner du mardi 4 octobre, sans avancer le temps. Entretien Taliesin tenu ; décision de promotion attendue, aucune nomination acquise."
+          }
+        },
+        "knowledge:relic_tournament": {
+          "value": "Coauteur du projet de tournoi des quatre reliques, non approuvé.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "- Concours d’enchantements intermaisons : Éléonore envisage de soumettre l’idée à Flitwick ; Edmund a évoqué une compétition de deuxième année, Charlotte pour Gryffondor et Thomas pour Poufsouffle. Lucius souhaite une sélection interne compétitive et des marques de mérite pour le représentant puis davantage en cas de victoire ; Edmund transmettra aux préfets. Éléonore envisage trois épreuves (précision, problème pratique, création libre), éventuellement années 1 à 5, un représentant par maison, sélection libre. Lucius attend l’annonce officielle. Format définitif, participants, accord des professeurs, dates et récompenses non établis. Projet Tournoi des quatre reliques, proposé le mardi 4 octobre 1983 au déjeuner par Lucius et Edmund : quatre QG, quatre couloirs privatifs et un couloir neutre ; six élèves par maison proposés, rôles attaquants/défenseurs adaptables. Chaque QG possède trois coffrets à énigmes complexes d’enchantements, chacun contenant la clé du coffre à relique d’une maison adverse ; une salle secrète magiquement dissimulée contient le coffre de sa propre relique. Coffre public à baguettes indépendant dans la salle principale. Enchantements initiaux professoraux, renforçables par les élèves selon leurs capacités et jets réglementaires. Attaquants libres dès le départ : reconnaissance, localisation des salles, harcèlement, désarmement, récupération des baguettes et secours. Désarmement effectif : immobilisation arbitrale proposée par Petrificus Totalus, levée à restitution de la baguette ; baguettes récupérées déposables au coffre public. Toutes maisons libres de s’affronter et de former/rompre des alliances ; aucun rapport proie-prédateur. Élimination définitive par récupération de la relique adverse avec la clé correspondante et dépôt dans sa propre salle secrète ; dernière maison active gagnante. Edmund met au propre et présentera à Éléonore et aux préfets avant Flitwick. Aucun accord acquis ; effectifs, durée, sécurité, devenir des baguettes après élimination, départage et récompenses à valider. Aucun jet ni événement futur induit."
+          }
+        },
+        "objective:mobilicorpus": {
+          "value": "Volontaire pour l'essai supervisé de Mobilicorpus multiple.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "- Jeudi 16h : essai Mobilicorpus multiple supervisé par Flitwick, Charlotte et Edmund volontaires. Mercredi préparer notes avec Cecily puis fixer rendez-vous Flitwick. Prochain DCFM : relancer Calder pour rapport et directives du gardien, dernière rencontre Marius. Avant Toussaint : rapport Béatrix. Noël : restituer Abracadabra, bilan règlement. Wycliffe : offre écrite attendue, aucune acceptation ni retrait formel. Deux options scolaires en deuxième période. Quidditch : calendrier à annoncer, premier match prévu S/G 5 novembre."
+          }
+        }
+      }
+    },
+    {
+      "id": "thomas_whitmore",
+      "name": "Thomas Whitmore",
+      "depth": null,
+      "facts": {
+        "pending_initiative": {
+          "value": "Parler à Neal Johnson au sujet du concours ; aucune rencontre directe avec Neal encore jouée.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "Lucius termine sa discussion avec Edmund sur le tournoi des quatre reliques ; Edmund doit mettre le projet au propre et le présenter à Éléonore et aux préfets avant Flitwick. Thomas Whitmore doit parler à Neal Johnson, première année de Poufsouffle, au sujet du concours ; aucune rencontre directe avec Neal encore jouée. Reprise au déjeuner du mardi 4 octobre, sans avancer le temps. Entretien Taliesin tenu ; décision de promotion attendue, aucune nomination acquise."
+          }
+        }
+      }
+    },
+    {
+      "id": "bevis_trask",
+      "name": "Bevis Trask",
+      "depth": null,
+      "facts": {
+        "continuity": {
+          "value": "Incident du 3 octobre ; relâché sans blessure constatée ; a accepté de laisser Flint tranquille.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "- Incident du 3 octobre : Flint a ignoré la provocation de Bevis Trask sur signe de Lucius, sans perte de points. Plus tard Lucius a employé Digitus Wibbly puis Mobilicorpus sur Bevis en salle commune, menace verbale, relâché sans blessure constatée ; Bevis a accepté de laisser Flint tranquille. Davenant prévenu auparavant ; aucune sanction ni réaction de Calista établie. Effets temporaires expirés."
+          }
+        }
+      }
+    },
+    {
+      "id": "hester_cliffmere",
+      "name": "Hester Cliffmere",
+      "depth": null,
+      "facts": {
+        "knowledge_constraint": {
+          "value": "Éviter révélation à Flint de son identité ; Poufsouffle1.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "- Conduite : entraînement collectif non blessant et sans fougue autorisé par Marcus au petit local ; Lucius a proposé 15 min/semaine de coordination des gains de points à partir de la semaine du 3 octobre. Projet d’enseignement discipline/histoire évoqué à Rogue, non validé. Proposition de retrait d’une marque à soumettre à Alistair, non appliquée. Éviter révélation à Flint de l’identité d’Hester Cliffmere ; Lucius a expliqué à Rogue les faits rapportés par Hester (Poufsouffle1) et Thomas Whitmore (Poufsouffle2) selon l’historique, aucune sanction rétroactive. Voir 06 rev29–30 pour les circonstances."
+          }
+        }
+      }
+    },
+    {
+      "id": "eleonore_marchbanks",
+      "name": "Éléonore Marchbanks",
+      "depth": null,
+      "facts": {
+        "pending_initiative": {
+          "value": "Envisage de soumettre le concours à Flitwick ; format et accord non établis.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "- Concours d’enchantements intermaisons : Éléonore envisage de soumettre l’idée à Flitwick ; Edmund a évoqué une compétition de deuxième année, Charlotte pour Gryffondor et Thomas pour Poufsouffle. Lucius souhaite une sélection interne compétitive et des marques de mérite pour le représentant puis davantage en cas de victoire ; Edmund transmettra aux préfets. Éléonore envisage trois épreuves (précision, problème pratique, création libre), éventuellement années 1 à 5, un représentant par maison, sélection libre. Lucius attend l’annonce officielle. Format définitif, participants, accord des professeurs, dates et récompenses non établis. Projet Tournoi des quatre reliques, proposé le mardi 4 octobre 1983 au déjeuner par Lucius et Edmund : quatre QG, quatre couloirs privatifs et un couloir neutre ; six élèves par maison proposés, rôles attaquants/défenseurs adaptables. Chaque QG possède trois coffrets à énigmes complexes d’enchantements, chacun contenant la clé du coffre à relique d’une maison adverse ; une salle secrète magiquement dissimulée contient le coffre de sa propre relique. Coffre public à baguettes indépendant dans la salle principale. Enchantements initiaux professoraux, renforçables par les élèves selon leurs capacités et jets réglementaires. Attaquants libres dès le départ : reconnaissance, localisation des salles, harcèlement, désarmement, récupération des baguettes et secours. Désarmement effectif : immobilisation arbitrale proposée par Petrificus Totalus, levée à restitution de la baguette ; baguettes récupérées déposables au coffre public. Toutes maisons libres de s’affronter et de former/rompre des alliances ; aucun rapport proie-prédateur. Élimination définitive par récupération de la relique adverse avec la clé correspondante et dépôt dans sa propre salle secrète ; dernière maison active gagnante. Edmund met au propre et présentera à Éléonore et aux préfets avant Flitwick. Aucun accord acquis ; effectifs, durée, sécurité, devenir des baguettes après élimination, départage et récompenses à valider. Aucun jet ni événement futur induit."
+          }
+        },
+        "objective:enchantment_contest": {
+          "value": "Envisage trois épreuves et une proposition à Flitwick ; format non définitif.",
+          "as_of": "1983-10-04",
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "- Concours d’enchantements intermaisons : Éléonore envisage de soumettre l’idée à Flitwick ; Edmund a évoqué une compétition de deuxième année, Charlotte pour Gryffondor et Thomas pour Poufsouffle. Lucius souhaite une sélection interne compétitive et des marques de mérite pour le représentant puis davantage en cas de victoire ; Edmund transmettra aux préfets. Éléonore envisage trois épreuves (précision, problème pratique, création libre), éventuellement années 1 à 5, un représentant par maison, sélection libre. Lucius attend l’annonce officielle. Format définitif, participants, accord des professeurs, dates et récompenses non établis. Projet Tournoi des quatre reliques, proposé le mardi 4 octobre 1983 au déjeuner par Lucius et Edmund : quatre QG, quatre couloirs privatifs et un couloir neutre ; six élèves par maison proposés, rôles attaquants/défenseurs adaptables. Chaque QG possède trois coffrets à énigmes complexes d’enchantements, chacun contenant la clé du coffre à relique d’une maison adverse ; une salle secrète magiquement dissimulée contient le coffre de sa propre relique. Coffre public à baguettes indépendant dans la salle principale. Enchantements initiaux professoraux, renforçables par les élèves selon leurs capacités et jets réglementaires. Attaquants libres dès le départ : reconnaissance, localisation des salles, harcèlement, désarmement, récupération des baguettes et secours. Désarmement effectif : immobilisation arbitrale proposée par Petrificus Totalus, levée à restitution de la baguette ; baguettes récupérées déposables au coffre public. Toutes maisons libres de s’affronter et de former/rompre des alliances ; aucun rapport proie-prédateur. Élimination définitive par récupération de la relique adverse avec la clé correspondante et dépôt dans sa propre salle secrète ; dernière maison active gagnante. Edmund met au propre et présentera à Éléonore et aux préfets avant Flitwick. Aucun accord acquis ; effectifs, durée, sécurité, devenir des baguettes après élimination, départage et récompenses à valider. Aucun jet ni événement futur induit."
+          }
+        }
+      }
+    }
+  ]
+}
