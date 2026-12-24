@@ -1,39 +1,27 @@
 {
-  "mode": "learning",
-  "state": {
-    "lucius": {
-      "fougue": 1
+  "mode": "learning_apply",
+  "request": {
+    "id": "learning-routine-1983-10-19-0",
+    "action": "fougue",
+    "learning": {
+      "intelligence": 16,
+      "penalty": 0
     },
-    "schedule": {
-      "deadlines": [],
-      "recurring": [
-        {
-          "activity": "study",
-          "days": [
-            3
-          ],
-          "start": "17:00",
-          "end": "18:00",
-          "status": "habitual_adjustable",
-          "learning_tracks": [
-            "study"
-          ]
-        }
-      ]
-    }
+    "study": {
+      "track": "study",
+      "minutes": 60
+    },
+    "fougue_decision": {
+      "spend": true,
+      "authority": "player",
+      "points": 1
+    },
+    "points": 1
   },
-  "start": "1983-10-19T17:00",
-  "end": "1983-10-19T18:00",
   "options": {
-    "slot_id": "routine-1983-10-19-0",
-    "track": "study",
-    "minutes": 60,
-    "intelligence": 16,
-    "penalty": 0,
-    "prerequisites_confirmed": true,
-    "attendance_confirmed": true,
-    "important_roll": true,
-    "fougue_decision": true,
-    "fougue_authority": "player"
+    "state_before": "fougue1/5",
+    "state_after": "fougue0/5",
+    "consequences": "Recette fictive uniquement : choix brut et depense unique.",
+    "invert": false
   }
 }
