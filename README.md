@@ -513,3 +513,6 @@ Recette REST réelle réussie (CI 51624781070), non-régression 51624780852 réu
 
 ## Lot 6 — regroupements proposés
 Voir [recommandations](campaign/arbitration_recommendations.json). 90 entrées ramenées à 69 questions provisoires, deux rapprochements de continuité. Aucun arbitrage appliqué ; cas composites conservés individuellement. Vérification PDF directe restante, puis validation interactive. Rev40 inchangée.
+
+### Lot 6 — deuxième regroupement
+57 questions provisoires. Clarification joueur DUEL-004 : La préparation des première et deuxième années est théorique et ne suffit pas au +1 annuel d’initiative. Une pratique personnelle effective (entraînement pratique ou duels personnels) est nécessaire ; le MJ apprécie la régularité pour PJ et PNJ. Aucun bonus automatique ni changement rétroactif. Le barème croissant reste à arbitrer séparément. Contrôle PDF et raccord moteur restant ; aucune modification de l’état actif.

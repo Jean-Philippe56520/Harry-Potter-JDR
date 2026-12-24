@@ -28,7 +28,11 @@
       "before_spell_roll": true
     },
     "practice_condition": "pratique régulière des duels, fréquence non chiffrée, appartenance au club non exigée explicitement, aucun point de création",
-    "creation_advantage_bonus": 2
+    "creation_advantage_bonus": 2,
+    "campaign_practice_clarification": {
+      "source": "Décision joueur 2026-12-24",
+      "rule": "La préparation des première et deuxième années est théorique et ne suffit pas au +1 annuel d’initiative. Une pratique personnelle effective (entraînement pratique ou duels personnels) est nécessaire ; le MJ apprécie la régularité pour PJ et PNJ. Aucun bonus automatique ni changement rétroactif. Le barème croissant reste à arbitrer séparément."
+    }
   },
   "types": {
     "a": "premier effet non annulé par sauvegarde, tout dégât disqualifiant",

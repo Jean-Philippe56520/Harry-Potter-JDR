@@ -1,6 +1,6 @@
 {
   "status": "provisional_non_executable",
-  "source_commit": "27e2062cc70f04ed9dfe5093f605f14419648ede",
+  "source_commit": "e6223860d9ec7e6a1403555225afe60e23fcce71",
   "source_review": "Référentiels extraits uniquement ; contrôle PDF direct restant.",
   "groups": [
     {
@@ -85,12 +85,72 @@
         "FAB-001",
         "POTION-003"
       ]
+    },
+    {
+      "id": "G9",
+      "title": "Cibles absentes",
+      "recommendation": "Vérifier la cible dans le texte de chaque sort ; ne jamais déduire une cible absente sans preuve.",
+      "ids": [
+        "SORT-004",
+        "SORT-007",
+        "SORT-021"
+      ]
+    },
+    {
+      "id": "G10",
+      "title": "FE absente",
+      "recommendation": "Vérifier les descriptions et conserver une valeur inconnue si non documentée.",
+      "ids": [
+        "SORT-018",
+        "SORT-023"
+      ]
+    },
+    {
+      "id": "G11",
+      "title": "Sous-types",
+      "recommendation": "Privilégier la classification explicite après contrôle des descriptions.",
+      "ids": [
+        "SORT-005",
+        "SORT-011"
+      ]
+    },
+    {
+      "id": "G12",
+      "title": "Homonymes et incantations",
+      "recommendation": "Conserver des identifiants distincts tant que les effets ne sont pas démontrés identiques.",
+      "ids": [
+        "SORT-008",
+        "SORT-012",
+        "SORT-013",
+        "SORT-014"
+      ]
+    },
+    {
+      "id": "G13",
+      "title": "Oppositions",
+      "recommendation": "Vérifier les caractéristiques de chaque côté de l’opposition, sans uniformiser les valeurs.",
+      "ids": [
+        "SORT-006",
+        "SORT-015",
+        "SORT-020",
+        "SORT-027"
+      ]
+    },
+    {
+      "id": "G14",
+      "title": "Chronologie scolaire",
+      "recommendation": "Contrôler les tableaux d’âge et de progression sans réécrire les années jouées.",
+      "ids": [
+        "ECOLE-001",
+        "ECOLE-002",
+        "ECOLE-006"
+      ]
     }
   ],
   "existing": [
     {
       "id": "DUEL-004",
-      "recommendation": "Conserver accès officiel troisième année et entraînement préparatoire auparavant."
+      "recommendation": "Club officiel dès troisième année. La préparation des première et deuxième années est théorique et ne suffit pas au +1 annuel d’initiative. Une pratique personnelle effective (entraînement pratique ou duels personnels) est nécessaire ; le MJ apprécie la régularité pour PJ et PNJ. Aucun bonus automatique ni changement rétroactif. Le barème croissant reste à arbitrer séparément."
     },
     {
       "id": "ECOLE-007",
@@ -101,37 +161,19 @@
     "SORT-001",
     "SORT-002",
     "SORT-003",
-    "SORT-004",
-    "SORT-005",
-    "SORT-006",
-    "SORT-007",
-    "SORT-008",
     "SORT-009",
     "SORT-010",
-    "SORT-011",
-    "SORT-012",
-    "SORT-013",
-    "SORT-014",
-    "SORT-015",
     "SORT-016",
     "SORT-017",
-    "SORT-018",
-    "SORT-020",
-    "SORT-021",
     "SORT-022",
-    "SORT-023",
     "SORT-024",
     "SORT-025",
     "SORT-026",
-    "SORT-027",
     "FAB-002",
     "FAB-003",
-    "ECOLE-001",
-    "ECOLE-002",
     "ECOLE-003",
     "ECOLE-004",
     "ECOLE-005",
-    "ECOLE-006",
     "DUEL-001",
     "DUEL-003",
     "DUEL-005",
@@ -162,7 +204,7 @@
   ],
   "counts": {
     "original": 90,
-    "proposed_questions": 69,
+    "proposed_questions": 57,
     "existing": 2
   }
 }
