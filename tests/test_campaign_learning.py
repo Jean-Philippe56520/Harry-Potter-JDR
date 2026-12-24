@@ -73,3 +73,28 @@ class CampaignLearningTests(unittest.TestCase):
                 prepare_learning_application(req, "b"*40, docs,
                     **{**args, "state_before":"absent"})
             die.assert_called_once_with(100)
+
+    def test_a6_delegation(self):
+        from unittest.mock import patch
+        for points in (1, 2, 3):
+            self.state["lucius"]["fougue"] = points
+            with self.assertRaises(ValueError):
+                self.request(accelerated=True, fougue_decision=True, fougue_authority="mj")
+        for points in (4, 5):
+            self.state["lucius"]["fougue"] = points
+            for changes in ({"accelerated":False}, {"risky":True}, {"important_roll":False}):
+                with self.assertRaises(ValueError):
+                    self.request(**{**dict(accelerated=True, fougue_decision=True,
+                                           fougue_authority="mj"), **changes})
+            req = self.request(accelerated=True, fougue_decision=True, fougue_authority="mj")
+            ledger, ops = Ledger(), {}
+            with patch("engine.ledger.roll", return_value=82) as die:
+                result = resolve_once(req, ledger, ops)
+                self.assertEqual(result, {"remaining":points-1,"original":82,"reversed":28})
+                self.assertEqual(resolve_once(req, ledger, ops), result)
+                with self.assertRaises(ValueError):
+                    resolve_once(self.request(accelerated=True, fougue_decision=False,
+                                              fougue_authority="mj"), ledger, ops)
+                die.assert_called_once_with(100)
+            self.assertEqual(self.request(accelerated=True, fougue_decision=False,
+                                          fougue_authority="mj")["action"], "learning")

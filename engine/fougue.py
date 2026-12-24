@@ -87,3 +87,26 @@ def prepare_scenario_reset(points, *, closure, start, as_of, expected_head,
                        "result":{"fougue":result},"applied":True}
     return result, prepare_complete(key, expected_head, documents, updated_documents,
                                     old_ledger, Ledger.load(old_ledger), old_operations, operations)
+
+
+def authorize_decision(points, *, important, accelerated=False, risky=False,
+                       domain="other", decision=None, authority=None):
+    """A6: validate a declared decision before any roll; never spend automatically."""
+    validate(points)
+    if any(type(v) is not bool for v in (important, accelerated, risky)):
+        raise ValueError("Explicit roll context required")
+    if decision is None:
+        if points and (important or risky):
+            raise ValueError("Stop before important roll: fougue decision required")
+        return False
+    if type(decision) is not bool:
+        raise ValueError("Explicit fougue decision required")
+    if authority == "mj":
+        if not (points >= 4 and accelerated and important and not risky
+                and domain in ("learning", "research")):
+            raise ValueError("Delegation not authorized")
+    elif authority != "player":
+        raise ValueError("Fougue authority required")
+    if decision and not points:
+        raise ValueError("Fougue insuffisante")
+    return decision
