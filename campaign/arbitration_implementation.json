@@ -1,0 +1,216 @@
+{
+  "status": "partial_mechanical_integration_not_campaign_activation",
+  "source_run": 51629012618,
+  "decisions": [
+    {
+      "id": "G2",
+      "choice": "Privilégier le pourcentage annoncé et recalculer les intervalles D100.",
+      "implementation": "resistance_interval (success interval convention)"
+    },
+    {
+      "id": "G3",
+      "choice": "Privilégier la description spécifique de l'effet, après contrôle de la page.",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "G4",
+      "choice": "Conserver les PV imprimés comme exceptions explicites sauf erratum confirmé.",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "G5",
+      "choice": "Plancher zéro pour les gains et restaurations, sans appliquer aux pénalités explicites.",
+      "implementation": "nonnegative_gain"
+    },
+    {
+      "id": "G6",
+      "choice": "Arrondir à l'entier inférieur en fin de calcul.",
+      "implementation": "rounded_gain"
+    },
+    {
+      "id": "G8",
+      "choice": "Vérifier la définition commune avant de choisir la caractéristique.",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "Q-OPPOSITION",
+      "choice": "Utiliser la table de résistance POU actif contre CON, DEX ou POU passif, sans multiplication des caractéristiques.",
+      "implementation": "engine.resistance.resistance"
+    },
+    {
+      "id": "Q-SCHOOL",
+      "choice": "Conserver les âges de la chronologie active ; ne pas normaliser les quotas décroissants sans décision explicite.",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "ECOLE-006",
+      "choice": "Distinguer création de personnage et progression en jeu ; conserver la règle active jusqu'à validation.",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "SORT-001",
+      "choice": "Interpréter comme perte de 1d2+1 APP, à confirmer.",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "SORT-009",
+      "choice": "Conserver cible imprimée et demander validation avant extension aux plantes.",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "SORT-010",
+      "choice": "Conserver cible O sauf décision contraire.",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "SORT-016",
+      "choice": "Appliquer CHA-2 comme malus explicite si caractéristique définie.",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "SORT-017",
+      "choice": "Conserver 1d4-1, y compris zéro, sauf minimum explicite.",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "SORT-025",
+      "choice": "Conserver cible A sauf extension validée.",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "FAB-002",
+      "choice": "Conserver le coffret comme support spécifique, sans généralisation.",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "FAB-003",
+      "choice": "Exiger une condition explicite de permanence.",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "ECOLE-004",
+      "choice": "Appliquer le barème imprimé sans cumul automatique non prévu.",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "ECOLE-005",
+      "choice": "Distinguer les figures par effet et prérequis.",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "DUEL-001",
+      "choice": "Respecter les modalités propres à chaque sort.",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "DUEL-003",
+      "choice": "Traiter les dégâts indirects séparément du type de sort.",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "DUEL-005",
+      "choice": "Conserver +1 annuel plafonné à +5 plutôt que le barème croissant non validé.",
+      "implementation": "duel_practice_bonus"
+    },
+    {
+      "id": "SPORT-001",
+      "choice": "Choisir le multiplicateur selon le contexte exact du test.",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "SPORT-002",
+      "choice": "Plancher zéro pour les dégâts non létaux.",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "CLUB-002",
+      "choice": "Conserver taux et salaires distincts selon activité.",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "CLUB-003",
+      "choice": "Ne convertir que selon un taux documenté.",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "POTION-001",
+      "choice": "Distinguer rareté de fabrication et disponibilité.",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "TRAIT-002",
+      "choice": "Appliquer les signes selon le sens explicite de chaque axiome.",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "LIVRE-001",
+      "choice": "Distinguer bonus et durée de lecture.",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "BEST-006",
+      "choice": "Privilégier la formule du profil classique pour le classique.",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "BEST-008",
+      "choice": "Conserver INT 2–3 sans inventer de dé ; armure inconnue si non répétée.",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "BEST-009",
+      "choice": "Ne pas cumuler le +25% avec 85% sans preuve.",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "BEST-011",
+      "choice": "Ne pas inventer le seuil du dard ; recalculer les moyennes.",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "SORT-002",
+      "choice": "FOR×3 classique, FOR×4 extrême",
+      "implementation": "glue_release_threshold"
+    },
+    {
+      "id": "SORT-003",
+      "choice": "Conserver FE [10,20] sans choisir une valeur unique",
+      "implementation": "fog_effect (FE mapping unresolved)"
+    },
+    {
+      "id": "SORT-022",
+      "choice": "2 non létaux classique, 3 létaux extrême; malus 60/70%",
+      "implementation": "titillando"
+    },
+    {
+      "id": "SORT-024",
+      "choice": "Délai de relance égal à la durée effective du charme, à compter de sa fin",
+      "implementation": "charm_available"
+    },
+    {
+      "id": "SORT-026",
+      "choice": "Type M, FC50, FE inconnue",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "TRAIT-001",
+      "choice": "Coût création 2 points, sans rétroactivité",
+      "implementation": "animagus_creation_cost"
+    },
+    {
+      "id": "BEST-023",
+      "choice": "FOR 1d4-1, minimum 0",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "BEST-024",
+      "choice": "POU 1d4-1, minimum 0, PV 2–3",
+      "implementation": "MJ/reference or integration pending"
+    },
+    {
+      "id": "BEST-028",
+      "choice": "Classe 1 inoffensif, classe 4 hostile après attaque",
+      "implementation": "MJ/reference or integration pending"
+    }
+  ]
+}

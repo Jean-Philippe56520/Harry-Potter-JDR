@@ -543,3 +543,6 @@ Neuf propositions affinées dans campaign/arbitration_deferred_review.json ; tro
 
 ### Lot 6 — clôture décisionnelle
 42/42 arbitrages confirmés, aucun report. Le joueur délègue les arbitrages ultérieurs au MJ selon ses recommandations (24/12/2026). Les trois réserves documentaires des propositions affinées restent des garde-fous techniques, pas des questions à resoumettre. Les décisions restent non appliquées jusqu'au raccord testé ; aucune modification rétroactive ni activation de la campagne. Prochaine étape : intégration des décisions et audit lot 7.
+
+### Lot 6 — intégration mécanique partielle
+Audit 51629012618 réussi. Colle confirmée, Brouillard valeurs FE confirmées sans affectation certaine, Animagus coût 2 retenu comme décision de campagne non vérifiée dans le passage extrait. Calculs purs et tests ajoutés; raccordement aux actions transactionnelles et autres décisions encore à vérifier. Révision active inchangée.
