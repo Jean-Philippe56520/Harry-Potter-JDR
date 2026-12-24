@@ -120,3 +120,5 @@ Recette fougue apprentissage : CI 51486706519 réussie sur a6f86ac, sauvegarde 0
 Double application fougue apprentissage : CI 51486802200 en échec attendu (Missing, mismatched or applied learning operation), branche identique à 3219e12, aucun commit ni nouveau jet. Prochaine étape : raccord fougue hors apprentissage. Aucune bascule.
 
 Passerelle fougue ordinaire publique : engine/campaign_fougue.py (a0931b8), CI générale 51487789291 réussie. Tests ciblés ajoutés (d8c2238), relecture vérifiée, CI ciblée à confirmer. Restent raccord runtime, initiative, recette distante et audit final. Aucune bascule.
+
+Tests fougue ordinaire d8c2238 : CI 51487880233 réussie. Passerelle copiée sur branche isolée d50b95d, runtime raccordé 1815d5a (fougue et fougue_apply), relectures conformes. Recette distante à déclencher avec réserve fictive suffisante, puis contrôle de rejeu, initiative et audit final. Aucune bascule.
