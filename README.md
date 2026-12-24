@@ -175,3 +175,5 @@ CI premier lot 51492838423 réussie. Bestiaire étendu à 11 profils (pages impr
 Bestiaire : CI deuxième lot 51493006471 réussie. Troisième lot (7 profils, pages imprimées 24–27) ajouté, commit 5715b4e, relecture conforme, total 18 profils. Contrôle visuel encore requis, CI troisième lot à confirmer. Prochain lot page imprimée 28. Aucune bascule.
 
 CI troisième lot 51493265713 réussie. Quatrième lot : Centaure, Abraxan, Ethonan, Gronian (pages imprimées 28–30), total 22 profils, commit 533e4742b4c246df10def8b96ada79548fd78098, relecture JSON conforme. Classification variable XX–XXXX conservée et PV de référence repris tels que publiés. Contrôle visuel et CI à confirmer. Reprendre Sombral page imprimée 30–31. Aucune bascule.
+
+CI quatrième lot 51493414130 réussie. Cinquième lot : Sombral, Chaporouge, Chimère (pages imprimées 30–32), total 25 profils, commit df3e34ad4c0f32396f586f6dcb0837ad8c0ed629, relecture JSON conforme. Contrôle visuel et recoupement officiel encore requis ; CI à confirmer. Reprendre page imprimée 33. Aucune bascule.
