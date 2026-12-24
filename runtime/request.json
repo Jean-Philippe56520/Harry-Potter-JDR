@@ -1,15 +1,9 @@
 {
-  "mode": "general_apply",
+  "mode": "general",
   "request": {
-    "id": "recette-raccord-public-1",
+    "id": "recette-confidentielle-1",
     "action": "check",
     "threshold": 50,
-    "secret": false
-  },
-  "options": {
-    "state_before": "RECETTE FICTIVE - ETUDE APPLIQUEE - 60 MIN SANS JET - RECETTE IDENTIFIANT",
-    "state_after": "RECETTE FICTIVE - ETUDE APPLIQUEE - 60 MIN SANS JET - RECETTE IDENTIFIANT - APPLICATION GENERALE",
-    "consequences": "Recette fictive : echec du test deja resolu, sans nouveau jet.",
-    "private_consequences": "MARQUEUR PRIVE APPLICATION GENERALE"
+    "secret": true
   }
 }
