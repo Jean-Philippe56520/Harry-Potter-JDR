@@ -49,3 +49,34 @@ class CompleteSaveTests(unittest.TestCase):
         self.assertEqual(docs[PATHS[0]], "Personal: 1G; research: 2G")
         with self.assertRaises(ValueError):
             prepare_complete("fixture-purchase","a"*40,updated,docs,"[]",ledger,ops,old)
+
+    def test_potion_transaction(self):
+        import json
+        from unittest.mock import patch
+        docs = dict(zip(PATHS, ("Known: none; stock: 0", "History\n", "Private history\n")))
+        ledger, ops = Ledger(), {}
+        requests = [
+            {"id":"fixture-learn","action":"potion_check","skill":70,"malus":-20},
+            {"id":"fixture-brew","action":"potion_check","skill":70,"malus":-20},
+        ]
+        with patch("engine.ledger.roll", side_effect=[20, 30]) as die:
+            for request in requests:
+                result = resolve_once(request, ledger, ops)
+                self.assertEqual(result["outcome"], "success")
+                self.assertEqual(resolve_once(request, Ledger.load(ledger.serialize()), ops), result)
+            self.assertEqual(die.call_count, 2)
+        old = deepcopy(ops)
+        updated = dict(docs)
+        updated[PATHS[0]] = "Known: fixture potion; stock: 1"
+        updated[PATHS[1]] += "Fixture learning and brewing\n"
+        updated[PATHS[2]] += "Fixture effects approved by MJ\n"
+        for request in requests:
+            mark_applied(request["id"], ops)
+        tx = prepare_complete("fixture-potions","a"*40,docs,updated,"[]",ledger,old,ops)
+        self.assertEqual(tx.files[PATHS[0]], updated[PATHS[0]])
+        self.assertEqual(len(tx.files), 5)
+        for request in requests:
+            self.assertTrue(json.loads(tx.files[OPERATIONS_PATH])[request["id"]]["applied"])
+            with self.assertRaises(ValueError):
+                mark_applied(request["id"], ops)
+        self.assertEqual(docs[PATHS[0]], "Known: none; stock: 0")
