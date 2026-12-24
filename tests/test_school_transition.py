@@ -42,7 +42,7 @@ class TransitionTests(unittest.TestCase):
         closure={"kind":"annual","closed":True,"date":"1984-06-30","school_year":1983,"source":ref,"closure_source":ref}
         updated={k:v+"\nTransition fixture" for k,v in docs.items()}
         args=dict(decisions={"a":"promote"},closure=closure,as_of="1984-07-01",expected_head="a"*40,documents=docs,updated_documents=updated,old_ledger="[]",old_operations={})
-        old={"a":{"school_year":2}}
+        old={"a":{"name":"Test","school_year":2}}
         result,tx=prepare_annual_transition(old,**args)
         self.assertEqual(result["a"]["school_year"],3)
         ops=json.loads(tx.files[OPERATIONS_PATH])
@@ -50,3 +50,16 @@ class TransitionTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             prepare_annual_transition(old,**{**args,"old_operations":ops})
         self.assertEqual(old["a"]["school_year"],2)
+
+    def test_roster_consistency(self):
+        from engine.school_transition import verify_transition_rosters, documented_school_years
+        before="| Identité | Année | Rang actuel |\n|---|---|---|\n| Test | 2e | Initié |"
+        after=before.replace("2e","3e")
+        old={"a":{"name":"Test","school_year":2}}
+        new={"a":{"name":"Test","school_year":3}}
+        self.assertEqual(verify_transition_rosters(old,new,before,after),new)
+        for records, updated in ((old,before),({},after)):
+            with self.assertRaises(ValueError):
+                verify_transition_rosters(records,new,before,updated)
+        with self.assertRaises(ValueError):
+            documented_school_years(before+"\n\n| Maison | Poste | Élève | Année |\n| S | P | Test | 4e |")
