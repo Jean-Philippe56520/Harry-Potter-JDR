@@ -32,3 +32,22 @@ class PotionTests(unittest.TestCase):
         self.assertEqual(perfect_variable(2, 4, -2), 6)
         with self.assertRaises(ValueError):
             perfect_variable(0, 6)
+
+    def test_registered_potion(self):
+        from engine.operations import resolve_once, mark_applied
+        from engine.ledger import Ledger
+        import json
+        ledger, operations = Ledger(), {}
+        request = {"id": "test-potion", "action": "potion_check", "skill": 70, "malus": -30}
+        result = resolve_once(request, ledger, operations)
+        self.assertEqual(result["threshold"], 40)
+        self.assertEqual(resolve_once(request, ledger, operations), result)
+        self.assertEqual(len(json.loads(ledger.serialize())), 1)
+        with self.assertRaises(ValueError):
+            resolve_once({**request, "malus": -20}, ledger, operations)
+        mark_applied(request["id"], operations)
+        with self.assertRaises(ValueError):
+            mark_applied(request["id"], operations)
+        with self.assertRaises(ValueError):
+            resolve_once({**request, "id": "invalid-potion", "malus": 10}, ledger, operations)
+        self.assertEqual(len(json.loads(ledger.serialize())), 1)
