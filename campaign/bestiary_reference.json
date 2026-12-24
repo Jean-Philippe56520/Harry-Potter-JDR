@@ -5853,6 +5853,482 @@
         "feeding_bonus_hours": 1,
         "death_at_zero_for_or_con": true
       }
+    },
+    {
+      "name": "Scroutt à pétard",
+      "pages": [
+        96,
+        97
+      ],
+      "classification": "4-5",
+      "characteristics": {
+        "FOR": "3d6+3",
+        "CON": "3d6+3",
+        "TAI": "4d6+5",
+        "PER": "2d6+3",
+        "DEX": "2d6+2",
+        "INT": "1d4",
+        "APP": "2d6",
+        "POU": "2d6+1"
+      },
+      "movement": 13,
+      "hp_reference": "17-18",
+      "attacks": [
+        {
+          "name": "Dard (mâle)",
+          "chance": 50,
+          "damage": "3d4"
+        }
+      ],
+      "armor_reduction": 4,
+      "skills": {
+        "Acrobatie": 20,
+        "Athlétisme": 50,
+        "Discrétion": 10,
+        "Esquive": 20,
+        "Orientation": 25,
+        "Survie": 65,
+        "Vigilance": 30
+      },
+      "abilities": {
+        "bestiality_pou_multiplier": 1,
+        "explosion_radius_m": 3,
+        "explosion_damage": "1d4+2",
+        "ignite_percent": 25,
+        "regeneration_hp_day": 1,
+        "rest_multiplier": 2,
+        "female_blood_drain_for": "1d6+1",
+        "female_blood_drain_con": "1d4+1",
+        "death_at_zero_for_or_con": true,
+        "fire_immunity": true,
+        "spell_failure_percent": 80,
+        "spell_failure_printed_range": "020–000",
+        "spell_effect_multiplier": 0.25,
+        "permanent_spell_duration": "minutes",
+        "prohibited": true,
+        "source_note": "Intervalle de résistance et moyennes PER/DEX divergents."
+      }
+    },
+    {
+      "name": "Selma",
+      "pages": [
+        97
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "3d6+12",
+        "CON": "3d6+8",
+        "TAI": "4d6+12",
+        "PER": "3d6+8",
+        "DEX": "2d6+7",
+        "INT": "2d4",
+        "APP": "3d6+7",
+        "POU": "2d6"
+      },
+      "movement": 20,
+      "hp_reference": "22-23",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 50,
+          "damage": "3d6"
+        }
+      ],
+      "armor_reduction": 3,
+      "skills": {
+        "Acrobatie": 60,
+        "Athlétisme": 55,
+        "Discrétion": 60,
+        "Esquive": 40,
+        "Orientation": 55,
+        "Survie": 65,
+        "Vigilance": 60
+      },
+      "abilities": {
+        "bestiality_pou_multiplier": 1,
+        "moving_spell_avoidance_percent": 10,
+        "parseltongue": true,
+        "constriction_difficulty_penalty": 1,
+        "constriction_damage_per_round": "1d6"
+      }
+    },
+    {
+      "name": "Serpencendre",
+      "pages": [
+        98
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "1d6",
+        "CON": "1d6",
+        "TAI": "1d6",
+        "PER": "2d6",
+        "DEX": "2d6+3",
+        "INT": "1d6",
+        "APP": "2d6",
+        "POU": "1d4"
+      },
+      "movement": 5,
+      "hp_reference": "3-4",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 25,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 70,
+        "Athlétisme": 50,
+        "Discrétion": 80,
+        "Esquive": 40,
+        "Orientation": 5,
+        "Survie": 5,
+        "Vigilance": 40
+      },
+      "abilities": {
+        "ash_track_per_multiplier": 5,
+        "lifespan_hours": 1,
+        "eggs_fire_hazard": true
+      }
+    },
+    {
+      "name": "Serpent cornu",
+      "pages": [
+        98,
+        99
+      ],
+      "classification": 5,
+      "characteristics": {
+        "FOR": "3d6+11",
+        "CON": "2d6+6",
+        "TAI": "4d6+6",
+        "PER": "3d6+8",
+        "DEX": "2d6+6",
+        "INT": "2d6+3",
+        "APP": "3d6+6",
+        "POU": "2d6+10"
+      },
+      "movement": 18,
+      "hp_reference": "16",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 55,
+          "damage": "3d6"
+        }
+      ],
+      "armor_reduction": 2,
+      "skills": {
+        "Acrobatie": 65,
+        "Athlétisme": 50,
+        "Discrétion": 70,
+        "Esquive": 40,
+        "Orientation": 60,
+        "Survie": 65,
+        "Vigilance": 60
+      },
+      "abilities": {
+        "moving_spell_avoidance_percent": 10,
+        "crush_damage": "2d6+1",
+        "constriction_difficulty_penalty": 1,
+        "constriction_damage_per_round": "1d6",
+        "invisibility_requires_jewel": true,
+        "invisibility_persists_attacking": true,
+        "parseltongue": true,
+        "spell_failure_percent": 15,
+        "permanent_spell_duration": "minutes",
+        "danger_detection_per_multiplier": 3
+      }
+    },
+    {
+      "name": "Serpent de mer",
+      "pages": [
+        99
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "3d6+12",
+        "CON": "4d6+6",
+        "TAI": "4d6+26",
+        "PER": "3d6+6",
+        "DEX": "2d6+6",
+        "INT": "2d6+1",
+        "APP": "3d6+8",
+        "POU": "2d6+2"
+      },
+      "movement": 30,
+      "hp_reference": "18",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 55,
+          "damage": "4d6"
+        }
+      ],
+      "armor_reduction": 3,
+      "skills": {
+        "Acrobatie": 60,
+        "Athlétisme": 65,
+        "Discrétion": 60,
+        "Esquive": 40,
+        "Orientation": 65,
+        "Survie": 60,
+        "Vigilance": 55
+      },
+      "abilities": {
+        "moving_spell_avoidance_percent": 15,
+        "waves": true,
+        "source_note": "PV imprimés 18 malgré CON/TAI."
+      }
+    },
+    {
+      "name": "Sharak",
+      "pages": [
+        100
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "1d6",
+        "CON": "2d6",
+        "TAI": "2d4",
+        "PER": "2d6",
+        "DEX": "2d6",
+        "INT": "1d4",
+        "APP": "1d6",
+        "POU": "1d6"
+      },
+      "movement": 4,
+      "hp_reference": "6",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 25,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 30,
+        "Athlétisme": 20,
+        "Discrétion": 40,
+        "Esquive": 25,
+        "Orientation": 20,
+        "Survie": 25,
+        "Vigilance": 45
+      },
+      "abilities": {
+        "spine_damage": "2d4",
+        "swimming_auto": [
+          "normal",
+          "moyen"
+        ],
+        "swimming_difficult_as": "moyen"
+      }
+    },
+    {
+      "name": "Snallygaster",
+      "pages": [
+        100,
+        101
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "3d6+7",
+        "CON": "3d6+4",
+        "TAI": "5d6",
+        "PER": "3d6+2",
+        "DEX": "3d6+2",
+        "INT": "2d4+2",
+        "APP": "2d6+3",
+        "POU": "2d6+2"
+      },
+      "movement": 10,
+      "hp_reference": "15-16",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 50,
+          "damage": "2d6+Hémo."
+        },
+        {
+          "name": "Griffes",
+          "chance": 45,
+          "damage": "1d4+1d6"
+        }
+      ],
+      "armor_reduction": 8,
+      "skills": {
+        "Acrobatie": 55,
+        "Athlétisme": 55,
+        "Discrétion": 30,
+        "Esquive": 40,
+        "Orientation": 40,
+        "Survie": 25,
+        "Vigilance": 50,
+        "Voler": 60
+      },
+      "abilities": {
+        "jump_m": 9,
+        "athletics_auto": [
+          "normal",
+          "moyen"
+        ],
+        "athletics_difficult_as": "moyen",
+        "bleeding_hp_per_round": 1,
+        "bleeding_stops_with_healing": true,
+        "bulletproof_skin": true,
+        "spell_failure_percent": 15,
+        "spell_failure_printed_range": "091–000",
+        "spell_effect_multiplier": 0.5,
+        "permanent_spell_duration": "heures",
+        "source_note": "Pourcentage et intervalle de résistance divergents."
+      }
+    },
+    {
+      "name": "Sphinx",
+      "pages": [
+        101,
+        102
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "3d6+10",
+        "CON": "3d6+4",
+        "TAI": "4d6+12",
+        "PER": "3d6+4",
+        "DEX": "3d6+4",
+        "INT": "3d6+10",
+        "APP": "2d6+6",
+        "POU": "2d6+2"
+      },
+      "movement": 16,
+      "hp_reference": "20-21",
+      "attacks": [
+        {
+          "name": "Morsure/Griffes",
+          "chance": 50,
+          "damage": "3d6"
+        }
+      ],
+      "armor_reduction": 8,
+      "skills": {
+        "Acrobatie": 50,
+        "Athlétisme": 65,
+        "Discrétion": 45,
+        "Esquive": 30,
+        "Orientation": 50,
+        "Survie": 60,
+        "Vigilance": 55,
+        "Connaissance (énigmes)": 70,
+        "Empathie": 40,
+        "Psychologie": 50
+      },
+      "abilities": {
+        "jump_m": 9,
+        "athletics_auto": [
+          "normal",
+          "moyen"
+        ],
+        "athletics_difficult_as": "moyen",
+        "riddle_difficulty_by_success": true,
+        "guardian_detection_per_multiplier": 5,
+        "regeneration_hp_day": 1,
+        "rest_multiplier": 2,
+        "human_speech": true,
+        "spell_failure_percent": 10,
+        "spell_effect_multiplier": 0.25,
+        "permanent_spell_duration": "minutes"
+      }
+    },
+    {
+      "name": "Strangulot",
+      "pages": [
+        102
+      ],
+      "classification": 2,
+      "characteristics": {
+        "FOR": "2d6+1",
+        "CON": "2d6+1",
+        "TAI": "1d4+2",
+        "PER": "3d6+4",
+        "DEX": "3d6+4",
+        "INT": "1d4",
+        "APP": "1d4",
+        "POU": "2d4"
+      },
+      "movement": 6,
+      "hp_reference": "6-7",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 35,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 55,
+        "Athlétisme": 35,
+        "Discrétion": 65,
+        "Esquive": 25,
+        "Orientation": 25,
+        "Survie": 20,
+        "Vigilance": 40
+      },
+      "abilities": {
+        "constriction_requires_grapple": true,
+        "swimming_penalty": 25,
+        "swimming_auto": [
+          "normal",
+          "moyen"
+        ],
+        "swimming_difficult_as": "moyen"
+      }
+    },
+    {
+      "name": "Tébo",
+      "pages": [
+        103
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "2d6+10",
+        "CON": "3d6+4",
+        "TAI": "2d6+7",
+        "PER": "3d6+7",
+        "DEX": "2d6+6",
+        "INT": "1d6",
+        "APP": "2d6",
+        "POU": "2d6+3"
+      },
+      "movement": 12,
+      "hp_reference": "14-15",
+      "attacks": [
+        {
+          "name": "Défenses",
+          "chance": 50,
+          "damage": "2d3"
+        }
+      ],
+      "armor_reduction": 6,
+      "skills": {
+        "Acrobatie": 50,
+        "Athlétisme": 50,
+        "Discrétion": 60,
+        "Esquive": 45,
+        "Orientation": 35,
+        "Survie": 25,
+        "Vigilance": 50
+      },
+      "abilities": {
+        "charge_damage_bonus": "1d3",
+        "charge_attack_bonus": 5,
+        "invisibility_at_will": true,
+        "invisibility_persists_attacking": true,
+        "skin_clothing_armor": "1-3"
+      }
     }
   ]
 }
