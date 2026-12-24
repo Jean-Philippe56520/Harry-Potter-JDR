@@ -2494,6 +2494,273 @@
       "duration": null,
       "extreme": null,
       "subtype": null
+    },
+    {
+      "page": 125,
+      "level": 2,
+      "name": "Ouvre-Caisse",
+      "type": "E",
+      "incantation": "Cistem Aperio",
+      "targets": [
+        "O"
+      ],
+      "fc": 10,
+      "fe": null,
+      "effect": "Ouvre récipients en faisant sauter couvercle ou portes",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 125,
+      "level": 2,
+      "name": "Parole",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Objet prononce phrases prédéterminées; dégradation progressive en mots isolés aigus et rapprochés",
+      "duration": "POU×3 min",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 125,
+      "level": 2,
+      "name": "Poids-plume",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 25,
+      "fe": null,
+      "effect": "Objet léger comme une plume",
+      "duration": "POU h",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 125,
+      "level": 2,
+      "name": "Porc-épique en pelote à épingles",
+      "type": "M",
+      "incantation": null,
+      "targets": [
+        "A"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Métamorphose porc-épic en pelote à épingles",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 125,
+      "level": 2,
+      "name": "Porte-voix",
+      "type": "E",
+      "incantation": "Sonorus/Sourdinam",
+      "targets": [
+        "P"
+      ],
+      "fc": 10,
+      "fe": null,
+      "effect": "Amplifie voix; Sourdinam annule",
+      "duration": "volontaire",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 125,
+      "level": 2,
+      "name": "Ratatinage",
+      "type": "E",
+      "incantation": "Reducio",
+      "targets": [
+        "A",
+        "O",
+        "V"
+      ],
+      "fc": 15,
+      "fe": [
+        5,
+        25
+      ],
+      "effect": "Taille divisée par 2; opposition POU/POU; contre-sort engorgement pour objet ou animal",
+      "duration": "1d4+2 h",
+      "extreme": "+2 h; taille divisée par 4",
+      "subtype": null
+    },
+    {
+      "page": 125,
+      "level": 2,
+      "name": "Renversement",
+      "type": "S",
+      "incantation": "Everte Statum",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 25,
+      "fe": [
+        15,
+        35
+      ],
+      "effect": "Cible immobile repoussée environ 10 m; 1 dégât si échec DEX×3",
+      "duration": null,
+      "extreme": "2 dégâts; 15 m",
+      "subtype": null
+    },
+    {
+      "page": 125,
+      "level": 2,
+      "name": "Repousse créature",
+      "type": "E",
+      "incantation": "« Nom » Exumai",
+      "targets": [
+        "A"
+      ],
+      "fc": 15,
+      "fe": [
+        5,
+        25
+      ],
+      "effect": "Opposition POU/FOR; maximum POU×5 m",
+      "duration": null,
+      "extreme": "Maximum POU×7 m",
+      "subtype": null
+    },
+    {
+      "page": 125,
+      "level": 2,
+      "name": "Repoustout",
+      "type": "S",
+      "incantation": "flipendo",
+      "targets": [
+        "A",
+        "O",
+        "P",
+        "V"
+      ],
+      "fc": 25,
+      "fe": [
+        15,
+        35
+      ],
+      "effect": "Repousse; 2 dégâts non létaux; objets jusqu’à POU×2 kg",
+      "duration": null,
+      "extreme": "3 dégâts non létaux; POU×3 kg",
+      "subtype": null
+    },
+    {
+      "page": 125,
+      "level": 2,
+      "name": "Répulsion",
+      "type": "E",
+      "incantation": "Repulso",
+      "targets": [
+        "O"
+      ],
+      "fc": 15,
+      "fe": [
+        5,
+        25
+      ],
+      "effect": "Opposition POU/FOR; maximum POU×5 m",
+      "duration": null,
+      "extreme": "Maximum POU×7 m",
+      "subtype": null
+    },
+    {
+      "page": 125,
+      "level": 2,
+      "name": "Riddikulus",
+      "type": "S",
+      "incantation": "Riddikulus",
+      "targets": [
+        "P"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Rend épouvantard ridicule et inoffensif; opposition POU/POU",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 125,
+      "level": 2,
+      "name": "Scarabée en bouton",
+      "type": "M",
+      "incantation": "Bullatusfors",
+      "targets": [
+        "A"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Métamorphose scarabée en bouton",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 125,
+      "level": 2,
+      "name": "Sortilège de planage",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 15,
+      "fe": null,
+      "effect": "Lévitation objet; trajectoire rectiligne possible",
+      "duration": "POU secondes",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 125,
+      "level": 2,
+      "name": "Spirale de vent",
+      "type": "E",
+      "incantation": "Ventus",
+      "targets": [
+        "A",
+        "O",
+        "P",
+        "V"
+      ],
+      "fc": 20,
+      "fe": [
+        10,
+        25
+      ],
+      "effect": "Rafale repousse; opposition POU/FOR; déplacements divisés par 2",
+      "duration": "variable rounds",
+      "extreme": "+1 round; déplacements = 0",
+      "subtype": null
+    },
+    {
+      "page": 125,
+      "level": 2,
+      "name": "Spongification",
+      "type": "M",
+      "incantation": "Spongifie",
+      "targets": [
+        "O"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Transforme cible en substance gélatineuse rebondissante",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
     }
   ]
 }
