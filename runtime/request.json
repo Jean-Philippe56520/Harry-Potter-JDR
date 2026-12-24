@@ -1,37 +1,15 @@
 {
-  "mode": "study_hours",
-  "state": {
-    "lucius": {
-      "fougue": 0
-    },
-    "schedule": {
-      "deadlines": [],
-      "recurring": [
-        {
-          "activity": "study",
-          "days": [
-            3
-          ],
-          "start": "17:00",
-          "end": "18:00",
-          "status": "habitual_adjustable",
-          "learning_tracks": [
-            "study"
-          ]
-        }
-      ]
-    }
+  "mode": "general_apply",
+  "request": {
+    "id": "recette-raccord-public-1",
+    "action": "check",
+    "threshold": 50,
+    "secret": false
   },
-  "start": "1983-10-12T17:00",
-  "end": "1983-10-12T18:00",
   "options": {
-    "slot_id": "routine-1983-10-12-0",
-    "track": "study",
-    "minutes": 60,
-    "attendance_confirmed": true,
-    "state_before": "RECETTE FICTIVE - ETUDE APPLIQUEE - 60 MIN SANS JET",
-    "state_after": "RECETTE FICTIVE - ETUDE APPLIQUEE - 60 MIN SANS JET - RECETTE IDENTIFIANT",
-    "consequences": "Recette fictive uniquement : 60 minutes sans jet",
-    "private_consequences": "MARQUEUR PRIVE HEURES RECETTE"
+    "state_before": "RECETTE FICTIVE - ETUDE APPLIQUEE - 60 MIN SANS JET - RECETTE IDENTIFIANT",
+    "state_after": "RECETTE FICTIVE - ETUDE APPLIQUEE - 60 MIN SANS JET - RECETTE IDENTIFIANT - APPLICATION GENERALE",
+    "consequences": "Recette fictive : echec du test deja resolu, sans nouveau jet.",
+    "private_consequences": "MARQUEUR PRIVE APPLICATION GENERALE"
   }
 }
