@@ -1681,6 +1681,222 @@
         "clothing_ignition_avoidance": "Chance DD40",
         "familiar_possible": true
       }
+    },
+    {
+      "name": "Boutfeu chinois",
+      "pages": [
+        41,
+        42
+      ],
+      "classification": 5,
+      "characteristics": {
+        "FOR": "4d6+20",
+        "CON": "5d6+10",
+        "TAI": "6d6+20",
+        "PER": "5d6",
+        "DEX": "4d6+1",
+        "INT": "3d6+6",
+        "APP": "3d6+9",
+        "POU": "3d6+12"
+      },
+      "movement": 20,
+      "hp_reference": "34-35",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 50,
+          "damage": "4d6"
+        },
+        {
+          "name": "Griffes",
+          "chance": 50,
+          "damage": "3d6"
+        },
+        {
+          "name": "Souffle",
+          "chance": 60,
+          "damage": "6d6"
+        }
+      ],
+      "armor_reduction": 10,
+      "skills": {
+        "Acrobatie": 40,
+        "Athlétisme": 70,
+        "Esquive": 50,
+        "Discrétion": 10,
+        "Orientation": 40,
+        "Survie": 60,
+        "Vigilance": 65,
+        "Voler": 70
+      },
+      "abilities": {
+        "tail_sweep_damage": "2d4",
+        "tail_sweep_fall": "FORx2",
+        "tail_sweep_drop": "POUx3",
+        "regeneration_daily": 2,
+        "rest_regeneration_multiplier": 2,
+        "trample_damage": "3d6",
+        "magic_failure_percent": 50,
+        "magic_effect": "moitié ou moins; yeux exceptés; permanent devient variable en minutes",
+        "breath_length_m": 15,
+        "breath_radius_m": 6,
+        "breath_damage": "6d6",
+        "ignition_avoidance": "POUx2",
+        "burn_damage_per_round": "1d6+1",
+        "asphyxia_risk": true,
+        "venom_virulence": "14-20",
+        "venom_incubation_rounds": 3,
+        "venom_damage_hour": "1d4",
+        "flight": true
+      }
+    },
+    {
+      "name": "Cornelongue roumain",
+      "pages": [
+        42,
+        43
+      ],
+      "classification": 5,
+      "characteristics": {
+        "FOR": "4d6+21",
+        "CON": "5d6+10",
+        "TAI": "6d6+20",
+        "PER": "5d6+1",
+        "DEX": "4d6+1",
+        "INT": "3d6+6",
+        "APP": "3d6+9",
+        "POU": "3d6+10"
+      },
+      "movement": 20,
+      "hp_reference": "34-35",
+      "attacks": [
+        {
+          "name": "Cornes",
+          "chance": 50,
+          "damage": "4d6"
+        },
+        {
+          "name": "Griffes",
+          "chance": 50,
+          "damage": "3d6"
+        },
+        {
+          "name": "Morsure",
+          "chance": 50,
+          "damage": "2d6"
+        },
+        {
+          "name": "Souffle",
+          "chance": 60,
+          "damage": "6d6"
+        }
+      ],
+      "armor_reduction": 10,
+      "skills": {
+        "Acrobatie": 50,
+        "Athlétisme": 60,
+        "Esquive": 50,
+        "Discrétion": 15,
+        "Orientation": 45,
+        "Survie": 60,
+        "Vigilance": 60,
+        "Voler": 70
+      },
+      "abilities": {
+        "tail_sweep_damage": "2d4",
+        "tail_sweep_fall": "FORx2",
+        "tail_sweep_drop": "POUx3",
+        "regeneration_daily": 2,
+        "rest_regeneration_multiplier": 2,
+        "trample_damage": "3d6",
+        "magic_failure_percent": 50,
+        "magic_effect": "moitié ou moins; yeux exceptés; permanent devient variable en minutes",
+        "breath_length_m": 15,
+        "breath_radius_m": 6,
+        "breath_damage": "6d6",
+        "ignition_avoidance": "POUx2",
+        "burn_damage_per_round": "1d6+1",
+        "asphyxia_risk": true,
+        "venom_virulence": "14-20",
+        "venom_incubation_rounds": 3,
+        "venom_damage_hour": "1d4",
+        "flight": true
+      }
+    },
+    {
+      "name": "Dent-de-vipère du Pérou",
+      "pages": [
+        43,
+        44
+      ],
+      "classification": 5,
+      "characteristics": {
+        "FOR": "4d6+11",
+        "CON": "5d6+5",
+        "TAI": "4d6+16",
+        "PER": "5d6+3",
+        "DEX": "4d6+11",
+        "INT": "3d6+6",
+        "APP": "3d6+10",
+        "POU": "3d6+10"
+      },
+      "movement": 14,
+      "hp_reference": "25-26",
+      "attacks": [
+        {
+          "name": "Crochets",
+          "chance": 50,
+          "damage": "1d6+venin"
+        },
+        {
+          "name": "Griffes",
+          "chance": 50,
+          "damage": "2d6"
+        },
+        {
+          "name": "Morsure",
+          "chance": 50,
+          "damage": "3d6"
+        },
+        {
+          "name": "Souffle",
+          "chance": 60,
+          "damage": "5d6"
+        }
+      ],
+      "armor_reduction": 8,
+      "skills": {
+        "Acrobatie": 60,
+        "Athlétisme": 50,
+        "Esquive": 55,
+        "Discrétion": 25,
+        "Orientation": 45,
+        "Survie": 50,
+        "Vigilance": 60,
+        "Voler": 80
+      },
+      "abilities": {
+        "tail_sweep_damage": "1d4",
+        "tail_sweep_fall": "FORx2",
+        "tail_sweep_drop": "POUx3",
+        "regeneration_daily": 2,
+        "rest_regeneration_multiplier": 2,
+        "trample_damage": "1d6",
+        "magic_failure_percent": 50,
+        "magic_effect": "moitié ou moins; yeux exceptés; permanent devient variable en minutes",
+        "breath_length_m": 15,
+        "breath_radius_m": 6,
+        "breath_damage": "6d6",
+        "ignition_avoidance": "POUx2",
+        "burn_damage_per_round": "1d6+1",
+        "asphyxia_risk": true,
+        "venom_virulence": "14-20",
+        "venom_incubation_rounds": 3,
+        "venom_damage_hour": "1d4",
+        "flight": true,
+        "flight_movement": 22,
+        "source_conflict": "Souffle : tableau 5d6, description 6d6; arbitrage MJ avant usage"
+      }
     }
   ]
 }
