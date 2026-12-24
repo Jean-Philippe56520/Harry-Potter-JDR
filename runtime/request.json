@@ -1,8 +1,8 @@
 {
-  "request": {
-    "id": "recette-raccord-public-1",
-    "action": "check",
-    "threshold": 50,
-    "secret": false
-  }
+    "request": {
+        "id": "recette-raccord-public-1",
+        "action": "check",
+        "threshold": 50,
+        "secret": false
+    }
 }
