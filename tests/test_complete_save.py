@@ -25,3 +25,27 @@ class CompleteSaveTests(unittest.TestCase):
             with self.subTest(old=old,new=new):
                 with self.assertRaises(ValueError):
                     prepare_complete("save","a"*40,docs,docs,"[]",Ledger(),old,new)
+
+    def test_purchase_transaction(self):
+        import json
+        docs = dict(zip(PATHS, ("Personal: 1G; research: 2G", "History\n", "Private history\n")))
+        ledger, ops = Ledger(), {}
+        request = {"id":"fixture-purchase","action":"purchase_quote",
+                   "wallet":{"G":1,"M":0,"N":0},"confirmed_price_noises":30}
+        result = resolve_once(request, ledger, ops)
+        old = deepcopy(ops)
+        updated = dict(docs)
+        w = result["wallet"]
+        updated[PATHS[0]] = f"Personal: {w['G']}G {w['M']}M {w['N']}N; research: 2G"
+        updated[PATHS[1]] += "Fixture purchase: 30N\n"
+        updated[PATHS[2]] += "Fixture purchase applied\n"
+        mark_applied(request["id"], ops)
+        tx = prepare_complete("fixture-purchase","a"*40,docs,updated,"[]",ledger,old,ops)
+        self.assertEqual(tx.files[PATHS[0]], "Personal: 0G 15M 28N; research: 2G")
+        self.assertEqual(tx.files[PATHS[1]], updated[PATHS[1]])
+        self.assertEqual(tx.files[PATHS[2]], updated[PATHS[2]])
+        self.assertTrue(json.loads(tx.files[OPERATIONS_PATH])[request["id"]]["applied"])
+        self.assertEqual(len(tx.files), 5)
+        self.assertEqual(docs[PATHS[0]], "Personal: 1G; research: 2G")
+        with self.assertRaises(ValueError):
+            prepare_complete("fixture-purchase","a"*40,updated,docs,"[]",ledger,ops,old)
