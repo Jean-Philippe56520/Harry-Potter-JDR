@@ -42,3 +42,26 @@ class FougueTests(unittest.TestCase):
         for changes in ({"closure":{**closure,"kind":"secondary"}},{"start":{**start,"started":False}},{"as_of":"1984-08-31"},{"documents":{path:"Closure fixture"}},{"start":{**start,"school_year":1985}}):
             with self.assertRaises(ValueError):
                 scenario_start_reserve(3,**{**args,**changes})
+
+    def test_scenario_reset_transaction_once(self):
+        import json
+        from engine.fougue import prepare_scenario_reset
+        from engine.persistence import PATHS
+        from engine.complete_save import OPERATIONS_PATH
+        ref={"path":PATHS[1],"quote":"Closure fixture"}
+        next_ref={"path":PATHS[1],"quote":"Start fixture"}
+        closure={"kind":"annual","closed":True,"school_year":1983,"date":"1984-07-01","source":ref,"closure_source":ref}
+        start={"kind":"scenario_start","started":True,"school_year":1984,"date":"1984-09-01","source":next_ref,"closure_source":next_ref}
+        docs=dict.fromkeys(PATHS,"Closure fixture\nStart fixture")
+        updated={k:v+"\nFougue: 1" for k,v in docs.items()}
+        args=dict(closure=closure,start=start,as_of="1984-09-01",expected_head="a"*40,documents=docs,updated_documents=updated,old_ledger="[]",old_operations={})
+        result,tx=prepare_scenario_reset(4,**args)
+        self.assertEqual(result,1)
+        ops=json.loads(tx.files[OPERATIONS_PATH])
+        self.assertEqual(ops["scenario-fougue-1984"]["result"],{"fougue":1})
+        self.assertTrue(ops["scenario-fougue-1984"]["applied"])
+        with self.assertRaises(ValueError):
+            prepare_scenario_reset(0,**{**args,"old_operations":ops})
+        with self.assertRaises(ValueError):
+            prepare_scenario_reset(4,**{**args,"updated_documents":docs})
+        self.assertEqual(args["old_operations"],{})
