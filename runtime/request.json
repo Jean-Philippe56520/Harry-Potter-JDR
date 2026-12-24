@@ -1,14 +1,13 @@
 {
   "mode": "fougue",
   "request": {
-    "id": "recette-garde-contradiction",
+    "id": "learning-recette-garde",
     "action": "fougue",
     "secret": false,
     "points": 1,
     "important": true,
     "risky": false,
     "spend": true,
-    "decision": false,
     "authority": "player",
     "threshold": 50
   }
