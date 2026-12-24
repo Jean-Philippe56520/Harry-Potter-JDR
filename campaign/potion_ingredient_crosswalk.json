@@ -8,9 +8,9 @@
   "counts": {
     "exact": 486,
     "unresolved": 62,
-    "lexical_text_checked": 10,
+    "lexical_text_checked": 25,
     "normalized": 37,
-    "lexical_candidate": 40
+    "lexical_candidate": 25
   },
   "rows": [
     {
@@ -75,8 +75,9 @@
       "potion": "Amnésie",
       "index": 3,
       "mention": "Ingrédient Standard",
-      "status": "lexical_candidate",
-      "ingredient": "Ingrédients standards"
+      "status": "lexical_text_checked",
+      "ingredient": "Ingrédients standards",
+      "ingredient_source_page": 106
     },
     {
       "potion": "Anti-acné",
@@ -110,8 +111,9 @@
       "potion": "Anti-furoncle",
       "index": 2,
       "mention": "Limaces à cornes",
-      "status": "lexical_candidate",
-      "ingredient": "Limace à cornes"
+      "status": "lexical_text_checked",
+      "ingredient": "Limace à cornes",
+      "ingredient_source_page": 107
     },
     {
       "potion": "Anti-furoncle",
@@ -257,8 +259,9 @@
       "potion": "Engrais magiques",
       "index": 3,
       "mention": "Hippocampes volants",
-      "status": "lexical_candidate",
-      "ingredient": "Hippocampe volant"
+      "status": "lexical_text_checked",
+      "ingredient": "Hippocampe volant",
+      "ingredient_source_page": 106
     },
     {
       "potion": "Engrais magiques",
@@ -376,8 +379,9 @@
       "potion": "Furoncle",
       "index": 2,
       "mention": "Limaces à cornes",
-      "status": "lexical_candidate",
-      "ingredient": "Limace à cornes"
+      "status": "lexical_text_checked",
+      "ingredient": "Limace à cornes",
+      "ingredient_source_page": 107
     },
     {
       "potion": "Furoncle",
@@ -887,8 +891,9 @@
       "potion": "Caféine",
       "index": 1,
       "mention": "Graine de café",
-      "status": "lexical_candidate",
-      "ingredient": "Graines de café"
+      "status": "lexical_text_checked",
+      "ingredient": "Graines de café",
+      "ingredient_source_page": 105
     },
     {
       "potion": "Caféine",
@@ -1034,8 +1039,9 @@
       "potion": "Doigts agiles",
       "index": 4,
       "mention": "Jus d’araignée sauteuses",
-      "status": "lexical_candidate",
-      "ingredient": "Jus d’araignée sauteuse"
+      "status": "lexical_text_checked",
+      "ingredient": "Jus d’araignée sauteuse",
+      "ingredient_source_page": 106
     },
     {
       "potion": "Dragonfortant",
@@ -1244,8 +1250,9 @@
       "potion": "Pommade soignante pour sabot",
       "index": 2,
       "mention": "Griffes de dragon",
-      "status": "lexical_candidate",
-      "ingredient": "Griffe de dragon"
+      "status": "lexical_text_checked",
+      "ingredient": "Griffe de dragon",
+      "ingredient_source_page": 105
     },
     {
       "potion": "Pommade soignante pour sabot",
@@ -1574,8 +1581,9 @@
       "potion": "Antidote aux poisons courants",
       "index": 5,
       "mention": "Ingrédient Standard",
-      "status": "lexical_candidate",
-      "ingredient": "Ingrédients standards"
+      "status": "lexical_text_checked",
+      "ingredient": "Ingrédients standards",
+      "ingredient_source_page": 106
     },
     {
       "potion": "Antidote aux poisons courants",
@@ -2240,8 +2248,9 @@
       "potion": "Potion de l’œil-vif",
       "index": 3,
       "mention": "Ingrédient Standard",
-      "status": "lexical_candidate",
-      "ingredient": "Ingrédients standards"
+      "status": "lexical_text_checked",
+      "ingredient": "Ingrédients standards",
+      "ingredient_source_page": 106
     },
     {
       "potion": "Potion de restauration n°1",
@@ -2619,8 +2628,9 @@
       "potion": "Antidote aux poisons rares",
       "index": 3,
       "mention": "Graines de feu",
-      "status": "lexical_candidate",
-      "ingredient": "Graine de feu"
+      "status": "lexical_text_checked",
+      "ingredient": "Graine de feu",
+      "ingredient_source_page": 105
     },
     {
       "potion": "Crache-Flammes",
@@ -2915,8 +2925,9 @@
       "potion": "Polynectar",
       "index": 0,
       "mention": "Chrysopes",
-      "status": "lexical_candidate",
-      "ingredient": "Chrysope"
+      "status": "lexical_text_checked",
+      "ingredient": "Chrysope",
+      "ingredient_source_page": 101
     },
     {
       "potion": "Polynectar",
@@ -3049,8 +3060,9 @@
       "potion": "Potion d’hilarité",
       "index": 2,
       "mention": "Feuille d’Alihotsy",
-      "status": "lexical_candidate",
-      "ingredient": "Feuilles d’Alihotsy"
+      "status": "lexical_text_checked",
+      "ingredient": "Feuilles d’Alihotsy",
+      "ingredient_source_page": 104
     },
     {
       "potion": "Potion d’hilarité",
@@ -3099,8 +3111,9 @@
       "potion": "Poison de mélancolie",
       "index": 2,
       "mention": "Feuille d’Alihotsy",
-      "status": "lexical_candidate",
-      "ingredient": "Feuilles d’Alihotsy"
+      "status": "lexical_text_checked",
+      "ingredient": "Feuilles d’Alihotsy",
+      "ingredient_source_page": 104
     },
     {
       "potion": "Poison de mélancolie",
@@ -3190,8 +3203,9 @@
       "potion": "Potion laxative",
       "index": 1,
       "mention": "Cendres de noyer cendré",
-      "status": "lexical_candidate",
-      "ingredient": "Cendre de noyer cendré"
+      "status": "lexical_text_checked",
+      "ingredient": "Cendre de noyer cendré",
+      "ingredient_source_page": 100
     },
     {
       "potion": "Potion laxative",
@@ -4072,8 +4086,9 @@
       "potion": "Solution de force",
       "index": 0,
       "mention": "Griffe de griffon",
-      "status": "lexical_candidate",
-      "ingredient": "Griffes de griffon"
+      "status": "lexical_text_checked",
+      "ingredient": "Griffes de griffon",
+      "ingredient_source_page": 105
     },
     {
       "potion": "Solution de force",
