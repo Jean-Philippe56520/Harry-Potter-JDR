@@ -1,12 +1,18 @@
 {
   "source": "Geek-It v1.12",
   "pdf_pages": [
-    62,
-    66
+    61,
+    70
   ],
-  "status": "partial_reference_not_runtime",
+  "status": "chapter_indexed_not_runtime",
   "groups": {
     "general": [
+      "Artisanat",
+      "Athlétisme",
+      "Acrobatie/Quidditch",
+      "Bagarre",
+      "Bibliothèque",
+      "Commandement",
       "Connaissances scolaire (S-M)",
       "Déguisement",
       "Discrétion",
@@ -58,6 +64,18 @@
       "Étude des Moldus",
       "Étude des runes",
       "Soins des créatures magiques"
+    ],
+    "specific": [
+      "Alchimie",
+      "Duels",
+      "Occlumancie",
+      "Legilimancie"
+    ],
+    "arts": [
+      "Art moldu",
+      "Art magique",
+      "Musique moldue",
+      "Musique magique"
     ]
   },
   "rules": {
@@ -129,11 +147,68 @@
         "Occlumancie",
         "Duels"
       ]
+    },
+    "creation": {
+      "points": 400,
+      "absolute_cap": 90,
+      "characteristic_multiplier": 5
+    },
+    "library": {
+      "hours": [
+        2,
+        4
+      ],
+      "information_per_success": 1,
+      "requires_existing_information": true
+    },
+    "brawl": {
+      "damage": "1d3 + bonus",
+      "parry": "bagarre uniquement"
+    },
+    "command": {
+      "npc_only": true
+    },
+    "mastery": {
+      "base": "fixed except documented exceptions",
+      "current": "base + creation + progression",
+      "variable_cap_increment": 10,
+      "variable_cap_max": 90,
+      "school_unlock_cap": 30,
+      "school_annual_increment": 15,
+      "school_cap_max": 100
+    },
+    "mentoring": {
+      "start_year": 3,
+      "mentor_start_year": 5,
+      "hours_weekly_per_skill": 2,
+      "annual_gain": 5,
+      "cap": 95,
+      "fixed_caps_only": true,
+      "teacher_approval": true,
+      "one_mentor_per_skill": true,
+      "max_simultaneous": [
+        2,
+        3
+      ],
+      "team_training_counts": true,
+      "attendance_required": true
+    },
+    "alchemy": {
+      "years": [
+        6,
+        7
+      ],
+      "requires_potion_aptitude": true
+    },
+    "arts": {
+      "start_year": 1,
+      "later_written_request": true
     }
   },
   "notes": [
-    "Début des compétences PDF61 et suite PDF67 à compléter.",
-    "Surcharge et manœuvre héroïque : signe et extension à vérifier visuellement.",
-    "Aucune attribution rétroactive."
+    "Surcharge et manœuvre héroïque : contrôle visuel restant.",
+    "P62 : base scolaire annoncée 0 sauf Enchantement, exemple Métamorphose 10 ; divergence à arbitrer.",
+    "P63 : gain mentorat décrit comme base et maximum, exemple actuelle et maximum ; arbitrage avant automatisation.",
+    "Archétypes indicatifs, non contraignants. Aucune attribution rétroactive."
   ]
 }
