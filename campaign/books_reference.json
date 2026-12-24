@@ -169,6 +169,166 @@
       "bonus": "Botanique:1d4",
       "price": null,
       "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 69,
+      "name": "Plantes aquatiques magiques des lacs d'Écosse",
+      "hours": 30,
+      "bonus": "Botanique:1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 69,
+      "name": "Propriétés des plantes aquatiques du bassin méditerranéen",
+      "hours": 30,
+      "bonus": "Botanique:1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 69,
+      "name": "Se soigner chez soi avec des plantes",
+      "hours": 50,
+      "bonus": "Botanique:1d4/2; Médecine magique:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 69,
+      "name": "Indispositions et affections magiques les plus communes",
+      "hours": 40,
+      "bonus": "Médecine magique:1d4; sorts de soins; temps supplémentaire par sort",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 69,
+      "name": "Moldus aliénés",
+      "hours": 10,
+      "bonus": "Connaissance des Moldus (S):1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 69,
+      "name": "Témoins moldus",
+      "hours": 50,
+      "bonus": "Connaissance des Moldus (S):1d4; Histoire de la magie:1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 69,
+      "name": "Ca$h Fea$t",
+      "hours": 50,
+      "bonus": "Connaissance des Moldus (S):1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 69,
+      "name": "Cuisiner à la manière moldue",
+      "hours": 35,
+      "bonus": "Connaissance des Moldus (S):1d4+1; Cuisine:1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 69,
+      "name": "La philosophie du matérialiste : pourquoi les Moldus préfèrent ne rien savoir",
+      "hours": 35,
+      "bonus": "Connaissance des Moldus (S):1d4+1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 69,
+      "name": "Machinerie pittoresque des Moldus",
+      "hours": 45,
+      "bonus": "Connaissance des Moldus (S):1d4+1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 69,
+      "name": "Guide complet de l’ordre public chez les Moldus",
+      "hours": 45,
+      "bonus": "Lois (M):1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 69,
+      "name": "Lois anciennes",
+      "hours": 40,
+      "bonus": "Lois (S):1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 69,
+      "name": "Les intrications de la loi Rappaport",
+      "hours": 42,
+      "bonus": "Lois (S):1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 69,
+      "name": "Des épreuves extraordinaires dans l'histoire",
+      "hours": 40,
+      "bonus": "Lois (S):1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 69,
+      "name": "Lignes directrices pour le traitement des hybrides non-sorciers",
+      "hours": 50,
+      "bonus": "Lois (S):1d4; Histoire de la magie:1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 69,
+      "name": "Compendium de lois 198",
+      "hours": 40,
+      "bonus": "Lois (S):1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 69,
+      "name": "Directives juridiques pour la fabrication d’objets magiques",
+      "hours": 43,
+      "bonus": "Lois (S):1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 69,
+      "name": "Délits magiques et lois modernes",
+      "hours": 48,
+      "bonus": "Lois (S):1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 69,
+      "name": "Perspectives magiques de la morale",
+      "hours": 44,
+      "bonus": "Lois (S):1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 69,
+      "name": "Malédictions impardonnables et implications juridiques de celles-ci — Volumes 1 à 3",
+      "hours": 40,
+      "bonus": "Lois (S):1d4 par volume; 40 heures par volume",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
     }
   ],
   "notes": [
