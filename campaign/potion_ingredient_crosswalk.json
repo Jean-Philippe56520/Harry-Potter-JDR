@@ -7,8 +7,9 @@
   "normalization": "Unicode accents, case, apostrophes, whitespace only; no fuzzy matching",
   "counts": {
     "exact": 486,
-    "normalized": 37,
-    "unresolved": 112
+    "unresolved": 62,
+    "lexical_candidate": 50,
+    "normalized": 37
   },
   "rows": [
     {
@@ -50,15 +51,15 @@
       "potion": "Amnésie",
       "index": 0,
       "mention": "Baies de gui",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Baie de gui"
     },
     {
       "potion": "Amnésie",
       "index": 1,
       "mention": "Brins de valériane",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Brin de valériane"
     },
     {
       "potion": "Amnésie",
@@ -71,8 +72,8 @@
       "potion": "Amnésie",
       "index": 3,
       "mention": "Ingrédient Standard",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Ingrédients standards"
     },
     {
       "potion": "Anti-acné",
@@ -99,15 +100,15 @@
       "potion": "Anti-furoncle",
       "index": 1,
       "mention": "Épines de porc-épic",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Épine de porc-épic"
     },
     {
       "potion": "Anti-furoncle",
       "index": 2,
       "mention": "Limaces à cornes",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Limace à cornes"
     },
     {
       "potion": "Anti-furoncle",
@@ -127,8 +128,8 @@
       "potion": "Anti-furoncle",
       "index": 5,
       "mention": "Orties séchées",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Ortie séchée"
     },
     {
       "potion": "Cirassure",
@@ -253,8 +254,8 @@
       "potion": "Engrais magiques",
       "index": 3,
       "mention": "Hippocampes volants",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Hippocampe volant"
     },
     {
       "potion": "Engrais magiques",
@@ -281,8 +282,8 @@
       "potion": "Engrais magiques",
       "index": 7,
       "mention": "Rates de rat",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Rate de rat"
     },
     {
       "potion": "Engrais magiques",
@@ -365,15 +366,15 @@
       "potion": "Furoncle",
       "index": 1,
       "mention": "Épines de porc-épic",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Épine de porc-épic"
     },
     {
       "potion": "Furoncle",
       "index": 2,
       "mention": "Limaces à cornes",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Limace à cornes"
     },
     {
       "potion": "Furoncle",
@@ -393,8 +394,8 @@
       "potion": "Furoncle",
       "index": 5,
       "mention": "Orties séchées",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Ortie séchée"
     },
     {
       "potion": "Glue",
@@ -442,8 +443,8 @@
       "potion": "Herbicide",
       "index": 0,
       "mention": "Épines de poisson-diable",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Épine de poisson-diable"
     },
     {
       "potion": "Herbicide",
@@ -799,8 +800,8 @@
       "potion": "Aliments magiques",
       "index": 4,
       "mention": "Eau standard pour potions",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Eau standard pour potion"
     },
     {
       "potion": "Aliments magiques",
@@ -883,8 +884,8 @@
       "potion": "Caféine",
       "index": 1,
       "mention": "Graine de café",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Graines de café"
     },
     {
       "potion": "Caféine",
@@ -1030,8 +1031,8 @@
       "potion": "Doigts agiles",
       "index": 4,
       "mention": "Jus d’araignée sauteuses",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Jus d’araignée sauteuse"
     },
     {
       "potion": "Dragonfortant",
@@ -1044,8 +1045,8 @@
       "potion": "Dragonfortant",
       "index": 1,
       "mention": "Plumes de paon",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Plume de paon"
     },
     {
       "potion": "Dragonfortant",
@@ -1065,8 +1066,8 @@
       "potion": "Enflure",
       "index": 1,
       "mention": "Œil de poisson ballon",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Œil de poisson-ballon"
     },
     {
       "potion": "Enflure",
@@ -1240,8 +1241,8 @@
       "potion": "Pommade soignante pour sabot",
       "index": 2,
       "mention": "Griffes de dragon",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Griffe de dragon"
     },
     {
       "potion": "Pommade soignante pour sabot",
@@ -1345,8 +1346,8 @@
       "potion": "Potion n°113",
       "index": 0,
       "mention": "Plumes de Jobarbille",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Plume de Jobarbille"
     },
     {
       "potion": "Potion n°113",
@@ -1380,8 +1381,8 @@
       "potion": "Poussos",
       "index": 3,
       "mention": "Thorax de scarabées",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Thorax de scarabée"
     },
     {
       "potion": "Raconfortant",
@@ -1394,8 +1395,8 @@
       "potion": "Raconfortant",
       "index": 1,
       "mention": "Plumes de paon",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Plume de paon"
     },
     {
       "potion": "Raconfortant",
@@ -1534,8 +1535,8 @@
       "potion": "Antidote aux poisons courants",
       "index": 0,
       "mention": "Baies de gui",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Baie de gui"
     },
     {
       "potion": "Antidote aux poisons courants",
@@ -1569,8 +1570,8 @@
       "potion": "Antidote aux poisons courants",
       "index": 5,
       "mention": "Ingrédient Standard",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Ingrédients standards"
     },
     {
       "potion": "Antidote aux poisons courants",
@@ -2010,8 +2011,8 @@
       "potion": "Poison d’Actée en épi",
       "index": 0,
       "mention": "Baies d’Actée en épi",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Baie d’Actée en épi"
     },
     {
       "potion": "Poison de raisin de couleuvre",
@@ -2059,8 +2060,8 @@
       "potion": "Poison de vieillissement",
       "index": 5,
       "mention": "Rates de rat",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Rate de rat"
     },
     {
       "potion": "Poison pernicieux",
@@ -2234,8 +2235,8 @@
       "potion": "Potion de l’œil-vif",
       "index": 3,
       "mention": "Ingrédient Standard",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Ingrédients standards"
     },
     {
       "potion": "Potion de restauration n°1",
@@ -2283,8 +2284,8 @@
       "potion": "Potion fortifiante",
       "index": 0,
       "mention": "Aile de fée",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Ailes de fée"
     },
     {
       "potion": "Potion fortifiante",
@@ -2360,8 +2361,8 @@
       "potion": "Ratatinage",
       "index": 5,
       "mention": "Rates de rat",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Rate de rat"
     },
     {
       "potion": "Régénération sanguine",
@@ -2521,8 +2522,8 @@
       "potion": "Verni protecteur",
       "index": 2,
       "mention": "Écailles de dragon",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Écaille de dragon"
     },
     {
       "potion": "Verni protecteur",
@@ -2612,15 +2613,15 @@
       "potion": "Antidote aux poisons rares",
       "index": 3,
       "mention": "Graines de feu",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Graine de feu"
     },
     {
       "potion": "Crache-Flammes",
       "index": 0,
       "mention": "Brins de valériane",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Brin de valériane"
     },
     {
       "potion": "Crache-Flammes",
@@ -2738,8 +2739,8 @@
       "potion": "Énergie magique",
       "index": 0,
       "mention": "Algues séchées",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Algue séchée"
     },
     {
       "potion": "Énergie magique",
@@ -2906,8 +2907,8 @@
       "potion": "Polynectar",
       "index": 0,
       "mention": "Chrysopes",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Chrysope"
     },
     {
       "potion": "Polynectar",
@@ -2934,8 +2935,8 @@
       "potion": "Polynectar",
       "index": 4,
       "mention": "Sangsues",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Sangsue"
     },
     {
       "potion": "Polynectar",
@@ -3025,8 +3026,8 @@
       "potion": "Potion d’hilarité",
       "index": 0,
       "mention": "Ailes de Billywig",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Aile de Billywig"
     },
     {
       "potion": "Potion d’hilarité",
@@ -3039,22 +3040,22 @@
       "potion": "Potion d’hilarité",
       "index": 2,
       "mention": "Feuille d’Alihotsy",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Feuilles d’Alihotsy"
     },
     {
       "potion": "Potion d’hilarité",
       "index": 3,
       "mention": "Piquant de noueux",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Piquants de Noueux"
     },
     {
       "potion": "Potion d’hilarité",
       "index": 4,
       "mention": "Poils de Boursouf",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Poil de Boursouf"
     },
     {
       "potion": "Potion d’hilarité",
@@ -3074,8 +3075,8 @@
       "potion": "Poison de mélancolie",
       "index": 0,
       "mention": "Ailes de Billywig",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Aile de Billywig"
     },
     {
       "potion": "Poison de mélancolie",
@@ -3088,22 +3089,22 @@
       "potion": "Poison de mélancolie",
       "index": 2,
       "mention": "Feuille d’Alihotsy",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Feuilles d’Alihotsy"
     },
     {
       "potion": "Poison de mélancolie",
       "index": 3,
       "mention": "Piquant de noueux",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Piquants de Noueux"
     },
     {
       "potion": "Poison de mélancolie",
       "index": 4,
       "mention": "Poils de Boursouf",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Poil de Boursouf"
     },
     {
       "potion": "Poison de mélancolie",
@@ -3179,8 +3180,8 @@
       "potion": "Potion laxative",
       "index": 1,
       "mention": "Cendres de noyer cendré",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Cendre de noyer cendré"
     },
     {
       "potion": "Potion laxative",
@@ -3382,8 +3383,8 @@
       "potion": "Traitement des morsures de chiens fous",
       "index": 15,
       "mention": "White spirit",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "White-spirit"
     },
     {
       "potion": "Transfert",
@@ -3662,8 +3663,8 @@
       "potion": "Elixir d’Euphorie",
       "index": 0,
       "mention": "Épines de porc-épic",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Épine de porc-épic"
     },
     {
       "potion": "Elixir d’Euphorie",
@@ -3753,8 +3754,8 @@
       "potion": "Felix Felicis",
       "index": 2,
       "mention": "Œuf d’Occamy",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Œufs d’Occamy"
     },
     {
       "potion": "Felix Felicis",
@@ -3872,8 +3873,8 @@
       "potion": "Philtre de Mort Vivante",
       "index": 1,
       "mention": "Poudre de racine d’Asphodèle",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Poudre de racines d’asphodèle"
     },
     {
       "potion": "Philtre de Mort Vivante",
@@ -4061,8 +4062,8 @@
       "potion": "Solution de force",
       "index": 0,
       "mention": "Griffe de griffon",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Griffes de griffon"
     },
     {
       "potion": "Solution de force",
@@ -4075,8 +4076,8 @@
       "potion": "Solution scintillante",
       "index": 0,
       "mention": "Ailes de fées",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Ailes de fée"
     },
     {
       "potion": "Solution scintillante",
@@ -4222,8 +4223,8 @@
       "potion": "Wiggenweld",
       "index": 9,
       "mention": "Épines de poisson-diable",
-      "status": "unresolved",
-      "ingredient": null
+      "status": "lexical_candidate",
+      "ingredient": "Épine de poisson-diable"
     },
     {
       "potion": "Wiggenweld",
@@ -4456,5 +4457,6 @@
       "status": "unresolved",
       "ingredient": null
     }
-  ]
+  ],
+  "lexical_review": "Candidats lexicaux explicites, non validés sur PDF ; aucun usage moteur. Mention originale conservée."
 }
