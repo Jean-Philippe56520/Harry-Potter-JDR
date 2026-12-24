@@ -329,6 +329,150 @@
       "bonus": "Lois (S):1d4 par volume; 40 heures par volume",
       "price": null,
       "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 70,
+      "name": "Échappatoires légales et Leprechauns",
+      "hours": 25,
+      "bonus": "Lois (S):1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 70,
+      "name": "Règlementation sur l’errance des lutins",
+      "hours": 24,
+      "bonus": "Lois (S):1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 70,
+      "name": "Lois et code de conduite à adopter pour traiter avec les Moldus",
+      "hours": 38,
+      "bonus": "Lois (S):1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 70,
+      "name": "Étude sur la possibilité d’inverser les effets réels et métaphysiques de la mort naturelle, concernant en particulier la réintégration de l’essence et de la matière",
+      "hours": 60,
+      "bonus": "Médecine magique:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 70,
+      "name": "Le noble sport des Sorciers",
+      "hours": 25,
+      "bonus": "Quidditch:1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 70,
+      "name": "Les équipes de Quidditch de Grande-Bretagne et d'Irlande",
+      "hours": 38,
+      "bonus": "Quidditch:1d4+1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 70,
+      "name": "Règlement sur le comportement sur et hors du terrain",
+      "hours": 400,
+      "bonus": "Quidditch:2d4 si tous les ouvrages lus",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 70,
+      "name": "Le guide officiel de la coupe du monde de Quidditch",
+      "hours": 75,
+      "bonus": "Quidditch:2d4+2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 70,
+      "name": "Livre de la prière commune",
+      "hours": 44,
+      "bonus": "Religions:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 70,
+      "name": "La hiérarchie des anges bénis",
+      "hours": 42,
+      "bonus": "Religions:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 70,
+      "name": "Cyfaddasrwydd y Drefn o Gadwedigaeth trwy Ffydd",
+      "hours": 60,
+      "bonus": "Religions:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 70,
+      "name": "Ars moriendi",
+      "hours": 42,
+      "bonus": "Religions:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 70,
+      "name": "Préface préférée des parfaits préfets",
+      "hours": 30,
+      "bonus": "Connaissances scolaires:1d4+2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 70,
+      "name": "Comment ensorceler son fromage",
+      "hours": 33,
+      "bonus": "Cuisine magique:1d4; magie domestique; temps supplémentaire par sort",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 70,
+      "name": "La pâtisserie magique",
+      "hours": 30,
+      "bonus": "Cuisine magique:1d4; magie domestique; temps supplémentaire par sort",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 70,
+      "name": "Festin minute en un coup de baguette",
+      "hours": 28,
+      "bonus": "Cuisine magique:1d4; magie domestique; temps supplémentaire par sort",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 70,
+      "name": "La triste métamorphose de mes pauvres pieds",
+      "hours": 22,
+      "bonus": "Culture générale des sorciers (S):1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 70,
+      "name": "Rencontres enchantées",
+      "hours": 21,
+      "bonus": "Culture générale des sorciers (S):1; temps par roman",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
     }
   ],
   "notes": [
