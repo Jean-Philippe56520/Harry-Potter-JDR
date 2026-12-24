@@ -1,0 +1,122 @@
+{
+  "status": "pending_review",
+  "purpose": "Index de préparation des arbitrages, non exécutable. Vérifier les pages officielles et scinder les notes en décisions unitaires avant présentation. Aucun arbitrage implicite.",
+  "bestiary": {
+    "reference": "campaign/bestiary_arbitration_pending.json",
+    "cases": 31
+  },
+  "sections": [
+    {
+      "id": "SORT",
+      "reference": "campaign/spells_reference.json",
+      "source": "README.md",
+      "notes": [
+        "Lot 2 entamé : campaign/spells_reference.json, 27 sorts p.116–117, contrôlés sur PDF (pagination +7), commit 52f983c52acc1b89b0bd3084477f39517ee419e1. FC/FE conservés comme malus imprimés, notation Capilum à arbitrer. Reprendre p.118 (PDF 125). CI à confirmer. Aucune bascule.",
+        "CI sorts 51546117668 réussie. Lot 2 : 31 sorts supplémentaires p.121–122, total 112, commit b99d9680c804c35c4c575d89a9524fc7b4ed6e2c, JSON relu. Divergences à arbitrer : Colle extrême FOR×4 au lieu de ×3 (plus facile), Brouillard FE 10/20 imprimé et cible non renseignée, Cuisant décrit comme maléfice sans sous-type explicite. Reprendre p.123 (PDF 130). CI à confirmer. Aucune bascule ni modification de campagne.",
+        "Lot 2 : 15 sorts p.125 (PDF 132), total 158 noms uniques, commit 5d6365f0cc86473bda32d3e07a6ef8319c43e467, relecture JSON conforme. CI : [{\"id\":51547291138,\"status\":\"queued\",\"conclusion\":null}]. Reprendre p.126 (PDF 133). Aucun arbitrage ni changement de campagne.",
+        "CI p.125 51547291138 réussie. Lot 2 : 31 sorts p.126–127 (PDF 133–134), total 189 noms uniques, commit 17d636d3f54bc898b1277617928581330404724d, relecture JSON conforme. Niveau 2 terminé, niveau 3 entamé. Videntraille notation POU×CON conservée, à arbitrer. CI [{\"id\":51547467638,\"status\":\"queued\",\"conclusion\":null}]. Reprendre p.128 (PDF 135). Aucun arbitrage ni changement de campagne.",
+        "CI p.126–127 51547467638 réussie. Lot 2 : 29 sorts p.128–129 (PDF 135–136), total 218 noms uniques, commit 2c6b374e4a850c21f71b12e77cb2ac12077ad67c, JSON relu. Arbitrages différés : Explosion de caisse cible absente et incantation identique à Ouvre-Caisse ; Herbivicus cible P imprimée malgré effet végétal ; Lapifors cible O mais animaux mentionnés ; Ebublio maléfice décrit sans sous-type explicite. CI []. Reprendre p.130 (PDF 137). Aucun changement de campagne.",
+        "CI p.128–129 51547600756 réussie. Lot 2 : 37 entrées p.130–131 (PDF 137–138), total 255 entrées, 254 noms distincts, commit 61d95c474ba4178edf798a0821320e50431a8d68, JSON relu. Niveau 3 terminé, niveau 4 entamé. Arbitrages différés : homonymes Répulsion (Repulso niveau 2 / Depulso niveau 3), Oscausi et Bouche soudée (même incantation, effets/durées différents), Rocket et Sortilège de roquette, notation POU×DEX du tireur de flèche, CHA-2 Urticaire, durée 1d4-1 jours Saucisson, FE absente Alarme malgré formule extrême. Ne pas dédupliquer automatiquement. CI [{\"id\":51547734684,\"status\":\"queued\",\"conclusion\":null}]. Reprendre p.132 (PDF 139). Campagne inchangée.",
+        "CI p.130–131 51547734684 réussie. Lot 2 : 29 entrées p.132–133 (PDF 139–140), total 284 entrées, 282 noms distincts, commit 317d2ddd1e1eba6af9a82948587d4aa679ce781e, JSON relu. Arbitrages différés : homonyme Lévitation de corps, notation POU×POU Confusion, cible absente Invocation au serpent. CI []. Reprendre p.134 (PDF 141). Campagne inchangée.",
+        "CI p.132–133 51547868215 réussie. Lot 2 : 30 entrées p.134–135 (PDF 141–142), total 314 entrées, 312 noms distincts, commit e507e8d76d2fe23e65e658f13a0324cdc9fde841, JSON relu. Niveau 4 terminé, niveau 5 entamé. Arbitrages différés : Titillando dégâts extrêmes létaux malgré dégâts ordinaires non létaux, Mimétisme formule extrême sans FE, Séduction formulation du délai de relance ambiguë. CI [{\"id\":51548021864,\"status\":\"queued\",\"conclusion\":null}]. Reprendre p.136 (PDF 143). Campagne inchangée.",
+        "CI p.134–135 51548021864 réussie. Lot 2 : 33 entrées p.136–137 (PDF 143–144), total 347 entrées, 345 noms distincts, commit 635f1b1525c5682bf05b1af92eaf4b1931b025c2, JSON relu. Niveau 5 terminé, 5+ entamé (niveau représenté par chaîne \"5+\"). Arbitrages différés : Plumeau en furet cible A imprimée, Vinaigre en Vin type E mais maîtrise métamorphose, Legilimens notation opposition POU/(POU×1). CI []. Reprendre p.138 (PDF 145). Campagne inchangée.",
+        "CI p.136–137 51548175896 réussie. Lot 2 : catalogue complet p.116–139, 366 entrées, 363 noms distincts, 19 dernières entrées p.138–139 (PDF 145–146), commit e4ab6ac24d2ed8b05823201d5b56267d6992f1dd, JSON relu. Extension niveau 5+ conservée distincte du niveau 5 ; FC variable représentée par null pour Guérisons magiques et Recherches magiques, type Varie conservé. Arbitrages différés. CI [{\"id\":51548311825,\"status\":\"queued\",\"conclusion\":null}]. Prochaine étape : lot 3 potions, ingrédients et objets selon plan accéléré ; vérifier aussi raccord du catalogue et règles FC/FE (p.139 et suivantes) avant validation finale. Campagne inchangée."
+      ],
+      "decision": null
+    },
+    {
+      "id": "FAB",
+      "reference": "campaign/magical_crafting_reference.json",
+      "source": "README.md",
+      "notes": [
+        "Lot 3 entamé : p.150–154 (PDF 157–161), six potions de fabrication et trois méthodes d'intelligence indexées dans campaign/magical_crafting_reference.json, commit 869e97a7f8922bb7c81d265a0e96fb7b4d7e94aa, relecture exacte. Trois divergences différées (INT conscience, support coffret, permanence sans combinaison). Référentiel partiel, consulter chapitre 14 pour étapes et exemples ; aucun moteur de création fermé. CI [{\"id\":51548610378,\"status\":\"queued\",\"conclusion\":null}]. Reprendre p.155 (PDF 162). Aucun changement de campagne."
+      ],
+      "decision": null
+    },
+    {
+      "id": "ECOLE",
+      "reference": "campaign/school_rules_reference.json",
+      "source": "README.md",
+      "notes": [
+        "P.179–186 (PDF 186–193) : campaign/school_rules_reference.json créé et relu exactement, commit 2dce2ab9128cf5af2f501ec7ea145ed9f39be649. Tables devoirs, examens, plafonds, création avancée. Divergences à arbitrer : âges p.180 et diminutions de nombres de sorts entre années ; valeurs imprimées conservées, aucune attribution automatique. Raccord moteur scolaire à vérifier, pas de recalcul historique. Points de maison p.186 : préfets ne sanctionnent pas les autres préfets. CI [] ; CI dd8317d non retournée. Reprendre p.187 (PDF 194). Campagne inchangée.",
+        "CI référentiel scolaire 51549547797 réussie. P.187–194 (PDF 194–201) : school_rules_reference.json enrichi, commit 019da7974fb1f303edafe081aa3adca79dd2f9a4, relecture exacte. 19 retraits distincts, 16 gains, 20 punitions, calendrier et expérience vacances/fin d'année, gestion temporelle flexible. Arbitrages différés : plage imprimée 081-000, montant humeur automatique, figures de balai proches, dés de progression p.179/p.190, calendrier imprimé vs actif. Tables d'humeur facultatives, aucun changement rétroactif. Raccord moteur restant. CI [{\"id\":51549723661,\"status\":\"queued\",\"conclusion\":null}]. Reprendre p.195 (PDF 202). Campagne inchangée."
+      ],
+      "decision": null
+    },
+    {
+      "id": "DUEL",
+      "reference": "campaign/duel_rules_reference.json",
+      "source": "README.md",
+      "notes": [
+        "CI scolaire 51549723661 réussie. P.195–202 (PDF 202–209) : duel_rules_reference.json (67 lignes de sorts, modalités et initiative) et quidditch_rules_reference.json (partiel, bases) créés et relus exactement. Arbitrages différés : informulés selon modalités, Lévitation de corps deux niveaux, type b dégâts indirects, club officiel dès 3e année sans rétroactivité. Raccord moteur restant. Commits et CI [{\"sha\":\"4a75b7d5a4d2e08d91dd3197b506e5dcf8cde929\",\"runs\":[{\"id\":51549856156,\"status\":\"in_progress\",\"conclusion\":null}]},{\"sha\":\"37f80dbdcdf54e794860cd43d11fe0e7ed83643d\",\"runs\":[{\"id\":51549873569,\"status\":\"in_progress\",\"conclusion\":null}]},{\"sha\":\"0fbc0c27d229d254de5678f78e8eab802bf67255\",\"runs\":[]}]. Reprendre p.203 (PDF 210). Campagne inchangée.",
+        "P.218–225 (PDF 225–232) consultées : prices_reference.json, 79 montants imprimés partiels, commit faafa4caa8f946328e06853712982597aa869f7d, devises non extraites (contrôle visuel obligatoire avant usage), autres catégories à compléter. Écoles étrangères : règles de base communes, adaptations facultatives sans effet sur Poudlard ; Beauxbâtons et début Castelobruxo consultés. Reprendre p.226 (PDF 233). Arbitrage demandé par joueur : initiative de duel, difficulté croissante pour chaque +1, aucun +5 automatique après cinq ans de simples entraînements ; distinguer règle imprimée p196 et proposition maison, appliquer également PJ/PNJ, valider en fin de migration. Aucun changement rev40. CI prix à contrôler."
+      ],
+      "decision": null
+    },
+    {
+      "id": "SPORT",
+      "reference": "campaign/quidditch_rules_reference.json",
+      "source": "README.md",
+      "notes": [
+        "CI duels et Quidditch précédentes 51549856156, 51549873569, 51549903176 réussies. P.203–209 (PDF 210–216) : référentiel Quidditch complété et relu, commit 5bcc4cc94c059e7b6b85417f6f48512506655583 ; divergences PERx3/x5, minimum dégâts non létaux et signe exemple. Bavboules p208 : règles narratives, 14 boules par joueur et une de lancer, variantes bouchon et trou. Clubs p209 entamés. Pratique duel p196 précisée dans référentiel, commit 04b2bce50ee9c86fea389f68fcffec915a2abf8c ; fréquence non chiffrée, +1/an max +5 cumulable +2 création, vérifier historique Lucius sans attribution rétroactive. CI nouvelles à contrôler. Reprendre p.210 (PDF 217). Campagne inchangée."
+      ],
+      "decision": null
+    },
+    {
+      "id": "CLUB",
+      "reference": "campaign/clubs_currency_reference.json",
+      "source": "README.md",
+      "notes": [
+        "P.210–217 (PDF 217–224) : clubs_currency_reference.json, 12 clubs, création libre et monnaie, commit 106d1f0c5957aaa0e2a7c9d63bdab2ce175959d4, relecture exacte. Arbitrages minimum XP 1d4-2, taux/salaires et anciennes monnaies. Vérifier historique de pratique duel Lucius (joueur signale entraînements personnels avec Phaedra et duels violents remarquables), durée et régularité, sans modifier rev40. CI nouvelle à contrôler. Reprendre p.218 (PDF 225). Campagne inchangée."
+      ],
+      "decision": null
+    },
+    {
+      "id": "POTION",
+      "reference": "campaign/potions_reference.json",
+      "source": "README.md",
+      "notes": [
+        "Lot 3 : potions p86–92 (PDF93–99), 85 entrées ajoutées, total 128 noms distincts, commit e5a4c193aa70090f415ea9b026f152fc5410fbcf, relecture exacte. Exceptions Babillage -30 et Combinaison -60 conservées. Divergences de rareté avec chapitre fabrication à arbitrer. CI [{\"id\":51551098228,\"status\":\"queued\",\"conclusion\":null}]. Reprendre p93 (PDF100), puis ingrédients. Effets, recettes, contrôle visuel et raccord moteur restent à faire. Campagne inchangée.",
+        "Lot 3 : effets p88–90 (PDF95–97), 36 entrées enrichies, total 113/139 avec effet. Commit a13c7f0d8e00a477c42c1f956052b40e1fcb38a3, relecture exacte. CI précédente 51553232519 réussie ; nouvelle CI [{\"id\":51553452938,\"status\":\"queued\",\"conclusion\":null}]. Reprendre p91 (PDF98). Contrôle visuel, associations ingrédients, vérification des effets préexistants et raccord moteur restent à faire. Minimum des restaurations 1d4-2 à arbitrer, non modifié. Campagne inchangée.",
+        "Lot 3 : effets p91–93 (PDF98–100), 26 entrées enrichies, total 139/139 avec effet. Commit 59f539f446d3d332e2cb581ee008ce3eadc64fad, relecture exacte. CI précédente 51553452938 réussie ; nouvelle CI []. Prochaine étape : associations potions-ingrédients p83–93, contrôle des effets préexistants et visuel, puis propriétés/prix et raccord moteur. Divergence INT Conscience avec chapitre fabrication maintenue pour arbitrage. Campagne inchangée."
+      ],
+      "decision": null
+    },
+    {
+      "id": "TRAIT",
+      "reference": "campaign/traits_reference.json",
+      "source": "README.md",
+      "notes": [
+        "Lot 4 : CI 51570382299 réussie. Traits p43–46 (PDF46–49) ajoutés, 80 entrées p44–49 au total, axiomes et budget création séparés. Divergence Animagus exemple -1/tableau -2, signes axiomes inversés par rapport aux coûts personnels : conserver pour arbitrage. Commit a58e6a261145d7a877b8bbe65d3aa09d085b55e0 relu exactement. CI [[51570585315,\"queued\",null]]. Prochaine étape p50–53 (PDF53–56), contrôle visuel puis compétences et audit moteur. Aucun recalcul rev40."
+      ],
+      "decision": null
+    },
+    {
+      "id": "COMP",
+      "reference": "campaign/skills_reference.json",
+      "source": "README.md",
+      "notes": [
+        "Lot 4 : CI 51571451328 réussie. Compétences PDF61–70, 57 entrées, création, maîtrises et mentorat indexés. Divergences base scolaire p62 et gain mentorat p63 réservées aux arbitrages. Commit 67bba55a11dd78fa156b624b05ac32e47929635a relu exactement. CI [[51571668547,\"queued\",null]]. Reprendre PDF71 et suivantes : expérience, progression et prodiges, puis audit moteur. Contrôle visuel restant, aucun changement rev40."
+      ],
+      "decision": null
+    },
+    {
+      "id": "XP",
+      "reference": "campaign/experience_reference.json",
+      "source": "README.md",
+      "notes": [
+        "Lot 4 : CI 51571668547 réussie. Experience et lecture PDF71–74 indexées dans campaign/experience_reference.json, commit ff8fb33c2ab735c1ffb6fcddc2f75d55c1383664 relu exactement. CI [[51572132302,\"queued\",null]]. Arrondis des tiers à arbitrer si non établis, contrôle visuel restant. Reprendre PDF75 et suivantes, catalogue ouvrages et prodiges, puis audit moteur. Rev40 inchangée."
+      ],
+      "decision": null
+    },
+    {
+      "id": "LIVRE",
+      "reference": "campaign/books_reference.json",
+      "source": "README.md",
+      "notes": [
+        "Lot 4 : CI 51573572927 réussie. Ouvrages p73 PDF80 : 21 entrées ajoutées, total 120. Deux Cicatrices de Salem du même auteur avec bonus et durées divergents conservées pour arbitrage. Ouvrages postérieurs à 1982 signalés, aucune disponibilité automatique. Commit 568c1df25accc421798d21e3128174983aa89971 relu exactement. CI [[51574981175,\"queued\",null]]. Reprendre PDF81 et suivantes. Prix, contrôle visuel, arrondis et chronologie restent à vérifier. Aucun changement rev40."
+      ],
+      "decision": null
+    }
+  ]
+}
