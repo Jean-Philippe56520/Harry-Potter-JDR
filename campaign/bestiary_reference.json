@@ -1516,6 +1516,171 @@
         "non_injurious_traps": true,
         "flight": false
       }
+    },
+    {
+      "name": "Dirico",
+      "pages": [
+        39
+      ],
+      "classification": 2,
+      "characteristics": {
+        "FOR": "2d6+1",
+        "CON": "2d6+1",
+        "TAI": "2d6+1",
+        "PER": "3d6+2",
+        "DEX": "2d6+1",
+        "INT": "2d4",
+        "APP": "2d4",
+        "POU": "3d6+3"
+      },
+      "movement": 6,
+      "hp_reference": "8",
+      "attacks": [
+        {
+          "name": "Bec",
+          "chance": 15,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 15,
+        "Athlétisme": 15,
+        "Discrétion": 65,
+        "Esquive": 30,
+        "Orientation": 40,
+        "Survie": 15,
+        "Vigilance": 60
+      },
+      "abilities": {
+        "teleportation": "en danger, quelques mètres à plusieurs milliers de kilomètres"
+      }
+    },
+    {
+      "name": "Dissimuleur",
+      "pages": [
+        39
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "2d6+3",
+        "CON": "2d6+2",
+        "TAI": "3d6+4",
+        "PER": "3d6+2",
+        "DEX": "2d6",
+        "INT": "1d4",
+        "APP": "2d4",
+        "POU": "2d6+1"
+      },
+      "movement": 7,
+      "hp_reference": "13-14",
+      "attacks": [
+        {
+          "name": "Morsure/griffe",
+          "chance": 20,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 20,
+        "Athlétisme": 20,
+        "Discrétion": 50,
+        "Esquive": 20,
+        "Orientation": 10,
+        "Survie": 25,
+        "Vigilance": 50
+      },
+      "abilities": {
+        "human_aggression": true,
+        "invisibility": "derrière un objet, cesse au déplacement",
+        "trained_wizard_detection": "PERx1"
+      }
+    },
+    {
+      "name": "Doxy",
+      "pages": [
+        40
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "2d4",
+        "CON": "2d4",
+        "TAI": "2d4",
+        "PER": "3d6+2",
+        "DEX": "2d6+3",
+        "INT": "2d4",
+        "APP": "2d4",
+        "POU": "2d6+3"
+      },
+      "movement": 7,
+      "hp_reference": "5",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 35,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 45,
+        "Athlétisme": 35,
+        "Discrétion": 50,
+        "Esquive": 30,
+        "Orientation": 40,
+        "Survie": 15,
+        "Vigilance": 45,
+        "Voler": 50
+      },
+      "abilities": {
+        "venom_virulence": 10,
+        "paralysis_hours": "1d4",
+        "flight": true
+      }
+    },
+    {
+      "name": "Dragfeu",
+      "pages": [
+        40
+      ],
+      "classification": 2,
+      "characteristics": {
+        "FOR": "2d4+1",
+        "CON": "2d4+1",
+        "TAI": "2d4+1",
+        "PER": "3d6+1",
+        "DEX": "3d6+2",
+        "INT": "2d4",
+        "APP": "2d4+2",
+        "POU": "2d6+2"
+      },
+      "movement": 8,
+      "hp_reference": "6",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 45,
+          "damage": "2"
+        }
+      ],
+      "armor_reduction": 1,
+      "skills": {
+        "Acrobatie": 60,
+        "Athlétisme": 35,
+        "Discrétion": 50,
+        "Esquive": 40,
+        "Orientation": 20,
+        "Survie": 25,
+        "Vigilance": 45,
+        "Voler": 70
+      },
+      "abilities": {
+        "flight_movement": 11,
+        "ignition_percent": 90,
+        "clothing_ignition_avoidance": "Chance DD40",
+        "familiar_possible": true
+      }
     }
   ]
 }
