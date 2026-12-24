@@ -237,6 +237,371 @@
       "page": 99,
       "name": "Brin de valériane",
       "rarity": "C"
+    },
+    {
+      "page": 100,
+      "name": "Bubonox",
+      "rarity": "R"
+    },
+    {
+      "page": 100,
+      "name": "Bulbe de Gloire des Neiges",
+      "rarity": "R"
+    },
+    {
+      "page": 100,
+      "name": "Bulbe sauteur",
+      "rarity": "R"
+    },
+    {
+      "page": 100,
+      "name": "Cafard",
+      "rarity": "C"
+    },
+    {
+      "page": 100,
+      "name": "Calice de la mort",
+      "rarity": "R"
+    },
+    {
+      "page": 100,
+      "name": "Calocère cornue",
+      "rarity": "C"
+    },
+    {
+      "page": 100,
+      "name": "Camomille",
+      "rarity": "C"
+    },
+    {
+      "page": 100,
+      "name": "Cannelle",
+      "rarity": "C"
+    },
+    {
+      "page": 100,
+      "name": "Capillaire des murailles",
+      "rarity": "R"
+    },
+    {
+      "page": 100,
+      "name": "Caprice du Niffleur",
+      "rarity": "R"
+    },
+    {
+      "page": 100,
+      "name": "Caramel écossais",
+      "rarity": "C"
+    },
+    {
+      "page": 100,
+      "name": "Carapace de Cisburine",
+      "rarity": "R"
+    },
+    {
+      "page": 100,
+      "name": "Carapace de Pagure",
+      "rarity": "R"
+    },
+    {
+      "page": 100,
+      "name": "Cendre de noyer cendré",
+      "rarity": "C"
+    },
+    {
+      "page": 100,
+      "name": "Centaurée",
+      "rarity": "C"
+    },
+    {
+      "page": 100,
+      "name": "Cervelle de crapaud",
+      "rarity": "C"
+    },
+    {
+      "page": 100,
+      "name": "Cervelle de macaque",
+      "rarity": "C"
+    },
+    {
+      "page": 100,
+      "name": "Cervelle de paresseux",
+      "rarity": "C"
+    },
+    {
+      "page": 100,
+      "name": "Champignon explosif",
+      "rarity": "R"
+    },
+    {
+      "page": 101,
+      "name": "Champignon vénéneux sauteur",
+      "rarity": "R"
+    },
+    {
+      "page": 101,
+      "name": "Charbon",
+      "rarity": "C"
+    },
+    {
+      "page": 101,
+      "name": "Chardon étoilé",
+      "rarity": "RR"
+    },
+    {
+      "page": 101,
+      "name": "Chenilles",
+      "rarity": "C"
+    },
+    {
+      "page": 101,
+      "name": "Cheveux de dragon asiatique",
+      "rarity": "RR"
+    },
+    {
+      "page": 101,
+      "name": "Cheveux de jumeaux véritables",
+      "rarity": "R"
+    },
+    {
+      "page": 101,
+      "name": "Cheveux humains",
+      "rarity": "C"
+    },
+    {
+      "page": 101,
+      "name": "Chèvrefeuille",
+      "rarity": "C"
+    },
+    {
+      "page": 101,
+      "name": "Chiendent étoilé",
+      "rarity": "R"
+    },
+    {
+      "page": 101,
+      "name": "Chou mordeur de Chine",
+      "rarity": "RR"
+    },
+    {
+      "page": 101,
+      "name": "Chou puant",
+      "rarity": "R"
+    },
+    {
+      "page": 101,
+      "name": "Chrysanthème",
+      "rarity": "C"
+    },
+    {
+      "page": 101,
+      "name": "Chrysope",
+      "rarity": "C"
+    },
+    {
+      "page": 101,
+      "name": "Cigüe",
+      "rarity": "R"
+    },
+    {
+      "page": 101,
+      "name": "Ciguë aquatique",
+      "rarity": "R"
+    },
+    {
+      "page": 101,
+      "name": "Cire d’abeille",
+      "rarity": "C"
+    },
+    {
+      "page": 101,
+      "name": "Cloporte",
+      "rarity": "C"
+    },
+    {
+      "page": 101,
+      "name": "Clou de Girofle",
+      "rarity": "C"
+    },
+    {
+      "page": 101,
+      "name": "Cœur de crocodile",
+      "rarity": "R"
+    },
+    {
+      "page": 101,
+      "name": "Coprin narcotique",
+      "rarity": "C"
+    },
+    {
+      "page": 101,
+      "name": "Coquille de Musard",
+      "rarity": "R"
+    },
+    {
+      "page": 102,
+      "name": "Corne d’Éruptif",
+      "rarity": "RR"
+    },
+    {
+      "page": 102,
+      "name": "Corne de bicorne",
+      "rarity": "R"
+    },
+    {
+      "page": 102,
+      "name": "Corne de dragon",
+      "rarity": "C"
+    },
+    {
+      "page": 102,
+      "name": "Corne de Grapcorne",
+      "rarity": "RR"
+    },
+    {
+      "page": 102,
+      "name": "Corne de licorne",
+      "rarity": "RR"
+    },
+    {
+      "page": 102,
+      "name": "Cornes d’Adder",
+      "rarity": "R"
+    },
+    {
+      "page": 102,
+      "name": "Cranson",
+      "rarity": "C"
+    },
+    {
+      "page": 102,
+      "name": "Crapaud cornu",
+      "rarity": "R"
+    },
+    {
+      "page": 102,
+      "name": "Crin d’Abraxan",
+      "rarity": "RR"
+    },
+    {
+      "page": 102,
+      "name": "Crin de cheval",
+      "rarity": "C"
+    },
+    {
+      "page": 102,
+      "name": "Crin de Gronian",
+      "rarity": "RR"
+    },
+    {
+      "page": 102,
+      "name": "Crin de licorne",
+      "rarity": "R"
+    },
+    {
+      "page": 102,
+      "name": "Cristal de roche",
+      "rarity": "C"
+    },
+    {
+      "page": 102,
+      "name": "Crochets de serpent",
+      "rarity": "C"
+    },
+    {
+      "page": 102,
+      "name": "Crocs de Cisburine",
+      "rarity": "R"
+    },
+    {
+      "page": 102,
+      "name": "Dard de Billywig",
+      "rarity": "R"
+    },
+    {
+      "page": 102,
+      "name": "Dent de dragon",
+      "rarity": "R"
+    },
+    {
+      "page": 102,
+      "name": "Dent de loup",
+      "rarity": "R"
+    },
+    {
+      "page": 103,
+      "name": "Dent-de-lion",
+      "rarity": "C"
+    },
+    {
+      "page": 103,
+      "name": "Dictame",
+      "rarity": "R"
+    },
+    {
+      "page": 103,
+      "name": "Digitale",
+      "rarity": "C"
+    },
+    {
+      "page": 103,
+      "name": "Distillat de camphre",
+      "rarity": "R"
+    },
+    {
+      "page": 103,
+      "name": "Doigt de pied grenouille",
+      "rarity": "C"
+    },
+    {
+      "page": 103,
+      "name": "Eau de miel",
+      "rarity": "C"
+    },
+    {
+      "page": 103,
+      "name": "Eau de sel",
+      "rarity": "C"
+    },
+    {
+      "page": 103,
+      "name": "Eau de source",
+      "rarity": "C"
+    },
+    {
+      "page": 103,
+      "name": "Eau du fleuve Lethé",
+      "rarity": "R"
+    },
+    {
+      "page": 103,
+      "name": "Eau standard pour potion",
+      "rarity": "C"
+    },
+    {
+      "page": 103,
+      "name": "Écaille de dragon",
+      "rarity": "R"
+    },
+    {
+      "page": 103,
+      "name": "Écorce de wiggentree",
+      "rarity": "C"
+    },
+    {
+      "page": 103,
+      "name": "Éleusine",
+      "rarity": "C"
+    },
+    {
+      "page": 103,
+      "name": "Ellébore",
+      "rarity": "R"
+    },
+    {
+      "page": 103,
+      "name": "Épine de poisson-diable",
+      "rarity": "C"
     }
   ],
   "notes": [
