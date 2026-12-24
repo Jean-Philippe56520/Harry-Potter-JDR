@@ -504,3 +504,6 @@ CI 4C réussie. Adaptateur REST et tests ajoutés. Essai réel des primitives Gi
 
 ## Lot 4E — recette intégrée
 CI 4D réussie. Tests transverses ajoutés dans `tests/test_lot4e_integration.py`. Voir [rapport](LOT_4E.md). CI 4E à vérifier ; recette sur données réelles et réseau Python restent ouvertes. Rev40 inchangée.
+
+## Point de reprise prioritaire — lot 5
+Recette REST réelle réussie (CI 51624781070), non-régression 51624780852 réussie. Voir [clôture technique](LOT_5_CLOSURE.md). Rev40 intacte ; branche recette-lot5 non canonique, ne jamais fusionner. Prochain Go : lot 6, individualiser et dédupliquer les arbitrages, présenter les choix au joueur sans décision automatique. Lot 7 : vérifier déclenchement GPT, latence interactive et limites de couverture, validation explicite avant reprise.
