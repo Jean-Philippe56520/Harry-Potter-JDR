@@ -2574,5 +2574,27 @@
     },
     "school_learning": "Maîtrise automatique en fin de période de cours consacrée à la potion.",
     "independent_learning": "Instructions, ingrédients, temps fixé par MJ, jet de potions avec difficulté imprimée; aides et recherches peuvent réduire la difficulté."
+  },
+  "introduction": {
+    "pages": [
+      81,
+      82
+    ],
+    "completed_potion": "Effet fiable une fois correctement préparée; ne dispense pas des règles de fabrication.",
+    "training": "Une personne magique peut suivre une recette; les cours enseignent les processus et propriétés nécessaires à la création de nouvelles recettes.",
+    "ingredient_classes": {
+      "C": "Set scolaire de base, peu coûteux, effets généralement brefs.",
+      "R": "Plus difficiles à obtenir; généralement fournis pour les cours concernés.",
+      "RR": "Stock professoral sécurisé, distribution limitée et récupération des restes."
+    },
+    "acquisition_options": [
+      "Économies d'ingrédients avec dons appropriés, à apprécier par le MJ",
+      "Achats et livraison par hibou",
+      "Soutien familial selon avantages",
+      "Services aux serres",
+      "Exploration dangereuse de la Forêt interdite",
+      "Échanges et services entre élèves"
+    ],
+    "note": "Pistes narratives, aucun droit automatique à des ingrédients ni quantité imposée."
   }
 }
