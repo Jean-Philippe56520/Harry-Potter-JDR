@@ -20,7 +20,14 @@
       ],
       "name": "Acné",
       "malus": -10,
-      "effect": "APP -1d4; incubation 1d6 rounds; durée 1d4+1 jours; VIR 5"
+      "effect": "APP -1d4; incubation 1d6 rounds; durée 1d4+1 jours; VIR 5",
+      "ingredients_printed": [
+        "Beurre",
+        "Bubonox",
+        "Mucus de Veracrasse",
+        "Ortie",
+        "Sébum"
+      ]
     },
     {
       "page": 83,
@@ -32,7 +39,13 @@
       ],
       "name": "Amnésie",
       "malus": -10,
-      "effect": "Perte de mémoire comparable à Oubliettes"
+      "effect": "Perte de mémoire comparable à Oubliettes",
+      "ingredients_printed": [
+        "Baies de gui",
+        "Brins de valériane",
+        "Eau du fleuve Léthé",
+        "Ingrédient Standard"
+      ]
     },
     {
       "page": 83,
@@ -43,7 +56,11 @@
       ],
       "name": "Anti-acné",
       "malus": -10,
-      "effect": "Supprime acné; APP +1 pendant 24 h"
+      "effect": "Supprime acné; APP +1 pendant 24 h",
+      "ingredients_printed": [
+        "Dent de dragon",
+        "Pus de Bubobulb"
+      ]
     },
     {
       "page": 83,
@@ -55,7 +72,15 @@
       ],
       "name": "Anti-furoncle",
       "malus": -10,
-      "effect": "Supprime furoncles en quelques minutes; inverse si mal préparée"
+      "effect": "Supprime furoncles en quelques minutes; inverse si mal préparée",
+      "ingredients_printed": [
+        "Crochets de serpent (ou épine de Sharak)",
+        "Épines de porc-épic",
+        "Limaces à cornes",
+        "Mucus de Veracrasse",
+        "Oignon de Pungous (facultatif)",
+        "Orties séchées"
+      ]
     },
     {
       "page": 83,
@@ -66,7 +91,13 @@
       ],
       "name": "Cirassure",
       "malus": -10,
-      "effect": "Vol en balai et Quidditch +5% pendant 1d4+1 heures"
+      "effect": "Vol en balai et Quidditch +5% pendant 1d4+1 heures",
+      "ingredients_printed": [
+        "Carapace de Pagure",
+        "Cire",
+        "Feuille de mandragore",
+        "Plume de hibou Grand-Duc"
+      ]
     },
     {
       "page": 83,
@@ -77,7 +108,13 @@
       ],
       "name": "Détergents magiques",
       "malus": -10,
-      "effect": "Nettoyage spécialisé plus efficace que Nettoie-Tout"
+      "effect": "Nettoyage spécialisé plus efficace que Nettoie-Tout",
+      "ingredients_printed": [
+        "Alcool",
+        "Lavande",
+        "Poudre de pieuvre",
+        "Sécrétions de Bandimon (très diluées)"
+      ]
     },
     {
       "page": 83,
@@ -88,7 +125,15 @@
       ],
       "name": "Doxicide",
       "malus": -10,
-      "effect": "Paralyse Doxys; humain actions physiques -5%; incubation 1d6 rounds; durée 2d4+2 jours; VIR 5"
+      "effect": "Paralyse Doxys; humain actions physiques -5%; incubation 1d6 rounds; durée 2d4+2 jours; VIR 5",
+      "ingredients_printed": [
+        "Coquille de Musard",
+        "Essence de ciguë",
+        "Essence de ciguë aquatique",
+        "Foie de dragon",
+        "Sécrétion de Bandimon",
+        "Teinture de tormentille"
+      ]
     },
     {
       "page": 83,
@@ -99,7 +144,18 @@
       ],
       "name": "Engrais magiques",
       "malus": -10,
-      "effect": "Croissance végétale extraordinaire; ingrédients variables"
+      "effect": "Croissance végétale extraordinaire; ingrédients variables",
+      "ingredients_printed": [
+        "Algue sèche",
+        "Bouse de dragon",
+        "Cervelle de paresseux (ou de macaque)",
+        "Hippocampes volants",
+        "Mandragore cuite liquéfiée",
+        "Œil de Boullu",
+        "Os",
+        "Rates de rat",
+        "Thorax de libellule grillés en poudre"
+      ]
     },
     {
       "page": 83,
@@ -110,7 +166,12 @@
       ],
       "name": "Fergus Fungal Budge",
       "malus": -10,
-      "effect": "Traite teigne; durée 1 jour"
+      "effect": "Traite teigne; durée 1 jour",
+      "ingredients_printed": [
+        "Huile de Neem",
+        "Impatiente du Cap",
+        "Jus d’oignon"
+      ]
     },
     {
       "page": 83,
@@ -121,7 +182,15 @@
       ],
       "name": "Fertilisant",
       "malus": -10,
-      "effect": "Résistance végétale aux maladies et parasites; croissance accélérée"
+      "effect": "Résistance végétale aux maladies et parasites; croissance accélérée",
+      "ingredients_printed": [
+        "Bouse de dragon",
+        "Kelp",
+        "Œil de Boullu",
+        "Os",
+        "Rate de rat",
+        "Bouse de dragon"
+      ]
     },
     {
       "page": 83,
@@ -133,7 +202,15 @@
       ],
       "name": "Furoncle",
       "malus": -10,
-      "effect": "PV -1 et APP -1; incubation 1d6 rounds; durée non indiquée; VIR 6"
+      "effect": "PV -1 et APP -1; incubation 1d6 rounds; durée non indiquée; VIR 6",
+      "ingredients_printed": [
+        "Crochets de serpent (ou épine de Sharak)",
+        "Épines de porc-épic",
+        "Limaces à cornes",
+        "Mucus de Veracrasse",
+        "Oignon de Pungous (facultatif)",
+        "Orties séchées"
+      ]
     },
     {
       "page": 83,
@@ -146,7 +223,15 @@
       ],
       "name": "Glue",
       "malus": -10,
-      "effect": "Colle de FOR 2d6+6 pendant 1d4+1 jours"
+      "effect": "Colle de FOR 2d6+6 pendant 1d4+1 jours",
+      "ingredients_printed": [
+        "Bicarbonate de soude",
+        "Eau",
+        "Farine",
+        "Fécule",
+        "Poudre de pieuvre",
+        "Vinaigre"
+      ]
     },
     {
       "page": 83,
@@ -157,7 +242,13 @@
       ],
       "name": "Herbicide",
       "malus": -10,
-      "effect": "Abîme ou détruit plantes"
+      "effect": "Abîme ou détruit plantes",
+      "ingredients_printed": [
+        "Épines de poisson-diable",
+        "Ingrédients standards",
+        "Jus de Horglup",
+        "Mucus de Veracrasse"
+      ]
     },
     {
       "page": 83,
@@ -168,7 +259,17 @@
       ],
       "name": "Langue de miel",
       "malus": -10,
-      "effect": "Persuasion +20% pendant 1d4+1 heures"
+      "effect": "Persuasion +20% pendant 1d4+1 heures",
+      "ingredients_printed": [
+        "Alcool",
+        "Cannelle",
+        "Gingembre",
+        "Herbe des chantres",
+        "Mauve",
+        "Miel",
+        "Plantain",
+        "Sauge"
+      ]
     },
     {
       "page": 84,
@@ -179,7 +280,12 @@
       ],
       "name": "Lissenplis",
       "malus": -10,
-      "effect": "APP +1 pendant 24 h"
+      "effect": "APP +1 pendant 24 h",
+      "ingredients_printed": [
+        "Cheveux de dragon asiatique",
+        "Gelée de pétrole",
+        "Gomas Barbadensis"
+      ]
     },
     {
       "page": 84,
@@ -191,7 +297,15 @@
       ],
       "name": "Lumière aveuglante",
       "malus": -10,
-      "effect": "Aveugle cibles proches 1d4-1 rounds"
+      "effect": "Aveugle cibles proches 1d4-1 rounds",
+      "ingredients_printed": [
+        "Charbon",
+        "Chou puant",
+        "Corne de dragon",
+        "Salpêtre",
+        "Soufre",
+        "Phosphore"
+      ]
     },
     {
       "page": 84,
@@ -202,7 +316,13 @@
       ],
       "name": "Nettoie-Tout magique",
       "malus": -10,
-      "effect": "Nettoie objets"
+      "effect": "Nettoie objets",
+      "ingredients_printed": [
+        "Alcool",
+        "Lavande",
+        "Poudre de pieuvre",
+        "Sécrétions de Bandimon (très diluée)"
+      ]
     },
     {
       "page": 84,
@@ -213,7 +333,17 @@
       ],
       "name": "Phéromones",
       "malus": -10,
-      "effect": "Attire insectes sur plus de 2 km; spécifique à chaque espèce"
+      "effect": "Attire insectes sur plus de 2 km; spécifique à chaque espèce",
+      "ingredients_printed": [
+        "Alcool",
+        "Bourrache",
+        "Lavande",
+        "Mauve",
+        "Sang de Dragon",
+        "Sauge",
+        "Teinture de Thym",
+        "Sécrétions de l’insecte à attirer (spécial)"
+      ]
     },
     {
       "page": 84,
@@ -226,7 +356,13 @@
       ],
       "name": "Philtre dégonflant",
       "malus": -10,
-      "effect": "Contre Enflure"
+      "effect": "Contre Enflure",
+      "ingredients_printed": [
+        "Gingembre",
+        "Lavande",
+        "Ortie",
+        "Venin de raie des rivières"
+      ]
     },
     {
       "page": 84,
@@ -237,7 +373,14 @@
       ],
       "name": "Rejutage",
       "malus": -10,
-      "effect": "Rétablit production de jus d'une plante morte"
+      "effect": "Rétablit production de jus d'une plante morte",
+      "ingredients_printed": [
+        "Algue séchée",
+        "Bouse de dragon",
+        "Eau de source",
+        "Lewisie",
+        "Tête de coquelicot"
+      ]
     },
     {
       "page": 84,
@@ -248,7 +391,14 @@
       ],
       "name": "Solution de développement",
       "malus": -10,
-      "effect": "Anime photographies, y compris pellicules moldues"
+      "effect": "Anime photographies, y compris pellicules moldues",
+      "ingredients_printed": [
+        "Alchémille",
+        "Eponge",
+        "Hyposulfite de sodium",
+        "Pensée sauvage",
+        "Plume de Jobarbille"
+      ]
     },
     {
       "page": 84,
@@ -259,7 +409,16 @@
       ],
       "name": "Aliments magiques",
       "malus": -20,
-      "effect": "Nourrit animal 1 jour et calme stress"
+      "effect": "Nourrit animal 1 jour et calme stress",
+      "ingredients_printed": [
+        "Beurre",
+        "Brin de valériane",
+        "Corne de dragon",
+        "Cranson",
+        "Eau standard pour potions",
+        "Kelp",
+        "Fruits/Viande selon l’animal (spécial)"
+      ]
     },
     {
       "page": 84,
@@ -270,7 +429,13 @@
       ],
       "name": "Baume à bec",
       "malus": -20,
-      "effect": "Soigne bec; application horaire 10 h; si échec sérum salé et recommencer; exclut hippogriffes et griffons"
+      "effect": "Soigne bec; application horaire 10 h; si échec sérum salé et recommencer; exclut hippogriffes et griffons",
+      "ingredients_printed": [
+        "Cire d’abeille",
+        "Dent de dragon",
+        "Os",
+        "Plume de paon"
+      ]
     },
     {
       "page": 84,
@@ -281,7 +446,13 @@
       ],
       "name": "Brume opaque",
       "malus": -20,
-      "effect": "Brouillard opaque sur environ 20 m pendant 1 h"
+      "effect": "Brouillard opaque sur environ 20 m pendant 1 h",
+      "ingredients_printed": [
+        "Bicarbonate de soude",
+        "Sang de salamandre",
+        "Sel d’ammoniaque",
+        "Sucre"
+      ]
     },
     {
       "page": 84,
@@ -293,7 +464,15 @@
       ],
       "name": "Caféine",
       "malus": -20,
-      "effect": "Empêche sommeil 24 h; fatigue ensuite; agitation"
+      "effect": "Empêche sommeil 24 h; fatigue ensuite; agitation",
+      "ingredients_printed": [
+        "Corne de dragon",
+        "Graine de café",
+        "Guarana",
+        "Piment rouge africain",
+        "Poudre de pieuvre",
+        "Sucre"
+      ]
     },
     {
       "page": 84,
@@ -304,7 +483,16 @@
       ],
       "name": "Cataplasme contre les morsures de Murlap",
       "malus": -20,
-      "effect": "Soigne immédiatement morsures de Murlap et effets secondaires"
+      "effect": "Soigne immédiatement morsures de Murlap et effets secondaires",
+      "ingredients_printed": [
+        "Agripaume",
+        "Distillat de camphre",
+        "Fougère",
+        "Menthe",
+        "Millepertuis",
+        "Plantain",
+        "Sauge"
+      ]
     },
     {
       "page": 84,
@@ -315,7 +503,14 @@
       ],
       "name": "Cinq sens",
       "malus": -20,
-      "effect": "Compétences perception PERx5; vision nocturne; 1 h"
+      "effect": "Compétences perception PERx5; vision nocturne; 1 h",
+      "ingredients_printed": [
+        "Langue de Boursouf",
+        "Œil d'anguille",
+        "Peau de serpent d'arbre du Cap",
+        "Sang de dragon",
+        "Zinc"
+      ]
     },
     {
       "page": 84,
@@ -326,7 +521,14 @@
       ],
       "name": "Doigts agiles",
       "malus": -20,
-      "effect": "DEX +1d6 pendant 1d4+1 heures"
+      "effect": "DEX +1d6 pendant 1d4+1 heures",
+      "ingredients_printed": [
+        "Bulbe sauteur",
+        "Dards de Bilyvig",
+        "Guarana",
+        "Impatiente du Cap",
+        "Jus d’araignée sauteuses"
+      ]
     },
     {
       "page": 84,
@@ -337,7 +539,12 @@
       ],
       "name": "Dragonfortant",
       "malus": -20,
-      "effect": "Dragon: PV +2d4+2 et soigne maladies"
+      "effect": "Dragon: PV +2d4+2 et soigne maladies",
+      "ingredients_printed": [
+        "Plume de hibou grand-duc",
+        "Plumes de paon",
+        "Verrues de crapaud violet géant"
+      ]
     },
     {
       "page": 84,
@@ -350,7 +557,12 @@
       ],
       "name": "Enflure",
       "malus": -20,
-      "effect": "Taille multipliée par 3"
+      "effect": "Taille multipliée par 3",
+      "ingredients_printed": [
+        "Foie de chauve-souris",
+        "Œil de poisson ballon",
+        "Ortie séchée"
+      ]
     },
     {
       "page": 84,
@@ -362,7 +574,10 @@
       ],
       "name": "Essence de Murlap",
       "malus": -20,
-      "effect": "PV +1; supprime douleur; possible pilosité violette oreilles"
+      "effect": "PV +1; supprime douleur; possible pilosité violette oreilles",
+      "ingredients_printed": [
+        "Tentacule de Murlap"
+      ]
     },
     {
       "page": 85,
@@ -374,7 +589,10 @@
       ],
       "name": "Goutte désopilante",
       "malus": -20,
-      "effect": "Toutes actions -30%, sauts émotionnels et phobies, 1 h"
+      "effect": "Toutes actions -30%, sauts émotionnels et phobies, 1 h",
+      "ingredients_printed": [
+        "Feuilles d'Alihotsy"
+      ]
     },
     {
       "page": 85,
@@ -386,7 +604,12 @@
       ],
       "name": "Hérisser les cheveux",
       "malus": -20,
-      "effect": "Dresse les cheveux"
+      "effect": "Dresse les cheveux",
+      "ingredients_printed": [
+        "Dard de Billywig",
+        "Épine de porc-épic",
+        "Queue de rat"
+      ]
     },
     {
       "page": 85,
@@ -400,7 +623,16 @@
       ],
       "name": "Mélange de bile de tatou",
       "malus": -20,
-      "effect": "Acide 1d4-1 dégâts/round minimum 1, 1d4+1 rounds; crin de licorne immédiatement sur peau"
+      "effect": "Acide 1d4-1 dégâts/round minimum 1, 1d4+1 rounds; crin de licorne immédiatement sur peau",
+      "ingredients_printed": [
+        "Aile de chauve-souris",
+        "Aconit",
+        "Armoise",
+        "Armotentia",
+        "Bile de tatou",
+        "Eau standard pour potion",
+        "Venin d’Acromentule"
+      ]
     },
     {
       "page": 85,
@@ -412,7 +644,12 @@
       ],
       "name": "Oculi cura",
       "malus": -20,
-      "effect": "PV +1 si blessure oculaire, annule malus visuels, contre Larmes et Conjonctivite, gouttes"
+      "effect": "PV +1 si blessure oculaire, annule malus visuels, contre Larmes et Conjonctivite, gouttes",
+      "ingredients_printed": [
+        "Armoise",
+        "Dictame",
+        "Œil de dragon"
+      ]
     },
     {
       "page": 85,
@@ -424,7 +661,15 @@
       ],
       "name": "Philtre d’amour ordinaire",
       "malus": -20,
-      "effect": "Amour fictif première personne vue, 1d4 rounds, VIR 8"
+      "effect": "Amour fictif première personne vue, 1d4 rounds, VIR 8",
+      "ingredients_printed": [
+        "Épine de rose",
+        "Menthe poivrée",
+        "Œuf de Serpencendre",
+        "Pétale de rose",
+        "Poudre de pierre de lune",
+        "Poussière de perle"
+      ]
     },
     {
       "page": 85,
@@ -435,7 +680,13 @@
       ],
       "name": "Pommade soignante pour sabot",
       "malus": -20,
-      "effect": "Restaure sabot en 1–2 applications, interdit sur Licheur"
+      "effect": "Restaure sabot en 1–2 applications, interdit sur Licheur",
+      "ingredients_printed": [
+        "Beurre de karité",
+        "Cire d’abeille",
+        "Griffes de dragon",
+        "Huile de ricin"
+      ]
     },
     {
       "page": 85,
@@ -447,7 +698,12 @@
       ],
       "name": "Pimentine",
       "malus": -20,
-      "effect": "Soigne rhume, oreilles fumantes 1d6+2 h"
+      "effect": "Soigne rhume, oreilles fumantes 1d6+2 h",
+      "ingredients_printed": [
+        "Corne de Bicorne",
+        "Impatiente du Cap",
+        "Racine de mandragore"
+      ]
     },
     {
       "page": 85,
@@ -459,7 +715,14 @@
       ],
       "name": "Potion anti-paralysie",
       "malus": -20,
-      "effect": "Annule paralysie après 1 round, contre Saucisson"
+      "effect": "Annule paralysie après 1 round, contre Saucisson",
+      "ingredients_printed": [
+        "Camomille",
+        "Cannelle",
+        "Gingembre",
+        "Teinture de thym",
+        "Valériane"
+      ]
     },
     {
       "page": 85,
@@ -471,7 +734,11 @@
       ],
       "name": "Potion de Bomboeil",
       "malus": -20,
-      "effect": "PER +5% pour repérer, 1d4+1 h"
+      "effect": "PER +5% pour repérer, 1d4+1 h",
+      "ingredients_printed": [
+        "Œil d’anguille",
+        "Œil de scarabée"
+      ]
     },
     {
       "page": 85,
@@ -483,7 +750,12 @@
       ],
       "name": "Potion de protection contre le feu",
       "malus": -20,
-      "effect": "Immunité feu personnelle hors affaires, 2d4+2 h"
+      "effect": "Immunité feu personnelle hors affaires, 2d4+2 h",
+      "ingredients_printed": [
+        "Champignon explosif",
+        "Sang de Salamandre",
+        "Poudre de verrue"
+      ]
     },
     {
       "page": 85,
@@ -495,7 +767,11 @@
       ],
       "name": "Potion n°113",
       "malus": -20,
-      "effect": "Vertiges douleurs palpitations 1d10 min puis répétition conversations 1d10+5 min; incubation 1d6 min; VIR 10; durée imprimée 2d10+5 / 1d10+5 min; mauvaise préparation mutisme permanent ou mort"
+      "effect": "Vertiges douleurs palpitations 1d10 min puis répétition conversations 1d10+5 min; incubation 1d6 min; VIR 10; durée imprimée 2d10+5 / 1d10+5 min; mauvaise préparation mutisme permanent ou mort",
+      "ingredients_printed": [
+        "Plumes de Jobarbille",
+        "Sirop d’arnica"
+      ]
     },
     {
       "page": 85,
@@ -507,7 +783,13 @@
       ],
       "name": "Poussos",
       "malus": -20,
-      "effect": "Repousse os et soigne fractures, douleurs fortes"
+      "effect": "Repousse os et soigne fractures, douleurs fortes",
+      "ingredients_printed": [
+        "Chou mordeur de Chine",
+        "Œil de poisson-ballon",
+        "Œil de scarabée",
+        "Thorax de scarabées"
+      ]
     },
     {
       "page": 86,
