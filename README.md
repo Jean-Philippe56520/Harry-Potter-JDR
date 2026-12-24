@@ -98,3 +98,5 @@ Extension runtime isolé : 14 actions générales autorisées, dont sorts, oppos
 CI opposition 51484127643 réussie, sauvegarde b2cdee3, transaction 2,25 s. Routage isolé learning (dont décision fougue) et progression attestée ajouté, sortie privée par défaut. Recette spécifique encore requise, notamment application des conséquences. Aucun changement de campagne.
 
 Runtime isolé : modes learning_apply et study_hours raccordés aux fonctions existantes, recette learning fictive déclenchée. CI et application distante à confirmer. Principe : aucune liste fermée d'actions narratives, aucun scénario ni comportement PNJ prédéterminé par le moteur ; les garde-fous portent sur les mécaniques et la persistance. Aucun changement de campagne.
+
+Recette learning : CI 51484387337 réussie, sauvegarde 9383d1f, 1,93 s, public_result null. Application fictive déclenchée avec marqueur privé distinct, contrôle de persistance et confidentialité à suivre. Aucun changement de campagne.
