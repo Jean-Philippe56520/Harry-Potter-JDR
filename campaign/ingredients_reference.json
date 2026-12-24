@@ -1,6 +1,6 @@
 {
   "source": "Harry Potter JdR Geek-It v1.12",
-  "status": "partial",
+  "status": "nominal_index_complete_not_runtime",
   "rarity_codes": {
     "C": "Commun",
     "R": "Rare",
@@ -1317,6 +1317,261 @@
       "page": 111,
       "name": "Rosée de lune",
       "rarity": "C"
+    },
+    {
+      "page": 112,
+      "name": "Rosée du matin",
+      "rarity": "C"
+    },
+    {
+      "page": 112,
+      "name": "Salpêtre",
+      "rarity": "R"
+    },
+    {
+      "page": 112,
+      "name": "Sang de dragon",
+      "rarity": "RR"
+    },
+    {
+      "page": 112,
+      "name": "Sang de Loup-Garou",
+      "rarity": "RR"
+    },
+    {
+      "page": 112,
+      "name": "Sang de lézard",
+      "rarity": "C"
+    },
+    {
+      "page": 112,
+      "name": "Sang de licorne",
+      "rarity": "RR"
+    },
+    {
+      "page": 112,
+      "name": "Sang de Re’em",
+      "rarity": "RR"
+    },
+    {
+      "page": 112,
+      "name": "Sang de salamandre",
+      "rarity": "R"
+    },
+    {
+      "page": 112,
+      "name": "Sangsue",
+      "rarity": "C"
+    },
+    {
+      "page": 112,
+      "name": "Sanguinaire",
+      "rarity": "R"
+    },
+    {
+      "page": 112,
+      "name": "Sauge",
+      "rarity": "C"
+    },
+    {
+      "page": 112,
+      "name": "Saule blanc",
+      "rarity": "C"
+    },
+    {
+      "page": 112,
+      "name": "Sébum",
+      "rarity": "C"
+    },
+    {
+      "page": 112,
+      "name": "Sécrétion de Bandimon",
+      "rarity": "R"
+    },
+    {
+      "page": 112,
+      "name": "Sel d’ammoniaque",
+      "rarity": "R"
+    },
+    {
+      "page": 113,
+      "name": "Sel de mer africain",
+      "rarity": "R"
+    },
+    {
+      "page": 113,
+      "name": "Sirop d'ellébore",
+      "rarity": "R"
+    },
+    {
+      "page": 113,
+      "name": "Sirop d’arnica",
+      "rarity": "C"
+    },
+    {
+      "page": 113,
+      "name": "Sisymbre",
+      "rarity": "C"
+    },
+    {
+      "page": 113,
+      "name": "Soufre natif",
+      "rarity": "R"
+    },
+    {
+      "page": 113,
+      "name": "Sphinx tête-de-mort",
+      "rarity": "R"
+    },
+    {
+      "page": 113,
+      "name": "Sucre",
+      "rarity": "C"
+    },
+    {
+      "page": 113,
+      "name": "Sumac vénéneux",
+      "rarity": "R"
+    },
+    {
+      "page": 113,
+      "name": "Teinture de thym",
+      "rarity": "R"
+    },
+    {
+      "page": 113,
+      "name": "Teinture de tormentille",
+      "rarity": "R"
+    },
+    {
+      "page": 113,
+      "name": "Tentacule de Murlap",
+      "rarity": "R"
+    },
+    {
+      "page": 113,
+      "name": "Tentacule de Strangulot",
+      "rarity": "R"
+    },
+    {
+      "page": 113,
+      "name": "Tête de coquelicot",
+      "rarity": "C"
+    },
+    {
+      "page": 113,
+      "name": "Tête de moucherons",
+      "rarity": "C"
+    },
+    {
+      "page": 113,
+      "name": "Thorax de libellule",
+      "rarity": "C"
+    },
+    {
+      "page": 113,
+      "name": "Thorax de scarabée",
+      "rarity": "C"
+    },
+    {
+      "page": 113,
+      "name": "Tomatagoria",
+      "rarity": "RR"
+    },
+    {
+      "page": 113,
+      "name": "Tourbillon rouge",
+      "rarity": "R"
+    },
+    {
+      "page": 113,
+      "name": "Trompettes des anges",
+      "rarity": "C"
+    },
+    {
+      "page": 114,
+      "name": "Urine",
+      "rarity": "C"
+    },
+    {
+      "page": 114,
+      "name": "Valériane",
+      "rarity": "C"
+    },
+    {
+      "page": 114,
+      "name": "Vase",
+      "rarity": "C"
+    },
+    {
+      "page": 114,
+      "name": "Venin d’Acromentule",
+      "rarity": "RR"
+    },
+    {
+      "page": 114,
+      "name": "Venin de Démonzémerveille",
+      "rarity": "RR"
+    },
+    {
+      "page": 114,
+      "name": "Venin de Lobalug",
+      "rarity": "R"
+    },
+    {
+      "page": 114,
+      "name": "Venin de raie des rivière",
+      "rarity": "C"
+    },
+    {
+      "page": 114,
+      "name": "Ver marin",
+      "rarity": "R"
+    },
+    {
+      "page": 114,
+      "name": "Verni du Japon",
+      "rarity": "R"
+    },
+    {
+      "page": 114,
+      "name": "Verrues du crapaud pourpre",
+      "rarity": "R"
+    },
+    {
+      "page": 114,
+      "name": "Verveine",
+      "rarity": "C"
+    },
+    {
+      "page": 114,
+      "name": "Vigne",
+      "rarity": "C"
+    },
+    {
+      "page": 114,
+      "name": "Vin blanc",
+      "rarity": "C"
+    },
+    {
+      "page": 114,
+      "name": "Vinaigre",
+      "rarity": "C"
+    },
+    {
+      "page": 114,
+      "name": "Wartizome",
+      "rarity": "RR"
+    },
+    {
+      "page": 114,
+      "name": "White-spirit",
+      "rarity": "C"
+    },
+    {
+      "page": 114,
+      "name": "Zinc",
+      "rarity": "R"
     }
   ],
   "notes": [
