@@ -800,7 +800,13 @@
       ],
       "name": "Raconfortant",
       "malus": -20,
-      "effect": "Rat PV +1d4+1, soigne maladies, croissance excessive si abus"
+      "effect": "Rat PV +1d4+1, soigne maladies, croissance excessive si abus",
+      "ingredients_printed": [
+        "Plume de hibou grand-duc",
+        "Plumes de paon",
+        "Poils de rat",
+        "Verrues de crapaud violet géant"
+      ]
     },
     {
       "page": 86,
@@ -811,7 +817,15 @@
       ],
       "name": "Regermination",
       "malus": -20,
-      "effect": "Rend germination à plante morte"
+      "effect": "Rend germination à plante morte",
+      "ingredients_printed": [
+        "Algue séchée",
+        "Bouse de dragon",
+        "Eau de source",
+        "Écaille de dragon",
+        "Fougère",
+        "Menthe"
+      ]
     },
     {
       "page": 86,
@@ -823,7 +837,15 @@
       ],
       "name": "Remontant de Pomfresh",
       "malus": -20,
-      "effect": "PV +1 immédiat, CON +1d4 pendant 1 h"
+      "effect": "PV +1 immédiat, CON +1d4 pendant 1 h",
+      "ingredients_printed": [
+        "Eau de source",
+        "Essence de Consoude",
+        "Essence de Rue",
+        "Gingembre",
+        "Infusion de verveine",
+        "Livèche"
+      ]
     },
     {
       "page": 86,
@@ -835,7 +857,14 @@
       ],
       "name": "Volubilis",
       "malus": -20,
-      "effect": "Restaure volume voix, contre langue de plomb"
+      "effect": "Restaure volume voix, contre langue de plomb",
+      "ingredients_printed": [
+        "Eau de miel",
+        "Ellébore",
+        "Mandragore cuite",
+        "Menthe poivrée",
+        "Sirop d’ellébore"
+      ]
     },
     {
       "page": 86,
@@ -847,7 +876,18 @@
       ],
       "name": "Antidote aux poisons courants",
       "malus": -30,
-      "effect": "Annule poisons VIR jusqu'à 10, réduit VIR poisons rares/inconnus de 5"
+      "effect": "Annule poisons VIR jusqu'à 10, réduit VIR poisons rares/inconnus de 5",
+      "ingredients_printed": [
+        "Baies de gui",
+        "Bézoard",
+        "Huile de ricin",
+        "Corne de licorne",
+        "Eau de miel",
+        "Ingrédient Standard",
+        "Mandragore cuite",
+        "Menthe poivrée",
+        "Rosée de lune"
+      ]
     },
     {
       "page": 86,
@@ -858,7 +898,10 @@
       ],
       "name": "Apocyn",
       "malus": -30,
-      "effect": "Animal PV -1d4, douleurs, VIR 9, mauvaise préparation potentiellement mortelle"
+      "effect": "Animal PV -1d4, douleurs, VIR 9, mauvaise préparation potentiellement mortelle",
+      "ingredients_printed": [
+        "Apocyn"
+      ]
     },
     {
       "page": 86,
@@ -870,7 +913,11 @@
       ],
       "name": "Baume d'asclépiade tubéreuse",
       "malus": -30,
-      "effect": "PV +1, calme douleurs 2d4+4 h"
+      "effect": "PV +1, calme douleurs 2d4+4 h",
+      "ingredients_printed": [
+        "Asclépiade tubéreuse",
+        "Cire d’abeille"
+      ]
     },
     {
       "page": 86,
@@ -882,7 +929,10 @@
       ],
       "name": "Baume de lewisie brûlante",
       "malus": -30,
-      "effect": "PV +1d4, ferme plaies et résorbe contusions, brûlure ressentie"
+      "effect": "PV +1d4, ferme plaies et résorbe contusions, brûlure ressentie",
+      "ingredients_printed": [
+        "Lewisie"
+      ]
     },
     {
       "page": 86,
@@ -894,7 +944,16 @@
       ],
       "name": "Beauté",
       "malus": -30,
-      "effect": "APP +2d4+2 pendant 24 h"
+      "effect": "APP +2d4+2 pendant 24 h",
+      "ingredients_printed": [
+        "Ailes de fée",
+        "Alchémille",
+        "Crin de licorne",
+        "Peau de serpent d’arbre du Cap",
+        "Pétale de rose",
+        "Gingembre",
+        "Rosée du matin"
+      ]
     },
     {
       "page": 86,
@@ -906,7 +965,16 @@
       ],
       "name": "Beauté illusoire",
       "malus": -30,
-      "effect": "APP fixée à 14 pendant 24 h"
+      "effect": "APP fixée à 14 pendant 24 h",
+      "ingredients_printed": [
+        "Ailes de fée",
+        "Alchémille",
+        "Crin de licorne",
+        "Peau de serpent d’arbre du Cap",
+        "Pétale de rose",
+        "Gingembre",
+        "Rosée du matin"
+      ]
     },
     {
       "page": 86,
@@ -917,7 +985,15 @@
       ],
       "name": "Brume de Pensine",
       "malus": -30,
-      "effect": "Brume permettant dépôt de souvenirs"
+      "effect": "Brume permettant dépôt de souvenirs",
+      "ingredients_printed": [
+        "Dent de dragon",
+        "Eau du fleuve Léthé",
+        "Fèves sopoporifiques",
+        "Pensée sauvage",
+        "Plume de Jobarbille",
+        "Sauge"
+      ]
     },
     {
       "page": 86,
@@ -930,7 +1006,14 @@
       ],
       "name": "Duplication",
       "malus": -30,
-      "effect": "Duplique capacité magique sans altérer source, transfert ultérieur; immersion complète; ingestion nausée plusieurs heures"
+      "effect": "Duplique capacité magique sans altérer source, transfert ultérieur; immersion complète; ingestion nausée plusieurs heures",
+      "ingredients_printed": [
+        "Alcool",
+        "Cheveux de jumeaux véritables",
+        "Corne de Bicorne",
+        "Éponge",
+        "Plume de Jobarbille"
+      ]
     },
     {
       "page": 86,
@@ -942,7 +1025,10 @@
       ],
       "name": "Essence de trompettes d’anges",
       "malus": -30,
-      "effect": "Concentration -30%, vertiges, amnésie entre prise et réveil; incubation 1d4 min, durée 1d6+1 h, VIR 12"
+      "effect": "Concentration -30%, vertiges, amnésie entre prise et réveil; incubation 1d4 min, durée 1d6+1 h, VIR 12",
+      "ingredients_printed": [
+        "Trompettes des anges"
+      ]
     },
     {
       "page": 86,
@@ -954,7 +1040,15 @@
       ],
       "name": "Infusion infecte",
       "malus": -30,
-      "effect": "Actions -30%, nausées douleurs, perte de 1d4-1 PV, incubation 1 round, VIR 12"
+      "effect": "Actions -30%, nausées douleurs, perte de 1d4-1 PV, incubation 1 round, VIR 12",
+      "ingredients_printed": [
+        "Calocère cornue",
+        "Champignon vénéneux sauteur",
+        "Chou puant",
+        "Jus de Horglup",
+        "Plume de vautour",
+        "Poudre de raifort"
+      ]
     },
     {
       "page": 87,
@@ -965,7 +1059,13 @@
       ],
       "name": "Mémoire",
       "malus": -30,
-      "effect": "Idée +50% pour rappeler souvenir"
+      "effect": "Idée +50% pour rappeler souvenir",
+      "ingredients_printed": [
+        "Galantus Nivalis",
+        "Mandragore cuite",
+        "Plume de Jobarbille",
+        "Sauge"
+      ]
     },
     {
       "page": 87,
@@ -976,7 +1076,15 @@
       ],
       "name": "Neutralisation",
       "malus": -30,
-      "effect": "Neutralise potion niveau 3 ou inférieur"
+      "effect": "Neutralise potion niveau 3 ou inférieur",
+      "ingredients_printed": [
+        "Alcool",
+        "Corne de Grapcorne",
+        "Eau de source",
+        "Écaille de dragon",
+        "Ingrédients standards",
+        "Moly"
+      ]
     },
     {
       "page": 87,
@@ -988,7 +1096,12 @@
       ],
       "name": "Philtre calmant",
       "malus": -30,
-      "effect": "Réduit effets stress de 15% cumulables; chats/chiens dorment 2d6+2 h; excès menthe brûlure et pleurs"
+      "effect": "Réduit effets stress de 15% cumulables; chats/chiens dorment 2d6+2 h; excès menthe brûlure et pleurs",
+      "ingredients_printed": [
+        "Cœur de crocodile",
+        "Lavande",
+        "Menthe poivrée"
+      ]
     },
     {
       "page": 87,
@@ -1000,7 +1113,12 @@
       ],
       "name": "Philtre d’Embrouille",
       "malus": -30,
-      "effect": "Confusion, témérité, propos incohérents; incubation 1d6 rounds, durée 1d4+2 h, VIR 10"
+      "effect": "Confusion, témérité, propos incohérents; incubation 1d6 rounds, durée 1d4+2 h, VIR 10",
+      "ingredients_printed": [
+        "Achillée sternutatoire",
+        "Cranson",
+        "Livèche"
+      ]
     },
     {
       "page": 87,
@@ -1012,7 +1130,12 @@
       ],
       "name": "Philtre de confusion",
       "malus": -30,
-      "effect": "Confusion, témérité, propos cohérents mais lents; incubation 1d6 rounds, durée 1d4-1 h, VIR 11"
+      "effect": "Confusion, témérité, propos cohérents mais lents; incubation 1d6 rounds, durée 1d4-1 h, VIR 11",
+      "ingredients_printed": [
+        "Achillée sternutatoire",
+        "Cranson",
+        "Livèche"
+      ]
     },
     {
       "page": 87,
@@ -1023,7 +1146,13 @@
       ],
       "name": "Philtre calmant pour Chartier",
       "malus": -30,
-      "effect": "Chartier: stress -15% cumulable, sans sommeil"
+      "effect": "Chartier: stress -15% cumulable, sans sommeil",
+      "ingredients_printed": [
+        "Cœur de crocodile",
+        "Lavande",
+        "Menthe poivrée",
+        "Poils de Chartier"
+      ]
     },
     {
       "page": 87,
@@ -1035,7 +1164,10 @@
       ],
       "name": "Poison d’Actée en épi",
       "malus": -30,
-      "effect": "Vomissements 1 h, activité physique -10%; incubation 2d4+2 min; durée secondaire 1d4+6 h; VIR 11; surdose potentiellement mortelle"
+      "effect": "Vomissements 1 h, activité physique -10%; incubation 2d4+2 min; durée secondaire 1d4+6 h; VIR 11; surdose potentiellement mortelle",
+      "ingredients_printed": [
+        "Baies d’Actée en épi"
+      ]
     },
     {
       "page": 87,
@@ -1047,7 +1179,10 @@
       ],
       "name": "Poison de raisin de couleuvre",
       "malus": -30,
-      "effect": "1 dégât, crampes, laxatif; incubation 1 h, durée secondaire 1d6+4 h, VIR 10; mauvaise préparation mortelle"
+      "effect": "1 dégât, crampes, laxatif; incubation 1 h, durée secondaire 1d6+4 h, VIR 10; mauvaise préparation mortelle",
+      "ingredients_printed": [
+        "Raisin de couleuvre"
+      ]
     },
     {
       "page": 87,
@@ -1060,7 +1195,15 @@
       ],
       "name": "Poison de vieillissement",
       "malus": -30,
-      "effect": "Vieillissement temporaire; incubation 1d4 rounds, durée 1d6+2 h, VIR 10"
+      "effect": "Vieillissement temporaire; incubation 1d4 rounds, durée 1d6+2 h, VIR 10",
+      "ingredients_printed": [
+        "Chenilles",
+        "Ciguë aquatique",
+        "Figue de figuier d’Abyssinie",
+        "Jus de Sangsues",
+        "Pâquerette",
+        "Rates de rat"
+      ]
     },
     {
       "page": 87,
@@ -1072,7 +1215,12 @@
       ],
       "name": "Poison pernicieux",
       "malus": -30,
-      "effect": "PV -1, vomissements 1 h, compétences physiques -10% 1 jour; incubation 1d4 min, VIR 12"
+      "effect": "PV -1, vomissements 1 h, compétences physiques -10% 1 jour; incubation 1d4 min, VIR 12",
+      "ingredients_printed": [
+        "Aconit",
+        "Œuf de Doxy",
+        "Sanguinaire"
+      ]
     },
     {
       "page": 87,
@@ -1083,7 +1231,15 @@
       ],
       "name": "Pommade pommadante Grégoire",
       "malus": -30,
-      "effect": "Conviction que le donateur est meilleur ami, 1d4 jours"
+      "effect": "Conviction que le donateur est meilleur ami, 1d4 jours",
+      "ingredients_printed": [
+        "Baie de gui",
+        "Brin de valériane",
+        "Eau du fleuve Léthé",
+        "Muguet",
+        "Sang de dragon",
+        "Vigne"
+      ]
     },
     {
       "page": 88,
@@ -1095,7 +1251,15 @@
       ],
       "name": "Potion à priser",
       "malus": -30,
-      "effect": "Magie et autres activités -20%, reniflements, 1d4 h"
+      "effect": "Magie et autres activités -20%, reniflements, 1d4 h",
+      "ingredients_printed": [
+        "Achillée sternutatoire",
+        "Menthe poivrée",
+        "Poivre",
+        "Pollen",
+        "Sauge",
+        "soufre natif"
+      ]
     },
     {
       "page": 88,
@@ -1107,7 +1271,15 @@
       ],
       "name": "Potion d’ataraxie",
       "malus": -30,
-      "effect": "Sommeil sans rêves, moins réparateur; abus prolongé risque de coma"
+      "effect": "Sommeil sans rêves, moins réparateur; abus prolongé risque de coma",
+      "ingredients_printed": [
+        "Coprin narcotique",
+        "Brin de Valériane",
+        "Eau du fleuve Léthé",
+        "Lotos",
+        "Racine de Rêve",
+        "Racine de valériane"
+      ]
     },
     {
       "page": 88,
@@ -1119,7 +1291,13 @@
       ],
       "name": "Potion de l’œil-vif",
       "malus": -30,
-      "effect": "Réveil immédiat, insomnie 2d6+6 h"
+      "effect": "Réveil immédiat, insomnie 2d6+6 h",
+      "ingredients_printed": [
+        "Aconit",
+        "Crochets de serpent",
+        "Dards Billywig",
+        "Ingrédient Standard"
+      ]
     },
     {
       "page": 88,
@@ -1130,7 +1308,13 @@
       ],
       "name": "Potion de restauration n°1",
       "malus": -30,
-      "effect": "Restaure 1d4-2 PV non létaux"
+      "effect": "Restaure 1d4-2 PV non létaux",
+      "ingredients_printed": [
+        "Bourgeon de châtaigner",
+        "Bourgeon de sorbier",
+        "Saule blanc",
+        "Sang de lézard"
+      ]
     },
     {
       "page": 88,
@@ -1142,7 +1326,11 @@
       ],
       "name": "Potion de vieillissement",
       "malus": -30,
-      "effect": "Vieillissement de quelques mois à quelques années selon quantité"
+      "effect": "Vieillissement de quelques mois à quelques années selon quantité",
+      "ingredients_printed": [
+        "Banane",
+        "Rate de triton"
+      ]
     },
     {
       "page": 88,
@@ -1154,7 +1342,13 @@
       ],
       "name": "Potion fortifiante",
       "malus": -30,
-      "effect": "PV +1 et 1d4 PV temporaires perdus à raison de 1/h, consommés avant PV ordinaires"
+      "effect": "PV +1 et 1d4 PV temporaires perdus à raison de 1/h, consommés avant PV ordinaires",
+      "ingredients_printed": [
+        "Aile de fée",
+        "Hippocampe volant",
+        "Œuf de Doxy",
+        "Thorax de libellule"
+      ]
     },
     {
       "page": 88,
@@ -1166,7 +1360,11 @@
       ],
       "name": "Potion n°7",
       "malus": -30,
-      "effect": "1d4-1 dégâts non létaux, paralysie après 1 min pendant 1d4 h, VIR 11; erreur potentiellement mortelle"
+      "effect": "1d4-1 dégâts non létaux, paralysie après 1 min pendant 1d4 h, VIR 11; erreur potentiellement mortelle",
+      "ingredients_printed": [
+        "Épine de poisson-diable",
+        "Feuille de Tentacula vénéneuse"
+      ]
     },
     {
       "page": 88,
@@ -1180,7 +1378,15 @@
       ],
       "name": "Ratatinage",
       "malus": -30,
-      "effect": "Objet TAI divisée par 2; vivant rajeuni; 1d6+2 h; erreur donne poison de vieillissement"
+      "effect": "Objet TAI divisée par 2; vivant rajeuni; 1d6+2 h; erreur donne poison de vieillissement",
+      "ingredients_printed": [
+        "Chenilles",
+        "Ciguë aquatique",
+        "Figue de figuier d’Abyssinie",
+        "Jus de Sangsues",
+        "Pâquerette",
+        "Rates de rat"
+      ]
     },
     {
       "page": 88,
@@ -1192,7 +1398,13 @@
       ],
       "name": "Régénération sanguine",
       "malus": -30,
-      "effect": "Restaure le sang"
+      "effect": "Restaure le sang",
+      "ingredients_printed": [
+        "Bourgeon de châtaigner",
+        "Bourgeon de sorbier",
+        "Sang de dragon",
+        "Vigne"
+      ]
     },
     {
       "page": 88,
@@ -1204,7 +1416,13 @@
       ],
       "name": "Somnifère",
       "malus": -30,
-      "effect": "Sommeil 2d6+3 h, incubation 1d6 min, VIR 13"
+      "effect": "Sommeil 2d6+3 h, incubation 1d6 min, VIR 13",
+      "ingredients_printed": [
+        "Brin de valériane",
+        "Ingrédients standards",
+        "Lavande",
+        "Mucus de Veracrasse"
+      ]
     },
     {
       "page": 88,
@@ -1215,7 +1433,14 @@
       ],
       "name": "Somnifère pour Croup",
       "malus": -30,
-      "effect": "Sommeil Croup 2d6+3 h, VIR 14; interdit Fléreur et Botruc"
+      "effect": "Sommeil Croup 2d6+3 h, VIR 14; interdit Fléreur et Botruc",
+      "ingredients_printed": [
+        "Brin de valériane",
+        "Ingrédients standards",
+        "Lavande",
+        "Mucus de Veracrasse",
+        "Poils de Croup"
+      ]
     },
     {
       "page": 88,
@@ -1226,7 +1451,16 @@
       ],
       "name": "Vérification",
       "malus": -30,
-      "effect": "Contrôle par changement de couleur des effets attendus d’une potion"
+      "effect": "Contrôle par changement de couleur des effets attendus d’une potion",
+      "ingredients_printed": [
+        "Charbon",
+        "Chrysope",
+        "Corne de dragon",
+        "Eau de source",
+        "Éponge",
+        "Mauve douche",
+        "Muguet"
+      ]
     },
     {
       "page": 88,
@@ -1237,7 +1471,13 @@
       ],
       "name": "Verni protecteur",
       "malus": -30,
-      "effect": "Protège les runes du balai contre intempéries"
+      "effect": "Protège les runes du balai contre intempéries",
+      "ingredients_printed": [
+        "Cire",
+        "Huile de Neem",
+        "Écailles de dragon",
+        "Sève de Verni du Japon"
+      ]
     },
     {
       "page": 89,
