@@ -1758,6 +1758,105 @@
       "bonus": "Bonus circonstanciel de 5% aux A.S.P.I.C",
       "price": null,
       "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 79,
+      "name": "Abracadabra : un A-Z des sorts effrayants",
+      "hours": null,
+      "bonus": "Enchantements, Mauvais sorts, Métamorphose : 1d4/2; apprentissage toutes catégories",
+      "price": null,
+      "availability": "requires_chronological_confirmation",
+      "sale_restriction": "Interdit à la vente"
+    },
+    {
+      "page": 79,
+      "name": "Démons du XVe siècle",
+      "hours": null,
+      "bonus": "Apprentissage : Magie noire",
+      "price": null,
+      "availability": "requires_chronological_confirmation",
+      "sale_restriction": "Interdit à la vente"
+    },
+    {
+      "page": 79,
+      "name": "Des grandes noirceurs de la Magie",
+      "hours": null,
+      "bonus": "Apprentissage : Magie noire, Enchantements, Potions interdites",
+      "price": null,
+      "availability": "requires_chronological_confirmation",
+      "sale_restriction": "Interdit à la vente"
+    },
+    {
+      "page": 79,
+      "name": "L’histoire de Mahoutokoro",
+      "hours": null,
+      "bonus": "Apprentissage : Magie noire",
+      "price": null,
+      "availability": "requires_chronological_confirmation",
+      "sale_restriction": "Interdit à la vente"
+    },
+    {
+      "page": 79,
+      "name": "Les Sang-de-Bourbe et comment les reconnaître",
+      "hours": null,
+      "bonus": "Aucun bonus",
+      "price": null,
+      "availability": "requires_chronological_confirmation",
+      "sale_restriction": "Interdit à la vente"
+    },
+    {
+      "page": 79,
+      "name": "Magie noire : un compagnon légal",
+      "hours": null,
+      "bonus": "Connaissance (Lois) (S) : 1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation",
+      "sale_restriction": "Interdit à la vente"
+    },
+    {
+      "page": 79,
+      "name": "Manuel M39h-z",
+      "hours": null,
+      "bonus": "Études des runes : 1d4; apprentissage langue des signes runiques",
+      "price": null,
+      "availability": "requires_chronological_confirmation",
+      "sale_restriction": "Non-vendu"
+    },
+    {
+      "page": 79,
+      "name": "Monologue avec un vampire",
+      "hours": null,
+      "bonus": "Endort le lecteur",
+      "price": null,
+      "availability": "requires_chronological_confirmation",
+      "sale_restriction": "Interdit à la vente"
+    },
+    {
+      "page": 79,
+      "name": "Ratisseurs et création du MACUSA",
+      "hours": null,
+      "bonus": "Histoire de la magie : 1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation",
+      "sale_restriction": "Non-vendu"
+    },
+    {
+      "page": 79,
+      "name": "Secrets les plus sombres des forces du Mal",
+      "hours": null,
+      "bonus": "Apprentissage : Magie noire",
+      "price": null,
+      "availability": "requires_chronological_confirmation",
+      "sale_restriction": "Interdit à la vente"
+    },
+    {
+      "page": 79,
+      "name": "Sonnets d’un Sorcier",
+      "hours": null,
+      "bonus": "Malédiction permanente : parler en vers; autorisation spéciale du ministère",
+      "price": null,
+      "availability": "requires_chronological_confirmation",
+      "sale_restriction": "Interdit à la vente"
     }
   ],
   "notes": [
