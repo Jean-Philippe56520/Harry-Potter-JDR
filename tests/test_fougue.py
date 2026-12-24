@@ -28,3 +28,17 @@ class FougueTests(unittest.TestCase):
         self.assertEqual(award(2,critical=True,passionate=True,combat=True),2)
         self.assertEqual(award(2,critical=True,passionate=False,combat=False),2)
         self.assertEqual(award(2,critical=False,passionate=True,combat=False),2)
+
+    def test_attested_scenario_reset(self):
+        from engine.fougue import scenario_start_reserve
+        path="campaign/06_JOURNAL.md"
+        ref={"path":path,"quote":"Closure fixture"}
+        next_ref={"path":path,"quote":"Start fixture"}
+        closure={"kind":"annual","closed":True,"school_year":1983,"date":"1984-07-01","source":ref,"closure_source":ref}
+        start={"kind":"scenario_start","started":True,"school_year":1984,"date":"1984-09-01","source":next_ref,"closure_source":next_ref}
+        args=dict(closure=closure,start=start,documents={path:"Closure fixture\nStart fixture"},as_of="1984-09-01")
+        for points in range(6):
+            self.assertEqual(scenario_start_reserve(points,**args),1)
+        for changes in ({"closure":{**closure,"kind":"secondary"}},{"start":{**start,"started":False}},{"as_of":"1984-08-31"},{"documents":{path:"Closure fixture"}},{"start":{**start,"school_year":1985}}):
+            with self.assertRaises(ValueError):
+                scenario_start_reserve(3,**{**args,**changes})
