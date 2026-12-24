@@ -14,17 +14,26 @@
         "school_year": {
           "value": 7,
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Victoria Burke | 7e | Préfète | Autorité officielle sous Rogue |"
+          }
         },
         "house": {
           "value": "Serpentard",
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Victoria Burke | 7e | Préfète | Autorité officielle sous Rogue |"
+          }
         },
         "rank": {
           "value": "Préfète",
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Victoria Burke | 7e | Préfète | Autorité officielle sous Rogue |"
+          }
         }
       }
     },
@@ -35,17 +44,26 @@
         "school_year": {
           "value": 7,
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Marcus Avery | 7e | Préfet | Autorité officielle sous Rogue |"
+          }
         },
         "house": {
           "value": "Serpentard",
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Marcus Avery | 7e | Préfet | Autorité officielle sous Rogue |"
+          }
         },
         "rank": {
           "value": "Préfet",
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Marcus Avery | 7e | Préfet | Autorité officielle sous Rogue |"
+          }
         }
       }
     },
@@ -56,17 +74,26 @@
         "school_year": {
           "value": 7,
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Taliesin Warrington | 7e | Primus (unique) | Conseil et coordination interne |"
+          }
         },
         "house": {
           "value": "Serpentard",
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Taliesin Warrington | 7e | Primus (unique) | Conseil et coordination interne |"
+          }
         },
         "rank": {
           "value": "Primus (unique)",
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Taliesin Warrington | 7e | Primus (unique) | Conseil et coordination interne |"
+          }
         },
         "mj_continuity_1376": {
           "value": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur.",
@@ -90,17 +117,26 @@
         "school_year": {
           "value": 7,
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Alistair Davenant | 7e | Émérite | Supérieur direct de Lucius ; diplomatie, influence/coopération intermaisons ; à la réunion |"
+          }
         },
         "house": {
           "value": "Serpentard",
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Alistair Davenant | 7e | Émérite | Supérieur direct de Lucius ; diplomatie, influence/coopération intermaisons ; à la réunion |"
+          }
         },
         "rank": {
           "value": "Émérite",
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Alistair Davenant | 7e | Émérite | Supérieur direct de Lucius ; diplomatie, influence/coopération intermaisons ; à la réunion |"
+          }
         },
         "mj_continuity_1375": {
           "value": "- Occasion hebdomadaire S du 2 octobre clôturée par désescalade de Flint au déjeuner du 3, aucun point perdu. Bevis Trask ensuite neutralisé et menacé par Lucius en salle commune ; libéré sans blessure constatée. Témoins Flint, Phaedra, Dorian et Catrin (partie avant la fin) ; suites éventuelles non établies, respecter leurs profils et savoirs. Alistair prévenu ; aucune sanction ni réaction de Calista acquise.",
@@ -145,17 +181,26 @@
         "school_year": {
           "value": 7,
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Delyth Rookwood | 7e | Émérite | Potions médicinales ; soutient la réforme |"
+          }
         },
         "house": {
           "value": "Serpentard",
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Delyth Rookwood | 7e | Émérite | Potions médicinales ; soutient la réforme |"
+          }
         },
         "rank": {
           "value": "Émérite",
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Delyth Rookwood | 7e | Émérite | Potions médicinales ; soutient la réforme |"
+          }
         },
         "mj_continuity_1376": {
           "value": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur.",
@@ -179,17 +224,26 @@
         "school_year": {
           "value": 6,
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Calista Farrow | 6e | Émérite | Organisation et excellence scolaire ; à la réunion |"
+          }
         },
         "house": {
           "value": "Serpentard",
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Calista Farrow | 6e | Émérite | Organisation et excellence scolaire ; à la réunion |"
+          }
         },
         "rank": {
           "value": "Émérite",
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Calista Farrow | 6e | Émérite | Organisation et excellence scolaire ; à la réunion |"
+          }
         },
         "mj_continuity_1375": {
           "value": "- Occasion hebdomadaire S du 2 octobre clôturée par désescalade de Flint au déjeuner du 3, aucun point perdu. Bevis Trask ensuite neutralisé et menacé par Lucius en salle commune ; libéré sans blessure constatée. Témoins Flint, Phaedra, Dorian et Catrin (partie avant la fin) ; suites éventuelles non établies, respecter leurs profils et savoirs. Alistair prévenu ; aucune sanction ni réaction de Calista acquise.",
@@ -213,17 +267,26 @@
         "school_year": {
           "value": 6,
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Lionel Sykes | 6e | Émérite | Duels et entraînement ; à la réunion |"
+          }
         },
         "house": {
           "value": "Serpentard",
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Lionel Sykes | 6e | Émérite | Duels et entraînement ; à la réunion |"
+          }
         },
         "rank": {
           "value": "Émérite",
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Lionel Sykes | 6e | Émérite | Duels et entraînement ; à la réunion |"
+          }
         },
         "position:house_reform": {
           "value": "Soutient le texte de réforme au 4 octobre ; adoption non acquise.",
@@ -242,17 +305,26 @@
         "school_year": {
           "value": 5,
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Alistair Greengrass | 5e | Émérite | Enchantements avancés ; à solliciter |"
+          }
         },
         "house": {
           "value": "Serpentard",
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Alistair Greengrass | 5e | Émérite | Enchantements avancés ; à solliciter |"
+          }
         },
         "rank": {
           "value": "Émérite",
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Alistair Greengrass | 5e | Émérite | Enchantements avancés ; à solliciter |"
+          }
         },
         "mj_continuity_1376": {
           "value": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur.",
@@ -268,17 +340,26 @@
         "school_year": {
           "value": 5,
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Phaedra Goyle | 5e | Aspirante | Sous Lucius ; entraînements du groupe |"
+          }
         },
         "house": {
           "value": "Serpentard",
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Phaedra Goyle | 5e | Aspirante | Sous Lucius ; entraînements du groupe |"
+          }
         },
         "rank": {
           "value": "Aspirante",
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Phaedra Goyle | 5e | Aspirante | Sous Lucius ; entraînements du groupe |"
+          }
         },
         "mj_continuity_1375": {
           "value": "- Occasion hebdomadaire S du 2 octobre clôturée par désescalade de Flint au déjeuner du 3, aucun point perdu. Bevis Trask ensuite neutralisé et menacé par Lucius en salle commune ; libéré sans blessure constatée. Témoins Flint, Phaedra, Dorian et Catrin (partie avant la fin) ; suites éventuelles non établies, respecter leurs profils et savoirs. Alistair prévenu ; aucune sanction ni réaction de Calista acquise.",
@@ -307,17 +388,26 @@
         "school_year": {
           "value": 4,
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Octavius Flint | 4e | Aspirant | Sous Lucius ; auteur du projet de réforme |"
+          }
         },
         "house": {
           "value": "Serpentard",
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Octavius Flint | 4e | Aspirant | Sous Lucius ; auteur du projet de réforme |"
+          }
         },
         "rank": {
           "value": "Aspirant",
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Octavius Flint | 4e | Aspirant | Sous Lucius ; auteur du projet de réforme |"
+          }
         },
         "mj_continuity_1375": {
           "value": "- Occasion hebdomadaire S du 2 octobre clôturée par désescalade de Flint au déjeuner du 3, aucun point perdu. Bevis Trask ensuite neutralisé et menacé par Lucius en salle commune ; libéré sans blessure constatée. Témoins Flint, Phaedra, Dorian et Catrin (partie avant la fin) ; suites éventuelles non établies, respecter leurs profils et savoirs. Alistair prévenu ; aucune sanction ni réaction de Calista acquise.",
@@ -338,17 +428,26 @@
         "school_year": {
           "value": 2,
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Tristan Blackthorn | 2e | Aspirant | Sous Lucius |"
+          }
         },
         "house": {
           "value": "Serpentard",
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Tristan Blackthorn | 2e | Aspirant | Sous Lucius |"
+          }
         },
         "rank": {
           "value": "Aspirant",
           "as_of": "1983-10-01",
-          "source": "SERPENTARD"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Tristan Blackthorn | 2e | Aspirant | Sous Lucius |"
+          }
         },
         "mj_continuity_1376": {
           "value": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur.",
@@ -372,17 +471,26 @@
         "house": {
           "value": "Serpentard",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Poursuiveur | Dafydd Merriweather | 6 |"
+          }
         },
         "school_year": {
           "value": 6,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Poursuiveur | Dafydd Merriweather | 6 |"
+          }
         },
         "quidditch_role": {
           "value": "Poursuiveur",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Poursuiveur | Dafydd Merriweather | 6 |"
+          }
         }
       }
     },
@@ -393,17 +501,26 @@
         "house": {
           "value": "Serpentard",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Poursuiveur | Iris Fenwick | 6 |"
+          }
         },
         "school_year": {
           "value": 6,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Poursuiveur | Iris Fenwick | 6 |"
+          }
         },
         "quidditch_role": {
           "value": "Poursuiveur",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Poursuiveur | Iris Fenwick | 6 |"
+          }
         }
       }
     },
@@ -414,17 +531,26 @@
         "house": {
           "value": "Serpentard",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Poursuiveur | Benedict Crowhurst | 4 |"
+          }
         },
         "school_year": {
           "value": 4,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Poursuiveur | Benedict Crowhurst | 4 |"
+          }
         },
         "quidditch_role": {
           "value": "Poursuiveur",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Poursuiveur | Benedict Crowhurst | 4 |"
+          }
         }
       }
     },
@@ -435,17 +561,26 @@
         "house": {
           "value": "Serpentard",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Batteur | Fenella Avery | 5 |"
+          }
         },
         "school_year": {
           "value": 5,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Batteur | Fenella Avery | 5 |"
+          }
         },
         "quidditch_role": {
           "value": "Batteur",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Batteur | Fenella Avery | 5 |"
+          }
         }
       }
     },
@@ -456,17 +591,26 @@
         "house": {
           "value": "Serpentard",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Batteur | Gethin Blount | 6 |"
+          }
         },
         "school_year": {
           "value": 6,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Batteur | Gethin Blount | 6 |"
+          }
         },
         "quidditch_role": {
           "value": "Batteur",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Batteur | Gethin Blount | 6 |"
+          }
         }
       }
     },
@@ -477,17 +621,26 @@
         "house": {
           "value": "Serpentard",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Gardien et capitaine | Keir Hallowes | 7 |"
+          }
         },
         "school_year": {
           "value": 7,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Gardien et capitaine | Keir Hallowes | 7 |"
+          }
         },
         "quidditch_role": {
           "value": "Gardien et capitaine",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Gardien et capitaine | Keir Hallowes | 7 |"
+          }
         }
       }
     },
@@ -498,17 +651,26 @@
         "house": {
           "value": "Serpentard",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Attrapeur | Cormac Wylde | 6 |"
+          }
         },
         "school_year": {
           "value": 6,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Attrapeur | Cormac Wylde | 6 |"
+          }
         },
         "quidditch_role": {
           "value": "Attrapeur",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Attrapeur | Cormac Wylde | 6 |"
+          }
         }
       }
     },
@@ -519,17 +681,26 @@
         "house": {
           "value": "Serpentard",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Réserve P/G | William Bletchley | 2 |"
+          }
         },
         "school_year": {
           "value": 2,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Réserve P/G | William Bletchley | 2 |"
+          }
         },
         "quidditch_role": {
           "value": "Réserve P/G",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Réserve P/G | William Bletchley | 2 |"
+          }
         }
       }
     },
@@ -540,17 +711,26 @@
         "house": {
           "value": "Serpentard",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Réserve B | Théodore Rosier | 2 |"
+          }
         },
         "school_year": {
           "value": 2,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Réserve B | Théodore Rosier | 2 |"
+          }
         },
         "quidditch_role": {
           "value": "Réserve B",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Réserve B | Théodore Rosier | 2 |"
+          }
         }
       }
     },
@@ -561,17 +741,26 @@
         "house": {
           "value": "Serpentard",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Réserve A/P | Iona Darby | 4 |"
+          }
         },
         "school_year": {
           "value": 4,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Réserve A/P | Iona Darby | 4 |"
+          }
         },
         "quidditch_role": {
           "value": "Réserve A/P",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serpentard | Réserve A/P | Iona Darby | 4 |"
+          }
         }
       }
     },
@@ -582,17 +771,26 @@
         "house": {
           "value": "Gryffondor",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Poursuiveur | Charlotte Abbott | 2 |"
+          }
         },
         "school_year": {
           "value": 2,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Poursuiveur | Charlotte Abbott | 2 |"
+          }
         },
         "quidditch_role": {
           "value": "Poursuiveur",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Poursuiveur | Charlotte Abbott | 2 |"
+          }
         },
         "objective:mobilicorpus": {
           "value": "Volontaire pour l'essai supervisé de Mobilicorpus multiple.",
@@ -611,17 +809,26 @@
         "house": {
           "value": "Gryffondor",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Poursuiveur | Fergus McBride | 7 |"
+          }
         },
         "school_year": {
           "value": 7,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Poursuiveur | Fergus McBride | 7 |"
+          }
         },
         "quidditch_role": {
           "value": "Poursuiveur",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Poursuiveur | Fergus McBride | 7 |"
+          }
         }
       }
     },
@@ -632,17 +839,26 @@
         "house": {
           "value": "Gryffondor",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Poursuiveur | Miriam Fenbrook | 5 |"
+          }
         },
         "school_year": {
           "value": 5,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Poursuiveur | Miriam Fenbrook | 5 |"
+          }
         },
         "quidditch_role": {
           "value": "Poursuiveur",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Poursuiveur | Miriam Fenbrook | 5 |"
+          }
         }
       }
     },
@@ -653,17 +869,26 @@
         "house": {
           "value": "Gryffondor",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Batteur | Gavin Rookley | 6 |"
+          }
         },
         "school_year": {
           "value": 6,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Batteur | Gavin Rookley | 6 |"
+          }
         },
         "quidditch_role": {
           "value": "Batteur",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Batteur | Gavin Rookley | 6 |"
+          }
         }
       }
     },
@@ -674,17 +899,26 @@
         "house": {
           "value": "Gryffondor",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Batteur | Jago Wicks | 3 |"
+          }
         },
         "school_year": {
           "value": 3,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Batteur | Jago Wicks | 3 |"
+          }
         },
         "quidditch_role": {
           "value": "Batteur",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Batteur | Jago Wicks | 3 |"
+          }
         }
       }
     },
@@ -695,17 +929,26 @@
         "house": {
           "value": "Gryffondor",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Gardien et capitaine | Fiona Brackenby | 6 |"
+          }
         },
         "school_year": {
           "value": 6,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Gardien et capitaine | Fiona Brackenby | 6 |"
+          }
         },
         "quidditch_role": {
           "value": "Gardien et capitaine",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Gardien et capitaine | Fiona Brackenby | 6 |"
+          }
         }
       }
     },
@@ -716,17 +959,26 @@
         "house": {
           "value": "Gryffondor",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Attrapeur | Eleri Morgan | 2 |"
+          }
         },
         "school_year": {
           "value": 2,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Attrapeur | Eleri Morgan | 2 |"
+          }
         },
         "quidditch_role": {
           "value": "Attrapeur",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Attrapeur | Eleri Morgan | 2 |"
+          }
         }
       }
     },
@@ -737,17 +989,26 @@
         "house": {
           "value": "Gryffondor",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Réserve A/P | Owain Bell | 2 |"
+          }
         },
         "school_year": {
           "value": 2,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Réserve A/P | Owain Bell | 2 |"
+          }
         },
         "quidditch_role": {
           "value": "Réserve A/P",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Réserve A/P | Owain Bell | 2 |"
+          }
         }
       }
     },
@@ -758,17 +1019,26 @@
         "house": {
           "value": "Gryffondor",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Réserve P/B | Tamsin Wrenlow | 1 |"
+          }
         },
         "school_year": {
           "value": 1,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Réserve P/B | Tamsin Wrenlow | 1 |"
+          }
         },
         "quidditch_role": {
           "value": "Réserve P/B",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Réserve P/B | Tamsin Wrenlow | 1 |"
+          }
         }
       }
     },
@@ -779,17 +1049,26 @@
         "house": {
           "value": "Gryffondor",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Réserve G/B | Hugh Alderwick | 4 |"
+          }
         },
         "school_year": {
           "value": 4,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Réserve G/B | Hugh Alderwick | 4 |"
+          }
         },
         "quidditch_role": {
           "value": "Réserve G/B",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Gryffondor | Réserve G/B | Hugh Alderwick | 4 |"
+          }
         }
       }
     },
@@ -800,17 +1079,26 @@
         "house": {
           "value": "Serdaigle",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Poursuiveur | Cressida Malkin | 2 |"
+          }
         },
         "school_year": {
           "value": 2,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Poursuiveur | Cressida Malkin | 2 |"
+          }
         },
         "quidditch_role": {
           "value": "Poursuiveur",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Poursuiveur | Cressida Malkin | 2 |"
+          }
         }
       }
     },
@@ -821,17 +1109,26 @@
         "house": {
           "value": "Serdaigle",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Poursuiveur | Hester Marlowby | 4 |"
+          }
         },
         "school_year": {
           "value": 4,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Poursuiveur | Hester Marlowby | 4 |"
+          }
         },
         "quidditch_role": {
           "value": "Poursuiveur",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Poursuiveur | Hester Marlowby | 4 |"
+          }
         }
       }
     },
@@ -842,17 +1139,26 @@
         "house": {
           "value": "Serdaigle",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Poursuiveur | Jasper Woodmere | 5 |"
+          }
         },
         "school_year": {
           "value": 5,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Poursuiveur | Jasper Woodmere | 5 |"
+          }
         },
         "quidditch_role": {
           "value": "Poursuiveur",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Poursuiveur | Jasper Woodmere | 5 |"
+          }
         }
       }
     },
@@ -863,17 +1169,26 @@
         "house": {
           "value": "Serdaigle",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Batteur | Duncan Wellingford | 6 |"
+          }
         },
         "school_year": {
           "value": 6,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Batteur | Duncan Wellingford | 6 |"
+          }
         },
         "quidditch_role": {
           "value": "Batteur",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Batteur | Duncan Wellingford | 6 |"
+          }
         }
       }
     },
@@ -884,17 +1199,26 @@
         "house": {
           "value": "Serdaigle",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Batteur | Celia Hartwick | 5 |"
+          }
         },
         "school_year": {
           "value": 5,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Batteur | Celia Hartwick | 5 |"
+          }
         },
         "quidditch_role": {
           "value": "Batteur",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Batteur | Celia Hartwick | 5 |"
+          }
         }
       }
     },
@@ -905,17 +1229,26 @@
         "house": {
           "value": "Serdaigle",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Gardien et capitaine | Sabine Fairbairn | 7 |"
+          }
         },
         "school_year": {
           "value": 7,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Gardien et capitaine | Sabine Fairbairn | 7 |"
+          }
         },
         "quidditch_role": {
           "value": "Gardien et capitaine",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Gardien et capitaine | Sabine Fairbairn | 7 |"
+          }
         }
       }
     },
@@ -926,17 +1259,26 @@
         "house": {
           "value": "Serdaigle",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Attrapeur | Agatha Pembroke | 3 |"
+          }
         },
         "school_year": {
           "value": 3,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Attrapeur | Agatha Pembroke | 3 |"
+          }
         },
         "quidditch_role": {
           "value": "Attrapeur",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Attrapeur | Agatha Pembroke | 3 |"
+          }
         }
       }
     },
@@ -947,17 +1289,26 @@
         "house": {
           "value": "Serdaigle",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Réserve A/P | Lyra Sedgecroft | 1 |"
+          }
         },
         "school_year": {
           "value": 1,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Réserve A/P | Lyra Sedgecroft | 1 |"
+          }
         },
         "quidditch_role": {
           "value": "Réserve A/P",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Réserve A/P | Lyra Sedgecroft | 1 |"
+          }
         }
       }
     },
@@ -968,17 +1319,26 @@
         "house": {
           "value": "Serdaigle",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Réserve B/G | Rhys Broomfield | 4 |"
+          }
         },
         "school_year": {
           "value": 4,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Réserve B/G | Rhys Broomfield | 4 |"
+          }
         },
         "quidditch_role": {
           "value": "Réserve B/G",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Réserve B/G | Rhys Broomfield | 4 |"
+          }
         }
       }
     },
@@ -989,17 +1349,26 @@
         "house": {
           "value": "Serdaigle",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Réserve P/G | Mabel Grimbleby | 3 |"
+          }
         },
         "school_year": {
           "value": 3,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Réserve P/G | Mabel Grimbleby | 3 |"
+          }
         },
         "quidditch_role": {
           "value": "Réserve P/G",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Serdaigle | Réserve P/G | Mabel Grimbleby | 3 |"
+          }
         }
       }
     },
@@ -1010,17 +1379,26 @@
         "house": {
           "value": "Poufsouffle",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Poursuiveur | Kerenza Bolt | 3 |"
+          }
         },
         "school_year": {
           "value": 3,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Poursuiveur | Kerenza Bolt | 3 |"
+          }
         },
         "quidditch_role": {
           "value": "Poursuiveur",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Poursuiveur | Kerenza Bolt | 3 |"
+          }
         }
       }
     },
@@ -1031,17 +1409,26 @@
         "house": {
           "value": "Poufsouffle",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Poursuiveur | Felix Applethwaite | 6 |"
+          }
         },
         "school_year": {
           "value": 6,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Poursuiveur | Felix Applethwaite | 6 |"
+          }
         },
         "quidditch_role": {
           "value": "Poursuiveur",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Poursuiveur | Felix Applethwaite | 6 |"
+          }
         }
       }
     },
@@ -1052,17 +1439,26 @@
         "house": {
           "value": "Poufsouffle",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Poursuiveur | Rosemary Cottrell | 4 |"
+          }
         },
         "school_year": {
           "value": 4,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Poursuiveur | Rosemary Cottrell | 4 |"
+          }
         },
         "quidditch_role": {
           "value": "Poursuiveur",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Poursuiveur | Rosemary Cottrell | 4 |"
+          }
         }
       }
     },
@@ -1073,17 +1469,26 @@
         "house": {
           "value": "Poufsouffle",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Batteur | Pippa Hazelbrook | 5 |"
+          }
         },
         "school_year": {
           "value": 5,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Batteur | Pippa Hazelbrook | 5 |"
+          }
         },
         "quidditch_role": {
           "value": "Batteur",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Batteur | Pippa Hazelbrook | 5 |"
+          }
         }
       }
     },
@@ -1094,17 +1499,26 @@
         "house": {
           "value": "Poufsouffle",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Batteur | Bramwell Pike | 4 |"
+          }
         },
         "school_year": {
           "value": 4,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Batteur | Bramwell Pike | 4 |"
+          }
         },
         "quidditch_role": {
           "value": "Batteur",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Batteur | Bramwell Pike | 4 |"
+          }
         }
       }
     },
@@ -1115,17 +1529,26 @@
         "house": {
           "value": "Poufsouffle",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Gardien et capitaine | Owen Tanglewood | 6 |"
+          }
         },
         "school_year": {
           "value": 6,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Gardien et capitaine | Owen Tanglewood | 6 |"
+          }
         },
         "quidditch_role": {
           "value": "Gardien et capitaine",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Gardien et capitaine | Owen Tanglewood | 6 |"
+          }
         }
       }
     },
@@ -1136,17 +1559,26 @@
         "house": {
           "value": "Poufsouffle",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Attrapeur | Winifred Hatherley | 7 |"
+          }
         },
         "school_year": {
           "value": 7,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Attrapeur | Winifred Hatherley | 7 |"
+          }
         },
         "quidditch_role": {
           "value": "Attrapeur",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Attrapeur | Winifred Hatherley | 7 |"
+          }
         }
       }
     },
@@ -1157,17 +1589,26 @@
         "house": {
           "value": "Poufsouffle",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Réserve P/B | Verena Ashfold | 1 |"
+          }
         },
         "school_year": {
           "value": 1,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Réserve P/B | Verena Ashfold | 1 |"
+          }
         },
         "quidditch_role": {
           "value": "Réserve P/B",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Réserve P/B | Verena Ashfold | 1 |"
+          }
         }
       }
     },
@@ -1178,17 +1619,26 @@
         "house": {
           "value": "Poufsouffle",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Réserve A/P | Niamh Pinewick | 1 |"
+          }
         },
         "school_year": {
           "value": 1,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Réserve A/P | Niamh Pinewick | 1 |"
+          }
         },
         "quidditch_role": {
           "value": "Réserve A/P",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Réserve A/P | Niamh Pinewick | 1 |"
+          }
         }
       }
     },
@@ -1199,17 +1649,26 @@
         "house": {
           "value": "Poufsouffle",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Réserve G/B | Arthur Marshwick | 3 |"
+          }
         },
         "school_year": {
           "value": 3,
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Réserve G/B | Arthur Marshwick | 3 |"
+          }
         },
         "quidditch_role": {
           "value": "Réserve G/B",
           "as_of": "1983-09-01",
-          "source": "QUIDDITCH"
+          "source": {
+            "path": "campaign/05_ETAT_ACTUEL.md",
+            "quote": "| Poufsouffle | Réserve G/B | Arthur Marshwick | 3 |"
+          }
         }
       }
     },
