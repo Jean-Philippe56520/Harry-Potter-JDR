@@ -580,3 +580,6 @@ CI 51630838787 réussie. Joueur confirme installation des instructions renforcé
 
 ## Résultat final de la recette
 Run 51631048745, job 159590146727 : succès de la transaction réelle isolée. Run 51631048553 : 209 tests réussis. Les trois blobs canoniques 05/06/09 sont identiques à la révision 40. Recette technique validée. Réserve : le connecteur ne fournit pas de déclenchement workflow réutilisable direct ; les tests ont été déclenchés par commit sur branche isolée. Un canal interactif de production reste à établir, notamment pour la confidentialité des résultats et la latence. Ne pas activer main ni fusionner les branches de recette. Ne pas assimiler cette validation technique à une session narrative complète.
+
+## Point de reprise actuel — Python local
+Architecture approuvée par le joueur : modules récupérés au SHA GitHub, exécution Python temporaire, stockage permanent exclusivement GitHub. Actions réservées aux tests. Recette Actions 51633260585 réussie, écriture isolée local-probe commit 5677140 vérifiée ; cette écriture seule ne démontre pas une exécution Python locale ni une transaction complète. Prochaine étape : exécuter effectivement le moteur local, préparer et publier une transaction isolée via le connecteur, relire et vérifier le rejeu. Ne pas activer main avant validation explicite. Instructions courtes : INSTRUCTIONS_CHATGPT.md.
