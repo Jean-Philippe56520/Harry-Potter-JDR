@@ -96,3 +96,5 @@ Rejeu JSON : CI 51483857192 réussie, résultat identique (87/50), transaction 1
 Extension runtime isolé : 14 actions générales autorisées, dont sorts, opposition, résistance, initiative, dégâts et récupération. Les actions apprentissage, fougue et progression restent exclues du routage générique pour préserver leurs passerelles. Test opposition déclenché ; CI à confirmer. Aucune activation sur main.
 
 CI opposition 51484127643 réussie, sauvegarde b2cdee3, transaction 2,25 s. Routage isolé learning (dont décision fougue) et progression attestée ajouté, sortie privée par défaut. Recette spécifique encore requise, notamment application des conséquences. Aucun changement de campagne.
+
+Runtime isolé : modes learning_apply et study_hours raccordés aux fonctions existantes, recette learning fictive déclenchée. CI et application distante à confirmer. Principe : aucune liste fermée d'actions narratives, aucun scénario ni comportement PNJ prédéterminé par le moteur ; les garde-fous portent sur les mécaniques et la persistance. Aucun changement de campagne.
