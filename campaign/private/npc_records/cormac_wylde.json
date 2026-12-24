@@ -1,0 +1,31 @@
+{
+  "id": "cormac_wylde",
+  "name": "Cormac Wylde",
+  "depth": "C",
+  "active": {
+    "house": {
+      "value": "Serpentard",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serpentard | Attrapeur | Cormac Wylde | 6 |"
+      }
+    },
+    "school_year": {
+      "value": 6,
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serpentard | Attrapeur | Cormac Wylde | 6 |"
+      }
+    },
+    "quidditch_role": {
+      "value": "Attrapeur",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serpentard | Attrapeur | Cormac Wylde | 6 |"
+      }
+    }
+  }
+}

@@ -486,3 +486,6 @@ Ajout de engine/mj_context.py et tests/test_mj_context.py : lecture des document
 
 ## Lots 4A–4B — raccord documentaire (24/12/2026)
 4A : scénario annuel sélectionné depuis l'en-tête actif, chargé au même SHA, test de source manquante ajouté. 4B : index privé documentaire de 57 identités, citations vérifiées dans 05/09, blobs enregistrés, identifiants distincts. Les 57 profondeurs sont non établies : aucune activation mécanique ni attribution arbitraire de profondeur. Le registre runtime et son exhaustivité restent à finaliser après qualification des profils, sans inventer de valeurs. CI non vérifiée. Rev40 inchangée.
+
+## Lot 4B — qualification et registre (24/12/2026)
+57 fiches privées créées à partir de l'index documentaire rev40 : 5 A, 19 B, 33 C. Profondeurs éditoriales évolutives, aucune statistique inventée. Chargeur exhaustif load_campaign_registry ajouté ; raccord bootstrap MJ, validation de provenance à l'exécution et CI restent à vérifier. Les fiches A ne sont pas encore mécaniquement complètes. Rev40 inchangée.

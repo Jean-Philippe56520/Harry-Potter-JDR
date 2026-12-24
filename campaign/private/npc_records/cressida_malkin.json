@@ -1,0 +1,31 @@
+{
+  "id": "cressida_malkin",
+  "name": "Cressida Malkin",
+  "depth": "C",
+  "active": {
+    "house": {
+      "value": "Serdaigle",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serdaigle | Poursuiveur | Cressida Malkin | 2 |"
+      }
+    },
+    "school_year": {
+      "value": 2,
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serdaigle | Poursuiveur | Cressida Malkin | 2 |"
+      }
+    },
+    "quidditch_role": {
+      "value": "Poursuiveur",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serdaigle | Poursuiveur | Cressida Malkin | 2 |"
+      }
+    }
+  }
+}

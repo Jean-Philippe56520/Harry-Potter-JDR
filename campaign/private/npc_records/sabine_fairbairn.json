@@ -1,0 +1,31 @@
+{
+  "id": "sabine_fairbairn",
+  "name": "Sabine Fairbairn",
+  "depth": "B",
+  "active": {
+    "house": {
+      "value": "Serdaigle",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serdaigle | Gardien et capitaine | Sabine Fairbairn | 7 |"
+      }
+    },
+    "school_year": {
+      "value": 7,
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serdaigle | Gardien et capitaine | Sabine Fairbairn | 7 |"
+      }
+    },
+    "quidditch_role": {
+      "value": "Gardien et capitaine",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serdaigle | Gardien et capitaine | Sabine Fairbairn | 7 |"
+      }
+    }
+  }
+}

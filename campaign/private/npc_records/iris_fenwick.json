@@ -1,0 +1,31 @@
+{
+  "id": "iris_fenwick",
+  "name": "Iris Fenwick",
+  "depth": "C",
+  "active": {
+    "house": {
+      "value": "Serpentard",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serpentard | Poursuiveur | Iris Fenwick | 6 |"
+      }
+    },
+    "school_year": {
+      "value": 6,
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serpentard | Poursuiveur | Iris Fenwick | 6 |"
+      }
+    },
+    "quidditch_role": {
+      "value": "Poursuiveur",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serpentard | Poursuiveur | Iris Fenwick | 6 |"
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "hester_marlowby",
+  "name": "Hester Marlowby",
+  "depth": "C",
+  "active": {
+    "house": {
+      "value": "Serdaigle",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serdaigle | Poursuiveur | Hester Marlowby | 4 |"
+      }
+    },
+    "school_year": {
+      "value": 4,
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serdaigle | Poursuiveur | Hester Marlowby | 4 |"
+      }
+    },
+    "quidditch_role": {
+      "value": "Poursuiveur",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serdaigle | Poursuiveur | Hester Marlowby | 4 |"
+      }
+    }
+  }
+}

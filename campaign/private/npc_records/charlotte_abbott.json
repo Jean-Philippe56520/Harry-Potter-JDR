@@ -1,0 +1,39 @@
+{
+  "id": "charlotte_abbott",
+  "name": "Charlotte Abbott",
+  "depth": "A",
+  "active": {
+    "house": {
+      "value": "Gryffondor",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Gryffondor | Poursuiveur | Charlotte Abbott | 2 |"
+      }
+    },
+    "school_year": {
+      "value": 2,
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Gryffondor | Poursuiveur | Charlotte Abbott | 2 |"
+      }
+    },
+    "quidditch_role": {
+      "value": "Poursuiveur",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Gryffondor | Poursuiveur | Charlotte Abbott | 2 |"
+      }
+    },
+    "objective:mobilicorpus": {
+      "value": "Volontaire pour l'essai supervisé de Mobilicorpus multiple.",
+      "as_of": "1983-10-04",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "- Jeudi 16h : essai Mobilicorpus multiple supervisé par Flitwick, Charlotte et Edmund volontaires. Mercredi préparer notes avec Cecily puis fixer rendez-vous Flitwick. Prochain DCFM : relancer Calder pour rapport et directives du gardien, dernière rencontre Marius. Avant Toussaint : rapport Béatrix. Noël : restituer Abracadabra, bilan règlement. Wycliffe : offre écrite attendue, aucune acceptation ni retrait formel. Deux options scolaires en deuxième période. Quidditch : calendrier à annoncer, premier match prévu S/G 5 novembre."
+      }
+    }
+  }
+}

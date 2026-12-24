@@ -1,0 +1,31 @@
+{
+  "id": "kerenza_bolt",
+  "name": "Kerenza Bolt",
+  "depth": "C",
+  "active": {
+    "house": {
+      "value": "Poufsouffle",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Poufsouffle | Poursuiveur | Kerenza Bolt | 3 |"
+      }
+    },
+    "school_year": {
+      "value": 3,
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Poufsouffle | Poursuiveur | Kerenza Bolt | 3 |"
+      }
+    },
+    "quidditch_role": {
+      "value": "Poursuiveur",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Poufsouffle | Poursuiveur | Kerenza Bolt | 3 |"
+      }
+    }
+  }
+}

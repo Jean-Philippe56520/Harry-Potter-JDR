@@ -1,0 +1,31 @@
+{
+  "id": "mabel_grimbleby",
+  "name": "Mabel Grimbleby",
+  "depth": "C",
+  "active": {
+    "house": {
+      "value": "Serdaigle",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serdaigle | Réserve P/G | Mabel Grimbleby | 3 |"
+      }
+    },
+    "school_year": {
+      "value": 3,
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serdaigle | Réserve P/G | Mabel Grimbleby | 3 |"
+      }
+    },
+    "quidditch_role": {
+      "value": "Réserve P/G",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serdaigle | Réserve P/G | Mabel Grimbleby | 3 |"
+      }
+    }
+  }
+}

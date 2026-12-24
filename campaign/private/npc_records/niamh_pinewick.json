@@ -1,0 +1,31 @@
+{
+  "id": "niamh_pinewick",
+  "name": "Niamh Pinewick",
+  "depth": "C",
+  "active": {
+    "house": {
+      "value": "Poufsouffle",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Poufsouffle | Réserve A/P | Niamh Pinewick | 1 |"
+      }
+    },
+    "school_year": {
+      "value": 1,
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Poufsouffle | Réserve A/P | Niamh Pinewick | 1 |"
+      }
+    },
+    "quidditch_role": {
+      "value": "Réserve A/P",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Poufsouffle | Réserve A/P | Niamh Pinewick | 1 |"
+      }
+    }
+  }
+}

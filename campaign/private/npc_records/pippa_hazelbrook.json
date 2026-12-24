@@ -1,0 +1,31 @@
+{
+  "id": "pippa_hazelbrook",
+  "name": "Pippa Hazelbrook",
+  "depth": "C",
+  "active": {
+    "house": {
+      "value": "Poufsouffle",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Poufsouffle | Batteur | Pippa Hazelbrook | 5 |"
+      }
+    },
+    "school_year": {
+      "value": 5,
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Poufsouffle | Batteur | Pippa Hazelbrook | 5 |"
+      }
+    },
+    "quidditch_role": {
+      "value": "Batteur",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Poufsouffle | Batteur | Pippa Hazelbrook | 5 |"
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "jago_wicks",
+  "name": "Jago Wicks",
+  "depth": "C",
+  "active": {
+    "house": {
+      "value": "Gryffondor",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Gryffondor | Batteur | Jago Wicks | 3 |"
+      }
+    },
+    "school_year": {
+      "value": 3,
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Gryffondor | Batteur | Jago Wicks | 3 |"
+      }
+    },
+    "quidditch_role": {
+      "value": "Batteur",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Gryffondor | Batteur | Jago Wicks | 3 |"
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "winifred_hatherley",
+  "name": "Winifred Hatherley",
+  "depth": "C",
+  "active": {
+    "house": {
+      "value": "Poufsouffle",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Poufsouffle | Attrapeur | Winifred Hatherley | 7 |"
+      }
+    },
+    "school_year": {
+      "value": 7,
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Poufsouffle | Attrapeur | Winifred Hatherley | 7 |"
+      }
+    },
+    "quidditch_role": {
+      "value": "Attrapeur",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Poufsouffle | Attrapeur | Winifred Hatherley | 7 |"
+      }
+    }
+  }
+}

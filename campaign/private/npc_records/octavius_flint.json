@@ -1,0 +1,47 @@
+{
+  "id": "octavius_flint",
+  "name": "Octavius Flint",
+  "depth": "A",
+  "active": {
+    "school_year": {
+      "value": 4,
+      "as_of": "1983-10-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Octavius Flint | 4e | Aspirant | Sous Lucius ; auteur du projet de réforme |"
+      }
+    },
+    "house": {
+      "value": "Serpentard",
+      "as_of": "1983-10-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Octavius Flint | 4e | Aspirant | Sous Lucius ; auteur du projet de réforme |"
+      }
+    },
+    "rank": {
+      "value": "Aspirant",
+      "as_of": "1983-10-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Octavius Flint | 4e | Aspirant | Sous Lucius ; auteur du projet de réforme |"
+      }
+    },
+    "mj_continuity_1375": {
+      "value": "- Occasion hebdomadaire S du 2 octobre clôturée par désescalade de Flint au déjeuner du 3, aucun point perdu. Bevis Trask ensuite neutralisé et menacé par Lucius en salle commune ; libéré sans blessure constatée. Témoins Flint, Phaedra, Dorian et Catrin (partie avant la fin) ; suites éventuelles non établies, respecter leurs profils et savoirs. Alistair prévenu ; aucune sanction ni réaction de Calista acquise.",
+      "as_of": "1983-10-04",
+      "source": {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "- Occasion hebdomadaire S du 2 octobre clôturée par désescalade de Flint au déjeuner du 3, aucun point perdu. Bevis Trask ensuite neutralisé et menacé par Lucius en salle commune ; libéré sans blessure constatée. Témoins Flint, Phaedra, Dorian et Catrin (partie avant la fin) ; suites éventuelles non établies, respecter leurs profils et savoirs. Alistair prévenu ; aucune sanction ni réaction de Calista acquise."
+      }
+    },
+    "mj_continuity_1376": {
+      "value": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur.",
+      "as_of": "1983-10-04",
+      "source": {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur."
+      }
+    }
+  }
+}

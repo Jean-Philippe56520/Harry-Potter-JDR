@@ -1,0 +1,31 @@
+{
+  "id": "duncan_wellingford",
+  "name": "Duncan Wellingford",
+  "depth": "C",
+  "active": {
+    "house": {
+      "value": "Serdaigle",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serdaigle | Batteur | Duncan Wellingford | 6 |"
+      }
+    },
+    "school_year": {
+      "value": 6,
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serdaigle | Batteur | Duncan Wellingford | 6 |"
+      }
+    },
+    "quidditch_role": {
+      "value": "Batteur",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serdaigle | Batteur | Duncan Wellingford | 6 |"
+      }
+    }
+  }
+}

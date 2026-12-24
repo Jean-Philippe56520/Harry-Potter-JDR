@@ -1,0 +1,31 @@
+{
+  "id": "rosemary_cottrell",
+  "name": "Rosemary Cottrell",
+  "depth": "C",
+  "active": {
+    "house": {
+      "value": "Poufsouffle",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Poufsouffle | Poursuiveur | Rosemary Cottrell | 4 |"
+      }
+    },
+    "school_year": {
+      "value": 4,
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Poufsouffle | Poursuiveur | Rosemary Cottrell | 4 |"
+      }
+    },
+    "quidditch_role": {
+      "value": "Poursuiveur",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Poufsouffle | Poursuiveur | Rosemary Cottrell | 4 |"
+      }
+    }
+  }
+}

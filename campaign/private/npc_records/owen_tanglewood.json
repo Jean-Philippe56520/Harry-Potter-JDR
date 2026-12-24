@@ -1,0 +1,31 @@
+{
+  "id": "owen_tanglewood",
+  "name": "Owen Tanglewood",
+  "depth": "B",
+  "active": {
+    "house": {
+      "value": "Poufsouffle",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Poufsouffle | Gardien et capitaine | Owen Tanglewood | 6 |"
+      }
+    },
+    "school_year": {
+      "value": 6,
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Poufsouffle | Gardien et capitaine | Owen Tanglewood | 6 |"
+      }
+    },
+    "quidditch_role": {
+      "value": "Gardien et capitaine",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Poufsouffle | Gardien et capitaine | Owen Tanglewood | 6 |"
+      }
+    }
+  }
+}

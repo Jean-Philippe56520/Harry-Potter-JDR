@@ -1,0 +1,31 @@
+{
+  "id": "bramwell_pike",
+  "name": "Bramwell Pike",
+  "depth": "C",
+  "active": {
+    "house": {
+      "value": "Poufsouffle",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Poufsouffle | Batteur | Bramwell Pike | 4 |"
+      }
+    },
+    "school_year": {
+      "value": 4,
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Poufsouffle | Batteur | Bramwell Pike | 4 |"
+      }
+    },
+    "quidditch_role": {
+      "value": "Batteur",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Poufsouffle | Batteur | Bramwell Pike | 4 |"
+      }
+    }
+  }
+}

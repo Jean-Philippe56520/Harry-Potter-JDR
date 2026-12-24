@@ -1,0 +1,31 @@
+{
+  "id": "rhys_broomfield",
+  "name": "Rhys Broomfield",
+  "depth": "C",
+  "active": {
+    "house": {
+      "value": "Serdaigle",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serdaigle | Réserve B/G | Rhys Broomfield | 4 |"
+      }
+    },
+    "school_year": {
+      "value": 4,
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serdaigle | Réserve B/G | Rhys Broomfield | 4 |"
+      }
+    },
+    "quidditch_role": {
+      "value": "Réserve B/G",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serdaigle | Réserve B/G | Rhys Broomfield | 4 |"
+      }
+    }
+  }
+}

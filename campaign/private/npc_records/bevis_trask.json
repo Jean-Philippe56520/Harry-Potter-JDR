@@ -1,0 +1,15 @@
+{
+  "id": "bevis_trask",
+  "name": "Bevis Trask",
+  "depth": "B",
+  "active": {
+    "continuity": {
+      "value": "Incident du 3 octobre ; relâché sans blessure constatée ; a accepté de laisser Flint tranquille.",
+      "as_of": "1983-10-04",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "- Incident du 3 octobre : Flint a ignoré la provocation de Bevis Trask sur signe de Lucius, sans perte de points. Plus tard Lucius a employé Digitus Wibbly puis Mobilicorpus sur Bevis en salle commune, menace verbale, relâché sans blessure constatée ; Bevis a accepté de laisser Flint tranquille. Davenant prévenu auparavant ; aucune sanction ni réaction de Calista établie. Effets temporaires expirés."
+      }
+    }
+  }
+}

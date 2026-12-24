@@ -1,0 +1,31 @@
+{
+  "id": "jasper_woodmere",
+  "name": "Jasper Woodmere",
+  "depth": "C",
+  "active": {
+    "house": {
+      "value": "Serdaigle",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serdaigle | Poursuiveur | Jasper Woodmere | 5 |"
+      }
+    },
+    "school_year": {
+      "value": 5,
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serdaigle | Poursuiveur | Jasper Woodmere | 5 |"
+      }
+    },
+    "quidditch_role": {
+      "value": "Poursuiveur",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serdaigle | Poursuiveur | Jasper Woodmere | 5 |"
+      }
+    }
+  }
+}

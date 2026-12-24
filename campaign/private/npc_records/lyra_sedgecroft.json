@@ -1,0 +1,31 @@
+{
+  "id": "lyra_sedgecroft",
+  "name": "Lyra Sedgecroft",
+  "depth": "C",
+  "active": {
+    "house": {
+      "value": "Serdaigle",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serdaigle | Réserve A/P | Lyra Sedgecroft | 1 |"
+      }
+    },
+    "school_year": {
+      "value": 1,
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serdaigle | Réserve A/P | Lyra Sedgecroft | 1 |"
+      }
+    },
+    "quidditch_role": {
+      "value": "Réserve A/P",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serdaigle | Réserve A/P | Lyra Sedgecroft | 1 |"
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "tamsin_wrenlow",
+  "name": "Tamsin Wrenlow",
+  "depth": "C",
+  "active": {
+    "house": {
+      "value": "Gryffondor",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Gryffondor | Réserve P/B | Tamsin Wrenlow | 1 |"
+      }
+    },
+    "school_year": {
+      "value": 1,
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Gryffondor | Réserve P/B | Tamsin Wrenlow | 1 |"
+      }
+    },
+    "quidditch_role": {
+      "value": "Réserve P/B",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Gryffondor | Réserve P/B | Tamsin Wrenlow | 1 |"
+      }
+    }
+  }
+}

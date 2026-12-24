@@ -1,0 +1,39 @@
+{
+  "id": "alistair_greengrass",
+  "name": "Alistair Greengrass",
+  "depth": "B",
+  "active": {
+    "school_year": {
+      "value": 5,
+      "as_of": "1983-10-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Alistair Greengrass | 5e | Émérite | Enchantements avancés ; à solliciter |"
+      }
+    },
+    "house": {
+      "value": "Serpentard",
+      "as_of": "1983-10-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Alistair Greengrass | 5e | Émérite | Enchantements avancés ; à solliciter |"
+      }
+    },
+    "rank": {
+      "value": "Émérite",
+      "as_of": "1983-10-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Alistair Greengrass | 5e | Émérite | Enchantements avancés ; à solliciter |"
+      }
+    },
+    "mj_continuity_1376": {
+      "value": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur.",
+      "as_of": "1983-10-04",
+      "source": {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur."
+      }
+    }
+  }
+}

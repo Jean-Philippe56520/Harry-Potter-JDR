@@ -1,0 +1,31 @@
+{
+  "id": "arthur_marshwick",
+  "name": "Arthur Marshwick",
+  "depth": "C",
+  "active": {
+    "house": {
+      "value": "Poufsouffle",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Poufsouffle | Réserve G/B | Arthur Marshwick | 3 |"
+      }
+    },
+    "school_year": {
+      "value": 3,
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Poufsouffle | Réserve G/B | Arthur Marshwick | 3 |"
+      }
+    },
+    "quidditch_role": {
+      "value": "Réserve G/B",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Poufsouffle | Réserve G/B | Arthur Marshwick | 3 |"
+      }
+    }
+  }
+}

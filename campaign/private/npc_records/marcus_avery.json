@@ -1,0 +1,31 @@
+{
+  "id": "marcus_avery",
+  "name": "Marcus Avery",
+  "depth": "B",
+  "active": {
+    "school_year": {
+      "value": 7,
+      "as_of": "1983-10-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Marcus Avery | 7e | Préfet | Autorité officielle sous Rogue |"
+      }
+    },
+    "house": {
+      "value": "Serpentard",
+      "as_of": "1983-10-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Marcus Avery | 7e | Préfet | Autorité officielle sous Rogue |"
+      }
+    },
+    "rank": {
+      "value": "Préfet",
+      "as_of": "1983-10-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Marcus Avery | 7e | Préfet | Autorité officielle sous Rogue |"
+      }
+    }
+  }
+}

@@ -76,3 +76,12 @@ def load_active_registry(sha, read, npc_ids):
                 raise ValueError("Missing active fact provenance")
         registry._records[npc_id] = npc
     return registry
+
+
+def load_campaign_registry(sha, read, *, revision):
+    """Load the entire explicitly qualified private registry."""
+    import json
+    manifest = json.loads(read("campaign/private/npc_registry_manifest.json", sha))
+    if manifest["revision"] != revision:
+        raise ValueError("NPC registry revision mismatch")
+    return load_active_registry(sha, read, manifest["ids"])

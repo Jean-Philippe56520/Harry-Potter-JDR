@@ -1,0 +1,31 @@
+{
+  "id": "victoria_burke",
+  "name": "Victoria Burke",
+  "depth": "B",
+  "active": {
+    "school_year": {
+      "value": 7,
+      "as_of": "1983-10-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Victoria Burke | 7e | Préfète | Autorité officielle sous Rogue |"
+      }
+    },
+    "house": {
+      "value": "Serpentard",
+      "as_of": "1983-10-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Victoria Burke | 7e | Préfète | Autorité officielle sous Rogue |"
+      }
+    },
+    "rank": {
+      "value": "Préfète",
+      "as_of": "1983-10-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Victoria Burke | 7e | Préfète | Autorité officielle sous Rogue |"
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "owain_bell",
+  "name": "Owain Bell",
+  "depth": "C",
+  "active": {
+    "house": {
+      "value": "Gryffondor",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Gryffondor | Réserve A/P | Owain Bell | 2 |"
+      }
+    },
+    "school_year": {
+      "value": 2,
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Gryffondor | Réserve A/P | Owain Bell | 2 |"
+      }
+    },
+    "quidditch_role": {
+      "value": "Réserve A/P",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Gryffondor | Réserve A/P | Owain Bell | 2 |"
+      }
+    }
+  }
+}

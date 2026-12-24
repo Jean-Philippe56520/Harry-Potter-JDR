@@ -1,0 +1,31 @@
+{
+  "id": "iona_darby",
+  "name": "Iona Darby",
+  "depth": "C",
+  "active": {
+    "house": {
+      "value": "Serpentard",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serpentard | Réserve A/P | Iona Darby | 4 |"
+      }
+    },
+    "school_year": {
+      "value": 4,
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serpentard | Réserve A/P | Iona Darby | 4 |"
+      }
+    },
+    "quidditch_role": {
+      "value": "Réserve A/P",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Serpentard | Réserve A/P | Iona Darby | 4 |"
+      }
+    }
+  }
+}

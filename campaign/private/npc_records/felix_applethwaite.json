@@ -1,0 +1,31 @@
+{
+  "id": "felix_applethwaite",
+  "name": "Felix Applethwaite",
+  "depth": "C",
+  "active": {
+    "house": {
+      "value": "Poufsouffle",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Poufsouffle | Poursuiveur | Felix Applethwaite | 6 |"
+      }
+    },
+    "school_year": {
+      "value": 6,
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Poufsouffle | Poursuiveur | Felix Applethwaite | 6 |"
+      }
+    },
+    "quidditch_role": {
+      "value": "Poursuiveur",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Poufsouffle | Poursuiveur | Felix Applethwaite | 6 |"
+      }
+    }
+  }
+}

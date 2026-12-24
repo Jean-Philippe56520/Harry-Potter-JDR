@@ -1,0 +1,31 @@
+{
+  "id": "hugh_alderwick",
+  "name": "Hugh Alderwick",
+  "depth": "C",
+  "active": {
+    "house": {
+      "value": "Gryffondor",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Gryffondor | Réserve G/B | Hugh Alderwick | 4 |"
+      }
+    },
+    "school_year": {
+      "value": 4,
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Gryffondor | Réserve G/B | Hugh Alderwick | 4 |"
+      }
+    },
+    "quidditch_role": {
+      "value": "Réserve G/B",
+      "as_of": "1983-09-01",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Gryffondor | Réserve G/B | Hugh Alderwick | 4 |"
+      }
+    }
+  }
+}
