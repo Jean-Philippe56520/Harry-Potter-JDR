@@ -1,0 +1,433 @@
+{
+  "source": "Harry Potter JdR Geek-It v1.12",
+  "pagination": "imprimée",
+  "status": "partial",
+  "notes": "X conservé tel qu'imprimé; null signifie non renseigné ou sans objet; malus en points de pourcentage; FE dans l'ordre imprimé.",
+  "entries": [
+    {
+      "page": 116,
+      "level": 0,
+      "name": "Air Chaud",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "A",
+        "O",
+        "P",
+        "V"
+      ],
+      "fc_penalty": 5,
+      "fe_penalties": null,
+      "effect": "Séchage instantané",
+      "duration": null,
+      "extreme": null
+    },
+    {
+      "page": 116,
+      "level": 0,
+      "name": "Boule de neige",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc_penalty": 5,
+      "fe_penalties": null,
+      "effect": "Projectile de neige; portée POU m; opposition POUxDEX",
+      "duration": null,
+      "extreme": null
+    },
+    {
+      "page": 116,
+      "level": 0,
+      "name": "Bulles",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "X"
+      ],
+      "fc_penalty": 0,
+      "fe_penalties": null,
+      "effect": "Bulles flottantes sans éclatement",
+      "duration": "permanente",
+      "extreme": null
+    },
+    {
+      "page": 116,
+      "level": 0,
+      "name": "Chauffe-boisson",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc_penalty": 0,
+      "fe_penalties": null,
+      "effect": "Réchauffe une boisson",
+      "duration": null,
+      "extreme": null
+    },
+    {
+      "page": 116,
+      "level": 0,
+      "name": "Création temporaire",
+      "type": "M",
+      "incantation": null,
+      "targets": [
+        "X"
+      ],
+      "fc_penalty": 5,
+      "fe_penalties": null,
+      "effect": "Crée de petits objets",
+      "duration": "2d4 minutes",
+      "extreme": null
+    },
+    {
+      "page": 116,
+      "level": 0,
+      "name": "Flocon de neige",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "X"
+      ],
+      "fc_penalty": 5,
+      "fe_penalties": null,
+      "effect": "Neige dans un rayon POU m",
+      "duration": "POU minutes",
+      "extreme": null
+    },
+    {
+      "page": 116,
+      "level": 0,
+      "name": "Magie domestique",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc_penalty": 10,
+      "fe_penalties": null,
+      "effect": "Tâches ménagères diverses",
+      "duration": "1d4+1 heures",
+      "extreme": null
+    },
+    {
+      "page": 117,
+      "level": 0,
+      "name": "Nettoyage",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc_penalty": 5,
+      "fe_penalties": null,
+      "effect": "Anime des outils de ménage",
+      "duration": "1 heure",
+      "extreme": null
+    },
+    {
+      "page": 117,
+      "level": 0,
+      "name": "Parapluie",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "X"
+      ],
+      "fc_penalty": 5,
+      "fe_penalties": null,
+      "effect": "Dôme protecteur contre la pluie",
+      "duration": null,
+      "extreme": null
+    },
+    {
+      "page": 117,
+      "level": 0,
+      "name": "Ruban",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "X"
+      ],
+      "fc_penalty": 5,
+      "fe_penalties": null,
+      "effect": "Crée des rubans",
+      "duration": null,
+      "extreme": null
+    },
+    {
+      "page": 117,
+      "level": 0,
+      "name": "Tricot",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc_penalty": 5,
+      "fe_penalties": null,
+      "effect": "Anime les aiguilles à tricoter",
+      "duration": null,
+      "extreme": null
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Allumette en aiguille",
+      "type": "M",
+      "incantation": "Acusfors",
+      "targets": [
+        "O"
+      ],
+      "fc_penalty": 5,
+      "fe_penalties": null,
+      "effect": "Transforme une allumette en aiguille",
+      "duration": "permanente",
+      "extreme": null
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Annihilare",
+      "type": "E",
+      "incantation": "Annihilare",
+      "targets": [
+        "O"
+      ],
+      "fc_penalty": 20,
+      "fe_penalties": null,
+      "effect": "Ouvre portes et serrures",
+      "duration": null,
+      "extreme": null
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Anti-maléfice de Crâne-Chauve",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc_penalty": 5,
+      "fe_penalties": null,
+      "effect": "Annule Crâne chauve",
+      "duration": null,
+      "extreme": null
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Anti-maléfice de Doigtencoton",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc_penalty": 15,
+      "fe_penalties": null,
+      "effect": "Annule Doigtencoton",
+      "duration": null,
+      "extreme": null
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Anti-maléfice de Foloreille",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc_penalty": 10,
+      "fe_penalties": null,
+      "effect": "Annule Folloreille",
+      "duration": null,
+      "extreme": null
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Anti-maléfice de Jambencoton",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc_penalty": 15,
+      "fe_penalties": null,
+      "effect": "Annule Jambencoton",
+      "duration": null,
+      "extreme": null
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Arrache-gonds",
+      "type": "E",
+      "incantation": "Open Sesame",
+      "targets": [
+        "O"
+      ],
+      "fc_penalty": 10,
+      "fe_penalties": null,
+      "effect": "Arrache une porte de ses gonds",
+      "duration": null,
+      "extreme": null
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Attelle",
+      "type": "E",
+      "incantation": "Ferula",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc_penalty": 15,
+      "fe_penalties": [
+        5,
+        20
+      ],
+      "effect": "Stabilise fracture; +1 PV",
+      "duration": null,
+      "extreme": "+2 PV"
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Charme de coussinage",
+      "type": "E",
+      "incantation": "Molliare",
+      "targets": [
+        "O"
+      ],
+      "fc_penalty": 10,
+      "fe_penalties": null,
+      "effect": "Confort du balai; dégâts de chute divisés par 2",
+      "duration": "variable (heures)",
+      "extreme": null
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Combustion",
+      "type": "S",
+      "incantation": "Lacarnum Inflamarae",
+      "targets": [
+        "O"
+      ],
+      "fc_penalty": 15,
+      "fe_penalties": null,
+      "effect": "Enflamme objet inflammable",
+      "duration": null,
+      "extreme": null
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Crâne chauve",
+      "type": "S",
+      "incantation": "Calvorio",
+      "targets": [
+        "P"
+      ],
+      "fc_penalty": 0,
+      "fe_penalties": [
+        0,
+        5
+      ],
+      "effect": "Maléfice; perte cheveux; APP -1",
+      "duration": null,
+      "extreme": "APP -2"
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Crâne chauve fluo",
+      "type": "S",
+      "incantation": "Capilum",
+      "targets": [
+        "P"
+      ],
+      "fc_penalty": 5,
+      "fe_penalties": [
+        0,
+        10
+      ],
+      "effect": "Perte poils; fluorescence; APP -2",
+      "duration": "immédiate (poils), variable (heures) (fluorescence)",
+      "extreme": "APP -1d2+1 (notation source); durée +1 heure"
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Croche-pied",
+      "type": "S",
+      "incantation": "Lapsus",
+      "targets": [
+        "P"
+      ],
+      "fc_penalty": 10,
+      "fe_penalties": [
+        0,
+        15
+      ],
+      "effect": "Chute sauf DEXx3 réussi",
+      "duration": null,
+      "extreme": "DEXx2"
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Déliage",
+      "type": "E",
+      "incantation": "Emancipare",
+      "targets": [
+        "P"
+      ],
+      "fc_penalty": 10,
+      "fe_penalties": null,
+      "effect": "Libère des liens; contre Ficelage",
+      "duration": null,
+      "extreme": null
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Détonation",
+      "type": "E",
+      "incantation": "Badabam",
+      "targets": [
+        "X"
+      ],
+      "fc_penalty": 5,
+      "fe_penalties": null,
+      "effect": "Détonation sonore",
+      "duration": null,
+      "extreme": null
+    },
+    {
+      "page": 117,
+      "level": 1,
+      "name": "Déverrouillage",
+      "type": "E",
+      "incantation": "Alohomora",
+      "targets": [
+        "O"
+      ],
+      "fc_penalty": 15,
+      "fe_penalties": [
+        5,
+        25
+      ],
+      "effect": "Ouvre serrure non magique",
+      "duration": null,
+      "extreme": "Toutes portes dans rayon POU m"
+    }
+  ]
+}
