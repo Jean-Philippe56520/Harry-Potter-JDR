@@ -1412,3 +1412,6 @@ MARQUEUR PRIVE APPLICATION GENERALE
 
 
 - recette-initiative-1-fougue | Initiative {'die': 6, 'priority': 3, 'score': 18} -> {'priority': 3, 'score': 18, 'die': 4} | Fougue 1/5 -> 0/5 | Recette fictive uniquement : initiative relancee, bonus +2 et consommation unique.
+
+
+- fougue-consolidation-recette | Fougue 1/5 -> 0/5; raw 10; invert True; d100 1/50; critical; aggravated False | Recette fictive de la passerelle consolidée.
