@@ -158,3 +158,5 @@ Audit des gardes : session.py 450ccb6 interdit les identifiants learning- dans l
 CI des gardes 51491454568 réussie sur ee5d30f. Session synchronisée sur test-recette-finale (274ee47), SHA du blob identique à main testé, diff limité à engine/session.py. Prochaine étape : recette négative distante des gardes puis audit A1-A7 et référentiels. Aucune bascule.
 
 Recette négative distante : décision fougue contradictoire (spend=true, decision=false) déclenchée c9e25ee75357482677f0bf61a3b0fc669adc73c6, requête relue conforme. Vérifier erreur Conflicting fougue decisions et branche inchangée avant poursuite des gardes. Aucune bascule.
+
+CI 51491732373 : rejet attendu Conflicting fougue decisions confirmé, branche identique à c9e25ee, aucun fichier modifié. Deuxième recette négative (identifiant learning- via fougue ordinaire) déclenchée ade81d9a7e2bdd12bc2a20d77233eb9b7834f34e et requête relue conforme. Vérifier Invalid fougue operation identity et absence de sauvegarde. Aucune bascule.
