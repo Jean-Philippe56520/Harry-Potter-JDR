@@ -1,3 +1,6 @@
+# Obligation de consultation à chaque tour
+Appliquer intégralement INSTRUCTIONS_CHATGPT.md à la racine : consultation réelle de GitHub avant chaque réponse de jeu, SHA vérifié, 05 et sources pertinentes selon contexte. Le protocole ci-dessous complète ces obligations sans les affaiblir.
+
 # PRIORITÉ ABSOLUE : ÉTAT ACTIF
 
 Même en Instant, avant tout rappel au présent : lire directement la version actuelle de 05_ETAT_ACTUEL.md (identité dans 00), vérifier date/révision puis rubrique pertinente. Jamais un extrait de recherche ou une ancienne fiche. Si manque, vérifier le dernier fait daté dans 06 ou les actions jouées ultérieures ; non établi = inconnu. Ne pas inventer ni réutiliser un ancien chiffre.

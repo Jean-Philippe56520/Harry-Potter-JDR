@@ -1,5 +1,5 @@
 # 00 — INDEX ACTIF | Harry Potter JdR — Lucius Ashcroft
-Maintenance de continuité 36 · 23 décembre 2026 (transition documentaire uniquement). Dossier Bibliothèque ChatGPT : /Hestia/Harry Potter JdR - Lucius Ashcroft (nom physique vérifié ; ne pas chercher sur Drive). Les identités ci-dessous permettent une lecture directe de la version actuelle sans recherche globale.
+Maintenance de continuité 36 · 23 décembre 2026 (transition documentaire uniquement). Dépôt GitHub privé Jean-Philippe56520/Harry-Potter-JDR, branche main. Chemins relatifs à campaign/. Vérifier le SHA courant avant chaque tour.
 
 ## PORTE D’ENTRÉE IMPÉRATIVE — même en Instant
 1. Ouvrir directement **05_ETAT_ACTUEL.md**, version actuelle, avant toute réponse au présent, même un simple rappel. Vérifier son en-tête STATUT ACTIF, date en jeu, révision et dernière scène. Lire la rubrique nommée correspondant à la question. Ne pas traiter les snippets de recherche comme preuve. Les faits joués postérieurs explicites priment ; tout ancien registre, chiffre, événement ou horaire est historique.
@@ -28,23 +28,10 @@ Maintenance de continuité 36 · 23 décembre 2026 (transition documentaire uniq
 | Chronique secrète, branches, agenda privé | 09 dernier bloc + année active | jamais dans 05/06/chat |
 | Référence externe | 07_SOURCES_COMPLEMENTAIRES.md | source primaire |
 | Aventures publiées Geek-It, calendrier, PNJ, aides de jeu | 04 (chronologie) + 07 (IDs précis) | 09 tableau de bord actif, dossier 10/11/12 applicable puis passage des PDF source ; réserver au MJ |
-| Instructions à copier dans le projet | 01_INSTRUCTIONS_PROJET.md | 04 complète |
+| Instructions à copier dans le projet | INSTRUCTIONS_CHATGPT.md (racine) | 01_INSTRUCTIONS_PROJET.md |
 
-## Identités exactes — lire la version actuelle, jamais une ancienne version imposée
-- 00_INDEX.md : `libfile_870498cdf324819186e1430a8a434355`
-- 01_INSTRUCTIONS_PROJET.md : `libfile_a9d2522bd7d48191a49cd3baf442e169`
-- 02_REGLES_RAPIDES.md : `libfile_4c5e521cf8488191bd7da875d158cefe`
-- 03_LUCIUS_ASHCROFT.md : `libfile_7aac1e90b21c81918dd13ef1196ce951`
-- 04_CAMPAGNE.md : `libfile_d7249f06505c81918211c06bda69746f`
-- 05_ETAT_ACTUEL.md : `libfile_5943df476e188191abb9230796a53fe4`
-- 06_JOURNAL.md : `libfile_a3212de642b48191bf7e3aa2d0f57ba1`
-- 07_SOURCES_COMPLEMENTAIRES.md : `libfile_28fdddd5821c81918033a73b893d3213`
-- 08_REFERENTIEL_PNJ.md : `libfile_bbc7b541a3c48191bb9767c98c8d8459`
-- 09_CHRONIQUE_MJ.md : `libfile_02f3d7e14c7c8191b50e6af0631079aa`
-
-- 10_SCENARIO_AMULETTE.md : `libfile_76ccdf6e94fc819183bbdab7eb4d94bd`
-- 11_SCENARIO_CALICE.md : `libfile_cdd2f82231d481919c796d88e5b16a7b`
-- 12_SCENARIO_SPECTRES.md : `libfile_b955fbd930ac81919683b5fc44629a67`
+## Identités GitHub
+Les noms stables 00 à 12 désignent les fichiers de campaign/ au SHA vérifié. Les anciens identifiants Bibliothèque ne font plus autorité. Voir sources/INDEX.md pour les PDF et INSTRUCTIONS_CHATGPT.md à la racine pour les instructions à coller.
 
 ## Maintenance
 05 = instantané remplacé et vérifié à chaque consolidation, jamais journal cumulatif. 06 = append-only et archives ; le plus récent événement daté explicitement joué fait foi si postérieur à 05. 09 reste confidentiel, dernière actualisation privée en fin de fichier ; aucune anticipation transformée en fait. 03 et PDFs mécaniques inchangés. Les sources narratives Geek-It sont référencées dans 07, sans remplacement des règles. Manuel v1.12 prime sur les résumés sauf arbitrage explicite de 04. 04, 01, 08 et index modifiés uniquement lors d’une maintenance autorisée. Ancienne référence « 05 §… » se rapporte à sa révision historique, rev21 archivée dans 06 et rev31 disponible via historique de 05 et annexe de migration 06. Ne pas restaurer une archive par confusion. Vérifier la réussite des écritures et signaler toute impossibilité.

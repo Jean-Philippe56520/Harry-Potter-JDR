@@ -571,3 +571,6 @@ Instructions GitHub révisées dans campaign/01_INSTRUCTIONS_PROJET.md. Sonde CL
 
 ### Lot 7 — résultat de la sonde
 Run 51629951399, job 159586552454 : succès. CLI seuil 66, jet 19, rejeu identique. Sonde isolée sans écriture de campagne. Reste à valider un canal transactionnel interactif utilisable en partie ; la sonde ne le remplace pas. Instructions courtes à coller : INSTRUCTIONS_CHATGPT.md. Activation non autorisée.
+
+### Lot 7 — instructions renforcées
+Instructions projet : 7815 caractères, consultation GitHub obligatoire à chaque tour, routage contextuel, incarnation et autonomie. Index 00 débarrassé des identifiants Bibliothèque obsolètes. Activation inchangée.
