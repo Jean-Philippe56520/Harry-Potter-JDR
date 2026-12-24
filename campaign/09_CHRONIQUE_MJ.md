@@ -1377,3 +1377,8 @@ Complément de caractérisation, sans événement joué ni modification de la r�
 - Apprentissage Wren et contre-malédictions du lundi effectués selon faits narrés ; jets de cette séance, pondération de l'occasion et fond lundi non vérifiables comme réellement aléatoires. Ne pas les relancer sans arbitrage du joueur ; aucun gain de compétence ou sort supplémentaire présumé. Se reporter à 05 pour valeurs actives.
 - Prochains créneaux : Cornelius mardi 17–18h, ancrage 20–21h, sorts 21–22h ; mercredi Cecily et notes, jeudi essai Flitwick. Autres échéances du bloc rev39 maintenues sauf fait joué contraire. Aucun temps avancé par cette consolidation. Vérifier 05 et 06 avant reprise ; aucune revue exhaustive des branches futures certifiée.
 RECETTE FICTIVE
+
+
+- learning-routine-1983-10-04-0 | study | 60 min | d100 29 / 65 | success | Recette fictive uniquement
+
+MARQUEUR PRIVE RECETTE
