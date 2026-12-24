@@ -473,6 +473,158 @@
       "bonus": "Culture générale des sorciers (S):1; temps par roman",
       "price": null,
       "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 71,
+      "name": "Le guide des écoles de sorcellerie en Europe",
+      "hours": 31,
+      "bonus": "Culture générale des sorciers (S):1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 71,
+      "name": "La défense magique appliquée et son usage contre les forces du Mal",
+      "hours": 32,
+      "bonus": "DCFM:1d4; apprentissage sorts de défense; temps supplémentaire par sort",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 71,
+      "name": "Les Forces du Mal surpassées",
+      "hours": 34,
+      "bonus": "DCFM:1d4; apprentissage sorts de défense; temps supplémentaire par sort",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 71,
+      "name": "Les sorts d'autodéfense",
+      "hours": 33,
+      "bonus": "DCFM:1d4; apprentissage sorts de défense; temps supplémentaire par sort",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 71,
+      "name": "Sortilèges à l'usage des ensorcelés",
+      "hours": 32,
+      "bonus": "DCFM:1d4; apprentissage sorts de défense; temps supplémentaire par sort",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 71,
+      "name": "Chasse aux loups-garous",
+      "hours": 55,
+      "bonus": "DCFM:1d4/2; Connaissance (Loups-garous):1d4+1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 71,
+      "name": "Gueule de loup, cœur d'homme",
+      "hours": 55,
+      "bonus": "DCFM:1d4/2; Connaissance (Loups-garous):1d4+1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 71,
+      "name": "La Lycanthropie est un crime : pourquoi les loups-garous ne méritent pas de vivre",
+      "hours": 50,
+      "bonus": "DCFM:1d4/2; Connaissance (Loups-garous):1d4+1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 71,
+      "name": "Frères de sang : ma vie chez les vampires",
+      "hours": 52,
+      "bonus": "DCFM:1d4/2; Connaissance (Vampires):1d4+2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 71,
+      "name": "Abrégé des sortilèges communs et de leurs contre-attaques",
+      "hours": 34,
+      "bonus": "DCFM:1d4/2; Mauvais Sorts:1d4/2; apprentissage Mauvais Sorts; temps supplémentaire par sort",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 71,
+      "name": "Cristal brisé : les mauvais coups du sort",
+      "hours": 28,
+      "bonus": "Divination:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 71,
+      "name": "Présages de mort : que faire lorsque l'on sent venir le pire",
+      "hours": 30,
+      "bonus": "Divination:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 71,
+      "name": "Présages, oracles et le bouc",
+      "hours": 31,
+      "bonus": "Divination:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 71,
+      "name": "Prédire l'imprévisible : protégez-vous contre les chocs",
+      "hours": 28,
+      "bonus": "Divination:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 71,
+      "name": "La xylomancie",
+      "hours": 34,
+      "bonus": "Divination:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 71,
+      "name": "L'oracle de Palombo",
+      "hours": 27,
+      "bonus": "Divination:1d4/2; Histoire de la magie:1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 71,
+      "name": "Les prédictions de Tycho Dodonus",
+      "hours": 43,
+      "bonus": "Divination:1d4/2; Connaissance (Prophéties):1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 71,
+      "name": "Le Cœur velu : comment s'y prendre avec les Sorciers qui refusent de s'engager",
+      "hours": 56,
+      "bonus": "Empathie:1d4; Psychologie:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 71,
+      "name": "Douze moyens infaillibles de séduire les Sorcières",
+      "hours": 32,
+      "bonus": "Empathie:1d4/2; Psychologie:1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
     }
   ],
   "notes": [
