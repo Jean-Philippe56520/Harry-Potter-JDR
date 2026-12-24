@@ -5,7 +5,7 @@
     219,
     220
   ],
-  "status": "visual_prices_partial_not_runtime",
+  "status": "visual_price_catalogue_reviewed_not_runtime",
   "entries": [
     {
       "category": "apothecary",
@@ -348,84 +348,96 @@
       "name": "Entraînement",
       "printed_amount": 20,
       "currency": "gallion",
-      "visual_source_page": 219
+      "visual_source_page": 219,
+      "campaign_availability": "requires_chronological_confirmation"
     },
     {
       "category": "brooms",
       "name": "Bombe Bleue",
       "printed_amount": 50,
       "currency": "gallion",
-      "visual_source_page": 219
+      "visual_source_page": 219,
+      "campaign_availability": "requires_chronological_confirmation"
     },
     {
       "category": "brooms",
       "name": "Étoile Filante",
       "printed_amount": 50,
       "currency": "gallion",
-      "visual_source_page": 219
+      "visual_source_page": 219,
+      "campaign_availability": "requires_chronological_confirmation"
     },
     {
       "category": "brooms",
       "name": "Brossdur 5",
       "printed_amount": 100,
       "currency": "gallion",
-      "visual_source_page": 220
+      "visual_source_page": 220,
+      "campaign_availability": "requires_chronological_confirmation"
     },
     {
       "category": "brooms",
       "name": "Brossdur 11",
       "printed_amount": 110,
       "currency": "gallion",
-      "visual_source_page": 220
+      "visual_source_page": 220,
+      "campaign_availability": "requires_chronological_confirmation"
     },
     {
       "category": "brooms",
       "name": "Comète 260",
       "printed_amount": 200,
       "currency": "gallion",
-      "visual_source_page": 220
+      "visual_source_page": 220,
+      "campaign_availability": "requires_chronological_confirmation"
     },
     {
       "category": "brooms",
       "name": "Comète 290",
       "printed_amount": 220,
       "currency": "gallion",
-      "visual_source_page": 219
+      "visual_source_page": 219,
+      "campaign_availability": "requires_chronological_confirmation"
     },
     {
       "category": "brooms",
       "name": "Astiqueur7",
       "printed_amount": 250,
       "currency": "gallion",
-      "visual_source_page": 219
+      "visual_source_page": 219,
+      "campaign_availability": "requires_chronological_confirmation"
     },
     {
       "category": "brooms",
       "name": "Nimbus 2000",
       "printed_amount": 350,
       "currency": "gallion",
-      "visual_source_page": 219
+      "visual_source_page": 219,
+      "campaign_availability": "requires_chronological_confirmation"
     },
     {
       "category": "brooms",
       "name": "Nimbus 2001",
       "printed_amount": 400,
       "currency": "gallion",
-      "visual_source_page": 220
+      "visual_source_page": 220,
+      "campaign_availability": "requires_chronological_confirmation"
     },
     {
       "category": "brooms",
       "name": "Flèche d’argent",
       "printed_amount": 450,
       "currency": "gallion",
-      "visual_source_page": 220
+      "visual_source_page": 220,
+      "campaign_availability": "requires_chronological_confirmation"
     },
     {
       "category": "brooms",
       "name": "Éclair de Feu",
       "printed_amount": 1000,
       "currency": "gallion",
-      "visual_source_page": 220
+      "visual_source_page": 220,
+      "campaign_availability": "requires_chronological_confirmation"
     },
     {
       "category": "pets",
@@ -1357,6 +1369,7 @@
     "Autres catégories et prix composés à compléter.",
     "Disponibilité historique des balais à vérifier indépendamment du prix.",
     "P218 vérifiée visuellement : yeux d’insectes 5 Noises, 41 autres tarifs en Gallions. Autres catégories non vérifiées.",
-    "P219–220 : 37 devises confirmées et 65 nouvelles lignes tarifaires; prix composites et unités conservés. Ne pas utiliser printed_amount seul pour les prix composites. Disponibilité chronologique des balais à contrôler."
+    "P219–220 : 37 devises confirmées et 65 nouvelles lignes tarifaires; prix composites et unités conservés. Ne pas utiliser printed_amount seul pour les prix composites. Disponibilité chronologique des balais à contrôler.",
+    "Fin des tarifs p220 : PDF228–232 correspondent au chapitre 32, écoles étrangères, et non à des tarifs supplémentaires. Disponibilité chronologique distincte du prix catalogue; aucune date de lancement déduite du nom commercial."
   ]
 }
