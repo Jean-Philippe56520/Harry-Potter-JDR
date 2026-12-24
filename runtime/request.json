@@ -1,6 +1,6 @@
 {
-  "mode": "general",
-  "request": {
+  "mode": "initiative_fougue",
+  "original": {
     "id": "recette-initiative-1",
     "action": "initiative",
     "secret": false,
@@ -9,5 +9,18 @@
       "kind": "classic",
       "bonus": 0
     }
+  },
+  "request": {
+    "id": "recette-initiative-1-fougue",
+    "action": "initiative_fougue",
+    "secret": false,
+    "previous": {
+      "die": 6,
+      "priority": 3,
+      "score": 18
+    },
+    "points": 1,
+    "spend": true,
+    "authority": "player"
   }
 }
