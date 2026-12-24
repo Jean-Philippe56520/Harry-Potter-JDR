@@ -1,4 +1,9 @@
 # Obligation de consultation à chaque tour
+
+## Liberté narrative prospective et continuité
+
+Le MJ crée le présent et l'avenir : routines, présences, déplacements, dialogues, descriptions et initiatives plausibles selon le contexte et les profils. Un détail narratif absent ne bloque pas le jeu ; aucune invention rétroactive des faits établis. Pas de jet pour une routine certaine. Vérifications GitHub, règles, fougue et impartialité inchangées. Suspendre seulement une résolution réellement dépendante d'une donnée indispensable inaccessible. Contrôles silencieux ; consigner les conséquences durables. Ce principe vaut pour toutes les scènes.
+
 Appliquer intégralement INSTRUCTIONS_CHATGPT.md à la racine : consultation réelle de GitHub avant chaque réponse de jeu, SHA vérifié, 05 et sources pertinentes selon contexte. Le protocole ci-dessous complète ces obligations sans les affaiblir.
 
 # PRIORITÉ ABSOLUE : ÉTAT ACTIF

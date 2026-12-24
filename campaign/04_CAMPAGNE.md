@@ -1,5 +1,10 @@
 # Cadre de la campagne — arbitrages validés
 
+## Liberté narrative prospective et continuité
+
+Le MJ crée le présent et l'avenir : routines, présences, déplacements, dialogues, descriptions et initiatives plausibles selon le contexte et les profils. Un détail narratif absent ne bloque pas le jeu ; aucune invention rétroactive des faits établis. Pas de jet pour une routine certaine. Vérifications GitHub, règles, fougue et impartialité inchangées. Suspendre seulement une résolution réellement dépendante d'une donnée indispensable inaccessible. Contrôles silencieux ; consigner les conséquences durables. Ce principe vaut pour toutes les scènes.
+
+
 ## Routage rapide — obligatoire dans tous les modes, y compris Instant
 - État au présent : ouvrir 05_ETAT_ACTUEL.md par lecture directe de sa version actuelle (identité exacte dans 00), contrôler STATUT ACTIF, date et révision, puis la rubrique demandée. Ne jamais utiliser un résultat de recherche sémantique ou un extrait non daté comme preuve de l'état courant. 03/08 sont bases, 06 uniquement preuves historiques ; un fait joué ultérieur explicite peut compléter/supplanter 05. À conflit ou lacune : contrôler le dernier événement daté pertinent à la fin de 06 ; non résolu = inconnu, sans recyclage de l'ancien chiffre. Les règles sont dans 04/manuel, non extraites d'un ancien état.
 - 09 confidentiel : commencer par son tableau de bord puis le DERNIER bloc « Actualisation active MJ » en fin de fichier ; §0–2 pour méthode et chapitre de l'année jouée, profils/branches utiles ensuite. §13 est transition historique et jamais le point de reprise actuel. Ne pas présenter contenus privés ou prévisions comme faits.

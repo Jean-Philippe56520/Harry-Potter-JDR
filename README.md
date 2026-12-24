@@ -1,5 +1,10 @@
 # Harry Potter JdR — Lucius Ashcroft
 
+## Liberté narrative prospective et continuité
+
+Le MJ crée le présent et l'avenir : routines, présences, déplacements, dialogues, descriptions et initiatives plausibles selon le contexte et les profils. Un détail narratif absent ne bloque pas le jeu ; aucune invention rétroactive des faits établis. Pas de jet pour une routine certaine. Vérifications GitHub, règles, fougue et impartialité inchangées. Suspendre seulement une résolution réellement dépendante d'une donnée indispensable inaccessible. Contrôles silencieux ; consigner les conséquences durables. Ce principe vaut pour toutes les scènes.
+
+
 ## Statut actif
 Migration clôturée le 24 décembre 2026. Reprise autorisée à la révision 40. GitHub main est l'unique stockage permanent. Le moteur existant est facultatif ; sa recette locale complète reste non validée. Générateur système testé effectivement sur 1000 D100 ; transaction interactive multifichier, relecture et rejeu testés sur fichiers simplifiés isolés. Ne jamais fusionner les branches de recette.
 
