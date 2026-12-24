@@ -1,0 +1,245 @@
+{
+  "source": "Harry Potter JdR Geek-It v1.12",
+  "status": "partial",
+  "rarity_codes": {
+    "C": "Commun",
+    "R": "Rare",
+    "RR": "Rarissime"
+  },
+  "rules": {
+    "pages": [
+      96,
+      97
+    ],
+    "rarity": "La rareté maximale des ingrédients détermine celle de la potion.",
+    "unknown_uses": "Une potion non documentée ne signifie pas absence d'utilisation.",
+    "creation_factors": [
+      "effet",
+      "nom",
+      "propriétés mythiques",
+      "forme",
+      "liant ou exhausteur"
+    ],
+    "canon": "Les ajouts Geek-It et les compléments de recettes sont inclus dans le référentiel officiel du JdR."
+  },
+  "entries": [
+    {
+      "page": 97,
+      "name": "Absinthe",
+      "rarity": "R"
+    },
+    {
+      "page": 97,
+      "name": "Acanthe",
+      "rarity": "R"
+    },
+    {
+      "page": 97,
+      "name": "Achillée sternutatoire",
+      "rarity": "C"
+    },
+    {
+      "page": 97,
+      "name": "Aconit",
+      "rarity": "R"
+    },
+    {
+      "page": 97,
+      "name": "Agripaume",
+      "rarity": "C"
+    },
+    {
+      "page": 97,
+      "name": "Agrippa",
+      "rarity": "R"
+    },
+    {
+      "page": 97,
+      "name": "Aigremoine",
+      "rarity": "C"
+    },
+    {
+      "page": 98,
+      "name": "Aile de Billywig",
+      "rarity": "R"
+    },
+    {
+      "page": 98,
+      "name": "Aile de chouette",
+      "rarity": "C"
+    },
+    {
+      "page": 98,
+      "name": "Aile de chauve-souris",
+      "rarity": "C"
+    },
+    {
+      "page": 98,
+      "name": "Ailes de fée",
+      "rarity": "R"
+    },
+    {
+      "page": 98,
+      "name": "Alchémille",
+      "rarity": "C"
+    },
+    {
+      "page": 98,
+      "name": "Alcool",
+      "rarity": "C"
+    },
+    {
+      "page": 98,
+      "name": "Algue séchée",
+      "rarity": "C"
+    },
+    {
+      "page": 98,
+      "name": "Aloe vera",
+      "rarity": "C"
+    },
+    {
+      "page": 98,
+      "name": "Amanite tue-mouche",
+      "rarity": "R"
+    },
+    {
+      "page": 98,
+      "name": "Anjelica",
+      "rarity": "R"
+    },
+    {
+      "page": 98,
+      "name": "Antimoine",
+      "rarity": "R"
+    },
+    {
+      "page": 98,
+      "name": "Apocyn",
+      "rarity": "R"
+    },
+    {
+      "page": 98,
+      "name": "Araignée",
+      "rarity": "C"
+    },
+    {
+      "page": 98,
+      "name": "Armoise",
+      "rarity": "R"
+    },
+    {
+      "page": 98,
+      "name": "Armotentia",
+      "rarity": "RR"
+    },
+    {
+      "page": 98,
+      "name": "Asclépiade tubéreuse",
+      "rarity": "C"
+    },
+    {
+      "page": 98,
+      "name": "Baie de gui",
+      "rarity": "C"
+    },
+    {
+      "page": 98,
+      "name": "Baie explosive",
+      "rarity": "R"
+    },
+    {
+      "page": 99,
+      "name": "Baie d’Actée en épi",
+      "rarity": "R"
+    },
+    {
+      "page": 99,
+      "name": "Banane",
+      "rarity": "C"
+    },
+    {
+      "page": 99,
+      "name": "Bave de dards de Billywig",
+      "rarity": "R"
+    },
+    {
+      "page": 99,
+      "name": "Bec de poulet",
+      "rarity": "C"
+    },
+    {
+      "page": 99,
+      "name": "Belladone",
+      "rarity": "R"
+    },
+    {
+      "page": 99,
+      "name": "Bétoine",
+      "rarity": "C"
+    },
+    {
+      "page": 99,
+      "name": "Beurre",
+      "rarity": "C"
+    },
+    {
+      "page": 99,
+      "name": "Beurre de karité",
+      "rarity": "C"
+    },
+    {
+      "page": 99,
+      "name": "Bézoard",
+      "rarity": "RR"
+    },
+    {
+      "page": 99,
+      "name": "Bicarbonate de soude",
+      "rarity": "C"
+    },
+    {
+      "page": 99,
+      "name": "Bile de tatou",
+      "rarity": "R"
+    },
+    {
+      "page": 99,
+      "name": "Bistorde",
+      "rarity": "R"
+    },
+    {
+      "page": 99,
+      "name": "Bourgeon de châtaigner",
+      "rarity": "C"
+    },
+    {
+      "page": 99,
+      "name": "Bourgeon de sorbier",
+      "rarity": "C"
+    },
+    {
+      "page": 99,
+      "name": "Bourrache",
+      "rarity": "C"
+    },
+    {
+      "page": 99,
+      "name": "Bouse de dragon",
+      "rarity": "C"
+    },
+    {
+      "page": 99,
+      "name": "Branchiflore",
+      "rarity": "RR"
+    },
+    {
+      "page": 99,
+      "name": "Brin de valériane",
+      "rarity": "C"
+    }
+  ],
+  "notes": [
+    "Index nominal uniquement; associations aux potions, propriétés, prix et contrôle visuel restent à intégrer."
+  ]
+}
