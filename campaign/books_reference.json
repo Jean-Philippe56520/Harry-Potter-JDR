@@ -1118,6 +1118,326 @@
       "bonus": "Mythes et légendes sorciers (S):1d4",
       "price": null,
       "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 75,
+      "name": "Les contes du champignon",
+      "hours": 15,
+      "bonus": "Mythes et légendes sorciers (S):1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 75,
+      "name": "Mythologie du monde",
+      "hours": 49,
+      "bonus": "Mythes et légendes sorciers (S):1d4; Mythes et légendes moldus (M):1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 75,
+      "name": "Guide avancé d’Occlumancie",
+      "hours": 50,
+      "bonus": "Occlumancie:2d4+2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 75,
+      "name": "Sorts de protection de l’esprit : un guide pratique pour contrer la Legilimancie",
+      "hours": 60,
+      "bonus": "Occlumancie:2d4+2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 75,
+      "name": "L’encyclopédie des yeux de chauve-souris",
+      "hours": 60,
+      "bonus": "Potions:1d4; six volumes, durée totale",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 75,
+      "name": "Anti-venins asiatiques",
+      "hours": 51,
+      "bonus": "Potions:1d4; Connaissances (Poisons):1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 75,
+      "name": "Le livre des potions",
+      "hours": 31,
+      "bonus": "Potions:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 75,
+      "name": "Ayez votre propre fiesta en bouteille !",
+      "hours": 32,
+      "bonus": "Potions:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 75,
+      "name": "Charmes de potions",
+      "hours": 31,
+      "bonus": "Potions:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 75,
+      "name": "Guide du guérisseur",
+      "hours": 50,
+      "bonus": "Potions:1d4/2; Connaissance (Médecine magique):1d4/2; apprentissage sorts de soins, +Xh/sort",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 75,
+      "name": "Alchemical duodecimo",
+      "hours": 65,
+      "bonus": "Potions:1d4/2; Connaissance (alchimie):1d4+1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 75,
+      "name": "Alchimie : ancien art et science",
+      "hours": 59,
+      "bonus": "Potions:1d4/2; Connaissance (alchimie):1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 75,
+      "name": "Les griffes des lézards africains",
+      "hours": 28,
+      "bonus": "Potions:1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 75,
+      "name": "Une collection de plus de trois cents recettes maison, médecine et chirurgie",
+      "hours": 75,
+      "bonus": "Potions:1d4/2; Survie:1d4/2; Connaissance (médecine):1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 75,
+      "name": "Opuscule de la potion",
+      "hours": 25,
+      "bonus": "Potions:1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 75,
+      "name": "Les potions de grands pouvoirs",
+      "hours": 35,
+      "bonus": "Potions:1d4+1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 75,
+      "name": "Apprentissage des principes de la sagesse",
+      "hours": 30,
+      "bonus": "Psychologie:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 75,
+      "name": "Comment apprivoiser les tigres",
+      "hours": 30,
+      "bonus": "Dressage/soins:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 75,
+      "name": "Livre d’anatomie du Re’em",
+      "hours": 10,
+      "bonus": "Soins des créatures magiques:1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 75,
+      "name": "Une anthologie des monstres pour enfants",
+      "hours": 20,
+      "bonus": "Soins des créatures magiques:1; Mythes et légendes des Sorciers (S):1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 76,
+      "name": "Créatures abominables des profondeurs",
+      "hours": 29,
+      "bonus": "Soins des créatures magiques:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 76,
+      "name": "Dragons de Grande-Bretagne et d’Irlande",
+      "hours": 51,
+      "bonus": "Soins des créatures magiques:1d4; Connaissance (dragons):1d4+2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 76,
+      "name": "Elfe de maison et haine de soi-même",
+      "hours": 22,
+      "bonus": "Soins des créatures magiques:1d4; volumes 1 à 8, portée de durée à confirmer",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 76,
+      "name": "Guide complet des Êtres de l’eau : langage et coutumes",
+      "hours": 56,
+      "bonus": "Soins des créatures magiques:1d4; Langue (Être de l’eau):2d4+2 ou apprentissage",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 76,
+      "name": "Créatures magiques",
+      "hours": 43,
+      "bonus": "Soins des créatures magiques:1d4/2; Défense contre les Forces du Mal:1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 76,
+      "name": "De l’œuf au brasier, Le Guide de l’amateur de dragons",
+      "hours": 76,
+      "bonus": "Soins des créatures magiques:1d4/2; Connaissance (Dragons):1d4+1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 76,
+      "name": "L’élevage des dragons pour l’agrément ou le commerce",
+      "hours": 77,
+      "bonus": "Soins des créatures magiques:1d4/2; Connaissance (Dragons):1d4+2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 76,
+      "name": "Le guide des créatures domestiques nuisibles",
+      "hours": 26,
+      "bonus": "Soins des créatures magiques:1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 76,
+      "name": "Les monstruosités les plus macabres",
+      "hours": 49,
+      "bonus": "Soins des créatures magiques:1d4/2; Défense contre les Forces du Mal:1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 76,
+      "name": "Manuel de psychologie des hippogriffes",
+      "hours": 58,
+      "bonus": "Soins des créatures magiques:1d4/2; Connaissance (hippogriffes):1d4+1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 76,
+      "name": "Merveilles aquatiques du Yorkshire : guide pratique du sorcier",
+      "hours": 30,
+      "bonus": "Soins des créatures magiques:1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 76,
+      "name": "Pourquoi je ne suis pas mort le jour où l’Augurey a chanté",
+      "hours": 33,
+      "bonus": "Soins des créatures magiques:1d4/2; Mythes et légendes des Sorciers (S):1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 76,
+      "name": "Promenades avec les loups-garous",
+      "hours": 30,
+      "bonus": "Soins des créatures magiques:1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 76,
+      "name": "Quelle chouette",
+      "hours": 48,
+      "bonus": "Soins des créatures magiques:1d4/2; Connaissance (chouettes et hiboux):1d4/volume; 3 volumes, 48h/volume",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 76,
+      "name": "Races de chouettes",
+      "hours": 48,
+      "bonus": "Soins des créatures magiques:1d4/2; Connaissance (chouettes et hiboux):1d4/volume; 15 volumes, 48h/volume",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 76,
+      "name": "Seigneur ou saigneur ? Essai sur la brutalité des hippogriffes",
+      "hours": 52,
+      "bonus": "Soins des créatures magiques:1d4/2; Connaissance (hippogriffes):1d4+1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 76,
+      "name": "Tritons de Bognor",
+      "hours": 30,
+      "bonus": "Soins des créatures magiques:1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 76,
+      "name": "Vous et votre chouette",
+      "hours": 49,
+      "bonus": "Soins des créatures magiques:1d4/2; Connaissance (chouettes et hiboux):1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 76,
+      "name": "Bestiarium magicum",
+      "hours": 35,
+      "bonus": "Soins des créatures magiques:1d4+1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 76,
+      "name": "Mensonges, rêves et réalités",
+      "hours": 40,
+      "bonus": "Survie:1d4; Culture générale moldue (M):1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
     }
   ],
   "notes": [
