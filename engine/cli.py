@@ -8,6 +8,18 @@ from .magic import threshold
 
 def execute(request, ledger):
     action=request["action"]
+    if action=="purchase_quote":
+        from .economy import to_noises, from_noises, purchase_balance
+        wallet = request["wallet"]
+        if set(wallet) != {"G", "M", "N"}:
+            raise ValueError("Portefeuille invalide")
+        balance = to_noises(gallion=wallet["G"], mornille=wallet["M"], noise=wallet["N"])
+        price = request["confirmed_price_noises"]
+        remaining = purchase_balance(balance, price)
+        coins = from_noises(remaining)
+        return {"before_noises": balance, "price_noises": price,
+                "after_noises": remaining, "wallet": {"G": coins["gallion"],
+                "M": coins["mornille"], "N": coins["noise"]}}
     if action=="plan_window":
         from .timeline import Event, campaign_window
         plan = campaign_window(request["state"], request["start"], request["end"],
