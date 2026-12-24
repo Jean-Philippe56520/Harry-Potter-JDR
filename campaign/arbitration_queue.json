@@ -1,0 +1,530 @@
+{
+  "status": "preparatory_non_executable",
+  "source_index": "campaign/arbitration_index.json",
+  "bestiary": {
+    "reference": "campaign/bestiary_arbitration_pending.json",
+    "count": 31,
+    "ids": [
+      "BEST-001",
+      "BEST-002",
+      "BEST-003",
+      "BEST-004",
+      "BEST-005",
+      "BEST-006",
+      "BEST-007",
+      "BEST-008",
+      "BEST-009",
+      "BEST-010",
+      "BEST-011",
+      "BEST-012",
+      "BEST-013",
+      "BEST-014",
+      "BEST-015",
+      "BEST-016",
+      "BEST-017",
+      "BEST-018",
+      "BEST-019",
+      "BEST-020",
+      "BEST-021",
+      "BEST-022",
+      "BEST-023",
+      "BEST-024",
+      "BEST-025",
+      "BEST-026",
+      "BEST-027",
+      "BEST-028",
+      "BEST-029",
+      "BEST-030",
+      "BEST-031"
+    ]
+  },
+  "cases": [
+    {
+      "id": "SORT-001",
+      "domain": "SORT",
+      "issue": "Capilum : notation",
+      "reference": "campaign/spells_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "SORT-002",
+      "domain": "SORT",
+      "issue": "Colle extrême : FOR×4/×3",
+      "reference": "campaign/spells_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "SORT-003",
+      "domain": "SORT",
+      "issue": "Brouillard : FE 10/20",
+      "reference": "campaign/spells_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "SORT-004",
+      "domain": "SORT",
+      "issue": "Brouillard : cible absente",
+      "reference": "campaign/spells_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "SORT-005",
+      "domain": "SORT",
+      "issue": "Cuisant : sous-type",
+      "reference": "campaign/spells_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "SORT-006",
+      "domain": "SORT",
+      "issue": "Videntraille : POU×CON",
+      "reference": "campaign/spells_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "SORT-007",
+      "domain": "SORT",
+      "issue": "Explosion de caisse : cible absente",
+      "reference": "campaign/spells_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "SORT-008",
+      "domain": "SORT",
+      "issue": "Explosion de caisse/Ouvre-Caisse : incantation",
+      "reference": "campaign/spells_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "SORT-009",
+      "domain": "SORT",
+      "issue": "Herbivicus : cible P",
+      "reference": "campaign/spells_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "SORT-010",
+      "domain": "SORT",
+      "issue": "Lapifors : cible O",
+      "reference": "campaign/spells_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "SORT-011",
+      "domain": "SORT",
+      "issue": "Ebublio : sous-type",
+      "reference": "campaign/spells_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "SORT-012",
+      "domain": "SORT",
+      "issue": "Répulsion : homonymes",
+      "reference": "campaign/spells_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "SORT-013",
+      "domain": "SORT",
+      "issue": "Oscausi/Bouche soudée : effets et durées",
+      "reference": "campaign/spells_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "SORT-014",
+      "domain": "SORT",
+      "issue": "Rocket/Sortilège de roquette : distinction",
+      "reference": "campaign/spells_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "SORT-015",
+      "domain": "SORT",
+      "issue": "Tireur de flèche : POU×DEX",
+      "reference": "campaign/spells_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "SORT-016",
+      "domain": "SORT",
+      "issue": "Urticaire : CHA-2",
+      "reference": "campaign/spells_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "SORT-017",
+      "domain": "SORT",
+      "issue": "Saucisson : durée 1d4-1",
+      "reference": "campaign/spells_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "SORT-018",
+      "domain": "SORT",
+      "issue": "Alarme : FE absente",
+      "reference": "campaign/spells_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "SORT-019",
+      "domain": "SORT",
+      "issue": "Lévitation de corps : homonymes",
+      "reference": "campaign/spells_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "SORT-020",
+      "domain": "SORT",
+      "issue": "Confusion : POU×POU",
+      "reference": "campaign/spells_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "SORT-021",
+      "domain": "SORT",
+      "issue": "Invocation au serpent : cible absente",
+      "reference": "campaign/spells_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "SORT-022",
+      "domain": "SORT",
+      "issue": "Titillando : dégâts extrêmes",
+      "reference": "campaign/spells_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "SORT-023",
+      "domain": "SORT",
+      "issue": "Mimétisme : FE absente",
+      "reference": "campaign/spells_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "SORT-024",
+      "domain": "SORT",
+      "issue": "Séduction : délai",
+      "reference": "campaign/spells_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "SORT-025",
+      "domain": "SORT",
+      "issue": "Plumeau en furet : cible A",
+      "reference": "campaign/spells_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "SORT-026",
+      "domain": "SORT",
+      "issue": "Vinaigre en Vin : type/maîtrise",
+      "reference": "campaign/spells_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "SORT-027",
+      "domain": "SORT",
+      "issue": "Legilimens : opposition",
+      "reference": "campaign/spells_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "FAB-001",
+      "domain": "FAB",
+      "issue": "INT Conscience",
+      "reference": "campaign/magical_crafting_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "FAB-002",
+      "domain": "FAB",
+      "issue": "Support coffret",
+      "reference": "campaign/magical_crafting_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "FAB-003",
+      "domain": "FAB",
+      "issue": "Permanence sans combinaison",
+      "reference": "campaign/magical_crafting_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "ECOLE-001",
+      "domain": "ECOLE",
+      "issue": "Âges p180",
+      "reference": "campaign/school_rules_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "ECOLE-002",
+      "domain": "ECOLE",
+      "issue": "Diminution nombres de sorts",
+      "reference": "campaign/school_rules_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "ECOLE-003",
+      "domain": "ECOLE",
+      "issue": "Plage 081-000",
+      "reference": "campaign/school_rules_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "ECOLE-004",
+      "domain": "ECOLE",
+      "issue": "Montant humeur automatique",
+      "reference": "campaign/school_rules_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "ECOLE-005",
+      "domain": "ECOLE",
+      "issue": "Figures de balai proches",
+      "reference": "campaign/school_rules_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "ECOLE-006",
+      "domain": "ECOLE",
+      "issue": "Dés progression p179/p190",
+      "reference": "campaign/school_rules_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "ECOLE-007",
+      "domain": "ECOLE",
+      "issue": "Calendrier imprimé/actif",
+      "reference": "campaign/school_rules_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "DUEL-001",
+      "domain": "DUEL",
+      "issue": "Informulés selon modalités",
+      "reference": "campaign/duel_rules_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "DUEL-002",
+      "domain": "DUEL",
+      "issue": "Lévitation de corps : deux niveaux (lié SORT)",
+      "reference": "campaign/duel_rules_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "DUEL-003",
+      "domain": "DUEL",
+      "issue": "Type b : dégâts indirects",
+      "reference": "campaign/duel_rules_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "DUEL-004",
+      "domain": "DUEL",
+      "issue": "Club officiel dès troisième année",
+      "reference": "campaign/duel_rules_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "DUEL-005",
+      "domain": "DUEL",
+      "issue": "Initiative : progression croissante proposée par joueur, non validée",
+      "reference": "campaign/duel_rules_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "SPORT-001",
+      "domain": "SPORT",
+      "issue": "PER×3/×5",
+      "reference": "campaign/quidditch_rules_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "SPORT-002",
+      "domain": "SPORT",
+      "issue": "Minimum dégâts non létaux",
+      "reference": "campaign/quidditch_rules_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "SPORT-003",
+      "domain": "SPORT",
+      "issue": "Signe exemple p205",
+      "reference": "campaign/quidditch_rules_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "CLUB-001",
+      "domain": "CLUB",
+      "issue": "Minimum XP 1d4-2",
+      "reference": "campaign/clubs_currency_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "CLUB-002",
+      "domain": "CLUB",
+      "issue": "Taux et salaires",
+      "reference": "campaign/clubs_currency_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "CLUB-003",
+      "domain": "CLUB",
+      "issue": "Anciennes monnaies",
+      "reference": "campaign/clubs_currency_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "POTION-001",
+      "domain": "POTION",
+      "issue": "Raretés fabrication/potions",
+      "reference": "campaign/potions_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "POTION-002",
+      "domain": "POTION",
+      "issue": "Minimum restauration 1d4-2",
+      "reference": "campaign/potions_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "POTION-003",
+      "domain": "POTION",
+      "issue": "INT Conscience (lié FAB)",
+      "reference": "campaign/potions_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "TRAIT-001",
+      "domain": "TRAIT",
+      "issue": "Animagus -1/-2",
+      "reference": "campaign/traits_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "TRAIT-002",
+      "domain": "TRAIT",
+      "issue": "Signes axiomes",
+      "reference": "campaign/traits_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "TRAIT-003",
+      "domain": "TRAIT",
+      "issue": "Arrondis XP",
+      "reference": "campaign/traits_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "COMP-001",
+      "domain": "COMP",
+      "issue": "Base scolaire p62",
+      "reference": "campaign/skills_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "COMP-002",
+      "domain": "COMP",
+      "issue": "Mentorat p63",
+      "reference": "campaign/skills_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "XP-001",
+      "domain": "XP",
+      "issue": "Arrondis des tiers",
+      "reference": "campaign/experience_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "LIVRE-001",
+      "domain": "LIVRE",
+      "issue": "Cicatrices de Salem : bonus/durées",
+      "reference": "campaign/books_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    },
+    {
+      "id": "LIVRE-002",
+      "domain": "LIVRE",
+      "issue": "Disponibilité chronologique",
+      "reference": "campaign/books_reference.json",
+      "status": "source_review_required",
+      "decision": null
+    }
+  ],
+  "policy": "Vérifier source, rapprocher doublons liés, présenter options au joueur au lot 6. Aucune décision automatique. Bloquer uniquement la mécanique concernée tant que non arbitrée.",
+  "gaps": {
+    "consult_on_use": [
+      "Descriptions bestiaire",
+      "Propriétés ingrédients et recettes complémentaires",
+      "Prix propres aux livres",
+      "Détails équipement et fabrication"
+    ],
+    "verify_before_use": [
+      "Raccord des deux catalogues de sorts",
+      "Dates absolues et chronologie",
+      "Raccords moteur et règles partielles",
+      "Contrôles visuels non effectués"
+    ]
+  }
+}

@@ -470,3 +470,8 @@ Lot 1 : raccord prodiges validé par CI 51582188069 ; exhaustivité du chargemen
 
 ## Lot 2C — contrôle structurel ciblé (24/12/2026)
 17 référentiels JSON lus et parsés ; bilan et limites dans [LOT_2C_AUDIT.md](LOT_2C_AUDIT.md). Contrôle structurel terminé, collation exhaustive et raccords sémantiques non attestés. Prochain Go : 2D, consolidation des arbitrages et lacunes, puis 2E. Révision active inchangée.
+
+
+## Point de reprise prioritaire — clôture documentaire lot 2
+
+Lots 2A–2D réalisés dans leur périmètre ciblé. [File préparatoire](campaign/arbitration_queue.json) : 31 cas bestiaire et 59 entrées hors bestiaire, non exécutables, doublons liés à rapprocher au lot 6. [Bilan](LOT_2_CLOSURE.md). 2E : CI finale à confirmer avant clôture technique. Prochain Go : vérifier CI puis lot 3 (comparaison sémantique rev40/candidats). Aucun changement de fiction ni activation. Lots 4–7 inchangés.
