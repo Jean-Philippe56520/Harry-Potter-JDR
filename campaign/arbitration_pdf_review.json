@@ -1,0 +1,58 @@
+{
+  "status": "partial_documentary_review_not_runtime",
+  "workflow_run": 51626766986,
+  "job": 159575885144,
+  "findings": [
+    {
+      "ids": [
+        "SORT-005",
+        "SORT-011"
+      ],
+      "status": "corrected",
+      "finding": "Descriptions explicitement qualifiées de maléfice ; sous-types renseignés."
+    },
+    {
+      "ids": [
+        "SORT-008",
+        "SORT-012",
+        "SORT-013",
+        "SORT-014"
+      ],
+      "status": "retain_distinct",
+      "finding": "Conserver les entrées distinctes ; Cistem Aperio et Oscausi partagent une incantation, sans fusion. Répulsion et Rocket restent distincts par prudence."
+    },
+    {
+      "ids": [
+        "SORT-004",
+        "SORT-007",
+        "SORT-018",
+        "SORT-023"
+      ],
+      "status": "source_absence_confirmed",
+      "finding": "Champs cibles ou FE absents dans les lignes extraites ; conserver inconnus, sans extrapolation."
+    },
+    {
+      "ids": [
+        "SORT-006",
+        "SORT-020"
+      ],
+      "status": "arbitration_required",
+      "finding": "Notation POUxCON ou POUxPOU confirmée, interprétation mécanique non résolue."
+    },
+    {
+      "ids": [
+        "SORT-027"
+      ],
+      "status": "source_confirmed",
+      "finding": "Opposition POU/(POUx1), déjà transcrite."
+    },
+    {
+      "ids": [
+        "SORT-001"
+      ],
+      "status": "arbitration_required",
+      "finding": "Notation APP -1d2+1 confirmée ; parenthésage non résolu."
+    }
+  ],
+  "remaining": "Autres contrôles documentaires, rapprochement des cartes et arbitrages mécaniques à poursuivre."
+}

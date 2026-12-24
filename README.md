@@ -522,3 +522,6 @@ Voir [recommandations](campaign/arbitration_recommendations.json). 90 entrées r
 
 ### Lot 6 — quatrième tri
 42 questions provisoires ; 9 entrées supplémentaires orientées vers contrôle documentaire (classification, chronologie, transcription, règles scolaires). Aucun arbitrage validé automatiquement. CI du commit 65cad2b réussie (51626415833). Les contrôles PDF restent ouverts.
+
+### Lot 6 — comparaison PDF, première passe
+Extraction Actions 51626766986 exploitée. Deux sous-types corrigés dans spells_reference.json ; constats et ambiguïtés conservés dans campaign/arbitration_pdf_review.json. Revue partielle, aucune activation ni modification de la révision 40. Prochaine étape : compléter les contrôles documentaires et consolider les cartes d’arbitrage.

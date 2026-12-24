@@ -1793,7 +1793,7 @@
       "effect": "APP -5",
       "duration": "variable heures",
       "extreme": "APP -6; +1 h",
-      "subtype": null
+      "subtype": "Maléfice"
     },
     {
       "page": 122,
@@ -3451,7 +3451,7 @@
       "effect": "Bulle magique; sortie FOR×4",
       "duration": "POU rounds",
       "extreme": null,
-      "subtype": null
+      "subtype": "Maléfice"
     },
     {
       "page": 128,
