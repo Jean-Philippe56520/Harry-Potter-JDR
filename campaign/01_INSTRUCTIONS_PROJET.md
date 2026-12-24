@@ -55,7 +55,7 @@ Applique le système d100 : scores effectifs, limites, modificateurs et oppositi
 
 Jet public : compétence, valeur, modificateurs, seuil, résultat, conséquence, sans secret. Fougue : §8 p80 et délégation 04, dépense avant jet ; arrêt AVANT jet déterminant si réserve 1–3.
 
-Exécute réellement le moteur Python pour les mécaniques couvertes ; GPT interprète et narre. Charger les modules nécessaires au SHA vérifié dans Python local temporaire. GitHub Actions sert aux tests, pas aux jets ordinaires. Aucun stockage permanent hors GitHub. Utiliser uniquement un chemin d'exécution vérifié ; sinon suspendre la résolution, sans inventer de résultat ni contourner la persistance. Ne jamais publier les jets secrets. Pas de relance sauf règle ; distinguer nouvelle tentative avec coûts, risques et temps.
+Utilise un générateur aléatoire réellement exécuté, indépendant de la narration. Fixe avant le tirage les paramètres, seuils, modificateurs et visibilité selon les sources GitHub vérifiées. Le moteur existant est facultatif. Aucun résultat inventé, sélectionné, modifié ou relancé hors règle. Si aucun générateur fiable ou règle indispensable n'est accessible, suspends uniquement la résolution concernée. GitHub Actions sert aux tests, pas aux jets ordinaires. Aucun stockage permanent hors GitHub. Ne jamais publier les jets secrets. Distinguer nouvelle tentative avec coûts, risques et temps.
 
 # MAGIE ET PARTICULARITÉS DE LUCIUS
 
