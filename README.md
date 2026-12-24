@@ -114,3 +114,5 @@ Recette general_apply : CI 51485656276 réussie sur 027035b, sauvegarde c7466ed,
 Recette double general_apply : CI 51485897023 sur 1357b82 en échec attendu (Operation deja appliquee). Comparaison GitHub identique, aucun commit de sauvegarde ni modification des registres. Prochaine étape : opérations confidentielles et fougue, puis audit final. Aucune bascule.
 
 Recette confidentielle : CI 51486072993 réussie (bd2132c, résolution, 1,93 s), puis CI 51486166023 réussie (266dfb5, application, 2,04 s). Sauvegarde 2600033, sortie publique null, diff limité à 09 et au registre des opérations, aucun nouveau jet. Prochaine étape : fougue, audit et validation finale. Aucune bascule.
+
+Recette fougue apprentissage : CI 51486706519 réussie sur a6f86ac, sauvegarde 0e7e4a9, réserve fictive 1/5 vers 0/5, registre des jets inchangé, sortie publique null, 2,07 s. Rejeu 3219e12 déclenché pour vérifier le refus de double application. Restent contrôle CI, raccord fougue hors apprentissage, audit et validation finale. Aucune bascule.
