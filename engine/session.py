@@ -34,6 +34,9 @@ def run_transaction(prepare, *, head, read, tree, commit, move):
     result, tx = prepare(sha, documents, ledger, operations)
     if tx.expected_head != sha:
         raise ValueError("Transaction snapshot mismatch")
+    if "STATUT : ACTIF" in documents["campaign/05_ETAT_ACTUEL.md"]:
+        from .npc_registry import synchronize_registry_save
+        tx = synchronize_registry_save(tx, lambda path, ref: read(ref, path))
     saved = publish(tx, head=head, tree=tree, commit=commit, move=move, read=read)
     return result, saved
 

@@ -492,3 +492,6 @@ Ajout de engine/mj_context.py et tests/test_mj_context.py : lecture des document
 
 ## Lot 4B — raccord bootstrap MJ
 Le contexte MJ charge le registre privé au même SHA, contrôle la révision, les blobs documentaires et les citations. Le checkpoint joueur reste limité à la révision et au SHA. Tests ajoutés ; CI et recette sur les 57 fiches réelles à confirmer. Le manifeste rev40 devra être actualisé lors des futures sauvegardes modifiant ses sources. Aucune activation ni modification de fiction.
+
+## Lot 4B — synchronisation des sauvegardes
+CI raccord initial 51623579620 réussie. Le chemin run_transaction synchronise le manifeste dans le même commit que les documents actifs, valide les citations avant publication et refuse les transitions invalides. Une citation supprimée nécessite une réconciliation explicite des fiches ; aucune invention automatique. Test sur registre réel et révision suivante simulée ajouté ; CI à confirmer. Révision active inchangée.

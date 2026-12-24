@@ -109,3 +109,40 @@ def load_campaign_registry(sha, read, *, revision):
             if not quote or quote not in sources[source["path"]]:
                 raise ValueError("NPC documentary quote mismatch")
     return registry
+
+MANIFEST_PATH = "campaign/private/npc_registry_manifest.json"
+
+def synchronize_registry_save(tx, read):
+    """Validate old and prospective registry before atomic publication."""
+    import json
+    import re
+    import hashlib
+    from types import MappingProxyType
+    from .save import Save
+    from .persistence import PATHS
+    def revision(raw):
+        lines = raw.splitlines()
+        header = lines[1] if len(lines) > 1 else ""
+        matches = re.findall(r"révision de continuité (\d+)", header)
+        if len(matches) != 1 or "STATUT : ACTIF" not in header:
+            raise ValueError("Active revision not established")
+        return int(matches[0])
+    sha = tx.expected_head
+    old_state = read(PATHS[0], sha)
+    old_revision = revision(old_state)
+    load_campaign_registry(sha, read, revision=old_revision)
+    new_revision = revision(tx.files[PATHS[0]])
+    if new_revision not in (old_revision, old_revision + 1):
+        raise ValueError("Invalid registry revision transition")
+    manifest = json.loads(read(MANIFEST_PATH, sha))
+    files = dict(tx.files)
+    manifest["revision"] = new_revision
+    for path in manifest["source_blobs"]:
+        raw = files[path] if path in files else read(path, sha)
+        data = raw.encode("utf-8")
+        manifest["source_blobs"][path] = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\x00" + data).hexdigest()
+    files[MANIFEST_PATH] = json.dumps(manifest, ensure_ascii=False, indent=2) + "\n"
+    def prospective(path, ref):
+        return files[path] if path in files else read(path, ref)
+    load_campaign_registry(sha, prospective, revision=new_revision)
+    return Save(tx.operation_id, sha, MappingProxyType(files))
