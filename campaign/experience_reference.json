@@ -1,0 +1,79 @@
+{
+  "source": "Geek-It v1.12",
+  "pages": [
+    64,
+    67
+  ],
+  "pdf_pages": [
+    71,
+    74
+  ],
+  "status": "partial_not_runtime",
+  "growth": {
+    "characteristics": [
+      "FOR",
+      "TAI",
+      "CON"
+    ],
+    "annual_gain": 1,
+    "end_year": 5
+  },
+  "action": {
+    "important_success_requires_mj": true,
+    "check_at_period_or_adventure_end": true,
+    "below_90": {
+      "roll": "1d100",
+      "condition": "roll > skill",
+      "gain": "1d6+1"
+    },
+    "from_90": {
+      "condition": "roll <= INT",
+      "gain": 1
+    }
+  },
+  "school": {
+    "first_week_first_teaching_year": 10,
+    "periods_per_year": 3,
+    "gain_by_teaching_year": [
+      "1d6+1",
+      "1d6+1",
+      "1d4+1",
+      "1d4+1",
+      "1d4",
+      "1d4",
+      "1d4"
+    ],
+    "reduced_coverage": [
+      "2/3",
+      "1/2"
+    ],
+    "transfer_cap_per_period": 10
+  },
+  "modifiers": {
+    "fraction": "1/3",
+    "applies_each_gain": true,
+    "rounding": null
+  },
+  "reading": {
+    "school_books_extra_xp": false,
+    "spell_learning_automatic": false,
+    "specific_knowledge_gain": "1d4",
+    "situational_bonus": [
+      10,
+      15,
+      20
+    ],
+    "new_skill_bonus": 5,
+    "new_skill_base": 0,
+    "new_skill_cap": 80,
+    "new_language_cap": 95,
+    "new_knowledge_cap": "50+…",
+    "weekly_hours": 15,
+    "first_in_class_hours": 24,
+    "duration_adjustable_by_mj": true,
+    "custom_books_allowed": true
+  },
+  "notes": [
+    "Contrôle visuel restant. Arrondis des tiers non précisés ici. Croissance physique à rapprocher du calendrier actif sans rétroactivité. Catalogue des ouvrages à suivre."
+  ]
+}
