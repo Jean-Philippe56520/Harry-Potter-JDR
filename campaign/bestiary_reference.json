@@ -5384,6 +5384,475 @@
         "herd_stealth_bonus": 25,
         "herd_danger_per_multiplier": 3
       }
+    },
+    {
+      "name": "Povrebine",
+      "pages": [
+        90
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "2d4",
+        "CON": "2d6",
+        "TAI": "1d4+1",
+        "PER": "3d6+2",
+        "DEX": "3d6+3",
+        "INT": "1d4",
+        "APP": "1d4",
+        "POU": "2d6+2"
+      },
+      "movement": 6,
+      "hp_reference": "5-6",
+      "attacks": [],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 40,
+        "Athlétisme": 30,
+        "Discrétion": 60,
+        "Esquive": 35,
+        "Orientation": 30,
+        "Survie": 15,
+        "Vigilance": 45
+      },
+      "abilities": {
+        "despair_penalty_per_hour": 10,
+        "despair_start_hours": 1,
+        "despair_resist_pou_multiplier": 4,
+        "mimicry_detection_per_multiplier": 1
+      }
+    },
+    {
+      "name": "Qilin",
+      "pages": [
+        90,
+        91
+      ],
+      "classification": 2,
+      "characteristics": {
+        "FOR": "3d6+5",
+        "CON": "3d6+2",
+        "TAI": "3d6+6",
+        "PER": "3d6+6",
+        "DEX": "3d6+2",
+        "INT": "3d6+6",
+        "APP": "3d6+9",
+        "POU": "3d6+12"
+      },
+      "movement": 11,
+      "hp_reference": "14-15",
+      "attacks": [
+        {
+          "name": "Sabots",
+          "chance": 50,
+          "damage": "2d6"
+        }
+      ],
+      "armor_reduction": 8,
+      "skills": {
+        "Acrobatie": 60,
+        "Athlétisme": 65,
+        "Discrétion": 65,
+        "Esquive": 70,
+        "Orientation": 60,
+        "Survie": 50,
+        "Vigilance": 70,
+        "Empathie": 80
+      },
+      "abilities": {
+        "invisible_tracks": true,
+        "walk_on_water": true,
+        "regeneration_hp_day": 3,
+        "rest_multiplier": 2,
+        "soul_detection_per_multiplier": 5,
+        "spell_failure_percent": 75,
+        "spell_effect_multiplier": 0.5,
+        "killing_curse_hp_fraction": "1/3 maximum",
+        "future_vision": true,
+        "source_note": "Moyennes PER et INT imprimées 18-19, formules conservées."
+      }
+    },
+    {
+      "name": "Quintaped",
+      "pages": [
+        91,
+        92
+      ],
+      "classification": 5,
+      "characteristics": {
+        "FOR": "3d6+11",
+        "CON": "3d6+6",
+        "TAI": "3d6+2",
+        "PER": "3d6+6",
+        "DEX": "3d6+6",
+        "INT": "3d6+6",
+        "APP": "3d6+2",
+        "POU": "2d6+2"
+      },
+      "movement": 14,
+      "hp_reference": "14-15",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 50,
+          "damage": "2d6"
+        },
+        {
+          "name": "Griffe",
+          "chance": 50,
+          "damage": "1d6"
+        }
+      ],
+      "armor_reduction": 2,
+      "skills": {
+        "Acrobatie": 60,
+        "Athlétisme": 50,
+        "Discrétion": 30,
+        "Esquive": 25,
+        "Orientation": 40,
+        "Survie": 40,
+        "Vigilance": 35
+      },
+      "abilities": {
+        "attacks_per_round": 3,
+        "conditional_attacks_per_round": 4,
+        "bestiality_pou_multiplier": 1,
+        "jump_m": 9,
+        "athletics_auto": [
+          "normal",
+          "moyen"
+        ],
+        "athletics_difficult_as": "moyen",
+        "climbing_acrobatics_auto": [
+          "normal",
+          "moyen"
+        ],
+        "climbing_difficult_as": "moyen",
+        "exceptional_endurance": true,
+        "regeneration_hp_day": 1,
+        "rest_multiplier": 2,
+        "human_intelligence": true,
+        "spell_failure_percent": 50,
+        "spell_effect_multiplier": 0.5,
+        "permanent_spell_duration": "minutes"
+      }
+    },
+    {
+      "name": "Raimora",
+      "pages": [
+        92
+      ],
+      "classification": 2,
+      "characteristics": {
+        "FOR": "4d6+10",
+        "CON": "4d6+20",
+        "TAI": "4d6+32",
+        "PER": "3d6+7",
+        "DEX": "3d6+7",
+        "INT": "2d6+2",
+        "APP": "2d6",
+        "POU": "3d6+7"
+      },
+      "movement": 25,
+      "hp_reference": "40",
+      "attacks": [
+        {
+          "name": "Queue",
+          "chance": 30,
+          "damage": "4d6"
+        }
+      ],
+      "armor_reduction": 6,
+      "skills": {
+        "Acrobatie": 40,
+        "Athlétisme": 60,
+        "Discrétion": 30,
+        "Esquive": 35,
+        "Orientation": 55,
+        "Survie": 35,
+        "Vigilance": 40
+      },
+      "abilities": {
+        "strength_multiplier": 2,
+        "storm_detection_per_multiplier": 3,
+        "ship_attachment": true
+      }
+    },
+    {
+      "name": "Re’em",
+      "pages": [
+        93
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "4d6+10",
+        "CON": "3d6+6",
+        "TAI": "4d6+12",
+        "PER": "3d6+7",
+        "DEX": "3d6+7",
+        "INT": "2d6",
+        "APP": "3d6+2",
+        "POU": "3d6+2"
+      },
+      "movement": 6,
+      "hp_reference": "22-23",
+      "attacks": [
+        {
+          "name": "Cornes",
+          "chance": 50,
+          "damage": "3d6"
+        }
+      ],
+      "armor_reduction": 3,
+      "skills": {
+        "Acrobatie": 30,
+        "Athlétisme": 65,
+        "Discrétion": 40,
+        "Esquive": 45,
+        "Orientation": 35,
+        "Survie": 25,
+        "Vigilance": 55
+      },
+      "abilities": {
+        "charge_damage": "3d6+4",
+        "regeneration_hp_day": 1,
+        "rest_multiplier": 2
+      }
+    },
+    {
+      "name": "Rougarou",
+      "pages": [
+        93
+      ],
+      "classification": "3-5",
+      "characteristics": {
+        "FOR": "3d6+5",
+        "CON": "3d6+2",
+        "TAI": "3d6+5",
+        "PER": "3d6+3",
+        "DEX": "2d6+9",
+        "INT": "3d6",
+        "APP": "3d6+2",
+        "POU": "3d6"
+      },
+      "movement": 12,
+      "hp_reference": "14-15",
+      "attacks": [
+        {
+          "name": "Morsure/Griffes",
+          "chance": 45,
+          "damage": "1d6+1d3"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 45,
+        "Athlétisme": 55,
+        "Discrétion": 50,
+        "Esquive": 40,
+        "Orientation": 35,
+        "Survie": 45,
+        "Vigilance": 55,
+        "Pistage": 55
+      },
+      "abilities": {
+        "nightly_transformation": true,
+        "return_after_drinking_blood": true,
+        "bestiality_pou_multiplier": 1,
+        "disease_virulence": 12,
+        "smell_per_multiplier": 5
+      }
+    },
+    {
+      "name": "Runespoor",
+      "pages": [
+        94
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "3d6+12",
+        "CON": "2d6+6",
+        "TAI": "4d6+10",
+        "PER": "3d6+6",
+        "DEX": "2d6+6",
+        "INT": "2d6+2",
+        "APP": "3d6+8",
+        "POU": "2d6+6"
+      },
+      "movement": 15,
+      "hp_reference": "18-19",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 40,
+          "damage": "3d6"
+        }
+      ],
+      "armor_reduction": 1,
+      "skills": {
+        "Acrobatie": 50,
+        "Athlétisme": 40,
+        "Discrétion": 50,
+        "Esquive": 45,
+        "Orientation": 35,
+        "Survie": 35,
+        "Vigilance": 45
+      },
+      "abilities": {
+        "moving_spell_avoidance_percent": 10,
+        "parseltongue": true,
+        "bites_per_round": 3,
+        "right_head_venom_damage": "1d4-2",
+        "venom_duration_rounds": "1d4+2",
+        "venom_virulence": 12
+      }
+    },
+    {
+      "name": "Salamandre",
+      "pages": [
+        94,
+        95
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "1d6",
+        "CON": "2d6+1",
+        "TAI": "1d6",
+        "PER": "3d6+2",
+        "DEX": "3d6+3",
+        "INT": "1d4",
+        "APP": "2d4",
+        "POU": "2d6"
+      },
+      "movement": 6,
+      "hp_reference": "5-6",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 50,
+          "damage": "1d3"
+        }
+      ],
+      "armor_reduction": 2,
+      "skills": {
+        "Acrobatie": 45,
+        "Athlétisme": 45,
+        "Discrétion": 55,
+        "Esquive": 40,
+        "Orientation": 30,
+        "Survie": 40,
+        "Vigilance": 50
+      },
+      "abilities": {
+        "combustion_damage": "1d4+1",
+        "combustion_ignite_resist_per_multiplier": 5,
+        "flame_damage": "1d4",
+        "flame_ignite_percent": 50,
+        "fire_immunity": true,
+        "cold_fatal": true,
+        "outside_fire_hours": 6,
+        "pepper_required": true
+      }
+    },
+    {
+      "name": "Salamandre géante d’Amazonie",
+      "pages": [
+        95
+      ],
+      "classification": null,
+      "characteristics": {
+        "FOR": "2d6+1",
+        "CON": "3d6+2",
+        "TAI": "3d6+10",
+        "PER": "3d6+3",
+        "DEX": "3d6+1",
+        "INT": "1d4",
+        "APP": "2d4+2",
+        "POU": "2d6+1"
+      },
+      "movement": 12,
+      "hp_reference": "16-17",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 50,
+          "damage": "2d3"
+        }
+      ],
+      "armor_reduction": 3,
+      "skills": {
+        "Acrobatie": 40,
+        "Athlétisme": 55,
+        "Discrétion": 50,
+        "Esquive": 40,
+        "Orientation": 30,
+        "Survie": 45,
+        "Vigilance": 50
+      },
+      "abilities": {
+        "combustion_damage": "2d4+2",
+        "combustion_ignite_resist_per_multiplier": 5,
+        "combustion_ignite_resist_penalty": 15,
+        "flame_damage": "2d4+2",
+        "flame_cone_length_m": 3,
+        "flame_cone_diameter_m": 1.5,
+        "flame_ignite_resist_per_multiplier": 5,
+        "flame_ignite_resist_penalty": 5,
+        "fire_immunity": true,
+        "cold_fatal": true,
+        "outside_fire_hours": 6,
+        "pepper_required": true,
+        "source_note": "Classification propre non indiquée."
+      }
+    },
+    {
+      "name": "Sasabonsam",
+      "pages": [
+        95,
+        96
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "2d6+3",
+        "CON": "2d6+1",
+        "TAI": "3d6+2",
+        "PER": "3d6+3",
+        "DEX": "3d6+3",
+        "INT": "2d4",
+        "APP": "2d4",
+        "POU": "2d6+1"
+      },
+      "movement": 11,
+      "hp_reference": "10-11",
+      "attacks": [
+        {
+          "name": "Morsure/Griffes",
+          "chance": 40,
+          "damage": "1d4"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 45,
+        "Athlétisme": 45,
+        "Discrétion": 55,
+        "Esquive": 40,
+        "Orientation": 40,
+        "Survie": 35,
+        "Vigilance": 55,
+        "Fouille": 25
+      },
+      "abilities": {
+        "blood_detection_radius_pou_multiplier": 10,
+        "blood_detection_per_multiplier": 4,
+        "blood_frenzy_pou_multiplier": 1,
+        "infection_con_loss_per_week": 1,
+        "infection_curable": true,
+        "blood_drain_for": "1d6+1",
+        "blood_drain_con": "1d4+1",
+        "feeding_bonus": 10,
+        "feeding_bonus_hours": 1,
+        "death_at_zero_for_or_con": true
+      }
     }
   ]
 }
