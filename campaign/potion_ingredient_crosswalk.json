@@ -8,9 +8,9 @@
   "counts": {
     "exact": 486,
     "unresolved": 62,
-    "lexical_text_checked": 25,
+    "lexical_text_checked": 43,
     "normalized": 37,
-    "lexical_candidate": 25
+    "lexical_candidate": 7
   },
   "rows": [
     {
@@ -133,8 +133,9 @@
       "potion": "Anti-furoncle",
       "index": 5,
       "mention": "Orties séchées",
-      "status": "lexical_candidate",
-      "ingredient": "Ortie séchée"
+      "status": "lexical_text_checked",
+      "ingredient": "Ortie séchée",
+      "ingredient_source_page": 109
     },
     {
       "potion": "Cirassure",
@@ -288,8 +289,9 @@
       "potion": "Engrais magiques",
       "index": 7,
       "mention": "Rates de rat",
-      "status": "lexical_candidate",
-      "ingredient": "Rate de rat"
+      "status": "lexical_text_checked",
+      "ingredient": "Rate de rat",
+      "ingredient_source_page": 111
     },
     {
       "potion": "Engrais magiques",
@@ -401,8 +403,9 @@
       "potion": "Furoncle",
       "index": 5,
       "mention": "Orties séchées",
-      "status": "lexical_candidate",
-      "ingredient": "Ortie séchée"
+      "status": "lexical_text_checked",
+      "ingredient": "Ortie séchée",
+      "ingredient_source_page": 109
     },
     {
       "potion": "Glue",
@@ -1054,8 +1057,9 @@
       "potion": "Dragonfortant",
       "index": 1,
       "mention": "Plumes de paon",
-      "status": "lexical_candidate",
-      "ingredient": "Plume de paon"
+      "status": "lexical_text_checked",
+      "ingredient": "Plume de paon",
+      "ingredient_source_page": 109
     },
     {
       "potion": "Dragonfortant",
@@ -1075,8 +1079,9 @@
       "potion": "Enflure",
       "index": 1,
       "mention": "Œil de poisson ballon",
-      "status": "lexical_candidate",
-      "ingredient": "Œil de poisson-ballon"
+      "status": "lexical_text_checked",
+      "ingredient": "Œil de poisson-ballon",
+      "ingredient_source_page": 108
     },
     {
       "potion": "Enflure",
@@ -1356,8 +1361,9 @@
       "potion": "Potion n°113",
       "index": 0,
       "mention": "Plumes de Jobarbille",
-      "status": "lexical_candidate",
-      "ingredient": "Plume de Jobarbille"
+      "status": "lexical_text_checked",
+      "ingredient": "Plume de Jobarbille",
+      "ingredient_source_page": 110
     },
     {
       "potion": "Potion n°113",
@@ -1391,8 +1397,9 @@
       "potion": "Poussos",
       "index": 3,
       "mention": "Thorax de scarabées",
-      "status": "lexical_candidate",
-      "ingredient": "Thorax de scarabée"
+      "status": "lexical_text_checked",
+      "ingredient": "Thorax de scarabée",
+      "ingredient_source_page": 113
     },
     {
       "potion": "Raconfortant",
@@ -1405,8 +1412,9 @@
       "potion": "Raconfortant",
       "index": 1,
       "mention": "Plumes de paon",
-      "status": "lexical_candidate",
-      "ingredient": "Plume de paon"
+      "status": "lexical_text_checked",
+      "ingredient": "Plume de paon",
+      "ingredient_source_page": 109
     },
     {
       "potion": "Raconfortant",
@@ -2073,8 +2081,9 @@
       "potion": "Poison de vieillissement",
       "index": 5,
       "mention": "Rates de rat",
-      "status": "lexical_candidate",
-      "ingredient": "Rate de rat"
+      "status": "lexical_text_checked",
+      "ingredient": "Rate de rat",
+      "ingredient_source_page": 111
     },
     {
       "potion": "Poison pernicieux",
@@ -2376,8 +2385,9 @@
       "potion": "Ratatinage",
       "index": 5,
       "mention": "Rates de rat",
-      "status": "lexical_candidate",
-      "ingredient": "Rate de rat"
+      "status": "lexical_text_checked",
+      "ingredient": "Rate de rat",
+      "ingredient_source_page": 111
     },
     {
       "potion": "Régénération sanguine",
@@ -2954,8 +2964,9 @@
       "potion": "Polynectar",
       "index": 4,
       "mention": "Sangsues",
-      "status": "lexical_candidate",
-      "ingredient": "Sangsue"
+      "status": "lexical_text_checked",
+      "ingredient": "Sangsue",
+      "ingredient_source_page": 112
     },
     {
       "potion": "Polynectar",
@@ -3068,15 +3079,17 @@
       "potion": "Potion d’hilarité",
       "index": 3,
       "mention": "Piquant de noueux",
-      "status": "lexical_candidate",
-      "ingredient": "Piquants de Noueux"
+      "status": "lexical_text_checked",
+      "ingredient": "Piquants de Noueux",
+      "ingredient_source_page": 109
     },
     {
       "potion": "Potion d’hilarité",
       "index": 4,
       "mention": "Poils de Boursouf",
-      "status": "lexical_candidate",
-      "ingredient": "Poil de Boursouf"
+      "status": "lexical_text_checked",
+      "ingredient": "Poil de Boursouf",
+      "ingredient_source_page": 110
     },
     {
       "potion": "Potion d’hilarité",
@@ -3119,15 +3132,17 @@
       "potion": "Poison de mélancolie",
       "index": 3,
       "mention": "Piquant de noueux",
-      "status": "lexical_candidate",
-      "ingredient": "Piquants de Noueux"
+      "status": "lexical_text_checked",
+      "ingredient": "Piquants de Noueux",
+      "ingredient_source_page": 109
     },
     {
       "potion": "Poison de mélancolie",
       "index": 4,
       "mention": "Poils de Boursouf",
-      "status": "lexical_candidate",
-      "ingredient": "Poil de Boursouf"
+      "status": "lexical_text_checked",
+      "ingredient": "Poil de Boursouf",
+      "ingredient_source_page": 110
     },
     {
       "potion": "Poison de mélancolie",
@@ -3407,8 +3422,9 @@
       "potion": "Traitement des morsures de chiens fous",
       "index": 15,
       "mention": "White spirit",
-      "status": "lexical_candidate",
-      "ingredient": "White-spirit"
+      "status": "lexical_text_checked",
+      "ingredient": "White-spirit",
+      "ingredient_source_page": 114
     },
     {
       "potion": "Transfert",
@@ -3778,8 +3794,9 @@
       "potion": "Felix Felicis",
       "index": 2,
       "mention": "Œuf d’Occamy",
-      "status": "lexical_candidate",
-      "ingredient": "Œufs d’Occamy"
+      "status": "lexical_text_checked",
+      "ingredient": "Œufs d’Occamy",
+      "ingredient_source_page": 109
     },
     {
       "potion": "Felix Felicis",
@@ -3897,8 +3914,9 @@
       "potion": "Philtre de Mort Vivante",
       "index": 1,
       "mention": "Poudre de racine d’Asphodèle",
-      "status": "lexical_candidate",
-      "ingredient": "Poudre de racines d’asphodèle"
+      "status": "lexical_text_checked",
+      "ingredient": "Poudre de racines d’asphodèle",
+      "ingredient_source_page": 110
     },
     {
       "potion": "Philtre de Mort Vivante",
