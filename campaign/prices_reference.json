@@ -5,7 +5,7 @@
     219,
     220
   ],
-  "status": "partial_currency_symbols_unverified",
+  "status": "visual_prices_partial_not_runtime",
   "entries": [
     {
       "category": "apothecary",
@@ -305,223 +305,1045 @@
       "category": "cauldrons",
       "name": "Pliable",
       "printed_amount": 3,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 219
     },
     {
       "category": "cauldrons",
       "name": "Étain",
       "printed_amount": 15,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 219
     },
     {
       "category": "cauldrons",
       "name": "Laiton",
       "printed_amount": 21,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 219
     },
     {
       "category": "cauldrons",
       "name": "Argent",
       "printed_amount": 30,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 219
     },
     {
       "category": "cauldrons",
       "name": "Cuivre",
       "printed_amount": 25,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 219
     },
     {
       "category": "cauldrons",
       "name": "Auto-remuant",
       "printed_amount": 35,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 219
     },
     {
       "category": "brooms",
       "name": "Entraînement",
       "printed_amount": 20,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 219
     },
     {
       "category": "brooms",
       "name": "Bombe Bleue",
       "printed_amount": 50,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 219
     },
     {
       "category": "brooms",
       "name": "Étoile Filante",
       "printed_amount": 50,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 219
     },
     {
       "category": "brooms",
       "name": "Brossdur 5",
       "printed_amount": 100,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 220
     },
     {
       "category": "brooms",
       "name": "Brossdur 11",
       "printed_amount": 110,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 220
     },
     {
       "category": "brooms",
       "name": "Comète 260",
       "printed_amount": 200,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 220
     },
     {
       "category": "brooms",
       "name": "Comète 290",
       "printed_amount": 220,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 219
     },
     {
       "category": "brooms",
       "name": "Astiqueur7",
       "printed_amount": 250,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 219
     },
     {
       "category": "brooms",
       "name": "Nimbus 2000",
       "printed_amount": 350,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 219
     },
     {
       "category": "brooms",
       "name": "Nimbus 2001",
       "printed_amount": 400,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 220
     },
     {
       "category": "brooms",
       "name": "Flèche d’argent",
       "printed_amount": 450,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 220
     },
     {
       "category": "brooms",
       "name": "Éclair de Feu",
       "printed_amount": 1000,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 220
     },
     {
       "category": "pets",
       "name": "Hibou simple",
       "printed_amount": 9,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 220
     },
     {
       "category": "pets",
       "name": "Chouette effraie",
       "printed_amount": 10,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 220
     },
     {
       "category": "pets",
       "name": "Chouette hulotte",
       "printed_amount": 10,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 220
     },
     {
       "category": "pets",
       "name": "Hibou moyen-duc",
       "printed_amount": 14,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 220
     },
     {
       "category": "pets",
       "name": "Hibou petit-duc",
       "printed_amount": 15,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 220
     },
     {
       "category": "pets",
       "name": "Chouette lapone",
       "printed_amount": 15,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 220
     },
     {
       "category": "pets",
       "name": "Hibou grand-duc",
       "printed_amount": 20,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 220
     },
     {
       "category": "pets",
       "name": "Rat",
       "printed_amount": 3,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 220
     },
     {
       "category": "pets",
       "name": "Crapaud commun",
       "printed_amount": 5,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 220
     },
     {
       "category": "pets",
       "name": "Crapaud calamité",
       "printed_amount": 5,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 220
     },
     {
       "category": "pets",
       "name": "Furet",
       "printed_amount": 6,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 220
     },
     {
       "category": "pets",
       "name": "Chat noir",
       "printed_amount": 9,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 220
     },
     {
       "category": "pets",
       "name": "Chat roux",
       "printed_amount": 9,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 220
     },
     {
       "category": "pets",
       "name": "Chat blanc",
       "printed_amount": 9,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 220
     },
     {
       "category": "pets",
       "name": "Chat tigré",
       "printed_amount": 9,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 220
     },
     {
       "category": "pets",
       "name": "Crapaud à crête",
       "printed_amount": 9,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 220
     },
     {
       "category": "pets",
       "name": "Crapaud arlequin",
       "printed_amount": 9,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 220
     },
     {
       "category": "pets",
       "name": "Crapaud vert",
       "printed_amount": 9,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 220
     },
     {
       "category": "pets",
       "name": "Chat siamois",
       "printed_amount": 11,
-      "currency": null
+      "currency": "gallion",
+      "visual_source_page": 220
+    },
+    {
+      "category": "clothing",
+      "name": "Escarpins à talons réglables",
+      "printed_amount": 7,
+      "currency": "mornille",
+      "price_components": {
+        "gallion": 0,
+        "mornille": 7,
+        "noise": 7
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "clothing",
+      "name": "Paquet de 10 étiquettes",
+      "printed_amount": 10,
+      "currency": "mornille",
+      "price_components": {
+        "gallion": 0,
+        "mornille": 10,
+        "noise": 0
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "clothing",
+      "name": "Cape d’hiver",
+      "printed_amount": 11,
+      "currency": "mornille",
+      "price_components": {
+        "gallion": 0,
+        "mornille": 11,
+        "noise": 11
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "clothing",
+      "name": "Chapeau pointu",
+      "printed_amount": 13,
+      "currency": "mornille",
+      "price_components": {
+        "gallion": 0,
+        "mornille": 13,
+        "noise": 23
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "clothing",
+      "name": "Robe noire de travail",
+      "printed_amount": 14,
+      "currency": "mornille",
+      "price_components": {
+        "gallion": 0,
+        "mornille": 14,
+        "noise": 14
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "clothing",
+      "name": "Gants de protection",
+      "printed_amount": 16,
+      "currency": "mornille",
+      "price_components": {
+        "gallion": 0,
+        "mornille": 16,
+        "noise": 16
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "clothing",
+      "name": "Canne de style",
+      "printed_amount": 2,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 2,
+        "mornille": 2,
+        "noise": 0
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "clothing",
+      "name": "Robe bustier",
+      "printed_amount": 4,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 4,
+        "mornille": 11,
+        "noise": 0
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "clothing",
+      "name": "Robe de soirée",
+      "printed_amount": 4,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 4,
+        "mornille": 11,
+        "noise": 0
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "clothing",
+      "name": "Uniforme de Poudlard",
+      "printed_amount": 3,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 3,
+        "mornille": 9,
+        "noise": 0
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "clothing",
+      "name": "Gants en cuir de dragon",
+      "printed_amount": 3,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 3,
+        "mornille": 10,
+        "noise": 0
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "clothing",
+      "name": "Robe auto-lissante",
+      "printed_amount": 5,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 5,
+        "mornille": 10,
+        "noise": 0
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "clothing",
+      "name": "Robe auto-réparatrice",
+      "printed_amount": 5,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 5,
+        "mornille": 10,
+        "noise": 0
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "clothing",
+      "name": "Gants en peau de caméléon",
+      "printed_amount": 12,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 12,
+        "mornille": 7,
+        "noise": 0
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "clothing",
+      "name": "Garde-robe complète",
+      "printed_amount_range": [
+        15,
+        80
+      ],
+      "currency": "gallion",
+      "visual_source_page": 219
+    },
+    {
+      "category": "wands",
+      "name": "Baguette",
+      "printed_amount": 7,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 7,
+        "mornille": 0,
+        "noise": 0
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "wands",
+      "name": "Plume de paon",
+      "printed_amount": 1,
+      "currency": "noise",
+      "price_components": {
+        "gallion": 0,
+        "mornille": 0,
+        "noise": 1
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "equipment",
+      "name": "Compas",
+      "printed_amount": 2,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 2,
+        "mornille": 0,
+        "noise": 0
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "equipment",
+      "name": "Loupe",
+      "printed_amount": 2,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 2,
+        "mornille": 5,
+        "noise": 0
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "equipment",
+      "name": "Balance de bronze",
+      "printed_amount": 3,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 3,
+        "mornille": 0,
+        "noise": 0
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "equipment",
+      "name": "Jumelles",
+      "printed_amount": 3,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 3,
+        "mornille": 2,
+        "noise": 0
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "equipment",
+      "name": "Fioles de verre",
+      "printed_amount": 5,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 5,
+        "mornille": 0,
+        "noise": 0
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "equipment",
+      "name": "Télescope de bronze",
+      "printed_amount": 5,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 5,
+        "mornille": 0,
+        "noise": 0
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "equipment",
+      "name": "Carte lunaire",
+      "printed_amount": 5,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 5,
+        "mornille": 0,
+        "noise": 0
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "equipment",
+      "name": "Balance d’argent",
+      "printed_amount": 7,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 7,
+        "mornille": 0,
+        "noise": 0
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "equipment",
+      "name": "Fiole de cristal",
+      "printed_amount": 7,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 7,
+        "mornille": 0,
+        "noise": 0
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "equipment",
+      "name": "Carte des étoiles",
+      "printed_amount": 7,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 7,
+        "mornille": 0,
+        "noise": 0
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "equipment",
+      "name": "Carte du monde",
+      "printed_amount": 8,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 8,
+        "mornille": 0,
+        "noise": 0
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "equipment",
+      "name": "Boule de cristal",
+      "printed_amount": 10,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 10,
+        "mornille": 0,
+        "noise": 0
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "equipment",
+      "name": "Globe lunaire",
+      "printed_amount": 13,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 13,
+        "mornille": 0,
+        "noise": 0
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "jokes",
+      "name": "Bombabouse",
+      "printed_amount": 1,
+      "currency": "mornille",
+      "price_components": {
+        "gallion": 0,
+        "mornille": 1,
+        "noise": 21
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "jokes",
+      "name": "Ballon lumineux increvable",
+      "printed_amount": 25,
+      "currency": "noise",
+      "price_components": {
+        "gallion": 0,
+        "mornille": 0,
+        "noise": 25
+      },
+      "visual_source_page": 219
+    },
+    {
+      "category": "jokes",
+      "name": "Boules puantes",
+      "printed_amount": 20,
+      "currency": "noise",
+      "price_components": {
+        "gallion": 0,
+        "mornille": 0,
+        "noise": 20
+      },
+      "visual_source_page": 219,
+      "unit": "pièce"
+    },
+    {
+      "category": "jokes",
+      "name": "Boules puantes",
+      "printed_amount": 1,
+      "currency": "mornille",
+      "price_components": {
+        "gallion": 0,
+        "mornille": 1,
+        "noise": 0
+      },
+      "visual_source_page": 219,
+      "unit": "lot de 10"
+    },
+    {
+      "category": "jokes",
+      "name": "Pétards mouillés du Docteur Flibuste",
+      "printed_amount": 10,
+      "currency": "mornille",
+      "price_components": {
+        "gallion": 0,
+        "mornille": 10,
+        "noise": 0
+      },
+      "visual_source_page": 219,
+      "unit": "pièce"
+    },
+    {
+      "category": "jokes",
+      "name": "Pétards mouillés du Docteur Flibuste",
+      "printed_amount": 5,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 5,
+        "mornille": 0,
+        "noise": 0
+      },
+      "visual_source_page": 219,
+      "unit": "lot de 10"
+    },
+    {
+      "category": "quidditch",
+      "name": "Carte à collectionner",
+      "printed_amount": 1,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 1,
+        "mornille": 0,
+        "noise": 0
+      },
+      "visual_source_page": 220
+    },
+    {
+      "category": "quidditch",
+      "name": "Fanions",
+      "printed_amount": 1,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 1,
+        "mornille": 5,
+        "noise": 0
+      },
+      "visual_source_page": 220
+    },
+    {
+      "category": "quidditch",
+      "name": "Chandail d’une équipe officielle",
+      "printed_amount": 2,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 2,
+        "mornille": 10,
+        "noise": 0
+      },
+      "visual_source_page": 220
+    },
+    {
+      "category": "quidditch",
+      "name": "Gants de protection de Quidditch",
+      "printed_amount": 2,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 2,
+        "mornille": 12,
+        "noise": 0
+      },
+      "visual_source_page": 220
+    },
+    {
+      "category": "quidditch",
+      "name": "Casque de protection de Quidditch",
+      "printed_amount": 2,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 2,
+        "mornille": 16,
+        "noise": 0
+      },
+      "visual_source_page": 220
+    },
+    {
+      "category": "quidditch",
+      "name": "Ceinture de qualité",
+      "printed_amount": 2,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 2,
+        "mornille": 16,
+        "noise": 0
+      },
+      "visual_source_page": 220
+    },
+    {
+      "category": "quidditch",
+      "name": "Set d’entretien de balai",
+      "printed_amount": 3,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 3,
+        "mornille": 12,
+        "noise": 0
+      },
+      "visual_source_page": 220
+    },
+    {
+      "category": "quidditch",
+      "name": "Vif d’or",
+      "printed_amount": 12,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 12,
+        "mornille": 0,
+        "noise": 0
+      },
+      "visual_source_page": 220
+    },
+    {
+      "category": "quidditch",
+      "name": "Souafle",
+      "printed_amount": 12,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 12,
+        "mornille": 0,
+        "noise": 0
+      },
+      "visual_source_page": 220
+    },
+    {
+      "category": "quidditch",
+      "name": "Cognard",
+      "printed_amount": 12,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 12,
+        "mornille": 0,
+        "noise": 0
+      },
+      "visual_source_page": 220
+    },
+    {
+      "category": "quidditch",
+      "name": "Batte",
+      "printed_amount": 15,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 15,
+        "mornille": 0,
+        "noise": 0
+      },
+      "visual_source_page": 220
+    },
+    {
+      "category": "quidditch",
+      "name": "Ensemble multi-pièces avec coffre",
+      "printed_amount": 20,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 20,
+        "mornille": 0,
+        "noise": 0
+      },
+      "visual_source_page": 220
+    },
+    {
+      "category": "quidditch",
+      "name": "Figurines volantes",
+      "printed_amount": 5,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 5,
+        "mornille": 0,
+        "noise": 0
+      },
+      "visual_source_page": 220
+    },
+    {
+      "category": "sweets",
+      "name": "Baguettes réglisse",
+      "printed_amount": 2,
+      "currency": "mornille",
+      "price_components": {
+        "gallion": 0,
+        "mornille": 2,
+        "noise": 0
+      },
+      "visual_source_page": 220,
+      "unit": "baguette"
+    },
+    {
+      "category": "sweets",
+      "name": "Dragées surprises de Bertie Crochue",
+      "printed_amount": 6,
+      "currency": "mornille",
+      "price_components": {
+        "gallion": 0,
+        "mornille": 6,
+        "noise": 0
+      },
+      "visual_source_page": 220,
+      "unit": "paquet"
+    },
+    {
+      "category": "sweets",
+      "name": "Fondants du Chaudron",
+      "printed_amount": 8,
+      "currency": "mornille",
+      "price_components": {
+        "gallion": 0,
+        "mornille": 8,
+        "noise": 0
+      },
+      "visual_source_page": 220
+    },
+    {
+      "category": "sweets",
+      "name": "Patacitrouilles",
+      "printed_amount": 10,
+      "currency": "mornille",
+      "price_components": {
+        "gallion": 0,
+        "mornille": 10,
+        "noise": 0
+      },
+      "visual_source_page": 220
+    },
+    {
+      "category": "sweets",
+      "name": "Chocogrenouilles",
+      "printed_amount": 10,
+      "currency": "mornille",
+      "price_components": {
+        "gallion": 0,
+        "mornille": 10,
+        "noise": 0
+      },
+      "visual_source_page": 220
+    },
+    {
+      "category": "sweets",
+      "name": "Ballongommes du Bullard",
+      "printed_amount": 10,
+      "currency": "mornille",
+      "price_components": {
+        "gallion": 0,
+        "mornille": 10,
+        "noise": 0
+      },
+      "visual_source_page": 220,
+      "unit": "paquet"
+    },
+    {
+      "category": "tavern",
+      "name": "Jus de citrouille",
+      "printed_amount": 1,
+      "currency": "mornille",
+      "price_components": {
+        "gallion": 0,
+        "mornille": 1,
+        "noise": 12
+      },
+      "visual_source_page": 220
+    },
+    {
+      "category": "tavern",
+      "name": "Bièraubeurre",
+      "printed_amount": 2,
+      "currency": "mornille",
+      "price_components": {
+        "gallion": 0,
+        "mornille": 2,
+        "noise": 0
+      },
+      "visual_source_page": 220
+    },
+    {
+      "category": "tavern",
+      "name": "Petit bol de soupe maison",
+      "printed_amount": 3,
+      "currency": "mornille",
+      "price_components": {
+        "gallion": 0,
+        "mornille": 3,
+        "noise": 0
+      },
+      "visual_source_page": 220
+    },
+    {
+      "category": "tavern",
+      "name": "Bol moyen de soupe maison",
+      "printed_amount": 4,
+      "currency": "mornille",
+      "price_components": {
+        "gallion": 0,
+        "mornille": 4,
+        "noise": 0
+      },
+      "visual_source_page": 220
+    },
+    {
+      "category": "tavern",
+      "name": "Grand bol de soupe maison",
+      "printed_amount": 5,
+      "currency": "mornille",
+      "price_components": {
+        "gallion": 0,
+        "mornille": 5,
+        "noise": 0
+      },
+      "visual_source_page": 220
+    },
+    {
+      "category": "tavern",
+      "name": "Repas froid",
+      "printed_amount": 8,
+      "currency": "mornille",
+      "price_components": {
+        "gallion": 0,
+        "mornille": 8,
+        "noise": 0
+      },
+      "visual_source_page": 220
+    },
+    {
+      "category": "tavern",
+      "name": "Anguilles au vinaigre",
+      "printed_amount": 1,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 1,
+        "mornille": 0,
+        "noise": 0
+      },
+      "visual_source_page": 220
+    },
+    {
+      "category": "tavern",
+      "name": "Tarte à la viande",
+      "printed_amount": 2,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 2,
+        "mornille": 0,
+        "noise": 0
+      },
+      "visual_source_page": 220
+    },
+    {
+      "category": "tavern",
+      "name": "Porc grillé",
+      "printed_amount": 2,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 2,
+        "mornille": 0,
+        "noise": 0
+      },
+      "visual_source_page": 220
+    },
+    {
+      "category": "tavern",
+      "name": "Repas chaud",
+      "printed_amount": 6,
+      "currency": "gallion",
+      "price_components": {
+        "gallion": 6,
+        "mornille": 0,
+        "noise": 0
+      },
+      "visual_source_page": 220
     }
   ],
   "printed_salary_gallions": {
@@ -534,6 +1356,7 @@
     "Symboles monétaires absents de l'extraction textuelle : ne pas utiliser les montants pour débiter avant vérification visuelle.",
     "Autres catégories et prix composés à compléter.",
     "Disponibilité historique des balais à vérifier indépendamment du prix.",
-    "P218 vérifiée visuellement : yeux d’insectes 5 Noises, 41 autres tarifs en Gallions. Autres catégories non vérifiées."
+    "P218 vérifiée visuellement : yeux d’insectes 5 Noises, 41 autres tarifs en Gallions. Autres catégories non vérifiées.",
+    "P219–220 : 37 devises confirmées et 65 nouvelles lignes tarifaires; prix composites et unités conservés. Ne pas utiliser printed_amount seul pour les prix composites. Disponibilité chronologique des balais à contrôler."
   ]
 }
