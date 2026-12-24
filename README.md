@@ -140,3 +140,5 @@ Relance initiative : CI 51489156197 réussie, sauvegarde a4547f8c80a822412050747
 Application initiative : CI 51489260689 réussie, sauvegarde cac81db4d6ee3bb5f80aadbb82e2f7cf4bb554b5 vérifiée, deux opérations appliquées, réserve fictive 0/5, registre des jets inchangé, 2.69 s. Double application déclenchée f52bf547ee8959f0a35be2be93243cc1a8ca7531 ; vérifier rejet et absence de sauvegarde, puis consolidation fougue ordinaire. Aucune bascule.
 
 Double application initiative : CI 51489356624 en échec attendu (Pending public initiative required), branche identique à f52bf54, aucune sauvegarde supplémentaire. Reste consolidation des passerelles fougue ordinaire, audit des gardes et référentiels, validation finale. Aucune bascule.
+
+Consolidation fougue ordinaire : passerelle unique session.py, adaptateur compatible 68c4de8 et tests adaptés 2d5d507, relectures conformes. CI à confirmer avant raccord isolé, audit des gardes et référentiels. Aucune bascule.
