@@ -3819,6 +3819,640 @@
       "duration": "permanente",
       "extreme": null,
       "subtype": "Maléfice"
+    },
+    {
+      "page": 130,
+      "level": 3,
+      "name": "Maléfice du saucisson",
+      "type": "S",
+      "incantation": "Petrificus totalus",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 30,
+      "fe": [
+        20,
+        40
+      ],
+      "effect": "Immobilisation totale, mâchoire bloquée; vue et ouïe conservées; opposition POU/POU",
+      "duration": "variable h",
+      "extreme": "1d4-1 jours",
+      "subtype": "Maléfice"
+    },
+    {
+      "page": 130,
+      "level": 3,
+      "name": "Mise en place",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 25,
+      "fe": null,
+      "effect": "Place objet à distance",
+      "duration": "volontaire",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 130,
+      "level": 3,
+      "name": "Mouche-Sardine",
+      "type": "S",
+      "incantation": "Sardina Sternuo",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 30,
+      "fe": [
+        20,
+        40
+      ],
+      "effect": "Éternuements de sardines; douleurs; magie -40%; CON×3 pour effort",
+      "duration": "2d4+2 h",
+      "extreme": "Magie -60%; +3 h",
+      "subtype": "Maléfice"
+    },
+    {
+      "page": 130,
+      "level": 3,
+      "name": "Objet en Animal",
+      "type": "M",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Transforme objet en animal",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 130,
+      "level": 3,
+      "name": "Objet en Dragon",
+      "type": "M",
+      "incantation": "Draconifors",
+      "targets": [
+        "O"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Transforme objet en dragon vivant de même taille",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 130,
+      "level": 3,
+      "name": "Objet en poulet/oie",
+      "type": "M",
+      "incantation": "Pullus",
+      "targets": [
+        "O"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Transforme objet en poulet ou oie",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 130,
+      "level": 3,
+      "name": "Obscurité",
+      "type": "E",
+      "incantation": "Obscuro",
+      "targets": [
+        "O",
+        "P"
+      ],
+      "fc": 30,
+      "fe": [
+        20,
+        40
+      ],
+      "effect": "Noircit personne ou objet ou empêche de voir",
+      "duration": "1 h",
+      "extreme": "+3 h",
+      "subtype": null
+    },
+    {
+      "page": 130,
+      "level": 3,
+      "name": "Oscausi",
+      "type": "S",
+      "incantation": "Oscausi",
+      "targets": [
+        "P"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "Fait disparaître bouche; empêche parole",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 130,
+      "level": 3,
+      "name": "Personne en Animal",
+      "type": "M",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 60,
+      "fe": null,
+      "effect": "Transforme personne en animal; opposition POU/POU",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 130,
+      "level": 3,
+      "name": "Pierre en chien",
+      "type": "M",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Transforme pierre en chien de même taille",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 130,
+      "level": 3,
+      "name": "Pression",
+      "type": "S",
+      "incantation": "Deprimo",
+      "targets": [
+        "O"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Pression creuse ou brise surface; résistance POU/FOR",
+      "duration": "volontaire",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 130,
+      "level": 3,
+      "name": "Remplissage",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Remplit contenant avec liquide précédent",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 130,
+      "level": 3,
+      "name": "Repousse-Fantômes",
+      "type": "E",
+      "incantation": "Repello Umbrae",
+      "targets": [
+        "F"
+      ],
+      "fc": 60,
+      "fe": [
+        40,
+        70
+      ],
+      "effect": "Interdit accès zone aux fantômes; opposition POU/POU",
+      "duration": "1 jour",
+      "extreme": "+1 jour",
+      "subtype": null
+    },
+    {
+      "page": 130,
+      "level": 3,
+      "name": "Repousse-Moldus",
+      "type": "E",
+      "incantation": "Repello Moldum",
+      "targets": [
+        "P"
+      ],
+      "fc": 40,
+      "fe": [
+        30,
+        50
+      ],
+      "effect": "Interdit accès zone aux moldus",
+      "duration": "1 jour",
+      "extreme": "+1 jour",
+      "subtype": null
+    },
+    {
+      "page": 130,
+      "level": 3,
+      "name": "Repoussement",
+      "type": "E",
+      "incantation": "Repello + « nom »",
+      "targets": [
+        "A",
+        "O",
+        "P",
+        "V"
+      ],
+      "fc": 40,
+      "fe": [
+        30,
+        50
+      ],
+      "effect": "Interdit accès zone au type de cible désigné",
+      "duration": "1 jour",
+      "extreme": "+1 jour",
+      "subtype": null
+    },
+    {
+      "page": 130,
+      "level": 3,
+      "name": "Répulsion",
+      "type": "E",
+      "incantation": "Depulso",
+      "targets": [
+        "A",
+        "O",
+        "P",
+        "V"
+      ],
+      "fc": 35,
+      "fe": [
+        25,
+        45
+      ],
+      "effect": "Repousse toutes cibles devant baguette; portée 9 m; 3 dégâts non létaux aux vivants; objets POU×3 kg",
+      "duration": null,
+      "extreme": "4 dégâts non létaux; POU×4 kg",
+      "subtype": null
+    },
+    {
+      "page": 130,
+      "level": 3,
+      "name": "Réveil",
+      "type": "E",
+      "incantation": "Enervatum",
+      "targets": [
+        "P"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Réveille sommeil magique ou non et annule Stupéfixion",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 131,
+      "level": 3,
+      "name": "Réversion",
+      "type": "E",
+      "incantation": "Reverte",
+      "targets": [
+        "O"
+      ],
+      "fc": 25,
+      "fe": null,
+      "effect": "Rétablit position ou état initial objet; déplacement ou réparation",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 131,
+      "level": 3,
+      "name": "Révélation du PH",
+      "type": "E",
+      "incantation": "Alkalacidium Revelio",
+      "targets": [
+        "V"
+      ],
+      "fc": 15,
+      "fe": null,
+      "effect": "Détermine acidité ou alcalinité du sol",
+      "duration": "volontaire",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 131,
+      "level": 3,
+      "name": "Rocket",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Propulse objet à grande vitesse à POU m de hauteur",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 131,
+      "level": 3,
+      "name": "Scellement de parchemin",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Scelle parchemin; nouveau coup de baguette pour lire",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 131,
+      "level": 3,
+      "name": "Scellement de pièce",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Scelle pièce; ouverture uniquement en levant sort",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 131,
+      "level": 3,
+      "name": "Soins",
+      "type": "E",
+      "incantation": "Episkey",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 35,
+      "fe": [
+        25,
+        45
+      ],
+      "effect": "Rend 1d4+1 PV; ressoude os remis en place; une seule application par blessure",
+      "duration": null,
+      "extreme": "1d4+2 PV",
+      "subtype": null
+    },
+    {
+      "page": 131,
+      "level": 3,
+      "name": "Somnambulisme",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Fait marcher cible endormie magiquement ou non",
+      "duration": "POU min",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 131,
+      "level": 3,
+      "name": "Sort du tireur de flèche",
+      "type": "M",
+      "incantation": "Sagita lorem",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "Conjure flèche; interdite en manifestation de Quidditch; opposition POU×DEX; perte 1d4-1 PV",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 131,
+      "level": 3,
+      "name": "Sortilège de roquette",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Propulse objet à POU m de hauteur",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 131,
+      "level": 3,
+      "name": "Stupéfixion",
+      "type": "S",
+      "incantation": "Stupefix",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 40,
+      "fe": [
+        30,
+        50
+      ],
+      "effect": "Paralysie et catatonie proche du coma",
+      "duration": "2d4+2 h",
+      "extreme": "1 jour",
+      "subtype": null
+    },
+    {
+      "page": 131,
+      "level": 3,
+      "name": "Terrassement",
+      "type": "E",
+      "incantation": "Defodio",
+      "targets": [
+        "X"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Creuse profondes entailles sur surface",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 131,
+      "level": 3,
+      "name": "Toboggan",
+      "type": "M",
+      "incantation": "Glisseo",
+      "targets": [
+        "O"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Transforme escalier en toboggan",
+      "duration": "variable h",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 131,
+      "level": 3,
+      "name": "Urticaire",
+      "type": "S",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 35,
+      "fe": null,
+      "effect": "Crises urticaire; dégâts 1d4-2; CHA-2",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 131,
+      "level": 3,
+      "name": "Waddiwasi",
+      "type": "E",
+      "incantation": "Waddiwasi",
+      "targets": [
+        "O"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Projette objet à vitesse de balle; peut endommager ou détruire objet",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 131,
+      "level": 4,
+      "name": "Alarme",
+      "type": "E",
+      "incantation": "Cave Inimicum",
+      "targets": [
+        "X"
+      ],
+      "fc": 55,
+      "fe": null,
+      "effect": "Bulle rayon POU m; protège des ennemis, empêche vue et ouïe depuis extérieur; cesse si sort lancé depuis intérieur",
+      "duration": "POU h",
+      "extreme": "Empêche aussi odorat",
+      "subtype": null
+    },
+    {
+      "page": 131,
+      "level": 4,
+      "name": "Animal en verre",
+      "type": "M",
+      "incantation": "Vera Verto",
+      "targets": [
+        "A"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Métamorphose animal en verre",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 131,
+      "level": 4,
+      "name": "Annuler une invocation",
+      "type": "M",
+      "incantation": "« Nom » evanesco",
+      "targets": [
+        "A",
+        "O",
+        "V"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "Fait disparaître ou restitue forme initiale de cible créée par métamorphose; opposition POU/POU; exclut Animagus",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 131,
+      "level": 4,
+      "name": "Anti-brume dorée",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "X"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "Dissipe immédiatement brume dorée",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 131,
+      "level": 4,
+      "name": "Anti-maléfice de Cerveau-en-gelée",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "Annule Cerveau-en-gelée",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 131,
+      "level": 4,
+      "name": "Anti-maléfice du rire",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 40,
+      "fe": null,
+      "effect": "Annule maléfice du rire",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
     }
   ]
 }
