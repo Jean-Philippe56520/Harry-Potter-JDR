@@ -27,3 +27,13 @@ def prepare_snapshot_npc_resolution(initiative, registry, request, *, sha, read,
                                   completed=completed, cleared_obstacles=cleared_obstacles,
                                   expected_head=head, documents=documents,
                                   old_ledger=ledger, old_operations=operations)
+
+
+def prepare_active_npc_resolution(initiative, request, *, sha, read, now,
+                                  completed, cleared_obstacles):
+    """Read the actor and transaction inputs at the same immutable revision."""
+    from .npc_registry import load_active_registry
+    registry = load_active_registry(sha, read, [initiative.actor_id])
+    return prepare_snapshot_npc_resolution(initiative, registry, request,
+        sha=sha, read=read, now=now, completed=completed,
+        cleared_obstacles=cleared_obstacles)
