@@ -246,3 +246,5 @@ Lot 2 entamé : campaign/spells_reference.json, 27 sorts p.116–117, contrôlé
 CI sorts 51545868697 réussie. Lot 2 : 54 sorts supplémentaires p.118–120, total 81, commit 8ca6913cc74edcfa85664b7b484985d2dd17e3d9, JSON relu. Niveaux 0 et 1 couverts, niveau 2 entamé. Reprendre p.121 (PDF 128). CI à confirmer. Aucune bascule ni modification de campagne.
 
 CI sorts 51546117668 réussie. Lot 2 : 31 sorts supplémentaires p.121–122, total 112, commit b99d9680c804c35c4c575d89a9524fc7b4ed6e2c, JSON relu. Divergences à arbitrer : Colle extrême FOR×4 au lieu de ×3 (plus facile), Brouillard FE 10/20 imprimé et cible non renseignée, Cuisant décrit comme maléfice sans sous-type explicite. Reprendre p.123 (PDF 130). CI à confirmer. Aucune bascule ni modification de campagne.
+
+CI sorts 51546333072 réussie. Lot 2 : 31 sorts supplémentaires p.123–124, total 143, commit e7faef58990bd27632151a73f47eb392aeaa8e2c, JSON relu sans doublon. Libération décrite comme maléfice sans sous-type explicite ; durée Gicle-pus 1d4-1 h conservée ; Entrave action 3 rounds et extrême 4 rounds conservés. Reprendre p.125 (PDF 132). CI à confirmer. Aucune bascule ni modification de campagne.
