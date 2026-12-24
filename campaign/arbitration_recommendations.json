@@ -1,0 +1,168 @@
+{
+  "status": "provisional_non_executable",
+  "source_commit": "27e2062cc70f04ed9dfe5093f605f14419648ede",
+  "source_review": "Référentiels extraits uniquement ; contrôle PDF direct restant.",
+  "groups": [
+    {
+      "id": "G1",
+      "title": "Moyennes de dés",
+      "recommendation": "Recalculer les moyennes à partir des formules explicites, sans modifier les formules.",
+      "ids": [
+        "BEST-003",
+        "BEST-007",
+        "BEST-010",
+        "BEST-014",
+        "BEST-016",
+        "BEST-017",
+        "BEST-022"
+      ]
+    },
+    {
+      "id": "G2",
+      "title": "Résistance",
+      "recommendation": "Privilégier le pourcentage annoncé et recalculer les intervalles D100.",
+      "ids": [
+        "BEST-012",
+        "BEST-013",
+        "BEST-021",
+        "BEST-029"
+      ]
+    },
+    {
+      "id": "G3",
+      "title": "Souffles",
+      "recommendation": "Privilégier la description spécifique de l'effet, après contrôle de la page.",
+      "ids": [
+        "BEST-001",
+        "BEST-002",
+        "BEST-004",
+        "BEST-005"
+      ]
+    },
+    {
+      "id": "G4",
+      "title": "PV spécifiques",
+      "recommendation": "Conserver les PV imprimés comme exceptions explicites sauf erratum confirmé.",
+      "ids": [
+        "BEST-015",
+        "BEST-020",
+        "BEST-026",
+        "BEST-030"
+      ]
+    },
+    {
+      "id": "G5",
+      "title": "Minimum zéro",
+      "recommendation": "Plancher zéro pour les gains et restaurations, sans appliquer aux pénalités explicites.",
+      "ids": [
+        "CLUB-001",
+        "POTION-002"
+      ]
+    },
+    {
+      "id": "G6",
+      "title": "Arrondis XP",
+      "recommendation": "Arrondir à l'entier inférieur en fin de calcul.",
+      "ids": [
+        "TRAIT-003",
+        "XP-001"
+      ]
+    },
+    {
+      "id": "G7",
+      "title": "Lévitation",
+      "recommendation": "Distinguer les deux profils par identifiant et effet.",
+      "ids": [
+        "SORT-019",
+        "DUEL-002"
+      ]
+    },
+    {
+      "id": "G8",
+      "title": "INT Conscience",
+      "recommendation": "Vérifier la définition commune avant de choisir la caractéristique.",
+      "ids": [
+        "FAB-001",
+        "POTION-003"
+      ]
+    }
+  ],
+  "existing": [
+    {
+      "id": "DUEL-004",
+      "recommendation": "Conserver accès officiel troisième année et entraînement préparatoire auparavant."
+    },
+    {
+      "id": "ECOLE-007",
+      "recommendation": "Conserver chronologie active sans réécriture."
+    }
+  ],
+  "individual": [
+    "SORT-001",
+    "SORT-002",
+    "SORT-003",
+    "SORT-004",
+    "SORT-005",
+    "SORT-006",
+    "SORT-007",
+    "SORT-008",
+    "SORT-009",
+    "SORT-010",
+    "SORT-011",
+    "SORT-012",
+    "SORT-013",
+    "SORT-014",
+    "SORT-015",
+    "SORT-016",
+    "SORT-017",
+    "SORT-018",
+    "SORT-020",
+    "SORT-021",
+    "SORT-022",
+    "SORT-023",
+    "SORT-024",
+    "SORT-025",
+    "SORT-026",
+    "SORT-027",
+    "FAB-002",
+    "FAB-003",
+    "ECOLE-001",
+    "ECOLE-002",
+    "ECOLE-003",
+    "ECOLE-004",
+    "ECOLE-005",
+    "ECOLE-006",
+    "DUEL-001",
+    "DUEL-003",
+    "DUEL-005",
+    "SPORT-001",
+    "SPORT-002",
+    "SPORT-003",
+    "CLUB-002",
+    "CLUB-003",
+    "POTION-001",
+    "TRAIT-001",
+    "TRAIT-002",
+    "COMP-001",
+    "COMP-002",
+    "LIVRE-001",
+    "LIVRE-002",
+    "BEST-006",
+    "BEST-008",
+    "BEST-009",
+    "BEST-011",
+    "BEST-018",
+    "BEST-019",
+    "BEST-023",
+    "BEST-024",
+    "BEST-025",
+    "BEST-027",
+    "BEST-028",
+    "BEST-031"
+  ],
+  "counts": {
+    "original": 90,
+    "proposed_questions": 69,
+    "existing": 2
+  }
+}

@@ -510,3 +510,6 @@ Recette REST réelle réussie (CI 51624781070), non-régression 51624780852 réu
 
 ## Lot 6 — préparation des arbitrages
 90 entrées rapprochées en 87 fiches provisoires, trois liens explicites ou thématiques (lévitation, INT Conscience, arrondis XP). Les liens thématiques doivent être confirmés avant décision ; scinder les fiches composites et vérifier les sources. Module engine/arbitration.py : enregistrement explicite non exécutable. Aucun choix enregistré, aucune règle modifiée. Prochain Go : revue des sources et préparation des options par groupes, puis validation interactive.
+
+## Lot 6 — regroupements proposés
+Voir [recommandations](campaign/arbitration_recommendations.json). 90 entrées ramenées à 69 questions provisoires, deux rapprochements de continuité. Aucun arbitrage appliqué ; cas composites conservés individuellement. Vérification PDF directe restante, puis validation interactive. Rev40 inchangée.
