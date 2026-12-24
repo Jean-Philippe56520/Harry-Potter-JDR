@@ -26,7 +26,9 @@
       "reroll": "1d6",
       "bonus": 2,
       "before_spell_roll": true
-    }
+    },
+    "practice_condition": "pratique régulière des duels, fréquence non chiffrée, appartenance au club non exigée explicitement, aucun point de création",
+    "creation_advantage_bonus": 2
   },
   "types": {
     "a": "premier effet non annulé par sauvegarde, tout dégât disqualifiant",
