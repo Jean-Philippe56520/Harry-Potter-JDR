@@ -208,3 +208,17 @@ class TransitionTests(unittest.TestCase):
             (present,{"Serpentard":["Graduate"]},eligible)):
             with self.assertRaises(ValueError):
                 validate_present(counts,names,candidates,records,source=source,documents=docs)
+
+
+    def test_known_prodigy_omission(self):
+        from engine.npc_registry import NPCRegistry
+        from engine.prodigies import verify_known_prodigies
+        registry = NPCRegistry()
+        npc = registry.register("fixture", "Fixture", "C")
+        for key, value in (("prodigy", True), ("school_year", 3), ("house", "Serpentard")):
+            npc.establish(key, value, as_of="1984-09-01", source="fixture")
+        record = {"name":"Fixture", "prodigy":True, "school_year":3, "house":"Serpentard"}
+        self.assertTrue(verify_known_prodigies(registry, {"fixture":record}))
+        for invalid in ({}, {"fixture":{**record,"prodigy":False}}, {"fixture":{**record,"school_year":2}}):
+            with self.assertRaises(ValueError):
+                verify_known_prodigies(registry, invalid)

@@ -192,10 +192,11 @@ def prepare_new_year(*, closure, start, as_of, expected_head, documents, updated
     request = {"closure":closure,"start":start,"allocation":allocation}
     private_result = deepcopy(result)
     if prodigies is not None:
-        from .prodigies import plan_renewal, validate_eligible_registry, validate_present
+        from .prodigies import plan_renewal, validate_eligible_registry, validate_present, verify_known_prodigies
         present, eligible = prodigies["present"], prodigies["eligible"]
         if npc_registry is None or npc_registry.source_sha != expected_head:
             raise ValueError("Active NPC registry from expected HEAD required")
+        verify_known_prodigies(npc_registry, old_operations['annual-transition-'+str(year)]['result'])
         validate_eligible_registry(eligible, npc_registry)
         validate_present(present, prodigies['continuing'], eligible,
             old_operations['annual-transition-'+str(year)]['result'],

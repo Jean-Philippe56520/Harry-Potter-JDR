@@ -111,3 +111,22 @@ def validate_present(present, continuing, eligible, annual_records, *, source, d
     if seen != expected:
         raise ValueError("Continuing prodigy omitted")
     return True
+
+
+def verify_known_prodigies(registry, annual_records):
+    """Reject omitted or contradictory established prodigies, not unknown pupils."""
+    records = {record["name"].casefold(): record for record in annual_records.values()}
+    for identity in registry.public_identities():
+        npc = registry.get(identity["id"])
+        if npc.active.get("prodigy", {}).get("value") is not True:
+            continue
+        if npc.active.get("school_year", {}).get("value") is None:
+            if "school_year" not in npc.active:
+                raise ValueError("Known prodigy school status missing")
+            continue
+        record = records.get(npc.name.casefold(), {})
+        if (record.get("prodigy") is not True
+                or record.get("school_year") != npc.current("school_year")
+                or record.get("house") != npc.current("house")):
+            raise ValueError("Known prodigy missing or inconsistent in annual records")
+    return True
