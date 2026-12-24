@@ -1,0 +1,177 @@
+{
+  "source": "Geek-It v1.12",
+  "status": "partial_not_runtime",
+  "entries": [
+    {
+      "page": 68,
+      "name": "L'armée de Dumbledore, le côté sombre des vétérans",
+      "hours": 20,
+      "bonus": null,
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 68,
+      "name": "Dilemmes de la sorcellerie insolite et leurs solutions",
+      "hours": 10,
+      "bonus": null,
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 68,
+      "name": "Quand les Moldus attaquent",
+      "hours": 25,
+      "bonus": null,
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 68,
+      "name": "Le revers de la cape",
+      "hours": 20,
+      "bonus": null,
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 68,
+      "name": "En vol avec les Canons",
+      "hours": 40,
+      "bonus": "Acrobatie/Quidditch:1; Connaissance Quidditch:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 68,
+      "name": "Le Quidditch à travers les âges",
+      "hours": 50,
+      "bonus": "Acrobatie/Quidditch:1; Connaissance Quidditch:1d4+2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 68,
+      "name": "Les Merveilleux Vagabonds de Wigtown",
+      "hours": 40,
+      "bonus": "Acrobatie/Quidditch:1; Connaissance Quidditch:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 68,
+      "name": "La bible du batteur",
+      "hours": 55,
+      "bonus": "Acrobatie/Quidditch:1d4; Connaissance Quidditch:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 68,
+      "name": "Manuel d'entretien des balais",
+      "hours": 30,
+      "bonus": "Acrobatie/Quidditch:1d4/2; sorts amélioration balais; temps supplémentaire par sort",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 68,
+      "name": "Battre les Cognards - une étude des stratégies de défense dans le jeu de Quidditch",
+      "hours": 60,
+      "bonus": "Acrobatie/Quidditch:1d4+1; Connaissance Quidditch:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 68,
+      "name": "Les principes du ménage magique",
+      "hours": null,
+      "bonus": "Magie domestique; temps par sort",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 68,
+      "name": "Le livre de Merlin",
+      "hours": null,
+      "bonus": "Potions et sortilèges avancés; temps par apprentissage",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 68,
+      "name": "Livre invisible de l'invisibilité",
+      "hours": null,
+      "bonus": "Potions et sorts invisibilité; temps par apprentissage",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 68,
+      "name": "Tant qu'il y a de la magie, il y a de l'espoir",
+      "hours": null,
+      "bonus": "Sorts divers; temps par sort",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 68,
+      "name": "Le livre des sorts",
+      "hours": null,
+      "bonus": "Apprentissage facilité avec autres livres; temps par sort",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 68,
+      "name": "Grammatica",
+      "hours": 50,
+      "bonus": "Arithmancie:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 68,
+      "name": "Numérologie",
+      "hours": 35,
+      "bonus": "Arithmancie:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 68,
+      "name": "Nouvelle théorie de la numérologie",
+      "hours": 60,
+      "bonus": "Arithmancie:1d4+1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 68,
+      "name": "Encyclopédie des champignons vénéneux",
+      "hours": 45,
+      "bonus": "Botanique:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 68,
+      "name": "Guide d'herbologie de Gawshawk",
+      "hours": 45,
+      "bonus": "Botanique:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 68,
+      "name": "Les extraordinaires plantes aquatiques de Winogrand",
+      "hours": 42,
+      "bonus": "Botanique:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    }
+  ],
+  "notes": [
+    "Prix à vérifier visuellement; aucun débit automatique. Temps variable non remplacé par zéro."
+  ]
+}
