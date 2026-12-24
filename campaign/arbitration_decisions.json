@@ -348,21 +348,105 @@
       "evidence": "Explicit player confirmation of questionnaire recommendation",
       "status": "confirmed_not_applied",
       "integration_review": "policy_only_or_requires_specific_evidence"
+    },
+    {
+      "id": "SORT-002",
+      "ids": [
+        "SORT-002"
+      ],
+      "choice": "FOR×3 classique, FOR×4 extrême",
+      "evidence": "Player blanket approval 2026-12-24; Référentiel p121; vérifier le sens du jet de libération, car un seuil supérieur facilite normalement la réussite.",
+      "status": "confirmed_not_applied",
+      "integration_review": "source_verification_required_before_automation"
+    },
+    {
+      "id": "SORT-003",
+      "ids": [
+        "SORT-003"
+      ],
+      "choice": "Conserver FE [10,20] sans choisir une valeur unique",
+      "evidence": "Player blanket approval 2026-12-24; Référentiel p121 et renvoi §12 p144–145; les deux valeurs peuvent avoir des fonctions distinctes.",
+      "status": "confirmed_not_applied",
+      "integration_review": "source_verification_required_before_automation"
+    },
+    {
+      "id": "SORT-022",
+      "ids": [
+        "SORT-022"
+      ],
+      "choice": "2 non létaux classique, 3 létaux extrême; malus 60/70%",
+      "evidence": "Player blanket approval 2026-12-24; Référentiel p134; ne pas convertir en non létal sans preuve.",
+      "status": "confirmed_not_applied",
+      "integration_review": "candidate_rule_requires_tests"
+    },
+    {
+      "id": "SORT-024",
+      "ids": [
+        "SORT-024"
+      ],
+      "choice": "Délai de relance égal à la durée effective du charme, à compter de sa fin",
+      "evidence": "Player blanket approval 2026-12-24; Référentiel p135; choix de conception, non preuve du déclenchement officiel.",
+      "status": "confirmed_not_applied",
+      "integration_review": "candidate_rule_requires_tests"
+    },
+    {
+      "id": "SORT-026",
+      "ids": [
+        "SORT-026"
+      ],
+      "choice": "Type M, FC50, FE inconnue",
+      "evidence": "Player blanket approval 2026-12-24; Référentiel p137 type E mais effet et marge de métamorphose; correction proposée, non certaine.",
+      "status": "confirmed_not_applied",
+      "integration_review": "candidate_rule_requires_tests"
+    },
+    {
+      "id": "TRAIT-001",
+      "ids": [
+        "TRAIT-001"
+      ],
+      "choice": "Coût création 2 points, sans rétroactivité",
+      "evidence": "Player blanket approval 2026-12-24; Référentiel p44; contexte de -1 à vérifier.",
+      "status": "confirmed_not_applied",
+      "integration_review": "source_verification_required_before_automation"
+    },
+    {
+      "id": "BEST-023",
+      "ids": [
+        "BEST-023"
+      ],
+      "choice": "FOR 1d4-1, minimum 0",
+      "evidence": "Player blanket approval 2026-12-24; Bestiaire p108; moyenne 1.5 cohérente avec formule, aucune attaque; vérifier règle générale de minimum.",
+      "status": "confirmed_not_applied",
+      "integration_review": "candidate_rule_requires_tests"
+    },
+    {
+      "id": "BEST-024",
+      "ids": [
+        "BEST-024"
+      ],
+      "choice": "POU 1d4-1, minimum 0, PV 2–3",
+      "evidence": "Player blanket approval 2026-12-24; Bestiaire p108; vérifier gestion POU nul dans moteur et règle générale.",
+      "status": "confirmed_not_applied",
+      "integration_review": "candidate_rule_requires_tests"
+    },
+    {
+      "id": "BEST-028",
+      "ids": [
+        "BEST-028"
+      ],
+      "choice": "Classe 1 inoffensif, classe 4 hostile après attaque",
+      "evidence": "Player blanket approval 2026-12-24; Bestiaire p81 et index p114; interprétation conditionnelle proposée.",
+      "status": "confirmed_not_applied",
+      "integration_review": "candidate_rule_requires_tests"
     }
   ],
-  "deferred": [
-    "SORT-002",
-    "SORT-003",
-    "SORT-022",
-    "SORT-024",
-    "SORT-026",
-    "TRAIT-001",
-    "BEST-023",
-    "BEST-024",
-    "BEST-028"
-  ],
+  "deferred": [],
   "counts": {
-    "confirmed": 33,
-    "deferred": 9
+    "confirmed": 42,
+    "deferred": 0
+  },
+  "delegation": {
+    "date": "2026-12-24",
+    "scope": "Remaining and subsequent rule arbitrations: follow MJ recommendations, preserve source uncertainty and historical continuity; no automatic campaign activation."
   }
 }

@@ -540,3 +540,6 @@ Registre de référence du questionnaire : campaign/arbitration_final.json. 42 q
 
 ### Lot 6 — approfondissement des reports
 Neuf propositions affinées dans campaign/arbitration_deferred_review.json ; trois nécessitent encore vérification source ciblée. Les 33 décisions confirmées et les neuf reports restent inchangés. Aucun changement moteur ou campagne.
+
+### Lot 6 — clôture décisionnelle
+42/42 arbitrages confirmés, aucun report. Le joueur délègue les arbitrages ultérieurs au MJ selon ses recommandations (24/12/2026). Les trois réserves documentaires des propositions affinées restent des garde-fous techniques, pas des questions à resoumettre. Les décisions restent non appliquées jusqu'au raccord testé ; aucune modification rétroactive ni activation de la campagne. Prochaine étape : intégration des décisions et audit lot 7.
