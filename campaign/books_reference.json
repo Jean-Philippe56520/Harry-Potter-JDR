@@ -1438,6 +1438,326 @@
       "bonus": "Survie:1d4; Culture générale moldue (M):1",
       "price": null,
       "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 77,
+      "name": "Manuel de métamorphose à l’usage des débutants",
+      "hours": null,
+      "bonus": "Manuel scolaire Poudlard, années 1–2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 77,
+      "name": "Défense contre les Forces du Mal",
+      "hours": null,
+      "bonus": "Manuel scolaire Poudlard, années 1–5",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 77,
+      "name": "Théories de la magie",
+      "hours": null,
+      "bonus": "Manuel scolaire Poudlard, années 1–7",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 77,
+      "name": "Magie théorique",
+      "hours": null,
+      "bonus": "Manuel scolaire Poudlard, années 1–7",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 77,
+      "name": "Potions magiques",
+      "hours": null,
+      "bonus": "Manuel scolaire Poudlard, années 1–7",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 77,
+      "name": "Mille herbes et champignons magiques",
+      "hours": null,
+      "bonus": "Manuel scolaire Poudlard, années 1–7",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 77,
+      "name": "Vie et habitat des animaux fantastiques",
+      "hours": null,
+      "bonus": "Manuel scolaire Poudlard, années 1–7",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 77,
+      "name": "Le livre des sorts et enchantements Niveau 1 à 7",
+      "hours": null,
+      "bonus": "Manuel scolaire Poudlard, années 1–7",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 77,
+      "name": "Forces obscures : comment s’en protéger ?",
+      "hours": null,
+      "bonus": "Manuel scolaire Poudlard, années 1–7",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 77,
+      "name": "Les runes anciennes simplifiées",
+      "hours": null,
+      "bonus": "Manuel scolaire Poudlard, années 2–7",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 77,
+      "name": "Vie domestique et habitudes sociales des Moldus britanniques",
+      "hours": null,
+      "bonus": "Manuel scolaire Poudlard, années 2–7",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 77,
+      "name": "Traité supérieur de traduction des runes",
+      "hours": null,
+      "bonus": "Manuel scolaire Poudlard, années 2–7",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 77,
+      "name": "Manuel du cours moyen de Métamorphose",
+      "hours": null,
+      "bonus": "Manuel scolaire Poudlard, années 3–5",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 77,
+      "name": "Lever le voile du futur",
+      "hours": null,
+      "bonus": "Manuel scolaire Poudlard, années 3–7",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 77,
+      "name": "Numérologie et grammaire",
+      "hours": null,
+      "bonus": "Manuel scolaire Poudlard, années 3–7",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 77,
+      "name": "Le monstrueux livre des monstres",
+      "hours": null,
+      "bonus": "Manuel scolaire Poudlard, années 3–7",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 77,
+      "name": "Formules extrêmes",
+      "hours": null,
+      "bonus": "Manuel scolaire Poudlard, années 3–7",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 77,
+      "name": "L’essentiel de la Défense contre les Forces du Mal",
+      "hours": null,
+      "bonus": "Manuel scolaire Poudlard, années 3–7",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 77,
+      "name": "Théorie des stratégies de défense magique",
+      "hours": null,
+      "bonus": "Manuel scolaire Poudlard, années 4–7",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 77,
+      "name": "L’oracle des rêves",
+      "hours": null,
+      "bonus": "Manuel scolaire Poudlard, années 5–7",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 77,
+      "name": "Défense contre les Forces du Mal : les bases pour débutants",
+      "hours": null,
+      "bonus": "Manuel scolaire Poudlard, années 5–7",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 78,
+      "name": "Pratique de Défense contre les Forces du Mal",
+      "hours": null,
+      "bonus": "Manuel scolaire Poudlard, années 5–7",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 78,
+      "name": "Syllabaire Lunerousse",
+      "hours": null,
+      "bonus": "Manuel scolaire Poudlard, années 6–7",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 78,
+      "name": "Histoire de la magie",
+      "hours": null,
+      "bonus": "Manuel scolaire Poudlard, années 6–7",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 78,
+      "name": "Manuel avancé de préparation des potions",
+      "hours": null,
+      "bonus": "Manuel scolaire Poudlard, années 6–7",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 78,
+      "name": "Arbres carnivores du monde",
+      "hours": null,
+      "bonus": "Manuel scolaire Poudlard, années 6–7",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 78,
+      "name": "La quintessence : une quête",
+      "hours": null,
+      "bonus": "Manuel scolaire Poudlard, années 6–7",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 78,
+      "name": "Affronter l’ennemi sans visage",
+      "hours": null,
+      "bonus": "Manuel scolaire Poudlard, années 6–7",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 78,
+      "name": "Manuel de métamorphose avancée",
+      "hours": null,
+      "bonus": "Manuel scolaire Poudlard, années 6–7",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 78,
+      "name": "Défense avancée contre les Forces du Mal",
+      "hours": null,
+      "bonus": "Manuel scolaire Poudlard, années 6–7",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 78,
+      "name": "En maraude avec les monstres",
+      "hours": null,
+      "bonus": "Manuel DCFM prescrit en 1992–1993",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 78,
+      "name": "Voyages avec les vampires",
+      "hours": null,
+      "bonus": "Manuel DCFM prescrit en 1992–1993",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 78,
+      "name": "Vadrouilles avec les goules",
+      "hours": null,
+      "bonus": "Manuel DCFM prescrit en 1992–1993",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 78,
+      "name": "Vacances avec les harpies",
+      "hours": null,
+      "bonus": "Manuel DCFM prescrit en 1992–1993",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 78,
+      "name": "Une année avec le Yéti",
+      "hours": null,
+      "bonus": "Manuel DCFM prescrit en 1992–1993",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 78,
+      "name": "Flâneries avec le Spectre de la mort",
+      "hours": null,
+      "bonus": "Manuel DCFM prescrit en 1992–1993",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 78,
+      "name": "Randonnées avec les trolls",
+      "hours": null,
+      "bonus": "Manuel DCFM prescrit en 1992–1993",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 78,
+      "name": "Vitmagic – cours par correspondance pour sorciers débutants",
+      "hours": null,
+      "bonus": "Apprentissage : sorts de bas niveau",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 78,
+      "name": "Soyez expéditifs : Comment survoler vos B.U.S.E",
+      "hours": null,
+      "bonus": "Bonus circonstanciel de 5% aux B.U.S.E",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 78,
+      "name": "A.S.P.I.C : Guide de révision",
+      "hours": null,
+      "bonus": "Bonus circonstanciel de 5% aux A.S.P.I.C",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
     }
   ],
   "notes": [
