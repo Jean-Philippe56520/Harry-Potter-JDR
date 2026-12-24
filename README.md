@@ -466,3 +466,7 @@ Lot 1 : raccord prodiges validé par CI 51582188069 ; exhaustivité du chargemen
 
 ## Lot 2B — contre-vérification terminée (24/12/2026)
 144 entrées tarifaires conformes aux pages imprimées 218–220 (42/48/54), y compris devises, composants et unités ; aucune correction de montant. Manuel local vérifié identique au blob Git 7d546647fbb6663e8a0af536d91e3933d73a1587. Le 13e PDF manquant est non bloquant (décision joueur). Aucun run push trouvé pour le commit de rangement 0fab1baba ; dernière CI observée 51582657117 réussie sur dc44b346. Prochain Go : lot 2C, contrôle ciblé des référentiels, puis 2D–2E. Révision 40 inchangée.
+
+
+## Lot 2C — contrôle structurel ciblé (24/12/2026)
+17 référentiels JSON lus et parsés ; bilan et limites dans [LOT_2C_AUDIT.md](LOT_2C_AUDIT.md). Contrôle structurel terminé, collation exhaustive et raccords sémantiques non attestés. Prochain Go : 2D, consolidation des arbitrages et lacunes, puis 2E. Révision active inchangée.
