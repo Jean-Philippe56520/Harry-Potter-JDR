@@ -23,7 +23,7 @@ def validate_candidate(document, *, source_blob, revision=40):
     return records
 
 
-def verify_candidate_quotes(document, source_text, *, source_blob, revision=40):
+def verify_candidate_quotes(document, source_text, *, source_blob, revision=40, chronicle_text=None):
     """Check structured documentary references without activating candidates."""
     records = validate_candidate(document, source_blob=source_blob, revision=revision)
     for record in records.values():
@@ -31,8 +31,9 @@ def verify_candidate_quotes(document, source_text, *, source_blob, revision=40):
             ref = fact["source"]
             if isinstance(ref, dict):
                 quote = ref.get("quote")
-                if (ref.get("path") != document["source"]["path"]
+                text = {document["source"]["path"]: source_text, "campaign/09_CHRONIQUE_MJ.md": chronicle_text}.get(ref.get("path"))
+                if (not isinstance(text, str)
                         or not isinstance(quote, str) or not quote.strip()
-                        or quote not in source_text):
+                        or quote not in text):
                     raise ValueError("Unverified candidate fact")
     return records
