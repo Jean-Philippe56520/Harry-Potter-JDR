@@ -118,3 +118,5 @@ Recette confidentielle : CI 51486072993 réussie (bd2132c, résolution, 1,93 s),
 Recette fougue apprentissage : CI 51486706519 réussie sur a6f86ac, sauvegarde 0e7e4a9, réserve fictive 1/5 vers 0/5, registre des jets inchangé, sortie publique null, 2,07 s. Rejeu 3219e12 déclenché pour vérifier le refus de double application. Restent contrôle CI, raccord fougue hors apprentissage, audit et validation finale. Aucune bascule.
 
 Double application fougue apprentissage : CI 51486802200 en échec attendu (Missing, mismatched or applied learning operation), branche identique à 3219e12, aucun commit ni nouveau jet. Prochaine étape : raccord fougue hors apprentissage. Aucune bascule.
+
+Passerelle fougue ordinaire publique : engine/campaign_fougue.py (a0931b8), CI générale 51487789291 réussie. Tests ciblés ajoutés (d8c2238), relecture vérifiée, CI ciblée à confirmer. Restent raccord runtime, initiative, recette distante et audit final. Aucune bascule.
