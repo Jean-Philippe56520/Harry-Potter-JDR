@@ -812,7 +812,8 @@
         "P"
       ],
       "name": "Potion à priser",
-      "malus": -30
+      "malus": -30,
+      "effect": "Magie et autres activités -20%, reniflements, 1d4 h"
     },
     {
       "page": 88,
@@ -823,7 +824,8 @@
         "P"
       ],
       "name": "Potion d’ataraxie",
-      "malus": -30
+      "malus": -30,
+      "effect": "Sommeil sans rêves, moins réparateur; abus prolongé risque de coma"
     },
     {
       "page": 88,
@@ -834,7 +836,8 @@
         "P"
       ],
       "name": "Potion de l’œil-vif",
-      "malus": -30
+      "malus": -30,
+      "effect": "Réveil immédiat, insomnie 2d6+6 h"
     },
     {
       "page": 88,
@@ -844,7 +847,8 @@
         "P"
       ],
       "name": "Potion de restauration n°1",
-      "malus": -30
+      "malus": -30,
+      "effect": "Restaure 1d4-2 PV non létaux"
     },
     {
       "page": 88,
@@ -855,7 +859,8 @@
         "P"
       ],
       "name": "Potion de vieillissement",
-      "malus": -30
+      "malus": -30,
+      "effect": "Vieillissement de quelques mois à quelques années selon quantité"
     },
     {
       "page": 88,
@@ -866,7 +871,8 @@
         "P"
       ],
       "name": "Potion fortifiante",
-      "malus": -30
+      "malus": -30,
+      "effect": "PV +1 et 1d4 PV temporaires perdus à raison de 1/h, consommés avant PV ordinaires"
     },
     {
       "page": 88,
@@ -877,7 +883,8 @@
         "P"
       ],
       "name": "Potion n°7",
-      "malus": -30
+      "malus": -30,
+      "effect": "1d4-1 dégâts non létaux, paralysie après 1 min pendant 1d4 h, VIR 11; erreur potentiellement mortelle"
     },
     {
       "page": 88,
@@ -890,7 +897,8 @@
         "V"
       ],
       "name": "Ratatinage",
-      "malus": -30
+      "malus": -30,
+      "effect": "Objet TAI divisée par 2; vivant rajeuni; 1d6+2 h; erreur donne poison de vieillissement"
     },
     {
       "page": 88,
@@ -901,7 +909,8 @@
         "P"
       ],
       "name": "Régénération sanguine",
-      "malus": -30
+      "malus": -30,
+      "effect": "Restaure le sang"
     },
     {
       "page": 88,
@@ -912,7 +921,8 @@
         "P"
       ],
       "name": "Somnifère",
-      "malus": -30
+      "malus": -30,
+      "effect": "Sommeil 2d6+3 h, incubation 1d6 min, VIR 13"
     },
     {
       "page": 88,
@@ -922,7 +932,8 @@
         "A"
       ],
       "name": "Somnifère pour Croup",
-      "malus": -30
+      "malus": -30,
+      "effect": "Sommeil Croup 2d6+3 h, VIR 14; interdit Fléreur et Botruc"
     },
     {
       "page": 88,
@@ -932,7 +943,8 @@
         "X"
       ],
       "name": "Vérification",
-      "malus": -30
+      "malus": -30,
+      "effect": "Contrôle par changement de couleur des effets attendus d’une potion"
     },
     {
       "page": 88,
@@ -942,7 +954,8 @@
         "O"
       ],
       "name": "Verni protecteur",
-      "malus": -30
+      "malus": -30,
+      "effect": "Protège les runes du balai contre intempéries"
     },
     {
       "page": 89,
@@ -953,7 +966,8 @@
         "P"
       ],
       "name": "Aiguise méninges",
-      "malus": -40
+      "malus": -40,
+      "effect": "Réflexion et méditation +10%, 1d6+1 h; contre Confusion"
     },
     {
       "page": 89,
@@ -964,7 +978,8 @@
         "P"
       ],
       "name": "Antidote aux philtres d’amour",
-      "malus": -40
+      "malus": -40,
+      "effect": "Annule immédiatement philtre d’amour"
     },
     {
       "page": 89,
@@ -975,7 +990,8 @@
         "P"
       ],
       "name": "Antidote aux poisons rares",
-      "malus": -40
+      "malus": -40,
+      "effect": "Annule poisons VIR jusqu’à 15, réduit VIR inconnue de 6"
     },
     {
       "page": 89,
@@ -986,7 +1002,8 @@
         "P"
       ],
       "name": "Crache-Flammes",
-      "malus": -40
+      "malus": -40,
+      "effect": "Souffle de feu 1d6+1 dégâts, portée 3 m, 1d4+1 h"
     },
     {
       "page": 89,
@@ -997,7 +1014,8 @@
         "P"
       ],
       "name": "Élixir malveillant",
-      "malus": -40
+      "malus": -40,
+      "effect": "Malveillance 1d6+2 h, incubation 2d4+2 min, VIR 15"
     },
     {
       "page": 89,
@@ -1007,7 +1025,8 @@
         "P"
       ],
       "name": "Encre magique",
-      "malus": -40
+      "malus": -40,
+      "effect": "Contrats magiques, conséquences de rupture définies au contrat"
     },
     {
       "page": 89,
@@ -1017,7 +1036,8 @@
         "O"
       ],
       "name": "Énergie magique",
-      "malus": -40
+      "malus": -40,
+      "effect": "Énergie temporaire ou autonome pour objet"
     },
     {
       "page": 89,
@@ -1028,7 +1048,8 @@
         "P"
       ],
       "name": "Gaz étrangleur",
-      "malus": -40
+      "malus": -40,
+      "effect": "Asphyxie remplacée par coma si sauvegarde échouée; gaz 2d4+2 rounds, rayon initial 3 m +1,5 m/round max 12 m; coma 1d6+1 h"
     },
     {
       "page": 89,
@@ -1039,7 +1060,8 @@
         "P"
       ],
       "name": "Occulus",
-      "malus": -40
+      "malus": -40,
+      "effect": "Vue PERx6 pendant 1d6+1 h; contre Conjonctivite"
     },
     {
       "page": 89,
@@ -1050,7 +1072,8 @@
         "P"
       ],
       "name": "Philtre d’amour avancé",
-      "malus": -40
+      "malus": -40,
+      "effect": "Amour fictif première personne vue, 1d6+2 h, VIR 10"
     },
     {
       "page": 89,
@@ -1060,7 +1083,8 @@
         "P"
       ],
       "name": "Polynectar",
-      "malus": -40
+      "malus": -40,
+      "effect": "Apparence humaine empruntée 1d6+2 h, élément corporel requis; décès avant expiration conserve apparence; inadapté aux animaux"
     },
     {
       "page": 89,
@@ -1070,7 +1094,8 @@
         "P"
       ],
       "name": "Potion contre la toux",
-      "malus": -40
+      "malus": -40,
+      "effect": "Soigne toux; erreur quintes incontrôlables"
     },
     {
       "page": 90,
@@ -1080,7 +1105,8 @@
         "P"
       ],
       "name": "Potion d’atténuation",
-      "malus": -40
+      "malus": -40,
+      "effect": "Restaure 1d4-1 PV, atténue choc et désorientation; plusieurs doses possibles"
     },
     {
       "page": 90,
@@ -1091,7 +1117,8 @@
         "P"
       ],
       "name": "Potion d’hilarité",
-      "malus": -40
+      "malus": -40,
+      "effect": "Actions -50%, hystérie, phobies, 4d6 h; erreur peut causer mélancolie"
     },
     {
       "page": 90,
@@ -1102,7 +1129,8 @@
         "P"
       ],
       "name": "Poison de mélancolie",
-      "malus": -40
+      "malus": -40,
+      "effect": "POUx1 pour agir, sinon inaction; mélancolie 4d6 h, incubation 1 h, VIR 15"
     },
     {
       "page": 90,
@@ -1112,7 +1140,8 @@
         "P"
       ],
       "name": "Potion de restauration n°2",
-      "malus": -40
+      "malus": -40,
+      "effect": "Restaure 1d4 PV non létaux"
     },
     {
       "page": 90,
@@ -1122,7 +1151,8 @@
         "P"
       ],
       "name": "Potion Exstimulo",
-      "malus": -40
+      "malus": -40,
+      "effect": "Effets et durée des sorts +25%, 2d4+10 min, fatigue 1 h ensuite"
     },
     {
       "page": 90,
@@ -1133,7 +1163,8 @@
         "P"
       ],
       "name": "Potion laxative",
-      "malus": -40
+      "malus": -40,
+      "effect": "Évacuation intestinale après 2d4+2 min, VIR 12"
     },
     {
       "page": 90,
@@ -1144,7 +1175,8 @@
         "P"
       ],
       "name": "Potion n°86",
-      "malus": -40
+      "malus": -40,
+      "effect": "1d4-2 dégâts non létaux, convulsions, actions -50%; incubation 1 min; durée 2d6+3 min / 1d6+1 h, VIR 12"
     },
     {
       "page": 90,
@@ -1155,7 +1187,8 @@
         "P"
       ],
       "name": "Remède à la Dragoncelle",
-      "malus": -40
+      "malus": -40,
+      "effect": "Élimine Dragoncelle"
     },
     {
       "page": 90,
@@ -1165,7 +1198,8 @@
         "P"
       ],
       "name": "Sommeil sans rêve",
-      "malus": -40
+      "malus": -40,
+      "effect": "Sommeil immédiat sans rêves 3d6+6 h"
     },
     {
       "page": 90,
@@ -1176,7 +1210,8 @@
         "P"
       ],
       "name": "Traitement des morsures de chiens fous",
-      "malus": -40
+      "malus": -40,
+      "effect": "Soigne morsures canines, prévient infections et maladies; possibilité de prévenir lycanthropie si prise précoce"
     },
     {
       "page": 90,
@@ -1188,7 +1223,8 @@
         "V"
       ],
       "name": "Transfert",
-      "malus": -40
+      "malus": -40,
+      "effect": "Transfère effets dupliqués vers animal, objet ou plante; permanence avec énergie et combinaison; vivant effets imprévisibles"
     },
     {
       "page": 91,
