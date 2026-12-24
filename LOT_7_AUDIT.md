@@ -1,0 +1,12 @@
+# Lot 7 — audit de préparation
+
+Base auditée : 309fb3cb73f4a2b890f3fa86321de926b7b7abf2. CI 51629634842 réussie. Recette REST isolée lot 5 : 51624781070 réussie (173 s), non-régression 51624780852 réussie.
+
+- Documents 05/06/09 comparés au commit add3762 : identiques.
+- Registre : 57 identités indexées, non exhaustif de tous les PNJ ; compléter les profils selon les enjeux, sans inventer de faits historiques.
+- Arbitrages : 42 décisions, 0 reports ; politiques conditionnelles à interpréter et sources à vérifier.
+- Défaut bloquant : les instructions projet actuelles routent encore vers la Bibliothèque et non GitHub. Préparer remplacement.
+- Défaut bloquant : le connecteur GitHub seul ne lance pas directement Python. La recette REST ne démontre pas l'appel GPT interactif. Tester un chemin d'exécution réellement accessible et la sauvegarde/relecture avant activation.
+- Les tests ne prouvent pas la collation exhaustive des PDF ni une session narrative complète. Ne pas fusionner recette-lot5.
+
+Statut : audit initial réalisé, activation NON autorisée. Prochain travail : recette du déclenchement GPT et instructions projet révisées ; validation explicite du joueur après contrôle.
