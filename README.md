@@ -428,3 +428,5 @@ Ordre de reprise prioritaire (remplace les anciens points de reprise, sans effac
 Dernières CI consultées : 51576912715, 51576883090, 51576649885, toutes réussies. Les audits documentaires ultérieurs ne déclenchent pas la CI. Aucun raccord prodiges supplémentaire encore implémenté. Chaque lot doit produire un résultat vérifiable, commits et tests lorsque du code change. Aucun changement de fiction ni activation rev40. Pas de suringénierie : GPT arbitre et raconte, Python calcule et persiste.
 
 Lot 1 : planificateur privé de renouvellement futur ajouté, jets identifiés et rejouables sans nouveau tirage, capacité des cohortes explicites, historique 1983 bloqué. Tests synthétiques ajoutés. Reste raccord à prepare_new_year et validation des candidats contre registre, puis CI et recette. Rev40 inchangée.
+
+Lot 1 (suite) : raccord prepare_new_year au planificateur privé (0b5df57), test transactionnel et anti-rejeu ajouté (2ae6958). Écritures relues. Validation CI à confirmer ; reste contrôle des candidats contre le registre et confidentialité des sorties runtime. Rev40 inchangée.
