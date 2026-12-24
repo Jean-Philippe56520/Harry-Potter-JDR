@@ -6497,7 +6497,8 @@
         "rudimentary_language": true,
         "smell_detection_easier": 1,
         "trample_damage": "2d6+1",
-        "swimming_bonus": 10
+        "swimming_bonus": 10,
+        "patient_ambush": true
       }
     },
     {
@@ -6788,7 +6789,13 @@
         "venom_incubation_rounds": 3,
         "venom_damage_hour": "1d4",
         "venom_virulence": "14-20",
-        "source_note": "PV imprimés 34–35 malgré CON/TAI."
+        "source_note": "PV imprimés 34–35 malgré CON/TAI.",
+        "venom_requires_bite_damage": true,
+        "venom_secondary_effects": [
+          "fièvre",
+          "douleurs",
+          "inflammation"
+        ]
       }
     },
     {
@@ -6851,7 +6858,8 @@
         "memory_modification": true,
         "spell_failure_percent": 25,
         "spell_effect_multiplier": 0.5,
-        "permanent_spell_duration": "minutes"
+        "permanent_spell_duration": "minutes",
+        "human_intelligence": true
       }
     },
     {
@@ -6958,7 +6966,7 @@
         "spell_failure_printed_range": "025–000",
         "permanent_spell_duration": "minutes",
         "toy_weakness": true,
-        "source_note": "Moyennes FOR/PER/DEX divergentes; intervalle résistance 025–000."
+        "source_note": "Moyennes FOR/PER/DEX divergentes ; résistance 75% annoncée, intervalle 025–000 (76 résultats)."
       }
     }
   ]
