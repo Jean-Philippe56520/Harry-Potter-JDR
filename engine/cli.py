@@ -8,6 +8,13 @@ from .magic import threshold
 
 def execute(request, ledger):
     action=request["action"]
+    if action=="plan_window":
+        from .timeline import Event, campaign_window
+        plan = campaign_window(request["state"], request["start"], request["end"],
+                               confirmed_events=[Event(**event) for event in request.get("events", [])],
+                               calendar=request.get("calendar"))
+        return {**plan, "planned":[asdict(event) for event in plan["planned"]],
+                "stop":asdict(plan["stop"]) if plan["stop"] else None}
     if action=="roll":
         entry=ledger.resolve(request["id"],request.get("sides",100),secret=request.get("secret",False))
         return asdict(entry)
