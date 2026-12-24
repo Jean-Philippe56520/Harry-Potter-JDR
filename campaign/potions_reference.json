@@ -1489,7 +1489,14 @@
       ],
       "name": "Aiguise méninges",
       "malus": -40,
-      "effect": "Réflexion et méditation +10%, 1d6+1 h; contre Confusion"
+      "effect": "Réflexion et méditation +10%, 1d6+1 h; contre Confusion",
+      "ingredients_printed": [
+        "Bile de tatou",
+        "Gingembre",
+        "Œil de scarabée",
+        "Rate de triton",
+        "Thorax de scarabée"
+      ]
     },
     {
       "page": 89,
@@ -1501,7 +1508,12 @@
       ],
       "name": "Antidote aux philtres d’amour",
       "malus": -40,
-      "effect": "Annule immédiatement philtre d’amour"
+      "effect": "Annule immédiatement philtre d’amour",
+      "ingredients_printed": [
+        "Écorce de wiggentree",
+        "Extrait de Ravegourde",
+        "Huile de ricin"
+      ]
     },
     {
       "page": 89,
@@ -1513,7 +1525,13 @@
       ],
       "name": "Antidote aux poisons rares",
       "malus": -40,
-      "effect": "Annule poisons VIR jusqu’à 15, réduit VIR inconnue de 6"
+      "effect": "Annule poisons VIR jusqu’à 15, réduit VIR inconnue de 6",
+      "ingredients_printed": [
+        "Carapaces de Ciseburine",
+        "Corne de Grapcorne",
+        "Dars de Billywig",
+        "Graines de feu"
+      ]
     },
     {
       "page": 89,
@@ -1525,7 +1543,14 @@
       ],
       "name": "Crache-Flammes",
       "malus": -40,
-      "effect": "Souffle de feu 1d6+1 dégâts, portée 3 m, 1d4+1 h"
+      "effect": "Souffle de feu 1d6+1 dégâts, portée 3 m, 1d4+1 h",
+      "ingredients_printed": [
+        "Brins de valériane",
+        "Corne de dragon",
+        "Graine de feu",
+        "Lavande",
+        "Menthe"
+      ]
     },
     {
       "page": 89,
@@ -1537,7 +1562,14 @@
       ],
       "name": "Élixir malveillant",
       "malus": -40,
-      "effect": "Malveillance 1d6+2 h, incubation 2d4+2 min, VIR 15"
+      "effect": "Malveillance 1d6+2 h, incubation 2d4+2 min, VIR 15",
+      "ingredients_printed": [
+        "Aconit",
+        "Armotentia",
+        "Chiendent étoilé",
+        "Goudron",
+        "Huile de ricin"
+      ]
     },
     {
       "page": 89,
@@ -1548,7 +1580,16 @@
       ],
       "name": "Encre magique",
       "malus": -40,
-      "effect": "Contrats magiques, conséquences de rupture définies au contrat"
+      "effect": "Contrats magiques, conséquences de rupture définies au contrat",
+      "ingredients_printed": [
+        "Acanthe",
+        "Chrysope",
+        "Chèvrefeuille",
+        "Écaille de dragon",
+        "Plume de phénix",
+        "Sang de dragon",
+        "Spécial : Sang des deux contractants"
+      ]
     },
     {
       "page": 89,
@@ -1559,7 +1600,17 @@
       ],
       "name": "Énergie magique",
       "malus": -40,
-      "effect": "Énergie temporaire ou autonome pour objet"
+      "effect": "Énergie temporaire ou autonome pour objet",
+      "ingredients_printed": [
+        "Algues séchées",
+        "Baie explosive",
+        "Charbon",
+        "Chou puant",
+        "Limace de feu",
+        "Luciole",
+        "Sang de salamandre",
+        "Poudre de pieuvre"
+      ]
     },
     {
       "page": 89,
@@ -1571,7 +1622,14 @@
       ],
       "name": "Gaz étrangleur",
       "malus": -40,
-      "effect": "Asphyxie remplacée par coma si sauvegarde échouée; gaz 2d4+2 rounds, rayon initial 3 m +1,5 m/round max 12 m; coma 1d6+1 h"
+      "effect": "Asphyxie remplacée par coma si sauvegarde échouée; gaz 2d4+2 rounds, rayon initial 3 m +1,5 m/round max 12 m; coma 1d6+1 h",
+      "ingredients_printed": [
+        "Feuille de Tentacula vénéneuse",
+        "Fèves sopophoriques",
+        "Filet du diable",
+        "Racine de valériane",
+        "Tentacule de strangulot"
+      ]
     },
     {
       "page": 89,
@@ -1583,7 +1641,14 @@
       ],
       "name": "Occulus",
       "malus": -40,
-      "effect": "Vue PERx6 pendant 1d6+1 h; contre Conjonctivite"
+      "effect": "Vue PERx6 pendant 1d6+1 h; contre Conjonctivite",
+      "ingredients_printed": [
+        "Corne de licorne",
+        "Eau de source",
+        "Infusion d'armoise",
+        "Infusion d’absinthe",
+        "Mandragore cuite liquéfiée"
+      ]
     },
     {
       "page": 89,
@@ -1595,7 +1660,15 @@
       ],
       "name": "Philtre d’amour avancé",
       "malus": -40,
-      "effect": "Amour fictif première personne vue, 1d6+2 h, VIR 10"
+      "effect": "Amour fictif première personne vue, 1d6+2 h, VIR 10",
+      "ingredients_printed": [
+        "Épine de rose",
+        "Menthe poivrée",
+        "Œuf de Serpencendre",
+        "Pétale de rose",
+        "Poudre de pierre de lune",
+        "Poussière de perle"
+      ]
     },
     {
       "page": 89,
@@ -1606,7 +1679,16 @@
       ],
       "name": "Polynectar",
       "malus": -40,
-      "effect": "Apparence humaine empruntée 1d6+2 h, élément corporel requis; décès avant expiration conserve apparence; inadapté aux animaux"
+      "effect": "Apparence humaine empruntée 1d6+2 h, élément corporel requis; décès avant expiration conserve apparence; inadapté aux animaux",
+      "ingredients_printed": [
+        "Chrysopes",
+        "Corne de bicorne",
+        "Peau de serpent d'arbre du Cap",
+        "Polygonum",
+        "Sangsues",
+        "Sisymbre",
+        "Spécial : Élément du corps de la personne dont on souhaite prendre l'apparence"
+      ]
     },
     {
       "page": 89,
@@ -1617,7 +1699,15 @@
       ],
       "name": "Potion contre la toux",
       "malus": -40,
-      "effect": "Soigne toux; erreur quintes incontrôlables"
+      "effect": "Soigne toux; erreur quintes incontrôlables",
+      "ingredients_printed": [
+        "Corne de Licorne",
+        "Mauve douce",
+        "Menthe",
+        "Miel",
+        "Racine de Mandragore",
+        "Teinture de Thym"
+      ]
     },
     {
       "page": 90,
@@ -1628,7 +1718,13 @@
       ],
       "name": "Potion d’atténuation",
       "malus": -40,
-      "effect": "Restaure 1d4-1 PV, atténue choc et désorientation; plusieurs doses possibles"
+      "effect": "Restaure 1d4-1 PV, atténue choc et désorientation; plusieurs doses possibles",
+      "ingredients_printed": [
+        "Armoise",
+        "Dictame",
+        "Foie de dragon",
+        "Pus de Bubobulb"
+      ]
     },
     {
       "page": 90,
@@ -1640,7 +1736,16 @@
       ],
       "name": "Potion d’hilarité",
       "malus": -40,
-      "effect": "Actions -50%, hystérie, phobies, 4d6 h; erreur peut causer mélancolie"
+      "effect": "Actions -50%, hystérie, phobies, 4d6 h; erreur peut causer mélancolie",
+      "ingredients_printed": [
+        "Ailes de Billywig",
+        "Eau de source",
+        "Feuille d’Alihotsy",
+        "Piquant de noueux",
+        "Poils de Boursouf",
+        "Poudre de raifort",
+        "Spécial : des rires"
+      ]
     },
     {
       "page": 90,
@@ -1652,7 +1757,15 @@
       ],
       "name": "Poison de mélancolie",
       "malus": -40,
-      "effect": "POUx1 pour agir, sinon inaction; mélancolie 4d6 h, incubation 1 h, VIR 15"
+      "effect": "POUx1 pour agir, sinon inaction; mélancolie 4d6 h, incubation 1 h, VIR 15",
+      "ingredients_printed": [
+        "Ailes de Billywig",
+        "Eau de source",
+        "Feuille d’Alihotsy",
+        "Piquant de noueux",
+        "Poils de Boursouf",
+        "Poudre de raifort"
+      ]
     },
     {
       "page": 90,
@@ -1663,7 +1776,13 @@
       ],
       "name": "Potion de restauration n°2",
       "malus": -40,
-      "effect": "Restaure 1d4 PV non létaux"
+      "effect": "Restaure 1d4 PV non létaux",
+      "ingredients_printed": [
+        "Bourgeon de châtaigner",
+        "Bourgeon de sorbier",
+        "Saule blanc",
+        "Sang de salamandre"
+      ]
     },
     {
       "page": 90,
@@ -1674,7 +1793,13 @@
       ],
       "name": "Potion Exstimulo",
       "malus": -40,
-      "effect": "Effets et durée des sorts +25%, 2d4+10 min, fatigue 1 h ensuite"
+      "effect": "Effets et durée des sorts +25%, 2d4+10 min, fatigue 1 h ensuite",
+      "ingredients_printed": [
+        "Crin de Licorne, Gronian ou d’Abraxan",
+        "Lewisie",
+        "Galantus nivalis",
+        "Sang de Re’em"
+      ]
     },
     {
       "page": 90,
@@ -1686,7 +1811,12 @@
       ],
       "name": "Potion laxative",
       "malus": -40,
-      "effect": "Évacuation intestinale après 2d4+2 min, VIR 12"
+      "effect": "Évacuation intestinale après 2d4+2 min, VIR 12",
+      "ingredients_printed": [
+        "Aigremoine",
+        "Cendres de noyer cendré",
+        "Mauve douce"
+      ]
     },
     {
       "page": 90,
@@ -1698,7 +1828,11 @@
       ],
       "name": "Potion n°86",
       "malus": -40,
-      "effect": "1d4-2 dégâts non létaux, convulsions, actions -50%; incubation 1 min; durée 2d6+3 min / 1d6+1 h, VIR 12"
+      "effect": "1d4-2 dégâts non létaux, convulsions, actions -50%; incubation 1 min; durée 2d6+3 min / 1d6+1 h, VIR 12",
+      "ingredients_printed": [
+        "Ellébore",
+        "Pierre de lune"
+      ]
     },
     {
       "page": 90,
@@ -1710,7 +1844,13 @@
       ],
       "name": "Remède à la Dragoncelle",
       "malus": -40,
-      "effect": "Élimine Dragoncelle"
+      "effect": "Élimine Dragoncelle",
+      "ingredients_printed": [
+        "Corne de licorne",
+        "Cristal de roche en poudre",
+        "Sang de dragon",
+        "Verrues de crapaud violet géant"
+      ]
     },
     {
       "page": 90,
@@ -1721,7 +1861,15 @@
       ],
       "name": "Sommeil sans rêve",
       "malus": -40,
-      "effect": "Sommeil immédiat sans rêves 3d6+6 h"
+      "effect": "Sommeil immédiat sans rêves 3d6+6 h",
+      "ingredients_printed": [
+        "Coprin narcotique",
+        "Brin de valériane",
+        "Eau du fleuve Léthé",
+        "Lotos",
+        "Racine de Rêve",
+        "Racine de valériane"
+      ]
     },
     {
       "page": 90,
@@ -1733,7 +1881,25 @@
       ],
       "name": "Traitement des morsures de chiens fous",
       "malus": -40,
-      "effect": "Soigne morsures canines, prévient infections et maladies; possibilité de prévenir lycanthropie si prise précoce"
+      "effect": "Soigne morsures canines, prévient infections et maladies; possibilité de prévenir lycanthropie si prise précoce",
+      "ingredients_printed": [
+        "Agripaume",
+        "Bétoine",
+        "Centaurée",
+        "Distillat de camphre",
+        "Essence de myrrhe",
+        "Essence de Rue",
+        "Fougère",
+        "Mélisse",
+        "Menthe",
+        "Millepertuis",
+        "Plantain",
+        "Poudre de chair de vipère",
+        "Sauge",
+        "verveine",
+        "Vin blanc",
+        "White spirit"
+      ]
     },
     {
       "page": 90,
@@ -1746,7 +1912,16 @@
       ],
       "name": "Transfert",
       "malus": -40,
-      "effect": "Transfère effets dupliqués vers animal, objet ou plante; permanence avec énergie et combinaison; vivant effets imprévisibles"
+      "effect": "Transfère effets dupliqués vers animal, objet ou plante; permanence avec énergie et combinaison; vivant effets imprévisibles",
+      "ingredients_printed": [
+        "Cire",
+        "Carapace de Cisburine",
+        "Huile de Neem",
+        "Huile de ricin",
+        "Huile de rose",
+        "Résine",
+        "Sang de salamandre"
+      ]
     },
     {
       "page": 91,
@@ -1758,7 +1933,15 @@
       ],
       "name": "Amortentia",
       "malus": -50,
-      "effect": "Attirance obsessionnelle simulant l'amour; incubation 1 h, VIR 15, durée 1 jour"
+      "effect": "Attirance obsessionnelle simulant l'amour; incubation 1 h, VIR 15, durée 1 jour",
+      "ingredients_printed": [
+        "Épine de rose",
+        "Menthe poivrée",
+        "Œuf de Serpencendre",
+        "Pétale de rose",
+        "Poudre de pierre de lune",
+        "Poussière de perle"
+      ]
     },
     {
       "page": 91,
@@ -1770,7 +1953,12 @@
       ],
       "name": "Babillage",
       "malus": -30,
-      "effect": "Parole incompréhensible, compétences de parole -50%, 1d4 h"
+      "effect": "Parole incompréhensible, compétences de parole -50%, 1d4 h",
+      "ingredients_printed": [
+        "Aconit",
+        "Brin de valériane",
+        "Dictame"
+      ]
     },
     {
       "page": 91,
@@ -1782,7 +1970,10 @@
       ],
       "name": "Baume des pâquerettes",
       "malus": -50,
-      "effect": "Double récupération de PV au repos, réduit douleur, application quotidienne"
+      "effect": "Double récupération de PV au repos, réduit douleur, application quotidienne",
+      "ingredients_printed": [
+        "Pâquerette"
+      ]
     },
     {
       "page": 91,
@@ -1794,7 +1985,10 @@
       ],
       "name": "Breuvage de champignons mortels",
       "malus": -50,
-      "effect": "Perte 1 PV/h et 1d4-2 CON; incubation 1d6 min, VIR 18, durée 2d4+2 h / permanente"
+      "effect": "Perte 1 PV/h et 1d4-2 CON; incubation 1d6 min, VIR 18, durée 2d4+2 h / permanente",
+      "ingredients_printed": [
+        "Calice de la mort"
+      ]
     },
     {
       "page": 91,
@@ -1805,7 +1999,15 @@
       ],
       "name": "Combinaison",
       "malus": -60,
-      "effect": "Combine effets de sorts et potions; effets aléatoires secondaires possibles"
+      "effect": "Combine effets de sorts et potions; effets aléatoires secondaires possibles",
+      "ingredients_printed": [
+        "Acanthe",
+        "Chèvrefeuille",
+        "Crin de cheval",
+        "Goudron",
+        "Résine",
+        "Tourbillon rouge"
+      ]
     },
     {
       "page": 91,
@@ -1816,7 +2018,16 @@
       ],
       "name": "Conscience",
       "malus": -50,
-      "effect": "Stocke souvenir de Pensine ou esprit extrait pour donner conscience à un objet, INT 1d6"
+      "effect": "Stocke souvenir de Pensine ou esprit extrait pour donner conscience à un objet, INT 1d6",
+      "ingredients_printed": [
+        "Brin de valériane",
+        "Cervelle de crapaud",
+        "Coprin narcotique",
+        "Fèves sopophoriques",
+        "Eau de fleuve Lethé",
+        "Racine de rêve",
+        "Rosée de lune"
+      ]
     },
     {
       "page": 91,
@@ -1828,7 +2039,13 @@
       ],
       "name": "Décoction hoqueteuse",
       "malus": -50,
-      "effect": "Endurance -30%, magie -10%, fatigue ensuite; incubation 1d6 rounds, durée 1d6+1 h"
+      "effect": "Endurance -30%, magie -10%, fatigue ensuite; incubation 1d6 rounds, durée 1d6+1 h",
+      "ingredients_printed": [
+        "Bulbe sauteur",
+        "Champignon vénéneux sauteur",
+        "Jus d’araignée sauteuse",
+        "Mélisse"
+      ]
     },
     {
       "page": 91,
@@ -1840,7 +2057,13 @@
       ],
       "name": "Elixir cérébral de Baruffio",
       "malus": -50,
-      "effect": "Réflexion et méditation +25%, besoin de sommeil réduit, 2d6+6 h"
+      "effect": "Réflexion et méditation +25%, besoin de sommeil réduit, 2d6+6 h",
+      "ingredients_printed": [
+        "Champignon vénéneux sauteur",
+        "Cervelle de crapaud (ou de grenouille)",
+        "Œuf de runespoor",
+        "Griffe de dragon"
+      ]
     },
     {
       "page": 91,
@@ -1852,7 +2075,14 @@
       ],
       "name": "Elixir d’Euphorie",
       "malus": -50,
-      "effect": "Empêche émotions négatives, 1d6+1 h"
+      "effect": "Empêche émotions négatives, 1d6+1 h",
+      "ingredients_printed": [
+        "Épines de porc-épic",
+        "Fèves sopophoriques",
+        "Figue de figuier d’Abyssinie",
+        "Infusion d’armoise (ou d’absinthe)",
+        "Menthe (ou menthe poivrée)"
+      ]
     },
     {
       "page": 91,
@@ -1865,7 +2095,10 @@
       ],
       "name": "Essence de dictame",
       "malus": -50,
-      "effect": "Restaure 2d4+1 PV, soigne désartibulation; surdose potentiellement mortelle ou incapacitante"
+      "effect": "Restaure 2d4+1 PV, soigne désartibulation; surdose potentiellement mortelle ou incapacitante",
+      "ingredients_printed": [
+        "Dictame"
+      ]
     },
     {
       "page": 91,
@@ -1877,7 +2110,14 @@
       ],
       "name": "Essence de folie",
       "malus": -50,
-      "effect": "Interactions -30%, comportement erratique; incubation 2d4+2 min, durée 2d4+2 h, VIR 16"
+      "effect": "Interactions -30%, comportement erratique; incubation 2d4+2 min, durée 2d4+2 h, VIR 16",
+      "ingredients_printed": [
+        "Absinthe",
+        "Amanite tue-mouche",
+        "Cervelle de crapaud",
+        "Œil d’insecte",
+        "Plume de Focifère"
+      ]
     },
     {
       "page": 91,
@@ -1888,7 +2128,15 @@
       ],
       "name": "Felix Felicis",
       "malus": -50,
-      "effect": "Chance x10, 1d6+1 h; imprudence, vertiges, excès de confiance; fabrication presque six mois"
+      "effect": "Chance x10, 1d6+1 h; imprudence, vertiges, excès de confiance; fabrication presque six mois",
+      "ingredients_printed": [
+        "Essence de Rue",
+        "Bulbe de Gloire des Neiges",
+        "Œuf d’Occamy",
+        "Œuf de Serpencendre",
+        "Teinture de thym",
+        "Tentacule de Murlap"
+      ]
     },
     {
       "page": 92,
