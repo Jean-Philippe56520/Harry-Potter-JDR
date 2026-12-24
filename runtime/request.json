@@ -1,1 +1,14 @@
-{"mode":"learning_apply","request":{"id":"learning-routine-1983-10-19-0","action":"fougue","learning":{"intelligence":16,"penalty":0},"study":{"track":"study","minutes":60},"fougue_decision":{"spend":true,"authority":"player","points":1},"points":1},"options":{"state_before":"fougue1/5","state_after":"fougue0/5","consequences":"Recette fictive uniquement : choix brut et depense unique.","invert":false}}
+{
+  "mode": "fougue",
+  "request": {
+    "id": "recette-fougue-ordinaire-1",
+    "action": "fougue",
+    "secret": false,
+    "points": 1,
+    "important": true,
+    "risky": false,
+    "decision": true,
+    "authority": "player",
+    "threshold": 50
+  }
+}
