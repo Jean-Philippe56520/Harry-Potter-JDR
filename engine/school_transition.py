@@ -63,3 +63,45 @@ def prepare_annual_transition(records, *, decisions, closure, as_of,
                        "result":result,"applied":True}
     return result, prepare_complete(key, expected_head, documents, updated_documents,
                                     old_ledger, Ledger.load(old_ledger), old_operations, operations)
+
+
+def documented_school_years(text):
+    """Extract known school years from the two active roster tables."""
+    import re
+    result = {}
+    columns = None
+    for line in text.splitlines():
+        if not line.startswith("|"):
+            columns = None
+            continue
+        cells = [x.strip() for x in line.strip("|").split("|")]
+        if cells[:2] == ["Identité", "Année"]:
+            columns = (0, 1)
+            continue
+        if cells[:4] == ["Maison", "Poste", "Élève", "Année"]:
+            columns = (2, 3)
+            continue
+        if columns is None or len(cells) <= max(columns):
+            continue
+        name, year = (cells[i] for i in columns)
+        match = re.fullmatch(r"([1-7])e", year)
+        if not match:
+            continue
+        key = name.casefold()
+        value = int(match.group(1))
+        if key in result and result[key] != value:
+            raise ValueError("Conflicting documented school years")
+        result[key] = value
+    return result
+
+
+def verify_transition_rosters(records, result, before, after):
+    """Cross-check known roster identities without inventing missing pupils."""
+    old, new = documented_school_years(before), documented_school_years(after)
+    for key, record in records.items():
+        name = record["name"].casefold()
+        if name in old and old[name] != record["school_year"]:
+            raise ValueError("Previous roster year mismatch")
+        if name in new and new[name] != result[key]["school_year"]:
+            raise ValueError("Updated roster year mismatch")
+    return result
