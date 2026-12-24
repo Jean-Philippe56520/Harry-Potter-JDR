@@ -170,8 +170,13 @@ class TransitionTests(unittest.TestCase):
         from engine.ledger import Ledger
         prodigies = dict(present=dict.fromkeys(HOUSES,0),
                         eligible={h:{1:[],7:[]} for h in HOUSES})
-        from engine.npc_registry import NPCRegistry
-        registry = NPCRegistry()
+        from engine.npc_registry import NPCRegistry, load_active_registry
+        registry = load_active_registry(args['expected_head'], lambda path, sha: self.fail('Unexpected read'), [])
+        with patch('engine.ledger.roll') as roll:
+            for invalid_registry in (NPCRegistry(), load_active_registry('c'*40, lambda path, sha: None, [])):
+                with self.assertRaises(ValueError):
+                    prepare_new_year(**args, prodigies=prodigies, npc_registry=invalid_registry)
+            roll.assert_not_called()
         with self.assertRaises(ValueError):
             prepare_new_year(**args, prodigies=prodigies)
         with patch("engine.ledger.roll", return_value=1):

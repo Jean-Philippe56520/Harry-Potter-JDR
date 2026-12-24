@@ -194,8 +194,8 @@ def prepare_new_year(*, closure, start, as_of, expected_head, documents, updated
     if prodigies is not None:
         from .prodigies import plan_renewal, validate_eligible_registry
         present, eligible = prodigies["present"], prodigies["eligible"]
-        if npc_registry is None:
-            raise ValueError("Active NPC registry required")
+        if npc_registry is None or npc_registry.source_sha != expected_head:
+            raise ValueError("Active NPC registry from expected HEAD required")
         validate_eligible_registry(eligible, npc_registry)
         private_result["prodigies"] = plan_renewal(ledger, school_year=start["school_year"],
             present=present, eligible=eligible, transition_confirmed=True)

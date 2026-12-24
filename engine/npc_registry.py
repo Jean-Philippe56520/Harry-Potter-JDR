@@ -6,6 +6,7 @@ from engine.npc_candidate import validate_candidate
 class NPCRegistry:
     def __init__(self):
         self._records = {}
+        self.source_sha = None
         self._references = {}
         self._candidates = {}
 
@@ -61,6 +62,7 @@ def load_active_registry(sha, read, npc_ids):
     if not isinstance(sha, str) or not re.fullmatch(r"[0-9a-f]{40}", sha):
         raise ValueError("Immutable Git SHA required")
     registry = NPCRegistry()
+    registry.source_sha = sha
     for npc_id in npc_ids:
         if not isinstance(npc_id, str) or not re.fullmatch(r"[A-Za-z0-9_-]+", npc_id):
             raise ValueError("Invalid NPC identity")
