@@ -432,3 +432,5 @@ Lot 1 : planificateur privé de renouvellement futur ajouté, jets identifiés e
 Lot 1 (suite) : raccord prepare_new_year au planificateur privé (0b5df57), test transactionnel et anti-rejeu ajouté (2ae6958). Écritures relues. Validation CI à confirmer ; reste contrôle des candidats contre le registre et confidentialité des sorties runtime. Rev40 inchangée.
 
 Lot 1 : contrôle obligatoire des identités et cohortes actives pour les candidats nommés, tests synthétiques ajoutés. CI à confirmer. Reste provenance du registre runtime, effectifs et confidentialité. Rev40 inchangée.
+
+Lot 1 : CI 51580786042 réussie. Séparation du résultat général de rentrée et du résultat prodiges conservé exclusivement dans les opérations privées ; test de non-divulgation ajouté. Reste raccord du registre immuable et justification des effectifs, puis CI. Rev40 inchangée.

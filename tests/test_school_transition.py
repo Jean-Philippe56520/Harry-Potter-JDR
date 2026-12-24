@@ -176,9 +176,11 @@ class TransitionTests(unittest.TestCase):
             prepare_new_year(**args, prodigies=prodigies)
         with patch("engine.ledger.roll", return_value=1):
             result, saved = prepare_new_year(**args, prodigies=prodigies, npc_registry=registry)
-        self.assertEqual(set(result["prodigies"]),set(HOUSES))
+        self.assertNotIn("prodigies", result)
         final = json.loads(saved.files[OPERATIONS_PATH])
-        self.assertEqual(final["new-year-1984"]["result"],result)
+        private = final["new-year-1984"]["result"]
+        self.assertEqual(set(private["prodigies"]), set(HOUSES))
+        self.assertEqual({k:v for k,v in private.items() if k != "prodigies"}, result)
         self.assertEqual(final["annual-transition-1983"],ops["annual-transition-1983"])
         with self.assertRaises(ValueError):
             prepare_new_year(**{**args,"old_operations":final},prodigies=prodigies)

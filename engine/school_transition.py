@@ -190,16 +190,17 @@ def prepare_new_year(*, closure, start, as_of, expected_head, documents, updated
     result = {"sports":sports,"allocation":allocated,"fougue":reserve}
     ledger = Ledger.load(old_ledger)
     request = {"closure":closure,"start":start,"allocation":allocation}
+    private_result = deepcopy(result)
     if prodigies is not None:
         from .prodigies import plan_renewal, validate_eligible_registry
         present, eligible = prodigies["present"], prodigies["eligible"]
         if npc_registry is None:
             raise ValueError("Active NPC registry required")
         validate_eligible_registry(eligible, npc_registry)
-        result["prodigies"] = plan_renewal(ledger, school_year=start["school_year"],
+        private_result["prodigies"] = plan_renewal(ledger, school_year=start["school_year"],
             present=present, eligible=eligible, transition_confirmed=True)
         request["prodigies"] = {"present":present, "eligible":eligible}
     operations[key] = {"signature":signature(request),
-                       "result":result,"applied":True}
+                       "result":private_result,"applied":True}
     return result, prepare_complete(key,expected_head,documents,updated_documents,
                                     old_ledger,ledger,old_operations,operations)
