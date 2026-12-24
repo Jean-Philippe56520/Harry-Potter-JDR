@@ -1400,3 +1400,6 @@ MARQUEUR PRIVE APPLICATION GENERALE
 
 
 - recette-confidentielle-1 | MARQUEUR FICTIF APPLICATION CONFIDENTIELLE
+
+
+- learning-routine-1983-10-19-0 | study | 60 min | d100 5 / 80 | critical | Fougue 1/5 -> 0/5; raw 5; invert False; aggravated False; Recette fictive uniquement : choix brut et depense unique.

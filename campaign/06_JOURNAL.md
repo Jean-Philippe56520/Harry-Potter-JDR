@@ -1752,3 +1752,6 @@ RECETTE FICTIVE
 
 
 - recette-raccord-public-1 | Recette fictive : echec du test deja resolu, sans nouveau jet.
+
+
+- learning-routine-1983-10-19-0 | study | 60 min | d100 5 / 80 | critical | Fougue 1/5 -> 0/5; raw 5; invert False; aggravated False; Recette fictive uniquement : choix brut et depense unique.
