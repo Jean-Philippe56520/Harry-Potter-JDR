@@ -99,7 +99,12 @@
       "mention": "Crochets de serpent (ou épine de Sharak)",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "alternative"
+      "review_category": "alternative",
+      "pdf_text_review": {
+        "pdf_page": 90,
+        "note": "Mention contrôlée dans la recette imprimée; conserver alternatives, conditions ou composant non indexé sans substitution."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Anti-furoncle",
@@ -310,7 +315,12 @@
       "mention": "Cervelle de paresseux (ou de macaque)",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "alternative"
+      "review_category": "alternative",
+      "pdf_text_review": {
+        "pdf_page": 90,
+        "note": "Mention contrôlée dans la recette imprimée; conserver alternatives, conditions ou composant non indexé sans substitution."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Engrais magiques",
@@ -449,7 +459,12 @@
       "mention": "Crochets de serpent (ou épine de Sharak)",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "alternative"
+      "review_category": "alternative",
+      "pdf_text_review": {
+        "pdf_page": 90,
+        "note": "Mention contrôlée dans la recette imprimée; conserver alternatives, conditions ou composant non indexé sans substitution."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Furoncle",
@@ -790,7 +805,12 @@
       "mention": "Sécrétions de l’insecte à attirer (spécial)",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "special_or_variable"
+      "review_category": "special_or_variable",
+      "pdf_text_review": {
+        "pdf_page": 91,
+        "note": "Mention contrôlée dans la recette imprimée; conserver alternatives, conditions ou composant non indexé sans substitution."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Philtre dégonflant",
@@ -952,7 +972,12 @@
       "mention": "Fruits/Viande selon l’animal (spécial)",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "alternative"
+      "review_category": "alternative",
+      "pdf_text_review": {
+        "pdf_page": 91,
+        "note": "Mention contrôlée dans la recette imprimée; conserver alternatives, conditions ou composant non indexé sans substitution."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Baume à bec",
@@ -2979,7 +3004,12 @@
       "mention": "Spécial : Sang des deux contractants",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "special_or_variable"
+      "review_category": "special_or_variable",
+      "pdf_text_review": {
+        "pdf_page": 96,
+        "note": "Mention contrôlée dans la recette imprimée; conserver alternatives, conditions ou composant non indexé sans substitution."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Énergie magique",
@@ -3224,7 +3254,12 @@
       "mention": "Spécial : Élément du corps de la personne dont on souhaite prendre l'apparence",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "special_or_variable"
+      "review_category": "special_or_variable",
+      "pdf_text_review": {
+        "pdf_page": 96,
+        "note": "Mention contrôlée dans la recette imprimée; conserver alternatives, conditions ou composant non indexé sans substitution."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Potion contre la toux",
@@ -3348,7 +3383,12 @@
       "mention": "Spécial : des rires",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "special_or_variable"
+      "review_category": "special_or_variable",
+      "pdf_text_review": {
+        "pdf_page": 97,
+        "note": "Mention contrôlée dans la recette imprimée; conserver alternatives, conditions ou composant non indexé sans substitution."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Poison de mélancolie",
@@ -3430,7 +3470,12 @@
       "mention": "Crin de Licorne, Gronian ou d’Abraxan",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "alternative"
+      "review_category": "alternative",
+      "pdf_text_review": {
+        "pdf_page": 97,
+        "note": "Mention contrôlée dans la recette imprimée; conserver alternatives, conditions ou composant non indexé sans substitution."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Potion Exstimulo",
@@ -3968,7 +4013,12 @@
       "mention": "Cervelle de crapaud (ou de grenouille)",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "alternative"
+      "review_category": "alternative",
+      "pdf_text_review": {
+        "pdf_page": 98,
+        "note": "Mention contrôlée dans la recette imprimée; conserver alternatives, conditions ou composant non indexé sans substitution."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Elixir cérébral de Baruffio",
@@ -4012,7 +4062,12 @@
       "mention": "Infusion d’armoise (ou d’absinthe)",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "alternative"
+      "review_category": "alternative",
+      "pdf_text_review": {
+        "pdf_page": 98,
+        "note": "Mention contrôlée dans la recette imprimée; conserver alternatives, conditions ou composant non indexé sans substitution."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Elixir d’Euphorie",
@@ -4020,7 +4075,12 @@
       "mention": "Menthe (ou menthe poivrée)",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "alternative"
+      "review_category": "alternative",
+      "pdf_text_review": {
+        "pdf_page": 98,
+        "note": "Mention contrôlée dans la recette imprimée; conserver alternatives, conditions ou composant non indexé sans substitution."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Essence de dictame",
@@ -4213,7 +4273,12 @@
       "mention": "Infusion d’armoise (ou d’absinthe)",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "alternative"
+      "review_category": "alternative",
+      "pdf_text_review": {
+        "pdf_page": 99,
+        "note": "Mention contrôlée dans la recette imprimée; conserver alternatives, conditions ou composant non indexé sans substitution."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Philtre de Mort Vivante",
@@ -4628,7 +4693,12 @@
       "mention": "Pierre philosophale",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "special_or_variable"
+      "review_category": "special_or_variable",
+      "pdf_text_review": {
+        "pdf_page": 100,
+        "note": "Mention contrôlée dans la recette imprimée; conserver alternatives, conditions ou composant non indexé sans substitution."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Élixirs éternels",
@@ -4678,7 +4748,12 @@
       "mention": "Sel",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "generic_or_missing"
+      "review_category": "generic_or_missing",
+      "pdf_text_review": {
+        "pdf_page": 100,
+        "note": "Mention contrôlée dans la recette imprimée; conserver alternatives, conditions ou composant non indexé sans substitution."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Panacée",
@@ -4777,7 +4852,12 @@
       "mention": "Spécial : sort des flammes noires",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "special_or_variable"
+      "review_category": "special_or_variable",
+      "pdf_text_review": {
+        "pdf_page": 100,
+        "note": "Mention contrôlée dans la recette imprimée; conserver alternatives, conditions ou composant non indexé sans substitution."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Potion de régénération",
@@ -4785,7 +4865,12 @@
       "mention": "Chair d’un serviteur",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "special_or_variable"
+      "review_category": "special_or_variable",
+      "pdf_text_review": {
+        "pdf_page": 100,
+        "note": "Mention contrôlée dans la recette imprimée; conserver alternatives, conditions ou composant non indexé sans substitution."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Potion de régénération",
@@ -4793,7 +4878,12 @@
       "mention": "Os du père",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "special_or_variable"
+      "review_category": "special_or_variable",
+      "pdf_text_review": {
+        "pdf_page": 100,
+        "note": "Mention contrôlée dans la recette imprimée; conserver alternatives, conditions ou composant non indexé sans substitution."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Potion de régénération",
@@ -4801,7 +4891,12 @@
       "mention": "Sang d’un ennemi",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "special_or_variable"
+      "review_category": "special_or_variable",
+      "pdf_text_review": {
+        "pdf_page": 100,
+        "note": "Mention contrôlée dans la recette imprimée; conserver alternatives, conditions ou composant non indexé sans substitution."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     },
     {
       "potion": "Recherches en potions",
@@ -4809,7 +4904,12 @@
       "mention": "Variable",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "special_or_variable"
+      "review_category": "special_or_variable",
+      "pdf_text_review": {
+        "pdf_page": 100,
+        "note": "Mention contrôlée dans la recette imprimée; conserver alternatives, conditions ou composant non indexé sans substitution."
+      },
+      "review_decision": "recipe_text_confirmed_no_automatic_mapping"
     }
   ],
   "lexical_review": "Contrôle textuel des intitulés du catalogue, distinct du contrôle visuel et des associations par potion. Aucun usage moteur.",
