@@ -164,3 +164,31 @@ def prepare_sports_season(cup, old_sports, roster, fixtures, *, closure, start, 
     return {"archive":{"cup":deepcopy(cup),"quidditch":deepcopy(old_sports)},
             "cup":dict.fromkeys(HOUSES,0),
             "quidditch":{"roster":deepcopy(roster),"fixtures":[list(p) for p in fixtures],"results":[]}}
+
+
+def prepare_new_year(*, closure, start, as_of, expected_head, documents, updated_documents,
+                     old_ledger, old_operations, cup, old_sports, roster, fixtures,
+                     skills, allocation, points):
+    """Atomic A7 rentrée: allocation, sports archive and scenario reserve."""
+    from .progression import annual_allocation
+    from .fougue import prepare_scenario_reset
+    from .operations import signature
+    from .complete_save import prepare_complete, OPERATIONS_PATH
+    from .ledger import Ledger
+    import json
+    year = closure["school_year"]
+    key = "new-year-"+str(start["school_year"])
+    if key in old_operations or not old_operations.get("annual-transition-"+str(year),{}).get("applied"):
+        raise ValueError("Annual transition missing or new year already applied")
+    sports = prepare_sports_season(cup, old_sports, roster, fixtures, closure=closure,
+                                   start=start, documents=documents, as_of=as_of)
+    allocated = annual_allocation(skills, **allocation)
+    reserve, reset = prepare_scenario_reset(points, closure=closure, start=start, as_of=as_of,
+        expected_head=expected_head, documents=documents, updated_documents=updated_documents,
+        old_ledger=old_ledger, old_operations=old_operations)
+    operations = json.loads(reset.files[OPERATIONS_PATH])
+    result = {"sports":sports,"allocation":allocated,"fougue":reserve}
+    operations[key] = {"signature":signature({"closure":closure,"start":start,"allocation":allocation}),
+                       "result":result,"applied":True}
+    return result, prepare_complete(key,expected_head,documents,updated_documents,
+                                    old_ledger,Ledger.load(old_ledger),old_operations,operations)

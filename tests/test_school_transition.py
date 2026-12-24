@@ -131,3 +131,37 @@ class TransitionTests(unittest.TestCase):
                 prepare_sports_season(cup,old,team,games,**args)
         with self.assertRaises(ValueError):
             prepare_sports_season(cup,old,roster,fixtures,**{**args,"as_of":"1984-08-31"})
+
+
+    def test_integrated_new_year(self):
+        import json
+        from itertools import combinations
+        from engine.school_transition import prepare_annual_transition, prepare_new_year
+        from engine.persistence import PATHS
+        from engine.complete_save import OPERATIONS_PATH
+        from engine.state_validation import HOUSES
+        docs = dict.fromkeys(PATHS,"Closure fixture")
+        docs[PATHS[0]] += "\nFougue 4/5"
+        ref = {"path":PATHS[1],"quote":"Closure fixture"}
+        closure = dict(kind="annual",closed=True,date="1984-06-30",school_year=1983,source=ref,closure_source=ref)
+        mid = {k:v+"\nPromotion fixture" for k,v in docs.items()}
+        attrs = dict(FOR=8,CON=11,TAI=7,INT=16,POU=16,PER=13,APP=15,DEX=12)
+        promoted, tx = prepare_annual_transition({"a":{"name":"Test","school_year":2,"attributes":attrs}},decisions={"a":"promote"},closure=closure,as_of="1984-07-01",expected_head="a"*40,documents=docs,updated_documents=mid,old_ledger="[]",old_operations={})
+        self.assertEqual(promoted["a"]["max_hp"],10)
+        ops = json.loads(tx.files[OPERATIONS_PATH])
+        mid[PATHS[1]] += "\nStart fixture"
+        ref2 = {"path":PATHS[1],"quote":"Start fixture"}
+        start = dict(kind="scenario_start",started=True,date="1984-09-01",school_year=1984,source=ref2,closure_source=ref2)
+        updated = {**mid,PATHS[0]:mid[PATHS[0]].replace("4/5","1/5"),PATHS[1]:mid[PATHS[1]]+"\nAllocation and sports fixture"}
+        roster = [dict(name=h+str(i),house=h,reserve=i>=7,captain=i==0,year=3) for h in HOUSES for i in range(10)]
+        args = dict(closure=closure,start=start,as_of="1984-09-01",expected_head="b"*40,documents=mid,updated_documents=updated,old_ledger="[]",old_operations=ops,cup=dict.fromkeys(HOUSES,42),old_sports={"results":[150]},roster=roster,fixtures=list(combinations(sorted(HOUSES),2)),skills={"library":{"score":50,"cap":60}},allocation=dict(budget=3,allocations={"library":3},unlocks=[],confirmed=True,eligible=["library"]),points=4)
+        result, saved = prepare_new_year(**args)
+        self.assertEqual(result["allocation"]["skills"]["library"]["score"],53)
+        self.assertEqual(result["sports"]["archive"]["quidditch"]["results"],[150])
+        self.assertEqual(result["fougue"],1)
+        final = json.loads(saved.files[OPERATIONS_PATH])
+        self.assertTrue(final["new-year-1984"]["applied"])
+        self.assertEqual(final["annual-transition-1983"],ops["annual-transition-1983"])
+        for invalid in ({},final):
+            with self.assertRaises(ValueError):
+                prepare_new_year(**{**args,"old_operations":invalid})
