@@ -974,6 +974,168 @@
         "speed_duration_hours": "1d4+1",
         "rest_hours": 1
       }
+    },
+    {
+      "name": "Sombral",
+      "pages": [
+        30,
+        31
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "3d6+10",
+        "CON": "3d6+9",
+        "TAI": "5d6+9",
+        "PER": "4d6+6",
+        "DEX": "3d6+3",
+        "INT": "1d6+1",
+        "APP": "1d6+6",
+        "POU": "2d6+2"
+      },
+      "movement": 12,
+      "hp_reference": "23-24",
+      "attacks": [
+        {
+          "name": "Morsure/Sabots",
+          "chance": 45,
+          "damage": "2d6"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 60,
+        "Athlétisme": 60,
+        "Discrétion": 55,
+        "Empathie": 10,
+        "Esquive": 30,
+        "Orientation": 70,
+        "Survie": 30,
+        "Vigilance": 55,
+        "Voler": 70
+      },
+      "abilities": {
+        "visibility_condition": "Avoir vécu émotionnellement une mort et compris sa signification.",
+        "flight": true,
+        "mount": true,
+        "trample_charge_damage": "2d6"
+      }
+    },
+    {
+      "name": "Chaporouge",
+      "pages": [
+        31
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "2d6",
+        "CON": "2d6+2",
+        "TAI": "2d6",
+        "PER": "2d6",
+        "DEX": "2d6+6",
+        "INT": "2d6",
+        "APP": "2d6",
+        "POU": "1d6+2"
+      },
+      "movement": 6,
+      "hp_reference": "3-4",
+      "attacks": [
+        {
+          "name": "Gourdin",
+          "chance": 50,
+          "damage": "1d4 ou 1d6"
+        }
+      ],
+      "armor_reduction": 1,
+      "skills": {
+        "Acrobatie": 50,
+        "Athlétisme": 50,
+        "Discrétion": 50,
+        "Esquive": 40,
+        "Fouille": 50,
+        "Orientation": 25,
+        "Psychologie": 10,
+        "Survie": 50,
+        "Vigilance": 60
+      },
+      "abilities": {
+        "knockout_resistance_bonus": 2,
+        "damage_on_waking_fraction": "1/3 sans bonus",
+        "repelled_by": "Potion de beauté"
+      }
+    },
+    {
+      "name": "Chimère",
+      "pages": [
+        32
+      ],
+      "classification": 5,
+      "characteristics": {
+        "FOR": "3d6+9",
+        "CON": "3d6+7",
+        "TAI": "5d6+4",
+        "PER": "2d6+6",
+        "DEX": "2d6+6",
+        "INT": "2d4",
+        "APP": "2d6+5",
+        "POU": "3d6+6"
+      },
+      "movement": 18,
+      "hp_reference": "20-21",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 55,
+          "damage": "3d6"
+        },
+        {
+          "name": "Griffes",
+          "chance": 50,
+          "damage": "2d6"
+        },
+        {
+          "name": "Souffle de feu",
+          "chance": 60,
+          "damage": "4d6"
+        }
+      ],
+      "armor_reduction": 6,
+      "skills": {
+        "Acrobatie": 50,
+        "Athlétisme": 80,
+        "Discrétion": 60,
+        "Esquive": 40,
+        "Fouille": 50,
+        "Orientation": 35,
+        "Survie": 50,
+        "Vigilance": 60
+      },
+      "abilities": {
+        "tail_sweep": {
+          "targets": "contact",
+          "avoid_fall": "FORx3",
+          "retain_objects": "POUx4",
+          "damage": 0
+        },
+        "intimidation": {
+          "check": "POUx5",
+          "penalty_percent": 10,
+          "duration_hours": "max(5,24-POU cible)"
+        },
+        "daily_regeneration": 1,
+        "rest_regeneration_multiplier": 2,
+        "magic_failure_percent": 50,
+        "remaining_spell_effect_multiplier": 0.5,
+        "permanent_spell_duration": "variable (minutes)",
+        "fire_breath": {
+          "length_m": 12,
+          "radius_m": 3,
+          "damage": "4d6",
+          "avoid_ignition": "POUx3",
+          "burn_damage_per_round": "1d6",
+          "asphyxia_risk": true
+        },
+        "pursues_wounded_prey": true
+      }
     }
   ]
 }
