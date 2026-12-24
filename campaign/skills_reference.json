@@ -1,0 +1,139 @@
+{
+  "source": "Geek-It v1.12",
+  "pdf_pages": [
+    62,
+    66
+  ],
+  "status": "partial_reference_not_runtime",
+  "groups": {
+    "general": [
+      "Connaissances scolaire (S-M)",
+      "Déguisement",
+      "Discrétion",
+      "Dressage/soin",
+      "Empathie",
+      "Esquive",
+      "Fouille/ménage",
+      "Langue natale",
+      "Langue étrangère",
+      "Orientation",
+      "Persuasion/baratin",
+      "Psychologie",
+      "Secourisme",
+      "Survie",
+      "Triche",
+      "Vigilance"
+    ],
+    "wizard": [
+      "Connaissance (au choix)",
+      "Connaissance des Moldus (S)",
+      "Culture générale des sorciers (S)",
+      "Jeux des Sorciers (S)",
+      "Langue (Latin) (S)",
+      "Mythes et légendes (S)"
+    ],
+    "muggle": [
+      "Bricolage",
+      "Conduire",
+      "Connaissance (au choix)",
+      "Culture générale moldue (M)",
+      "Jeux moldus (M)",
+      "Langue (Latin) (M)",
+      "Serrurerie"
+    ],
+    "school": [
+      "Astronomie",
+      "Botanique",
+      "Défense contre les forces du mal",
+      "Histoire de la magie",
+      "Métamorphose",
+      "Potions",
+      "Mauvais sorts",
+      "Enchantements",
+      "Vol en balai"
+    ],
+    "optional": [
+      "Arithmancie",
+      "Divination",
+      "Étude des Moldus",
+      "Étude des runes",
+      "Soins des créatures magiques"
+    ]
+  },
+  "rules": {
+    "languages": {
+      "separate": true,
+      "benchmarks": [
+        10,
+        30,
+        50,
+        80
+      ]
+    },
+    "specialized_knowledge": {
+      "separate": true,
+      "open_domains": true
+    },
+    "persuasion": {
+      "affects_player_characters": false
+    },
+    "first_aid": {
+      "success": "1d6",
+      "critical": "1d6+2",
+      "fumble": "-1d3",
+      "retry_after_failure": "next day",
+      "retry_after_success": false
+    },
+    "cleaning": {
+      "critical_time_multiplier": 0.5
+    },
+    "school": {
+      "mandatory_subjects": 8,
+      "spell_subject_skills": [
+        "Mauvais sorts",
+        "Enchantements"
+      ],
+      "common_until_year": 5,
+      "flight_mandatory_end": {
+        "year": 2,
+        "period": 1
+      },
+      "flight_optional_end_year": 3
+    },
+    "options": {
+      "start": {
+        "year": 2,
+        "period": 2
+      },
+      "initial_count": 2,
+      "year3_additional": 1,
+      "exceptional_additional": [
+        2,
+        3
+      ],
+      "year6_requires_BUSE": true
+    },
+    "flight_modifiers": {
+      "light_weather": -15,
+      "severe_weather": -30,
+      "storm": -50,
+      "difficult": -20,
+      "complex": -35,
+      "heroic": -55,
+      "overload_printed": "De -15% à 30%"
+    },
+    "specific_training": {
+      "start_year": 3,
+      "subjects": [
+        "Légilimancie",
+        "Occlumancie",
+        "Duels"
+      ]
+    }
+  },
+  "notes": [
+    "Début des compétences PDF61 et suite PDF67 à compléter.",
+    "Surcharge et manœuvre héroïque : signe et extension à vérifier visuellement.",
+    "Aucune attribution rétroactive."
+  ]
+}
