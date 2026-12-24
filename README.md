@@ -60,3 +60,5 @@ Raccord temporel : action JSON `plan_window` ajoutée, sérialisation des arrêt
 Heures sans jet : préparation transactionnelle sur créneau attesté, durée bornée, identifiant partagé avec les tentatives pour éviter un double crédit, registre de dés inchangé. Le MJ fournit la modification documentaire validée ; aucun gain automatique. Test ajouté, CI 51478363595 réussie.
 
 Le raccord temporel minimal est terminé au niveau des modules et tests unitaires. Les échéances conditionnelles restent arbitrées par le MJ ; intégration complète à vérifier en recette. Prochaine priorité : audit ciblé v1.12/A1-A7 et comparaison sémantique rev40.
+
+Confidentialité : sortie CLI complète exclusivement MJ ; champ public_result filtré (jets secrets et planification exclus). Test de séparation ajouté, CI à confirmer. Les conséquences documentaires doivent être explicitement publiques dans 05/06 ; détails privés uniquement en 09. Recette de bout en bout encore requise.

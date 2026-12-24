@@ -144,13 +144,23 @@ def execute(request, ledger):
         return {"damage":brawl_damage(**request["combat"],roller=roller),"nonlethal":True}
     raise ValueError("Action inconnue")
 
+def public_result(request, result, ledger):
+    """Only explicitly public, non-planning results may reach the player."""
+    if request.get("secret", False) is not False or request["action"] == "plan_window":
+        return None
+    key = request["id"]
+    if any(e["secret"] for e in json.loads(ledger.serialize())
+           if e["id"] == key or e["id"].startswith(key + "/")):
+        return None
+    return result
+
 def main():
     request=json.load(sys.stdin)
     ledger=Ledger.load(json.dumps(request["ledger"]))
     from .operations import resolve_once
     operations=request["operations"]
     result=resolve_once(request["request"],ledger,operations)
-    json.dump({"result":result,"ledger":json.loads(ledger.serialize()),"operations":operations},sys.stdout,allow_nan=False)
+    json.dump({"result":result,"ledger":json.loads(ledger.serialize()),"operations":operations,"public_result":public_result(request["request"],result,ledger)},sys.stdout,allow_nan=False)
 
 if __name__=="__main__":
     main()
