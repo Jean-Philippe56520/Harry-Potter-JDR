@@ -1,5 +1,5 @@
 {
-  "status": "partial_mechanical_integration_not_campaign_activation",
+  "status": "transactional_effects_available_not_campaign_activation",
   "source_run": 51629012618,
   "decisions": [
     {
@@ -212,5 +212,6 @@
       "choice": "Classe 1 inoffensif, classe 4 hostile après attaque",
       "implementation": "MJ/reference or integration pending"
     }
-  ]
+  ],
+  "gateway": "engine.cli.execute: arbitrated_effect; private via resolve_for_mj"
 }

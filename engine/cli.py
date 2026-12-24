@@ -8,6 +8,20 @@ from .magic import threshold
 
 def execute(request, ledger):
     action=request["action"]
+    if action=="arbitrated_effect":
+        from .arbitrated_rules import (glue_release_threshold, fog_effect, titillando,
+            charm_available, rounded_gain, resistance_interval, duel_practice_bonus,
+            animagus_creation_cost, nonnegative_gain)
+        effects = {"glue": glue_release_threshold, "fog": fog_effect,
+                   "titillando": titillando, "charm_available": charm_available,
+                   "rounded_gain": rounded_gain, "resistance_interval": resistance_interval,
+                   "duel_practice_bonus": duel_practice_bonus, "animagus_cost": animagus_creation_cost,
+                   "nonnegative_gain": nonnegative_gain}
+        effect = request["effect"]
+        if effect not in effects:
+            raise ValueError("Unknown arbitrated effect")
+        result = effects[effect](**request.get("options", {}))
+        return {"effect": effect, "value": list(result) if isinstance(result, tuple) else result}
     if action=="potion_check":
         from .potions import potion_threshold
         target = potion_threshold(request["skill"], request["malus"], request.get("modifier", 0))

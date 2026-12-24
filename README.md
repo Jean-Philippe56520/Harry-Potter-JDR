@@ -546,3 +546,5 @@ Neuf propositions affinées dans campaign/arbitration_deferred_review.json ; tro
 
 ### Lot 6 — intégration mécanique partielle
 Audit 51629012618 réussi. Colle confirmée, Brouillard valeurs FE confirmées sans affectation certaine, Animagus coût 2 retenu comme décision de campagne non vérifiée dans le passage extrait. Calculs purs et tests ajoutés; raccordement aux actions transactionnelles et autres décisions encore à vérifier. Révision active inchangée.
+
+Lot 6 : CI 51629265269 réussie. Action privée `arbitrated_effect` raccordée au registre transactionnel existant, sans nouveau dé ni activation de campagne. Les paramètres restent à attester par le MJ; les décisions contextuelles et le chargement du registre restent à consolider.
