@@ -1,6 +1,6 @@
 {
   "source": "Harry Potter JdR Geek-It v1.12",
-  "status": "partial",
+  "status": "complete",
   "entries": [
     {
       "page": 116,
@@ -5999,6 +5999,315 @@
       "fe": null,
       "effect": "Contre Supplice de Métamorphose",
       "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 138,
+      "level": "5+",
+      "name": "Amnésie",
+      "type": "E",
+      "incantation": "Oubliettes",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 60,
+      "fe": null,
+      "effect": "Efface souvenirs spécifiques; opposition POU/POU; inversion potentiellement dommageable pour esprit",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 138,
+      "level": "5+",
+      "name": "Bouclier diabolique",
+      "type": "S",
+      "incantation": "Protego Diabolica",
+      "targets": [
+        "X"
+      ],
+      "fc": 100,
+      "fe": null,
+      "effect": "Cercle de flammes bleues protège des sorts; alliés traversent sans risque; hostiles touchés réduits en cendres",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 138,
+      "level": "5+",
+      "name": "Brasier pourpre",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "X"
+      ],
+      "fc": 75,
+      "fe": null,
+      "effect": "Seul lanceur peut dissiper; 1d6+2 dégâts par round; sauvegarde potion des flammes violettes",
+      "duration": "POU×3 jours",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 138,
+      "level": "5+",
+      "name": "Brèche",
+      "type": "M",
+      "incantation": "Partis Temporus",
+      "targets": [
+        "X"
+      ],
+      "fc": 85,
+      "fe": null,
+      "effect": "Ouvre temporairement passage dans protection magique",
+      "duration": "volontaire",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 138,
+      "level": "5+",
+      "name": "Doloris",
+      "type": "S",
+      "incantation": "Endoloris",
+      "targets": [
+        "P"
+      ],
+      "fc": 100,
+      "fe": null,
+      "effect": "Malus 95% toutes actions; peut rendre fou; nécessite volonté de faire souffrir et plaisir",
+      "duration": "volontaire",
+      "extreme": null,
+      "subtype": "Maléfice"
+    },
+    {
+      "page": 138,
+      "level": "5+",
+      "name": "Extension",
+      "type": "E",
+      "incantation": "Capacious extremis",
+      "targets": [
+        "O"
+      ],
+      "fc": 65,
+      "fe": null,
+      "effect": "Augmente capacité intérieure et allège contenu; contrôlé par Ministère",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 138,
+      "level": "5+",
+      "name": "Extraction des émotions",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 60,
+      "fe": null,
+      "effect": "Retire douleur mentale et physique vers baguette; abus peut vider cible de ses émotions; nécessite magie ancienne",
+      "duration": "volontaire",
+      "extreme": null,
+      "subtype": "Soin"
+    },
+    {
+      "page": 138,
+      "level": "5+",
+      "name": "Feudeymon",
+      "type": "S",
+      "incantation": null,
+      "targets": [
+        "X"
+      ],
+      "fc": 90,
+      "fe": null,
+      "effect": "Feu magique noir détruit tout, y compris Horcruxes; seul contre-maléfice approprié l'arrête",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": "Maléfice"
+    },
+    {
+      "page": 138,
+      "level": "5+",
+      "name": "Fontaine de vin",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "X"
+      ],
+      "fc": 70,
+      "fe": null,
+      "effect": "Conjure vin depuis baguette; qualité selon marge de réussite en enchantement",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 138,
+      "level": "5+",
+      "name": "Guérisons magiques",
+      "type": "Varie",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": null,
+      "fe": null,
+      "effect": "Régénération lente et douloureuse de blessures graves physiques ou mentales; efficacité variable",
+      "duration": "selon blessures",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 138,
+      "level": "5+",
+      "name": "Imperium",
+      "type": "S",
+      "incantation": "Impero",
+      "targets": [
+        "P"
+      ],
+      "fc": 110,
+      "fe": null,
+      "effect": "Contraint cible à obéir; résistance POU×1",
+      "duration": null,
+      "extreme": null,
+      "subtype": "Maléfice"
+    },
+    {
+      "page": 138,
+      "level": "5+",
+      "name": "Incartable",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 75,
+      "fe": null,
+      "effect": "Lieu indétectable et impossible à cartographier",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 138,
+      "level": "5+",
+      "name": "Mort",
+      "type": "S",
+      "incantation": "Avada kedavra",
+      "targets": [
+        "P"
+      ],
+      "fc": 120,
+      "fe": null,
+      "effect": "Tue immédiatement; aucune résistance",
+      "duration": null,
+      "extreme": null,
+      "subtype": "Maléfice"
+    },
+    {
+      "page": 139,
+      "level": "5+",
+      "name": "Portoloin",
+      "type": "E",
+      "incantation": "Portus",
+      "targets": [
+        "O"
+      ],
+      "fc": 90,
+      "fe": null,
+      "effect": "Objet transporte au lieu prévu si touché à heure prévue; aucune résistance",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 139,
+      "level": "5+",
+      "name": "Protection contre le Mal",
+      "type": "E",
+      "incantation": "Protego Horibilis",
+      "targets": [
+        "P"
+      ],
+      "fc": 75,
+      "fe": null,
+      "effect": "POU assaillant divisé par 3; opposition POU/POU même si normalement absente; dégâts physiques réduits de 3; exception Avada kedavra; dôme rayon POU mètres",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 139,
+      "level": "5+",
+      "name": "Recherches magiques",
+      "type": "Varie",
+      "incantation": null,
+      "targets": [
+        "A",
+        "O",
+        "P",
+        "V"
+      ],
+      "fc": null,
+      "fe": null,
+      "effect": "Développe nouvelle application de sort ou crée sort original",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 139,
+      "level": "5+",
+      "name": "Retourne-temps",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 100,
+      "fe": null,
+      "effect": "Remonte le temps de quelques heures; plusieurs enchantements dans retourneurs ministériels",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 139,
+      "level": "5+",
+      "name": "Supplice de Métamorphose",
+      "type": "S",
+      "incantation": null,
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 75,
+      "fe": null,
+      "effect": "Pétrification progressive douloureuse jusqu'à mort; contre-maléfice spécifique",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": "Maléfice"
+    },
+    {
+      "page": 139,
+      "level": "5+",
+      "name": "Vol sans balais",
+      "type": "E",
+      "incantation": "Volatus",
+      "targets": [
+        "P"
+      ],
+      "fc": 60,
+      "fe": null,
+      "effect": "Vol sans balai à 10 m/round",
+      "duration": "1d10+2 h",
       "extreme": null,
       "subtype": null
     }
