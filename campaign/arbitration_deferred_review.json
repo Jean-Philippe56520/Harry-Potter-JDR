@@ -1,0 +1,60 @@
+{
+  "status": "proposals_not_confirmed_not_runtime",
+  "source_commit": "75cdf750c071b77f4668290fe0ad15fd4892912c",
+  "items": [
+    {
+      "id": "SORT-002",
+      "recommendation": "FOR×3 classique, FOR×4 extrême",
+      "rationale": "Référentiel p121; vérifier le sens du jet de libération, car un seuil supérieur facilite normalement la réussite.",
+      "status": "source_check_required"
+    },
+    {
+      "id": "SORT-003",
+      "recommendation": "Conserver FE [10,20] sans choisir une valeur unique",
+      "rationale": "Référentiel p121 et renvoi §12 p144–145; les deux valeurs peuvent avoir des fonctions distinctes.",
+      "status": "source_check_required"
+    },
+    {
+      "id": "SORT-022",
+      "recommendation": "2 non létaux classique, 3 létaux extrême; malus 60/70%",
+      "rationale": "Référentiel p134; ne pas convertir en non létal sans preuve.",
+      "status": "proposed"
+    },
+    {
+      "id": "SORT-024",
+      "recommendation": "Délai de relance égal à la durée effective du charme, à compter de sa fin",
+      "rationale": "Référentiel p135; choix de conception, non preuve du déclenchement officiel.",
+      "status": "proposed"
+    },
+    {
+      "id": "SORT-026",
+      "recommendation": "Type M, FC50, FE inconnue",
+      "rationale": "Référentiel p137 type E mais effet et marge de métamorphose; correction proposée, non certaine.",
+      "status": "proposed"
+    },
+    {
+      "id": "TRAIT-001",
+      "recommendation": "Coût création 2 points, sans rétroactivité",
+      "rationale": "Référentiel p44; contexte de -1 à vérifier.",
+      "status": "source_check_required"
+    },
+    {
+      "id": "BEST-023",
+      "recommendation": "FOR 1d4-1, minimum 0",
+      "rationale": "Bestiaire p108; moyenne 1.5 cohérente avec formule, aucune attaque; vérifier règle générale de minimum.",
+      "status": "proposed"
+    },
+    {
+      "id": "BEST-024",
+      "recommendation": "POU 1d4-1, minimum 0, PV 2–3",
+      "rationale": "Bestiaire p108; vérifier gestion POU nul dans moteur et règle générale.",
+      "status": "proposed"
+    },
+    {
+      "id": "BEST-028",
+      "recommendation": "Classe 1 inoffensif, classe 4 hostile après attaque",
+      "rationale": "Bestiaire p81 et index p114; interprétation conditionnelle proposée.",
+      "status": "proposed"
+    }
+  ]
+}

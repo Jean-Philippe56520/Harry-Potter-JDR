@@ -537,3 +537,6 @@ Registre de référence du questionnaire : campaign/arbitration_final.json. 42 q
 
 ### Lot 6 — décisions du joueur
 33 recommandations confirmées, 9 reportées. Registre 12a37e2 vérifié inchangé. Décisions dans campaign/arbitration_decisions.json, non appliquées ; G8 valide une démarche de vérification, pas une caractéristique. Les politiques conditionnelles ne sont pas des règles exécutables sans preuve complémentaire. Prochaine étape : résoudre les reports et préparer intégration testée. Campagne non activée.
+
+### Lot 6 — approfondissement des reports
+Neuf propositions affinées dans campaign/arbitration_deferred_review.json ; trois nécessitent encore vérification source ciblée. Les 33 décisions confirmées et les neuf reports restent inchangés. Aucun changement moteur ou campagne.
