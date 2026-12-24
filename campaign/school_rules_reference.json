@@ -8,7 +8,15 @@
     183,
     184,
     185,
-    186
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194
   ],
   "homework": {
     "page": 182,
@@ -338,5 +346,428 @@
       ]
     },
     "notes": "Counts are creation guidelines for years 2–7, not automatic progression. Enchantments/transfiguration levels 0–5; hexes/potions 1–5. Printed decreases and age mismatch retained for arbitration."
+  },
+  "house_points": {
+    "optional": true,
+    "loss_mood": [
+      [
+        1,
+        20
+      ],
+      [
+        21,
+        75
+      ],
+      [
+        76,
+        95
+      ],
+      [
+        96,
+        100
+      ]
+    ],
+    "gain_mood_printed": [
+      "081-000",
+      "026-080",
+      "006-025",
+      "001-005"
+    ],
+    "loss_columns": [
+      "bonne",
+      "neutre",
+      "mauvaise"
+    ],
+    "gain_columns": [
+      "mauvaise",
+      "neutre",
+      "bonne"
+    ],
+    "loss": {
+      "bavardage": [
+        5,
+        10,
+        20
+      ],
+      "curiosité excessive": [
+        5,
+        10,
+        15
+      ],
+      "gaspillage": [
+        10,
+        15,
+        20
+      ],
+      "insolence": [
+        5,
+        10,
+        20
+      ],
+      "insulte professeur": [
+        15,
+        25,
+        35
+      ],
+      "journal en cours": [
+        10,
+        20,
+        30
+      ],
+      "parole non autorisée": [
+        5,
+        10,
+        15
+      ],
+      "refus aide": [
+        0,
+        5,
+        10
+      ],
+      "refus demande professeur": [
+        5,
+        10,
+        15
+      ],
+      "retard": [
+        10,
+        15,
+        20
+      ],
+      "vol matériel": [
+        20,
+        25,
+        30
+      ],
+      "bagarre": [
+        5,
+        10,
+        20
+      ],
+      "cri Grande Salle": [
+        5,
+        10,
+        15
+      ],
+      "destruction objet": [
+        10,
+        20,
+        30
+      ],
+      "tenue": [
+        5,
+        10,
+        15
+      ],
+      "couloirs nocturnes": [
+        10,
+        20,
+        30
+      ],
+      "forêt interdite": [
+        20,
+        30,
+        40
+      ],
+      "livre hors château": [
+        5,
+        10,
+        15
+      ]
+    },
+    "gain": {
+      "bonne réponse": [
+        5,
+        10,
+        15
+      ],
+      "prédiction réalisée": [
+        10,
+        15,
+        20
+      ],
+      "certaines figures balai": [
+        5,
+        10,
+        15
+      ],
+      "maîtrise sort ou potion": [
+        5,
+        10,
+        15
+      ],
+      "figure balai": [
+        10,
+        15,
+        20
+      ],
+      "duel gagné": [
+        10,
+        15,
+        20
+      ],
+      "énigme": [
+        10,
+        20,
+        30
+      ],
+      "soin créature": [
+        10,
+        15,
+        20
+      ],
+      "traduction runes": [
+        10,
+        15,
+        20
+      ],
+      "épouvantard": [
+        5,
+        10,
+        15
+      ],
+      "aide apprentissage": [
+        10,
+        15,
+        20
+      ],
+      "maîtrise supérieure": [
+        10,
+        15,
+        20
+      ],
+      "excellent devoir": [
+        5,
+        10,
+        15
+      ],
+      "opposition injustice": [
+        5,
+        10,
+        15
+      ],
+      "rangement classe": [
+        5,
+        10,
+        15
+      ],
+      "tournoi club": [
+        15,
+        25,
+        50
+      ]
+    },
+    "quidditch_scores_credit_house": true,
+    "arbitration": "081-000 imprimé ; montant de la catégorie automatique non précisé ; figures balai doublonnées."
+  },
+  "detention": {
+    "page": 189,
+    "hours": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      4,
+      4,
+      6,
+      6,
+      6,
+      7,
+      7,
+      8,
+      9,
+      10,
+      10,
+      10,
+      10,
+      14,
+      14
+    ],
+    "sessions": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        2
+      ]
+    ],
+    "examples": [
+      "saumure cerveaux rat",
+      "nettoyage chaudrons",
+      "forêt avec Hagrid",
+      "préparation crapauds",
+      "rédaction",
+      "interdiction Pré-au-Lard",
+      "suspension Quidditch",
+      "nettoyage infirmerie",
+      "purin serres",
+      "tri Veracrasses",
+      "soin créatures",
+      "rangement classe",
+      "nettoyage volière",
+      "argenterie",
+      "entretien balais",
+      "nettoyage toilettes",
+      "classement confiscations",
+      "copie lignes",
+      "copie rapports retenues",
+      "inventaire"
+    ]
+  },
+  "vacations": {
+    "page": 190,
+    "periods": [
+      [
+        "09-01",
+        "12-19",
+        110
+      ],
+      [
+        "12-20",
+        "01-02",
+        14
+      ],
+      [
+        "01-03",
+        "04-07",
+        95
+      ],
+      [
+        "04-08",
+        "04-21",
+        14
+      ],
+      [
+        "04-22",
+        "07-01",
+        71
+      ],
+      [
+        "07-02",
+        "07-08",
+        7
+      ],
+      [
+        "07-09",
+        "07-22",
+        14
+      ],
+      [
+        "07-23",
+        "08-31",
+        40
+      ]
+    ],
+    "home_holiday_xp": "1d10+1",
+    "eligible": "compétences générales et de sang uniquement, vacances Noël/Pâques hors jeu à domicile",
+    "period_xp_printed": "1d6+1",
+    "first_year_extra_week": true,
+    "arbitration": "Comparer dés par année p.179 et p.190, durées calendaires imprimées et calendrier actif."
+  },
+  "annual_xp": {
+    "page": 191,
+    "quest": "year*2+1",
+    "side_quests": [
+      1,
+      5
+    ],
+    "participation": "±year",
+    "fougue_rp": [
+      1,
+      5
+    ],
+    "inventive": [
+      1,
+      5
+    ],
+    "absurd": [
+      -5,
+      -1
+    ],
+    "familiar_knowledge": [
+      1,
+      5
+    ],
+    "other": "year*2",
+    "new_knowledge_cost": 5,
+    "new_knowledge_initial": 10,
+    "new_knowledge_cap": "50+year*5",
+    "new_language_cap": 95,
+    "eligible": "non scolaires",
+    "sharing_optional": [
+      3,
+      6
+    ]
+  },
+  "time_management": {
+    "pages": [
+      192,
+      193,
+      194
+    ],
+    "flexible": true,
+    "base_class_hours": 21,
+    "optional_class_hours": [
+      4,
+      6
+    ],
+    "weekday_available_hours": 5.5,
+    "weekend_day_available_hours": 12,
+    "weekday_average_free": 2.5,
+    "weekend_day_average_free": 6
   }
 }
