@@ -18,3 +18,40 @@ def candidate_year(roll):
     if type(roll) is not int or roll not in (1, 2):
         raise ValueError("Invalid d2")
     return 1 if roll == 1 else 7
+
+
+def plan_renewal(ledger, *, school_year, present, eligible, transition_confirmed):
+    """Private future-year plan; never creates identities or activates gifts."""
+    houses = ("Gryffondor", "Serpentard", "Serdaigle", "Poufsouffle")
+    if type(school_year) is not int or school_year < 1984 or transition_confirmed is not True:
+        raise ValueError("Future attested transition required")
+    if set(present) != set(houses) or set(eligible) != set(houses):
+        raise ValueError("Complete house counts required")
+    seen = set()
+    for house in houses:
+        if type(present[house]) is not int or present[house] < 0:
+            raise ValueError("Invalid confirmed count")
+        if set(eligible[house]) != {1, 7}:
+            raise ValueError("Both eligible cohorts required")
+        for names in eligible[house].values():
+            if not isinstance(names, (list, tuple)):
+                raise ValueError("Explicit candidate list required")
+            for name in names:
+                if not isinstance(name, str) or not name.strip() or name.casefold() in seen:
+                    raise ValueError("Invalid or duplicate candidate")
+                seen.add(name.casefold())
+    result = {}
+    for house in houses:
+        prefix = f"prodigies-{school_year}-{house.lower()}"
+        roll = ledger.resolve(prefix+"-target", 100, secret=True).result
+        count = vacancies(house, roll, present[house], transition_confirmed=True)
+        slots = []
+        remaining = {year: len(eligible[house][year]) for year in (1, 7)}
+        for index in range(count):
+            year = candidate_year(ledger.resolve(f"{prefix}-slot-{index+1}", 2, secret=True).result)
+            available = remaining[year] > 0
+            if available:
+                remaining[year] -= 1
+            slots.append({"year": year, "compatible_capacity": available})
+        result[house] = {"target": target(house, roll), "present": present[house], "slots": slots}
+    return result
