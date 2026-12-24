@@ -168,7 +168,7 @@ def prepare_sports_season(cup, old_sports, roster, fixtures, *, closure, start, 
 
 def prepare_new_year(*, closure, start, as_of, expected_head, documents, updated_documents,
                      old_ledger, old_operations, cup, old_sports, roster, fixtures,
-                     skills, allocation, points, prodigies=None):
+                     skills, allocation, points, prodigies=None, npc_registry=None):
     """Atomic A7 rentrée: allocation, sports archive and scenario reserve."""
     from .progression import annual_allocation
     from .fougue import prepare_scenario_reset
@@ -191,8 +191,11 @@ def prepare_new_year(*, closure, start, as_of, expected_head, documents, updated
     ledger = Ledger.load(old_ledger)
     request = {"closure":closure,"start":start,"allocation":allocation}
     if prodigies is not None:
-        from .prodigies import plan_renewal
+        from .prodigies import plan_renewal, validate_eligible_registry
         present, eligible = prodigies["present"], prodigies["eligible"]
+        if npc_registry is None:
+            raise ValueError("Active NPC registry required")
+        validate_eligible_registry(eligible, npc_registry)
         result["prodigies"] = plan_renewal(ledger, school_year=start["school_year"],
             present=present, eligible=eligible, transition_confirmed=True)
         request["prodigies"] = {"present":present, "eligible":eligible}

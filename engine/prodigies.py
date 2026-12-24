@@ -55,3 +55,22 @@ def plan_renewal(ledger, *, school_year, present, eligible, transition_confirmed
             slots.append({"year": year, "compatible_capacity": available})
         result[house] = {"target": target(house, roll), "present": present[house], "slots": slots}
     return result
+
+
+def validate_eligible_registry(eligible, registry):
+    """Require established active identity, house and cohort before planning."""
+    for house, cohorts in eligible.items():
+        for year, names in cohorts.items():
+            for name in names:
+                matches = registry.find_name(name)
+                if len(matches) != 1:
+                    raise ValueError("Candidate identity not uniquely active")
+                npc = matches[0]
+                try:
+                    actual_house = npc.current("house")
+                    actual_year = npc.current("school_year")
+                except LookupError as exc:
+                    raise ValueError("Candidate cohort not established") from exc
+                if actual_house != house or type(actual_year) is not int or actual_year != year:
+                    raise ValueError("Candidate cohort mismatch")
+    return True

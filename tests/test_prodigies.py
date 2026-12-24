@@ -20,3 +20,21 @@ class ProdigyTests(unittest.TestCase):
                 target(house,roll)
         with self.assertRaises(ValueError):
             vacancies("Serpentard",50,-1,transition_confirmed=True)
+
+
+class RegistryEligibilityTests(unittest.TestCase):
+    def test_active_cohort_required(self):
+        from engine.npc_registry import NPCRegistry
+        from engine.prodigies import validate_eligible_registry
+        registry = NPCRegistry()
+        eligible = {"Gryffondor": {7: ["Fixture"]}}
+        with self.assertRaises(ValueError):
+            validate_eligible_registry(eligible, registry)
+        npc = registry.register("fixture", "Fixture", "C")
+        with self.assertRaises(ValueError):
+            validate_eligible_registry(eligible, registry)
+        npc.establish("house", "Gryffondor", as_of="1984-09-01", source="fixture")
+        npc.establish("school_year", 7, as_of="1984-09-01", source="fixture")
+        self.assertTrue(validate_eligible_registry(eligible, registry))
+        with self.assertRaises(ValueError):
+            validate_eligible_registry({"Gryffondor": {1: ["Fixture"]}}, registry)

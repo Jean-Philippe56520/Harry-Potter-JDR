@@ -170,8 +170,12 @@ class TransitionTests(unittest.TestCase):
         from engine.ledger import Ledger
         prodigies = dict(present=dict.fromkeys(HOUSES,0),
                         eligible={h:{1:[],7:[]} for h in HOUSES})
+        from engine.npc_registry import NPCRegistry
+        registry = NPCRegistry()
+        with self.assertRaises(ValueError):
+            prepare_new_year(**args, prodigies=prodigies)
         with patch("engine.ledger.roll", return_value=1):
-            result, saved = prepare_new_year(**args, prodigies=prodigies)
+            result, saved = prepare_new_year(**args, prodigies=prodigies, npc_registry=registry)
         self.assertEqual(set(result["prodigies"]),set(HOUSES))
         final = json.loads(saved.files[OPERATIONS_PATH])
         self.assertEqual(final["new-year-1984"]["result"],result)
