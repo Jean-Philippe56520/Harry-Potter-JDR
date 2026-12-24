@@ -98,3 +98,35 @@ class CampaignLearningTests(unittest.TestCase):
                 die.assert_called_once_with(100)
             self.assertEqual(self.request(accelerated=True, fougue_decision=False,
                                           fougue_authority="mj")["action"], "learning")
+
+    def test_a6_application(self):
+        import json
+        from unittest.mock import patch
+        from engine.campaign_learning import prepare_learning_application
+        from engine.persistence import PATHS
+        from engine.complete_save import OPERATIONS_PATH
+        from engine.save import LEDGER_PATH
+        from engine.session import prepare_resolution
+        self.state["lucius"]["fougue"] = 4
+        req = self.request(accelerated=True, fougue_decision=True, fougue_authority="mj")
+        docs = dict.fromkeys(PATHS, "Fougue 4/5")
+        with patch("engine.ledger.roll", return_value=82) as die:
+            _, tx = prepare_resolution(req, "a"*40, docs, "[]", {})
+            args = dict(state_before="Fougue 4/5", state_after="Fougue 3/5",
+                        consequences="Validated fictional study",
+                        old_ledger=tx.files[LEDGER_PATH],
+                        old_operations=json.loads(tx.files[OPERATIONS_PATH]))
+            with self.assertRaises(ValueError):
+                prepare_learning_application(req, "b"*40, docs, **args)
+            with self.assertRaises(ValueError):
+                prepare_learning_application(req, "b"*40, docs, invert=True,
+                    **{**args, "state_after":"Fougue 2/5"})
+            applied = prepare_learning_application(req, "b"*40, docs, invert=True, **args)
+            self.assertIn("d100 28", applied.files[PATHS[1]])
+            self.assertIn("aggravated False", applied.files[PATHS[1]])
+            self.assertEqual(applied.files[PATHS[0]], "Fougue 3/5")
+            self.assertEqual(applied.files[LEDGER_PATH], tx.files[LEDGER_PATH])
+            with self.assertRaises(ValueError):
+                prepare_learning_application(req, "c"*40, docs, invert=False,
+                    **{**args, "old_operations":json.loads(applied.files[OPERATIONS_PATH])})
+            die.assert_called_once_with(100)

@@ -46,7 +46,8 @@ def prepare_learning(state, start, end, expected_head, documents,
 
 def prepare_learning_application(request, expected_head, previous, *,
                                  state_before, state_after, consequences,
-                                 old_ledger, old_operations, private_consequences=""):
+                                 old_ledger, old_operations, private_consequences="",
+                                 invert=None):
     """Prepare five-file save from a persisted attempt; never roll again.
 
     The GM supplies the exact state excerpt replacement after rule validation.
@@ -62,16 +63,35 @@ def prepare_learning_application(request, expected_head, previous, *,
 
     validate_operations(old_operations)
     key = request["id"]
-    if request["action"] != "learning" or not key.startswith("learning-"):
+    if request["action"] not in ("learning", "fougue") or not key.startswith("learning-"):
         raise ValueError("Not a learning operation")
     entry = old_operations.get(key)
     if entry is None or entry["signature"] != signature(request) or entry["applied"]:
         raise ValueError("Missing, mismatched or applied learning operation")
     rolls = [item for item in json.loads(Ledger.load(old_ledger).serialize())
              if item["id"] == key]
-    if len(rolls) != 1 or entry["result"] != asdict(
-            learning(**request["learning"], value=rolls[0]["result"])):
-        raise ValueError("Learning result does not match persisted roll")
+    if len(rolls) != 1:
+        raise ValueError("Unique persisted roll required")
+    raw = rolls[0]["result"]
+    spent = request["action"] == "fougue"
+    if spent:
+        from .fougue import reverse_d100, FougueRoll, choose, validate
+        points = request["points"]
+        validate(points)
+        if not points or request.get("fougue_decision", {}).get("spend") is not True:
+            raise ValueError("Missing prior spending decision")
+        attempt = FougueRoll(points-1, raw, reverse_d100(raw))
+        if entry["result"] != asdict(attempt):
+            raise ValueError("Fougue result mismatch")
+        target = learning(**request["learning"], value=raw).threshold
+        check, aggravated = choose(attempt, target, invert)
+        result = asdict(check)
+    else:
+        if invert is not None:
+            raise ValueError("Inversion requires prior spending")
+        result = asdict(learning(**request["learning"], value=raw))
+        if entry["result"] != result:
+            raise ValueError("Learning result does not match persisted roll")
     if not all(isinstance(v, str) and v.strip()
                for v in (state_before, state_after, consequences)):
         raise ValueError("Explicit documented consequences required")
@@ -79,7 +99,17 @@ def prepare_learning_application(request, expected_head, previous, *,
         raise ValueError("State excerpt missing, ambiguous or unchanged")
     updated = dict(previous)
     updated[PATHS[0]] = previous[PATHS[0]].replace(state_before, state_after, 1)
-    result = entry["result"]
+    if spent:
+        import re
+        def reserve(doc):
+            values = re.findall(r"\bfougue\s*([0-5])/5\b", doc, re.IGNORECASE)
+            if len(values) != 1:
+                raise ValueError("Unique active reserve required")
+            return int(values[0])
+        if reserve(previous[PATHS[0]]) != points or reserve(updated[PATHS[0]]) != points-1:
+            raise ValueError("Fougue reserve mismatch")
+        consequences = (f"Fougue {points}/5 -> {points-1}/5; raw {raw}; "
+                        f"invert {invert}; aggravated {aggravated}; " + consequences)
     note = (f"\n\n- {key} | {request['study']['track']} | "
             f"{request['study']['minutes']} min | d100 {result['roll']} / "
             f"{result['threshold']} | {result['outcome']} | {consequences}\n")
