@@ -142,3 +142,5 @@ Application initiative : CI 51489260689 réussie, sauvegarde cac81db4d6ee3bb5f80
 Double application initiative : CI 51489356624 en échec attendu (Pending public initiative required), branche identique à f52bf54, aucune sauvegarde supplémentaire. Reste consolidation des passerelles fougue ordinaire, audit des gardes et référentiels, validation finale. Aucune bascule.
 
 Consolidation fougue ordinaire : passerelle unique session.py, adaptateur compatible 68c4de8 et tests adaptés 2d5d507, relectures conformes. CI à confirmer avant raccord isolé, audit des gardes et référentiels. Aucune bascule.
+
+CI consolidation 51490278881 réussie sur 2d5d507. Session et adaptateur synchronisés sur test-recette-finale (95c2f94, 1f4146e), relectures conformes. Test distant de la passerelle consolidée et audit des gardes restent nécessaires. Le fichier de tests ciblés est absent de la branche isolée ; tests main validés. Aucune bascule.
