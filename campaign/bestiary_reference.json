@@ -3994,6 +3994,386 @@
         "flight_carry": true,
         "approach": "Contact visuel et salut réciproque avant approche."
       }
+    },
+    {
+      "name": "Horglup",
+      "pages": [
+        70,
+        71
+      ],
+      "classification": 1,
+      "characteristics": {
+        "FOR": "1d4",
+        "CON": "2d6",
+        "TAI": "1d4",
+        "PER": "2d6",
+        "DEX": "1d4",
+        "INT": "1",
+        "APP": "1d4",
+        "POU": "1d4"
+      },
+      "movement": 1,
+      "hp_reference": "4",
+      "attacks": [
+        {
+          "name": "Épines",
+          "chance": 10,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 10,
+        "Athlétisme": 15,
+        "Discrétion": 35,
+        "Esquive": 5,
+        "Orientation": 5,
+        "Survie": 5,
+        "Vigilance": 25
+      },
+      "abilities": {
+        "maturity_days": 3,
+        "spore_penalty": 10,
+        "spore_duration_hours": 1,
+        "sight_per_multiplier": 1,
+        "antidote": "Venin de Musard",
+        "prolonged_exposure": "Dégâts durables possibles"
+      }
+    },
+    {
+      "name": "Hodag",
+      "pages": [
+        71
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "2d6+4",
+        "CON": "3d6+1",
+        "TAI": "2d6+5",
+        "PER": "3d6+2",
+        "DEX": "3d6+1",
+        "INT": "1d4",
+        "APP": "2d6",
+        "POU": "2d6+3"
+      },
+      "movement": 12,
+      "hp_reference": "11-12",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 40,
+          "damage": "1d6"
+        }
+      ],
+      "armor_reduction": 1,
+      "skills": {
+        "Acrobatie": 45,
+        "Athlétisme": 50,
+        "Discrétion": 40,
+        "Esquive": 40,
+        "Orientation": 35,
+        "Survie": 25,
+        "Vigilance": 45
+      },
+      "abilities": {
+        "insomnia_range_m": 30,
+        "smell_per_multiplier": 5,
+        "horn_powder_duration_days": 7,
+        "horn_powder_alcohol_protection": true
+      }
+    },
+    {
+      "name": "Jackalope",
+      "pages": [
+        72
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "2d6+1",
+        "CON": "2d6+4",
+        "TAI": "2d4+1",
+        "PER": "3d6+8",
+        "DEX": "3d6+6",
+        "INT": "2d4-2",
+        "APP": "2d6-1",
+        "POU": "2d6+1"
+      },
+      "movement": 11,
+      "hp_reference": "9-10",
+      "attacks": [
+        {
+          "name": "Morsure/Griffes",
+          "chance": 30,
+          "damage": "1"
+        },
+        {
+          "name": "Cornes",
+          "chance": 30,
+          "damage": "1d4-2"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 60,
+        "Athlétisme": 55,
+        "Discrétion": 40,
+        "Esquive": 70,
+        "Orientation": 30,
+        "Survie": 30,
+        "Vigilance": 55
+      },
+      "abilities": {
+        "digging_bonus": 20,
+        "spell_dodge": "DEX*3-5*spell_level",
+        "vigilance_bonus": 15,
+        "frenzy_nonlethal_hp_per_hour": 1,
+        "frenzy_stop_hp": 1,
+        "frenzy_movement_bonus": 1,
+        "frenzy_spell_dodge": "DEX*4-5*spell_level",
+        "frenzy_vigilance_bonus": 0,
+        "frenzy_cooldown": "Après récupération complète, jours égaux aux heures de frénésie",
+        "jump_auto": [
+          "normal",
+          "moyen"
+        ],
+        "jump_difficult_as": "moyen",
+        "source_note": "TAI 2d4+1, moyenne imprimée 8 incohérente."
+      }
+    },
+    {
+      "name": "Jobarbille",
+      "pages": [
+        73
+      ],
+      "classification": 2,
+      "characteristics": {
+        "FOR": "1d4",
+        "CON": "1d6",
+        "TAI": "2d4",
+        "PER": "2d6+2",
+        "DEX": "3d6+6",
+        "INT": "1d4",
+        "APP": "3d6",
+        "POU": "2d6"
+      },
+      "movement": 5,
+      "hp_reference": "5-6",
+      "attacks": [
+        {
+          "name": "Bec/Serres",
+          "chance": 15,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 45,
+        "Athlétisme": 15,
+        "Discrétion": 50,
+        "Esquive": 45,
+        "Orientation": 15,
+        "Survie": 25,
+        "Vigilance": 55,
+        "Voler": 40
+      },
+      "abilities": {
+        "stealth_auto": [
+          "normal",
+          "moyen"
+        ],
+        "stealth_difficult_as": "moyen",
+        "flight": true,
+        "death_call": "Restitue les sons entendus en ordre inverse."
+      }
+    },
+    {
+      "name": "Kappa",
+      "pages": [
+        73,
+        74
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "2d6+13",
+        "CON": "2d6+2",
+        "TAI": "2d6+1",
+        "PER": "2d6+2",
+        "DEX": "3d6+4",
+        "INT": "1d4",
+        "APP": "2d6",
+        "POU": "3d6+4"
+      },
+      "movement": 5,
+      "hp_reference": "8-9",
+      "attacks": [
+        {
+          "name": "Griffes/Morsure",
+          "chance": 45,
+          "damage": "2d3"
+        }
+      ],
+      "armor_reduction": 3,
+      "skills": {
+        "Acrobatie": 50,
+        "Athlétisme": 50,
+        "Discrétion": 45,
+        "Esquive": 40,
+        "Orientation": 30,
+        "Survie": 50,
+        "Vigilance": 50
+      },
+      "abilities": {
+        "climb_auto": [
+          "normal",
+          "moyen"
+        ],
+        "climb_difficult_as": "moyen",
+        "swim_auto": [
+          "normal",
+          "moyen"
+        ],
+        "swim_difficult_as": "moyen",
+        "cucumber_neutralizes_aggression": true,
+        "water_loss": "Salut pouvant provoquer la perte de l'eau de force."
+      }
+    },
+    {
+      "name": "Kappa sans eau de force",
+      "pages": [
+        74
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "2",
+        "CON": "2",
+        "TAI": "8",
+        "PER": "6",
+        "DEX": "6",
+        "INT": "2-3",
+        "APP": "7",
+        "POU": "2"
+      },
+      "movement": 4,
+      "hp_reference": "5",
+      "attacks": [
+        {
+          "name": "Griffes/Morsure",
+          "chance": 5,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": null,
+      "skills": {
+        "Acrobatie": 20,
+        "Athlétisme": 20,
+        "Discrétion": 25,
+        "Esquive": 20,
+        "Orientation": 5,
+        "Survie": 30,
+        "Vigilance": 20
+      },
+      "abilities": {
+        "source_note": "INT 2-3 publié sans formule; armure non répétée dans la variante."
+      }
+    },
+    {
+      "name": "Kelpi",
+      "pages": [
+        74,
+        75
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "3d6+8",
+        "CON": "3d6+6",
+        "TAI": "4d6+10",
+        "PER": "3d6+4",
+        "DEX": "3d6+3",
+        "INT": "1d6",
+        "APP": "3d6+6",
+        "POU": "3d6+6"
+      },
+      "movement": 13,
+      "hp_reference": "20-21",
+      "attacks": [
+        {
+          "name": "Sabot/Morsure",
+          "chance": 45,
+          "damage": "3d6"
+        }
+      ],
+      "armor_reduction": 4,
+      "skills": {
+        "Acrobatie": 55,
+        "Athlétisme": 55,
+        "Discrétion": 55,
+        "Esquive": 40,
+        "Orientation": 40,
+        "Survie": 40,
+        "Vigilance": 50
+      },
+      "abilities": {
+        "attraction_opposition": "POU/POU",
+        "attraction_duration_hours": "1d6+1",
+        "attraction_requires_visibility": true,
+        "attraction_excludes_combat": true,
+        "shapechange": true,
+        "swim_auto": [
+          "normal",
+          "moyen"
+        ],
+        "swim_difficult_as": "moyen",
+        "repel_muggle_neutralization_pou_multiplier": 3,
+        "spell_failure_percent": 5,
+        "permanent_spell_duration": "minutes",
+        "bridle_tames": true
+      }
+    },
+    {
+      "name": "Leucrotta",
+      "pages": [
+        75
+      ],
+      "classification": 2,
+      "characteristics": {
+        "FOR": "3d6+12",
+        "CON": "3d6+3",
+        "TAI": "6d6+8",
+        "PER": "3d6+6",
+        "DEX": "3d6+2",
+        "INT": "2d6+1",
+        "APP": "3d6+2",
+        "POU": "2d6+1"
+      },
+      "movement": 13,
+      "hp_reference": "21-22",
+      "attacks": [
+        {
+          "name": "Cornes/Sabots",
+          "chance": 45,
+          "damage": "2d6"
+        }
+      ],
+      "armor_reduction": 1,
+      "skills": {
+        "Acrobatie": 45,
+        "Athlétisme": 70,
+        "Discrétion": 30,
+        "Esquive": 25,
+        "Orientation": 20,
+        "Survie": 25,
+        "Vigilance": 85,
+        "Empathie": 20,
+        "Imitation": 70
+      },
+      "abilities": {
+        "sex_alternation": true,
+        "extraordinary_strength": true,
+        "vigilance_bonus": 25,
+        "imitation": true,
+        "steel_immunity": true,
+        "source_note": "Vigilance 85% au tableau et bonus +25% décrit; cumul à arbitrer."
+      }
     }
   ]
 }
