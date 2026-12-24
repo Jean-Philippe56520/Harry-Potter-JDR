@@ -1,0 +1,342 @@
+{
+  "source": "Geek-It v1.12",
+  "pages": [
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186
+  ],
+  "homework": {
+    "page": 182,
+    "bands": [
+      [
+        1,
+        5,
+        6.5,
+        0.5,
+        2,
+        45,
+        5,
+        10
+      ],
+      [
+        6,
+        15,
+        13,
+        1,
+        4,
+        38.5,
+        4.5,
+        8
+      ],
+      [
+        16,
+        35,
+        20,
+        2,
+        5,
+        31.5,
+        3.5,
+        7
+      ],
+      [
+        36,
+        65,
+        27,
+        3,
+        6,
+        24.5,
+        2.5,
+        6
+      ],
+      [
+        66,
+        85,
+        31.5,
+        3.5,
+        7,
+        20,
+        2,
+        5
+      ],
+      [
+        86,
+        95,
+        36,
+        4,
+        8,
+        15.5,
+        1.5,
+        4
+      ],
+      [
+        96,
+        100,
+        45,
+        5,
+        10,
+        6.5,
+        0.5,
+        2
+      ]
+    ],
+    "columns": [
+      "d100_min",
+      "d100_max",
+      "homework_week",
+      "homework_weekday",
+      "homework_weekend_day",
+      "free_week",
+      "free_weekday",
+      "free_weekend_day"
+    ],
+    "subtract_clubs_and_mentoring": true,
+    "manual_assignment_allowed": true
+  },
+  "exams": {
+    "page": 183,
+    "thresholds": [
+      20,
+      30,
+      40,
+      50,
+      60,
+      65,
+      70
+    ],
+    "ordinary_years": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "cheating_difficulty_base": 10,
+    "buse_year": 5,
+    "aspic_year": 7,
+    "grades": {
+      "O": true,
+      "E": true,
+      "A": true,
+      "P": false,
+      "D": false,
+      "T": false
+    }
+  },
+  "creation": {
+    "page": 179,
+    "school_period_dice": [
+      "1d6+1",
+      "1d6+1",
+      "1d4+1",
+      "1d4+1",
+      "1d4",
+      "1d4",
+      "1d4"
+    ],
+    "annual_cap_increment": 10,
+    "cap_max": 90,
+    "aptitude_fraction": 0.3333333333333333,
+    "mentoring_cap_bonus": [
+      "1d4+1",
+      "1d4+1",
+      "1d4+2",
+      "1d4+2",
+      "1d4+3"
+    ],
+    "spell_counts": {
+      "enchantments": [
+        [
+          2,
+          6,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          7,
+          4,
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          9,
+          4,
+          4,
+          1,
+          0
+        ],
+        [
+          3,
+          10,
+          7,
+          3,
+          2,
+          1
+        ],
+        [
+          5,
+          14,
+          9,
+          7,
+          4,
+          2
+        ],
+        [
+          5,
+          16,
+          10,
+          9,
+          6,
+          4
+        ]
+      ],
+      "transfiguration": [
+        [
+          1,
+          6,
+          6,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          6,
+          7,
+          6,
+          0,
+          0
+        ],
+        [
+          2,
+          7,
+          8,
+          3,
+          4,
+          0
+        ],
+        [
+          2,
+          7,
+          9,
+          4,
+          6,
+          4
+        ],
+        [
+          2,
+          7,
+          9,
+          5,
+          6,
+          11
+        ],
+        [
+          2,
+          7,
+          9,
+          6,
+          8,
+          15
+        ]
+      ],
+      "hexes": [
+        [
+          3,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          5,
+          3,
+          0,
+          0
+        ],
+        [
+          4,
+          6,
+          4,
+          1,
+          0
+        ],
+        [
+          5,
+          7,
+          4,
+          5,
+          1
+        ],
+        [
+          6,
+          10,
+          6,
+          6,
+          2
+        ],
+        [
+          7,
+          13,
+          10,
+          8,
+          4
+        ]
+      ],
+      "potions": [
+        [
+          7,
+          3,
+          2,
+          0,
+          0
+        ],
+        [
+          9,
+          4,
+          6,
+          0,
+          0
+        ],
+        [
+          9,
+          5,
+          8,
+          3,
+          0
+        ],
+        [
+          9,
+          6,
+          9,
+          4,
+          5
+        ],
+        [
+          10,
+          7,
+          10,
+          7,
+          11
+        ],
+        [
+          10,
+          8,
+          11,
+          11,
+          15
+        ]
+      ]
+    },
+    "notes": "Counts are creation guidelines for years 2–7, not automatic progression. Enchantments/transfiguration levels 0–5; hexes/potions 1–5. Printed decreases and age mismatch retained for arbitration."
+  }
+}
