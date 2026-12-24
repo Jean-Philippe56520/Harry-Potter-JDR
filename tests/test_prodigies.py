@@ -35,6 +35,9 @@ class RegistryEligibilityTests(unittest.TestCase):
             validate_eligible_registry(eligible, registry)
         npc.establish("house", "Gryffondor", as_of="1984-09-01", source="fixture")
         npc.establish("school_year", 7, as_of="1984-09-01", source="fixture")
+        with self.assertRaises(ValueError):
+            validate_eligible_registry(eligible, registry)
+        npc.establish("prodigy_eligible", True, as_of="1984-09-01", source="fixture")
         self.assertTrue(validate_eligible_registry(eligible, registry))
         with self.assertRaises(ValueError):
             validate_eligible_registry({"Gryffondor": {1: ["Fixture"]}}, registry)

@@ -69,8 +69,11 @@ def validate_eligible_registry(eligible, registry):
                 try:
                     actual_house = npc.current("house")
                     actual_year = npc.current("school_year")
+                    approved = npc.current("prodigy_eligible")
                 except LookupError as exc:
-                    raise ValueError("Candidate cohort not established") from exc
+                    raise ValueError("Candidate cohort or eligibility not established") from exc
+                if approved is not True:
+                    raise ValueError("Candidate eligibility not confirmed")
                 if actual_house != house or type(actual_year) is not int or actual_year != year:
                     raise ValueError("Candidate cohort mismatch")
     return True
