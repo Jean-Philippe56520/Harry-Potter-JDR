@@ -135,7 +135,11 @@
       "recipe_index_checked": true,
       "recipe_page": 83,
       "candidate_catalogue_page": 109,
-      "review_evidence": "recipe_and_catalogue_text_index_only"
+      "review_evidence": "recipe_and_catalogue_text_index_only",
+      "pdf_text_review": {
+        "pdf_page": 116,
+        "note": "Anti-Furoncles listé, Furoncle non listé; facultatif conservé."
+      }
     },
     {
       "potion": "Anti-furoncle",
@@ -206,7 +210,11 @@
       "recipe_page": 83,
       "review_candidate": "Sécrétion de Bandimon",
       "candidate_catalogue_page": 112,
-      "review_evidence": "recipe_and_catalogue_text_index_only"
+      "review_evidence": "recipe_and_catalogue_text_index_only",
+      "pdf_text_review": {
+        "pdf_page": 119,
+        "note": "Détergents magiques et Nettoie-Tout magique listés; dilution conservée."
+      }
     },
     {
       "potion": "Doxicide",
@@ -315,7 +323,11 @@
       "recipe_page": 83,
       "review_candidate": "Mandragore cuite",
       "candidate_catalogue_page": 107,
-      "review_evidence": "recipe_and_catalogue_text_index_only"
+      "review_evidence": "recipe_and_catalogue_text_index_only",
+      "pdf_text_review": {
+        "pdf_page": 114,
+        "note": "Engrais magiques et Occulus listés; liquéfaction conservée."
+      }
     },
     {
       "potion": "Engrais magiques",
@@ -350,7 +362,11 @@
       "recipe_page": 83,
       "review_candidate": "Thorax de libellule",
       "candidate_catalogue_page": 113,
-      "review_evidence": "recipe_and_catalogue_text_index_only"
+      "review_evidence": "recipe_and_catalogue_text_index_only",
+      "pdf_text_review": {
+        "pdf_page": 120,
+        "note": "Engrais magiques listé, poudre décrite; grillage conservé."
+      }
     },
     {
       "potion": "Fergus Fungal Budge",
@@ -457,7 +473,11 @@
       "recipe_index_checked": true,
       "recipe_page": 83,
       "candidate_catalogue_page": 109,
-      "review_evidence": "recipe_and_catalogue_text_index_only"
+      "review_evidence": "recipe_and_catalogue_text_index_only",
+      "pdf_text_review": {
+        "pdf_page": 116,
+        "note": "Anti-Furoncles listé, Furoncle non listé; facultatif conservé."
+      }
     },
     {
       "potion": "Furoncle",
@@ -693,7 +713,11 @@
       "recipe_page": 84,
       "review_candidate": "Sécrétion de Bandimon",
       "candidate_catalogue_page": 112,
-      "review_evidence": "recipe_and_catalogue_text_index_only"
+      "review_evidence": "recipe_and_catalogue_text_index_only",
+      "pdf_text_review": {
+        "pdf_page": 119,
+        "note": "Détergents magiques et Nettoie-Tout magique listés; dilution conservée."
+      }
     },
     {
       "potion": "Phéromones",
@@ -786,7 +810,11 @@
       "recipe_index_checked": true,
       "recipe_page": 84,
       "candidate_catalogue_page": 114,
-      "review_evidence": "recipe_and_catalogue_text_index_only"
+      "review_evidence": "recipe_and_catalogue_text_index_only",
+      "pdf_text_review": {
+        "pdf_page": 121,
+        "note": "Philtre dégonflant listé, variation singulier/pluriel."
+      }
     },
     {
       "potion": "Rejutage",
@@ -1860,7 +1888,11 @@
       "recipe_index_checked": true,
       "recipe_page": 86,
       "candidate_catalogue_page": 104,
-      "review_evidence": "recipe_and_catalogue_text_index_only"
+      "review_evidence": "recipe_and_catalogue_text_index_only",
+      "pdf_text_review": {
+        "pdf_page": 111,
+        "note": "Brume de Pensine listée, variante orthographique."
+      }
     },
     {
       "potion": "Brume de Pensine",
@@ -1978,7 +2010,11 @@
       "recipe_index_checked": true,
       "recipe_page": 87,
       "candidate_catalogue_page": 105,
-      "review_evidence": "recipe_and_catalogue_text_index_only"
+      "review_evidence": "recipe_and_catalogue_text_index_only",
+      "pdf_text_review": {
+        "pdf_page": 112,
+        "note": "Mémoire et Potion Exstimulo listées."
+      }
     },
     {
       "potion": "Mémoire",
@@ -2644,7 +2680,11 @@
       "recipe_index_checked": true,
       "recipe_page": 88,
       "candidate_catalogue_page": 107,
-      "review_evidence": "recipe_and_catalogue_text_index_only"
+      "review_evidence": "recipe_and_catalogue_text_index_only",
+      "pdf_text_review": {
+        "pdf_page": 114,
+        "note": "Vérification listée, variante orthographique."
+      }
     },
     {
       "potion": "Vérification",
@@ -3052,7 +3092,11 @@
       "recipe_page": 89,
       "review_candidate": "Mandragore cuite",
       "candidate_catalogue_page": 107,
-      "review_evidence": "recipe_and_catalogue_text_index_only"
+      "review_evidence": "recipe_and_catalogue_text_index_only",
+      "pdf_text_review": {
+        "pdf_page": 114,
+        "note": "Engrais magiques et Occulus listés; liquéfaction conservée."
+      }
     },
     {
       "potion": "Philtre d’amour avancé",
@@ -3372,7 +3416,11 @@
       "recipe_index_checked": true,
       "recipe_page": 90,
       "candidate_catalogue_page": 105,
-      "review_evidence": "recipe_and_catalogue_text_index_only"
+      "review_evidence": "recipe_and_catalogue_text_index_only",
+      "pdf_text_review": {
+        "pdf_page": 112,
+        "note": "Mémoire et Potion Exstimulo listées."
+      }
     },
     {
       "potion": "Potion Exstimulo",
@@ -4174,7 +4222,11 @@
       "recipe_page": 92,
       "review_candidate": "Verveine",
       "candidate_catalogue_page": 114,
-      "review_evidence": "recipe_and_catalogue_text_index_only"
+      "review_evidence": "recipe_and_catalogue_text_index_only",
+      "pdf_text_review": {
+        "pdf_page": 121,
+        "note": "Candidat incorrect : Infusion de verveine est une entrée distincte listant Philtre revigorant (PDF113)."
+      }
     },
     {
       "potion": "Philtre revigorant",
