@@ -1,5 +1,5 @@
 {
-  "status": "partial_documentary_review_not_runtime",
+  "status": "documentary_review_complete_not_runtime",
   "workflow_run": 51626766986,
   "job": 159575885144,
   "findings": [
@@ -137,7 +137,51 @@
         78,
         114
       ]
+    },
+    {
+      "ids": [
+        "SORT-015"
+      ],
+      "status": "arbitration_required",
+      "finding": "Sagita lorem : opposition POUxDEX, A/P, FC40, dégâts 1d4-1 confirmés. Interprétation de l'opposition à arbitrer.",
+      "pages": [
+        131
+      ]
+    },
+    {
+      "ids": [
+        "SORT-021"
+      ],
+      "status": "source_absence_confirmed",
+      "finding": "Serpensortia : tiret dans la colonne cible, FC40, durée permanente. Ne pas inventer de cible.",
+      "pages": [
+        133
+      ]
+    },
+    {
+      "ids": [
+        "ECOLE-003"
+      ],
+      "status": "source_confirmed",
+      "finding": "081-000 imprimé, avec 026-080, 006-025, 001-005. Avec convention 00=100, intervalle 81 à 100 ; conserver notation source.",
+      "pages": [
+        188
+      ]
+    },
+    {
+      "ids": [
+        "LIVRE-002"
+      ],
+      "status": "source_review_complete_availability_conditional",
+      "finding": "Catalogue p68-71 contient notamment un ouvrage de Rita Skeeter sur l'armée de Dumbledore. Présence au catalogue ne prouve pas disponibilité en 1983 ; conserver confirmation chronologique par ouvrage, sans inventer de date.",
+      "pages": [
+        68,
+        69,
+        70,
+        71
+      ]
     }
   ],
-  "remaining": "SORT-015, SORT-021, ECOLE-003, LIVRE-002 : extraits probants non retrouvés dans cette extraction. Ne pas déclarer vérifiés. Les autres points mécaniques restent à arbitrer."
+  "remaining": "Arbitrages mécaniques et vérification chronologique individuelle lorsque nécessaire ; aucune activation.",
+  "final_workflow_run": 51627470400
 }

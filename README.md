@@ -528,3 +528,6 @@ Extraction Actions 51626766986 exploitée. Deux sous-types corrigés dans spells
 
 ### Lot 6 — seconde passe documentaire
 23 anomalies couvertes par les constats cumulés de la revue PDF (dont divergences réelles). Quatre contrôles documentaires ciblés restent sans extrait probant : SORT-015, SORT-021, ECOLE-003, LIVRE-002. CI précédente 51627144553 réussie. Aucun changement de campagne ni activation mécanique.
+
+### Lot 6 — clôture de la revue documentaire ciblée
+27/27 anomalies ciblées examinées, extraction finale 51627470400 réussie. SORT-015 reste un arbitrage mécanique ; SORT-021 cible non renseignée ; ECOLE-003 notation imprimée confirmée ; LIVRE-002 disponibilité conditionnelle par ouvrage. Revue documentaire close, sans activation. Prochaine étape : consolider le questionnaire et les recommandations, puis validation explicite. Révision 40 inchangée.
