@@ -63,3 +63,14 @@ class TransitionTests(unittest.TestCase):
                 verify_transition_rosters(records,new,before,updated)
         with self.assertRaises(ValueError):
             documented_school_years(before+"\n\n| Maison | Poste | Élève | Année |\n| S | P | Test | 4e |")
+
+    def test_continuing_roster_omission(self):
+        from engine.school_transition import verify_transition_rosters
+        before = "| Identité | Année | Rang actuel |\n|---|---|---|\n| Test | 2e | Initié |"
+        old = {"a":{"name":"Test","school_year":2}}
+        new = plan_transition(old, closed=True, decisions={"a":"promote"})
+        with self.assertRaises(ValueError):
+            verify_transition_rosters(old,new,before,"")
+        self.assertEqual(verify_transition_rosters(old,new,before,"",documented_removals=["test"]),new)
+        departed = plan_transition(old, closed=True, decisions={"a":"leave"})
+        self.assertEqual(verify_transition_rosters(old,departed,before,""),departed)

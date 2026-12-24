@@ -41,7 +41,7 @@ def plan_attested_transition(records, *, decisions, closure, documents, as_of):
 
 def prepare_annual_transition(records, *, decisions, closure, as_of,
                               expected_head, documents, updated_documents,
-                              old_ledger, old_operations):
+                              old_ledger, old_operations, documented_removals=()):
     """Prepare a single annual transition and its application marker."""
     from .operations import signature, validate_operations
     from .complete_save import prepare_complete
@@ -59,9 +59,10 @@ def prepare_annual_transition(records, *, decisions, closure, as_of,
     if updated_documents == documents:
         raise ValueError("Annual transition must update campaign documents")
     from .persistence import PATHS
-    verify_transition_rosters(records, result, documents[PATHS[0]], updated_documents[PATHS[0]])
+    verify_transition_rosters(records, result, documents[PATHS[0]], updated_documents[PATHS[0]],
+                              documented_removals=documented_removals)
     operations = deepcopy(old_operations)
-    operations[key] = {"signature": signature({"closure":closure,"decisions":decisions}),
+    operations[key] = {"signature": signature({"closure":closure,"decisions":decisions,"documented_removals":sorted(documented_removals)}),
                        "result":result,"applied":True}
     return result, prepare_complete(key, expected_head, documents, updated_documents,
                                     old_ledger, Ledger.load(old_ledger), old_operations, operations)
@@ -97,12 +98,19 @@ def documented_school_years(text):
     return result
 
 
-def verify_transition_rosters(records, result, before, after):
+def verify_transition_rosters(records, result, before, after, *, documented_removals=()):
     """Cross-check known roster identities without inventing missing pupils."""
     old, new = documented_school_years(before), documented_school_years(after)
     names = [record["name"].casefold() for record in records.values()]
     if len(set(names)) != len(names) or not set(old) <= set(names):
         raise ValueError("Incomplete or duplicate roster identities")
+    removals = set(documented_removals)
+    missing = {record["name"].casefold() for key, record in records.items()
+               if record["name"].casefold() in old
+               and record["name"].casefold() not in new
+               and result[key]["school_year"] is not None}
+    if missing != removals:
+        raise ValueError("Continuing roster omissions require explicit review")
     for key, record in records.items():
         name = record["name"].casefold()
         if name in old and old[name] != record["school_year"]:
