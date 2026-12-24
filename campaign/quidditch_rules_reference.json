@@ -3,9 +3,14 @@
   "pages": [
     200,
     201,
-    202
+    202,
+    203,
+    204,
+    205,
+    206,
+    207
   ],
-  "status": "partial",
+  "status": "complete",
   "team": {
     "pursuers": 3,
     "beaters": 2,
@@ -40,6 +45,89 @@
   },
   "fouls": [
     "Boutenchoc",
-    "Coudoyage"
+    "Coudoyage",
+    "Croc-en-manche",
+    "Hochequeue",
+    "Lance-sort",
+    "Pincevif",
+    "Pique-souafle",
+    "Pognensac",
+    "Rembarrage",
+    "Tassebut",
+    "Tranchefoule",
+    "Saute-balais"
+  ],
+  "mechanics": {
+    "movement": "Vol en balai",
+    "special": "Acrobatie/Quidditch",
+    "initial_possession": "pile ou face",
+    "round_duration": "une à plusieurs minutes",
+    "initiative_from_round": 2,
+    "initiative": "1d6+DEX",
+    "initiative_roles": [
+      "batteur",
+      "poursuiveur"
+    ],
+    "reactive_roles": [
+      "gardien",
+      "attrapeur"
+    ],
+    "opposition": "plus grande marge, égalité au premier dans l'ordre initiative",
+    "snitch": {
+      "appearance_round": 2,
+      "initial_percent": 10,
+      "increment_percent": 5,
+      "cap": 100,
+      "spot": "PERx3",
+      "spot_other_seeker": "PERx5",
+      "catch": "DEXx1",
+      "closing_m_per_round": 5,
+      "initial_distance_example": 30
+    },
+    "bludger": {
+      "lethal": 1,
+      "nonlethal": "1d4-2",
+      "unconscious_hours": "CON",
+      "resistance": "dégâts contre PV restants"
+    },
+    "roles": {
+      "attrapeur": [
+        "déplacement",
+        "repérage",
+        "poursuite",
+        "capture",
+        "esquive",
+        "actions spéciales"
+      ],
+      "batteur": [
+        "déplacement",
+        "frappe cognard vers poursuiveur/gardien/attrapeur",
+        "esquive",
+        "actions spéciales"
+      ],
+      "gardien": [
+        "déplacement",
+        "passe",
+        "récupération",
+        "interception",
+        "esquive",
+        "arrêt",
+        "actions spéciales"
+      ],
+      "poursuiveur": [
+        "déplacement",
+        "passe",
+        "récupération",
+        "interception",
+        "esquive",
+        "tir",
+        "actions spéciales"
+      ]
+    }
+  },
+  "arbitrations": [
+    "Repérage PERx5 dans tableau p204 contre PERx3 dans texte.",
+    "Dégâts non létaux 1d4-2 : minimum non précisé.",
+    "Exemple p205 signe moins devant dégât létal mais total 3."
   ]
 }
