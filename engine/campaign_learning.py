@@ -80,3 +80,39 @@ def prepare_learning_application(request, expected_head, previous, *,
         updated[path] += note
     return prepare_application(key, expected_head, previous, updated,
                                old_ledger, old_operations)
+
+
+def prepare_study_hours(state, start, end, expected_head, previous, *,
+                        slot_id, track, minutes, attendance_confirmed,
+                        state_before, state_after, consequences,
+                        old_ledger, old_operations):
+    """Record GM-attested study without rolling or granting automatic mastery."""
+    from copy import deepcopy
+    from .operations import signature, validate_operations
+    from .complete_save import prepare_complete
+    from .persistence import PATHS
+    from .ledger import Ledger
+    validate_operations(old_operations)
+    request = learning_request(state, start, end, slot_id=slot_id,
+        track=track, minutes=minutes, intelligence=0, penalty=0,
+        prerequisites_confirmed=True, attendance_confirmed=attendance_confirmed,
+        important_roll=False)
+    key = request["id"]
+    if key in old_operations:
+        raise ValueError("Study slot already recorded or resolved")
+    if not all(isinstance(v, str) and v.strip()
+               for v in (state_before, state_after, consequences)):
+        raise ValueError("Explicit documented consequences required")
+    if state_before == state_after or previous[PATHS[0]].count(state_before) != 1:
+        raise ValueError("State excerpt missing, ambiguous or unchanged")
+    updated = dict(previous)
+    updated[PATHS[0]] = previous[PATHS[0]].replace(state_before, state_after, 1)
+    note = f"\n\n- {key} | {track} | {minutes} min | no roll | {consequences}\n"
+    for path in PATHS[1:]:
+        updated[path] += note
+    operations = deepcopy(old_operations)
+    operations[key] = {"signature": signature({"action":"study_hours",
+        "id":key,"track":track,"minutes":minutes}),
+        "result":{"minutes":minutes,"track":track},"applied":True}
+    return prepare_complete(key, expected_head, previous, updated,
+        old_ledger, Ledger.load(old_ledger), old_operations, operations)

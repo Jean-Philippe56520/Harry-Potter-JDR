@@ -14,7 +14,7 @@ Les 13 documents importés sont dans `campaign/`. `campaign/05_ETAT_ACTUEL.md` r
 
 ## Avancement de la migration — 24 décembre 2026
 
-Dernier contrôle CI confirmé : 51477623047, succès sur eaa2cf4. Test distant GPT/Python : exécution 51457930788, succès sur test-gpt-runtime (734255f). Le raccord PNJ utilise désormais des identifiants compatibles avec le registre transactionnel.
+Dernier contrôle CI confirmé : 51478255369, succès sur f8675a2. Test distant GPT/Python : exécution 51457930788, succès sur test-gpt-runtime (734255f). Le raccord PNJ utilise désormais des identifiants compatibles avec le registre transactionnel.
 
 | Chantier | État | Reste à faire |
 |---|---|---|
@@ -55,4 +55,6 @@ Aucune progression fictive, aucun résultat ancien rejoué, aucune nouvelle règ
 Python garantit les calculs, tirages, compteurs, chronologie et transactions ; GPT conserve l'interprétation réglementaire, les prérequis, les conséquences contextuelles et la narration. Réutiliser les modules existants ; ne créer de module que pour un manque bloquant démontré en recette.
 Ordre restant : (1) raccord temporel minimal, (2) audit des règles utilisées et comparaison rev40, (3) interface MJ unifiée et sauvegarde, (4) recette de sessions isolées avec rejeu, interruption, concurrence et confidentialité, (5) validation explicite avant bascule. Aucun horaire ni résultat manquant inventé. Les heures sans jet sont documentées et comptées uniquement après validation MJ. Les lacunes non bloquantes sont consignées, pas transformées en nouveaux chantiers.
 
-Raccord temporel : action JSON `plan_window` ajoutée, sérialisation des arrêts et événements confirmés, test de lecture sans tirage ajouté. CI à confirmer. Les données fournies restent candidates ; aucune avance automatique.
+Raccord temporel : action JSON `plan_window` ajoutée, sérialisation des arrêts et événements confirmés, test de lecture sans tirage ajouté. CI 51478255369 réussie. Les données fournies restent candidates ; aucune avance automatique.
+
+Heures sans jet : préparation transactionnelle sur créneau attesté, durée bornée, identifiant partagé avec les tentatives pour éviter un double crédit, registre de dés inchangé. Le MJ fournit la modification documentaire validée ; aucun gain automatique. Test ajouté, CI à confirmer.
