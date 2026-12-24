@@ -373,7 +373,8 @@
         "P"
       ],
       "name": "Goutte désopilante",
-      "malus": -20
+      "malus": -20,
+      "effect": "Toutes actions -30%, sauts émotionnels et phobies, 1 h"
     },
     {
       "page": 85,
@@ -384,7 +385,8 @@
         "P"
       ],
       "name": "Hérisser les cheveux",
-      "malus": -20
+      "malus": -20,
+      "effect": "Dresse les cheveux"
     },
     {
       "page": 85,
@@ -397,7 +399,8 @@
         "V"
       ],
       "name": "Mélange de bile de tatou",
-      "malus": -20
+      "malus": -20,
+      "effect": "Acide 1d4-1 dégâts/round minimum 1, 1d4+1 rounds; crin de licorne immédiatement sur peau"
     },
     {
       "page": 85,
@@ -408,7 +411,8 @@
         "P"
       ],
       "name": "Oculi cura",
-      "malus": -20
+      "malus": -20,
+      "effect": "PV +1 si blessure oculaire, annule malus visuels, contre Larmes et Conjonctivite, gouttes"
     },
     {
       "page": 85,
@@ -419,7 +423,8 @@
         "P"
       ],
       "name": "Philtre d’amour ordinaire",
-      "malus": -20
+      "malus": -20,
+      "effect": "Amour fictif première personne vue, 1d4 rounds, VIR 8"
     },
     {
       "page": 85,
@@ -429,7 +434,8 @@
         "A"
       ],
       "name": "Pommade soignante pour sabot",
-      "malus": -20
+      "malus": -20,
+      "effect": "Restaure sabot en 1–2 applications, interdit sur Licheur"
     },
     {
       "page": 85,
@@ -440,7 +446,8 @@
         "P"
       ],
       "name": "Pimentine",
-      "malus": -20
+      "malus": -20,
+      "effect": "Soigne rhume, oreilles fumantes 1d6+2 h"
     },
     {
       "page": 85,
@@ -451,7 +458,8 @@
         "P"
       ],
       "name": "Potion anti-paralysie",
-      "malus": -20
+      "malus": -20,
+      "effect": "Annule paralysie après 1 round, contre Saucisson"
     },
     {
       "page": 85,
@@ -462,7 +470,8 @@
         "P"
       ],
       "name": "Potion de Bomboeil",
-      "malus": -20
+      "malus": -20,
+      "effect": "PER +5% pour repérer, 1d4+1 h"
     },
     {
       "page": 85,
@@ -473,7 +482,8 @@
         "P"
       ],
       "name": "Potion de protection contre le feu",
-      "malus": -20
+      "malus": -20,
+      "effect": "Immunité feu personnelle hors affaires, 2d4+2 h"
     },
     {
       "page": 85,
@@ -484,7 +494,8 @@
         "P"
       ],
       "name": "Potion n°113",
-      "malus": -20
+      "malus": -20,
+      "effect": "Vertiges douleurs palpitations 1d10 min puis répétition conversations 1d10+5 min; incubation 1d6 min; VIR 10; durée imprimée 2d10+5 / 1d10+5 min; mauvaise préparation mutisme permanent ou mort"
     },
     {
       "page": 85,
@@ -495,7 +506,8 @@
         "P"
       ],
       "name": "Poussos",
-      "malus": -20
+      "malus": -20,
+      "effect": "Repousse os et soigne fractures, douleurs fortes"
     },
     {
       "page": 86,
@@ -505,7 +517,8 @@
         "A"
       ],
       "name": "Raconfortant",
-      "malus": -20
+      "malus": -20,
+      "effect": "Rat PV +1d4+1, soigne maladies, croissance excessive si abus"
     },
     {
       "page": 86,
@@ -515,7 +528,8 @@
         "V"
       ],
       "name": "Regermination",
-      "malus": -20
+      "malus": -20,
+      "effect": "Rend germination à plante morte"
     },
     {
       "page": 86,
@@ -526,7 +540,8 @@
         "P"
       ],
       "name": "Remontant de Pomfresh",
-      "malus": -20
+      "malus": -20,
+      "effect": "PV +1 immédiat, CON +1d4 pendant 1 h"
     },
     {
       "page": 86,
@@ -537,7 +552,8 @@
         "P"
       ],
       "name": "Volubilis",
-      "malus": -20
+      "malus": -20,
+      "effect": "Restaure volume voix, contre langue de plomb"
     },
     {
       "page": 86,
@@ -548,7 +564,8 @@
         "P"
       ],
       "name": "Antidote aux poisons courants",
-      "malus": -30
+      "malus": -30,
+      "effect": "Annule poisons VIR jusqu'à 10, réduit VIR poisons rares/inconnus de 5"
     },
     {
       "page": 86,
@@ -558,7 +575,8 @@
         "A"
       ],
       "name": "Apocyn",
-      "malus": -30
+      "malus": -30,
+      "effect": "Animal PV -1d4, douleurs, VIR 9, mauvaise préparation potentiellement mortelle"
     },
     {
       "page": 86,
@@ -569,7 +587,8 @@
         "P"
       ],
       "name": "Baume d'asclépiade tubéreuse",
-      "malus": -30
+      "malus": -30,
+      "effect": "PV +1, calme douleurs 2d4+4 h"
     },
     {
       "page": 86,
@@ -580,7 +599,8 @@
         "P"
       ],
       "name": "Baume de lewisie brûlante",
-      "malus": -30
+      "malus": -30,
+      "effect": "PV +1d4, ferme plaies et résorbe contusions, brûlure ressentie"
     },
     {
       "page": 86,
@@ -591,7 +611,8 @@
         "P"
       ],
       "name": "Beauté",
-      "malus": -30
+      "malus": -30,
+      "effect": "APP +2d4+2 pendant 24 h"
     },
     {
       "page": 86,
@@ -602,7 +623,8 @@
         "P"
       ],
       "name": "Beauté illusoire",
-      "malus": -30
+      "malus": -30,
+      "effect": "APP fixée à 14 pendant 24 h"
     },
     {
       "page": 86,
@@ -612,7 +634,8 @@
         "P"
       ],
       "name": "Brume de Pensine",
-      "malus": -30
+      "malus": -30,
+      "effect": "Brume permettant dépôt de souvenirs"
     },
     {
       "page": 86,
@@ -624,7 +647,8 @@
         "V"
       ],
       "name": "Duplication",
-      "malus": -30
+      "malus": -30,
+      "effect": "Duplique capacité magique sans altérer source, transfert ultérieur; immersion complète; ingestion nausée plusieurs heures"
     },
     {
       "page": 86,
@@ -635,7 +659,8 @@
         "P"
       ],
       "name": "Essence de trompettes d’anges",
-      "malus": -30
+      "malus": -30,
+      "effect": "Concentration -30%, vertiges, amnésie entre prise et réveil; incubation 1d4 min, durée 1d6+1 h, VIR 12"
     },
     {
       "page": 86,
@@ -646,7 +671,8 @@
         "P"
       ],
       "name": "Infusion infecte",
-      "malus": -30
+      "malus": -30,
+      "effect": "Actions -30%, nausées douleurs, perte de 1d4-1 PV, incubation 1 round, VIR 12"
     },
     {
       "page": 87,
@@ -656,7 +682,8 @@
         "P"
       ],
       "name": "Mémoire",
-      "malus": -30
+      "malus": -30,
+      "effect": "Idée +50% pour rappeler souvenir"
     },
     {
       "page": 87,
@@ -666,7 +693,8 @@
         "O"
       ],
       "name": "Neutralisation",
-      "malus": -30
+      "malus": -30,
+      "effect": "Neutralise potion niveau 3 ou inférieur"
     },
     {
       "page": 87,
@@ -677,7 +705,8 @@
         "P"
       ],
       "name": "Philtre calmant",
-      "malus": -30
+      "malus": -30,
+      "effect": "Réduit effets stress de 15% cumulables; chats/chiens dorment 2d6+2 h; excès menthe brûlure et pleurs"
     },
     {
       "page": 87,
@@ -688,7 +717,8 @@
         "P"
       ],
       "name": "Philtre d’Embrouille",
-      "malus": -30
+      "malus": -30,
+      "effect": "Confusion, témérité, propos incohérents; incubation 1d6 rounds, durée 1d4+2 h, VIR 10"
     },
     {
       "page": 87,
@@ -699,7 +729,8 @@
         "P"
       ],
       "name": "Philtre de confusion",
-      "malus": -30
+      "malus": -30,
+      "effect": "Confusion, témérité, propos cohérents mais lents; incubation 1d6 rounds, durée 1d4-1 h, VIR 11"
     },
     {
       "page": 87,
@@ -709,7 +740,8 @@
         "A"
       ],
       "name": "Philtre calmant pour Chartier",
-      "malus": -30
+      "malus": -30,
+      "effect": "Chartier: stress -15% cumulable, sans sommeil"
     },
     {
       "page": 87,
@@ -720,7 +752,8 @@
         "P"
       ],
       "name": "Poison d’Actée en épi",
-      "malus": -30
+      "malus": -30,
+      "effect": "Vomissements 1 h, activité physique -10%; incubation 2d4+2 min; durée secondaire 1d4+6 h; VIR 11; surdose potentiellement mortelle"
     },
     {
       "page": 87,
@@ -731,7 +764,8 @@
         "P"
       ],
       "name": "Poison de raisin de couleuvre",
-      "malus": -30
+      "malus": -30,
+      "effect": "1 dégât, crampes, laxatif; incubation 1 h, durée secondaire 1d6+4 h, VIR 10; mauvaise préparation mortelle"
     },
     {
       "page": 87,
@@ -743,7 +777,8 @@
         "V"
       ],
       "name": "Poison de vieillissement",
-      "malus": -30
+      "malus": -30,
+      "effect": "Vieillissement temporaire; incubation 1d4 rounds, durée 1d6+2 h, VIR 10"
     },
     {
       "page": 87,
@@ -754,7 +789,8 @@
         "P"
       ],
       "name": "Poison pernicieux",
-      "malus": -30
+      "malus": -30,
+      "effect": "PV -1, vomissements 1 h, compétences physiques -10% 1 jour; incubation 1d4 min, VIR 12"
     },
     {
       "page": 87,
@@ -764,7 +800,8 @@
         "P"
       ],
       "name": "Pommade pommadante Grégoire",
-      "malus": -30
+      "malus": -30,
+      "effect": "Conviction que le donateur est meilleur ami, 1d4 jours"
     },
     {
       "page": 88,
