@@ -61,4 +61,6 @@ Heures sans jet : préparation transactionnelle sur créneau attesté, durée bo
 
 Le raccord temporel minimal est terminé au niveau des modules et tests unitaires. Les échéances conditionnelles restent arbitrées par le MJ ; intégration complète à vérifier en recette. Prochaine priorité : audit ciblé v1.12/A1-A7 et comparaison sémantique rev40.
 
-Confidentialité : sortie CLI complète exclusivement MJ ; champ public_result filtré (jets secrets et planification exclus). Test de séparation ajouté, CI à confirmer. Les conséquences documentaires doivent être explicitement publiques dans 05/06 ; détails privés uniquement en 09. Recette de bout en bout encore requise.
+Confidentialité : sortie CLI complète exclusivement MJ ; champ public_result filtré (jets secrets et planification exclus). Test de séparation ajouté, CI 51479335443 réussie. Les conséquences documentaires doivent être explicitement publiques dans 05/06 ; détails privés uniquement en 09. Recette de bout en bout encore requise.
+
+Séparation documentaire des apprentissages : consequences désigne uniquement les faits publics validés par le MJ ; private_consequences est ajouté exclusivement à 09. Les jets secrets sont refusés par la passerelle publique d'application. Test de non-divulgation ajouté ; CI à confirmer. Le MJ reste responsable de la classification des textes libres. Aucun document de campagne modifié.

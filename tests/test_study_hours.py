@@ -18,7 +18,10 @@ class StudyHoursTests(unittest.TestCase):
         def run(**changes):
             return prepare_study_hours(state,"1983-10-04T17:00","1983-10-04T18:00",
                 "a"*40,docs,**{**args,**changes})
-        tx = run()
+        tx = run(private_consequences="PRIVATE_TEST_MARKER")
+        self.assertNotIn("PRIVATE_TEST_MARKER", tx.files[PATHS[0]])
+        self.assertNotIn("PRIVATE_TEST_MARKER", tx.files[PATHS[1]])
+        self.assertIn("PRIVATE_TEST_MARKER", tx.files[PATHS[2]])
         self.assertEqual(tx.files[PATHS[0]],"2 hours")
         self.assertEqual(json.loads(tx.files[LEDGER_PATH]),[])
         ops = json.loads(tx.files[OPERATIONS_PATH])

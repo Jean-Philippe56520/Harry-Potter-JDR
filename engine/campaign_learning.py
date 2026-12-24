@@ -39,7 +39,7 @@ def prepare_learning(state, start, end, expected_head, documents,
 
 def prepare_learning_application(request, expected_head, previous, *,
                                  state_before, state_after, consequences,
-                                 old_ledger, old_operations):
+                                 old_ledger, old_operations, private_consequences=""):
     """Prepare five-file save from a persisted attempt; never roll again.
 
     The GM supplies the exact state excerpt replacement after rule validation.
@@ -76,8 +76,12 @@ def prepare_learning_application(request, expected_head, previous, *,
     note = (f"\n\n- {key} | {request['study']['track']} | "
             f"{request['study']['minutes']} min | d100 {result['roll']} / "
             f"{result['threshold']} | {result['outcome']} | {consequences}\n")
-    for path in PATHS[1:]:
-        updated[path] += note
+    if not isinstance(private_consequences, str):
+        raise ValueError("Invalid private consequences")
+    if rolls[0]["secret"]:
+        raise ValueError("Secret learning requires private-only application")
+    updated[PATHS[1]] += note
+    updated[PATHS[2]] += note + (f"\n{private_consequences}\n" if private_consequences else "")
     return prepare_application(key, expected_head, previous, updated,
                                old_ledger, old_operations)
 
@@ -85,7 +89,7 @@ def prepare_learning_application(request, expected_head, previous, *,
 def prepare_study_hours(state, start, end, expected_head, previous, *,
                         slot_id, track, minutes, attendance_confirmed,
                         state_before, state_after, consequences,
-                        old_ledger, old_operations):
+                        old_ledger, old_operations, private_consequences=""):
     """Record GM-attested study without rolling or granting automatic mastery."""
     from copy import deepcopy
     from .operations import signature, validate_operations
@@ -108,8 +112,10 @@ def prepare_study_hours(state, start, end, expected_head, previous, *,
     updated = dict(previous)
     updated[PATHS[0]] = previous[PATHS[0]].replace(state_before, state_after, 1)
     note = f"\n\n- {key} | {track} | {minutes} min | no roll | {consequences}\n"
-    for path in PATHS[1:]:
-        updated[path] += note
+    if not isinstance(private_consequences, str):
+        raise ValueError("Invalid private consequences")
+    updated[PATHS[1]] += note
+    updated[PATHS[2]] += note + (f"\n{private_consequences}\n" if private_consequences else "")
     operations = deepcopy(old_operations)
     operations[key] = {"signature": signature({"action":"study_hours",
         "id":key,"track":track,"minutes":minutes}),
