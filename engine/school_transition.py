@@ -25,3 +25,15 @@ def plan_transition(records, *, closed, decisions):
             raise ValueError("Invalid school transition")
         result[key] = item
     return result
+
+
+def plan_attested_transition(records, *, decisions, closure, documents, as_of):
+    """Require an explicit annual closure reference before planning A7."""
+    from datetime import date
+    from .periods import verify_documentary_sources
+    if closure.get("kind") != "annual" or closure.get("closed") is not True:
+        raise ValueError("Annual closure not attested")
+    if date.fromisoformat(closure["date"]) > date.fromisoformat(as_of):
+        raise ValueError("Future annual closure")
+    verify_documentary_sources([closure], documents)
+    return plan_transition(records, closed=True, decisions=decisions)
