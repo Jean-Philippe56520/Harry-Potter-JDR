@@ -495,3 +495,6 @@ Le contexte MJ charge le registre privé au même SHA, contrôle la révision, l
 
 ## Lot 4B — synchronisation des sauvegardes
 CI raccord initial 51623579620 réussie. Le chemin run_transaction synchronise le manifeste dans le même commit que les documents actifs, valide les citations avant publication et refuse les transitions invalides. Une citation supprimée nécessite une réconciliation explicite des fiches ; aucune invention automatique. Test sur registre réel et révision suivante simulée ajouté ; CI à confirmer. Révision active inchangée.
+
+## Lot 4C — interface MJ–Python
+Adaptateur transactionnel MJ, visibilité explicite, projection joueur séparée, refus des contextes périmés et des actions privées exposées. Voir [contrat](MJ_INTERFACE.md). CI à confirmer ; callbacks Git réels et recette aux lots 4D–4E. Révision 40 inchangée.
