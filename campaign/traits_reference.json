@@ -1,0 +1,266 @@
+{
+  "source": "Geek-It v1.12",
+  "status": "partial_reference_not_runtime",
+  "pages": [
+    47,
+    48,
+    49
+  ],
+  "entries": [
+    {
+      "page": 47,
+      "name": "Lacunes en…",
+      "creation_points": 1,
+      "effect": "Matière scolaire : -10 %, XP réduit d'un tiers"
+    },
+    {
+      "page": 47,
+      "name": "Legilimens",
+      "creation_points": -2,
+      "effect": "Compétence initiale 15 %, plafond 80 %"
+    },
+    {
+      "page": 47,
+      "name": "Lent à la détente",
+      "creation_points": 0.5,
+      "effect": "Initiative duel -3"
+    },
+    {
+      "page": 47,
+      "name": "Mal de lévitation",
+      "creation_points": 0.5,
+      "effect": "Nausées et incapacité d'agir en lévitation"
+    },
+    {
+      "page": 47,
+      "name": "Mal des Portoloins",
+      "creation_points": 0.5,
+      "effect": "Nausées et incapacité d'agir après utilisation"
+    },
+    {
+      "page": 47,
+      "name": "Malchanceux",
+      "creation_points": 0.5,
+      "effect": "Chance -15 %"
+    },
+    {
+      "page": 47,
+      "name": "Mauvais en…",
+      "creation_points": 1,
+      "effect": "XP compétence non scolaire réduit d'un tiers"
+    },
+    {
+      "page": 47,
+      "name": "Métamorphomage",
+      "creation_points": -2,
+      "effect": "Compétence initiale 20 %, plafond 90 %, cheveux sensibles aux émotions"
+    },
+    {
+      "page": 47,
+      "name": "Né-Moldu",
+      "creation_points": 1,
+      "effect": "Pas de sort gratuit à la création"
+    },
+    {
+      "page": 47,
+      "name": "Occlumens",
+      "creation_points": -1,
+      "effect": "Compétence initiale 15 %, plafond 80 %"
+    },
+    {
+      "page": 47,
+      "name": "Opposant plus âgé",
+      "creation_points": 0.5,
+      "effect": "Opposant scolaire remplacé à son départ"
+    },
+    {
+      "page": 47,
+      "name": "Optimiste",
+      "creation_points": -0.5,
+      "effect": "Ignore malus de tristesse ou découragement"
+    },
+    {
+      "page": 47,
+      "name": "Paranoïaque",
+      "creation_points": 1,
+      "effect": "Conséquences sur sommeil et concentration"
+    },
+    {
+      "page": 47,
+      "name": "Parle à voix basse",
+      "creation_points": 0.5,
+      "effect": "Difficultés à se faire entendre"
+    },
+    {
+      "page": 47,
+      "name": "Parle fort",
+      "creation_points": 0.5,
+      "effect": "Difficultés à chuchoter, sanctions possibles"
+    },
+    {
+      "page": 48,
+      "name": "Patience",
+      "creation_points": -1,
+      "effect": "+15 % recherches magiques, enchantements, rituels longs ; préparation potions réduite d'un tiers"
+    },
+    {
+      "page": 48,
+      "name": "Perfectionniste",
+      "creation_points": 1,
+      "effect": "Devoirs +1/3 de temps ; -15 % intellectuel 24 h si mal faits"
+    },
+    {
+      "page": 48,
+      "name": "Petit(e) ami(e)",
+      "creation_points": -1,
+      "effect": "Aide scolaire, temps extrascolaire réduit"
+    },
+    {
+      "page": 48,
+      "name": "Phobie",
+      "creation_points": [
+        0.5,
+        1
+      ],
+      "effect": "Malus contextuels importants"
+    },
+    {
+      "page": 48,
+      "name": "Physique disgracieux",
+      "creation_points": [
+        0.5,
+        1
+      ],
+      "effect": "APP -10 %, moqueries"
+    },
+    {
+      "page": 48,
+      "name": "Poissard",
+      "creation_points": 2,
+      "effect": "Échec critique 91–100, incompatible Chanceux"
+    },
+    {
+      "page": 48,
+      "name": "Précoce",
+      "creation_points": -2,
+      "effect": "Création : sort 1 et sort 0, ou sort 1 et potion 1, ou deux potions 1 ; incompatible Surdoué"
+    },
+    {
+      "page": 48,
+      "name": "Premier de la classe",
+      "creation_points": -1,
+      "effect": "Interrogations +15 %, devoirs au tiers du temps"
+    },
+    {
+      "page": 48,
+      "name": "Problèmes respiratoires",
+      "creation_points": 1,
+      "effect": "Activité physique difficile sans traitement"
+    },
+    {
+      "page": 48,
+      "name": "Problèmes visuels",
+      "creation_points": 1,
+      "effect": "Sans lunettes PER vue ×1 au lieu de ×5"
+    },
+    {
+      "page": 48,
+      "name": "Réactif",
+      "creation_points": -0.5,
+      "effect": "Initiative +2"
+    },
+    {
+      "page": 48,
+      "name": "Réservé",
+      "creation_points": 1.5,
+      "effect": "Interactions sociales -10 %"
+    },
+    {
+      "page": 48,
+      "name": "Résistance immunitaire",
+      "creation_points": -0.5,
+      "effect": "Virulence maladie/poison -2 ; immunité si virulence initiale <=2"
+    },
+    {
+      "page": 48,
+      "name": "Résurgence",
+      "creation_points": -0.5,
+      "effect": "Voir règles hybrides"
+    },
+    {
+      "page": 49,
+      "name": "Sagesse",
+      "creation_points": -0.5,
+      "effect": "Méditation initiale 15 %, plafond 95 %"
+    },
+    {
+      "page": 49,
+      "name": "Sang-Pur",
+      "creation_points": -0.5,
+      "effect": "Origine familiale sorcière"
+    },
+    {
+      "page": 49,
+      "name": "Secret inavouable",
+      "creation_points": 0.5,
+      "effect": "Détails avec MJ"
+    },
+    {
+      "page": 49,
+      "name": "Self-contrôle",
+      "creation_points": -0.5,
+      "effect": "Résistance stress et perte de sang-froid +10 %, méditation incluse"
+    },
+    {
+      "page": 49,
+      "name": "Somnambulisme",
+      "creation_points": 1,
+      "effect": "Déplacements durant sommeil"
+    },
+    {
+      "page": 49,
+      "name": "Sportif",
+      "creation_points": -1,
+      "effect": "Acrobatie/Quidditch, athlétisme, bagarre +10 %"
+    },
+    {
+      "page": 49,
+      "name": "Sur le qui-vive",
+      "creation_points": -1,
+      "effect": "+15 % aux jets visant à dissimuler ses mauvaises actions"
+    },
+    {
+      "page": 49,
+      "name": "Surdoué",
+      "creation_points": -2,
+      "effect": "Création : sorts 2 et 1, ou sort 2 et potion 2, ou potions 2 et 1 ; incompatible Précoce"
+    },
+    {
+      "page": 49,
+      "name": "Surpoids",
+      "creation_points": 1,
+      "effect": "Bagarre, athlétisme, acrobatie/Quidditch -10 %"
+    },
+    {
+      "page": 49,
+      "name": "Téméraire",
+      "creation_points": 0.5,
+      "effect": "Prise de risques"
+    },
+    {
+      "page": 49,
+      "name": "Troisième œil",
+      "creation_points": -2,
+      "effect": "Perception magique PER ×4"
+    },
+    {
+      "page": 49,
+      "name": "Voyant véritable",
+      "creation_points": -2,
+      "effect": "Visions incontrôlées passé, présent ou futur"
+    }
+  ],
+  "notes": [
+    "Coûts signés tels qu'imprimés. Aucun recalcul des acquis. Arrondis XP à arbitrer. Contrôle visuel restant."
+  ]
+}
