@@ -29,3 +29,20 @@ class EconomyTests(unittest.TestCase):
         for balance, price in ((10, 11), (-1, 0), (10, -1), (True, 0), (10, 1.5)):
             with self.assertRaises(ValueError):
                 purchase_balance(balance, price)
+
+    def test_registered_quote(self):
+        from engine.operations import resolve_once, mark_applied
+        from engine.ledger import Ledger
+        ledger, operations = Ledger(), {}
+        request = {"id": "test-purchase", "action": "purchase_quote",
+                   "wallet": {"G": 1, "M": 0, "N": 0},
+                   "confirmed_price_noises": 30}
+        result = resolve_once(request, ledger, operations)
+        self.assertEqual(result["wallet"], {"G": 0, "M": 15, "N": 28})
+        self.assertEqual(resolve_once(request, ledger, operations), result)
+        self.assertEqual(ledger.serialize(), "[]")
+        mark_applied(request["id"], operations)
+        with self.assertRaises(ValueError):
+            mark_applied(request["id"], operations)
+        with self.assertRaises(ValueError):
+            resolve_once({**request, "confirmed_price_noises": 31}, ledger, operations)
