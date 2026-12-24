@@ -139,7 +139,9 @@
       "pdf_text_review": {
         "pdf_page": 116,
         "note": "Anti-Furoncles listé, Furoncle non listé; facultatif conservé."
-      }
+      },
+      "review_decision": "text_supported_reference_only",
+      "reference_ingredient": "Oignon de Pungous"
     },
     {
       "potion": "Anti-furoncle",
@@ -214,7 +216,9 @@
       "pdf_text_review": {
         "pdf_page": 119,
         "note": "Détergents magiques et Nettoie-Tout magique listés; dilution conservée."
-      }
+      },
+      "review_decision": "text_supported_reference_only",
+      "reference_ingredient": "Sécrétion de Bandimon"
     },
     {
       "potion": "Doxicide",
@@ -249,7 +253,9 @@
       "pdf_text_review": {
         "pdf_page": 108,
         "note": "Doxycide listé; essence explicitement décrite; variante Doxicide à vérifier."
-      }
+      },
+      "review_decision": "text_supported_reference_only",
+      "reference_ingredient": "Ciguë aquatique"
     },
     {
       "potion": "Doxicide",
@@ -287,7 +293,9 @@
       "pdf_text_review": {
         "pdf_page": 105,
         "note": "Engrais magiques explicitement listé; préparation séchée."
-      }
+      },
+      "review_decision": "text_supported_reference_only",
+      "reference_ingredient": "Algue séchée"
     },
     {
       "potion": "Engrais magiques",
@@ -327,7 +335,9 @@
       "pdf_text_review": {
         "pdf_page": 114,
         "note": "Engrais magiques et Occulus listés; liquéfaction conservée."
-      }
+      },
+      "review_decision": "text_supported_reference_only",
+      "reference_ingredient": "Mandragore cuite"
     },
     {
       "potion": "Engrais magiques",
@@ -366,7 +376,9 @@
       "pdf_text_review": {
         "pdf_page": 120,
         "note": "Engrais magiques listé, poudre décrite; grillage conservé."
-      }
+      },
+      "review_decision": "text_supported_reference_only",
+      "reference_ingredient": "Thorax de libellule"
     },
     {
       "potion": "Fergus Fungal Budge",
@@ -477,7 +489,8 @@
       "pdf_text_review": {
         "pdf_page": 116,
         "note": "Anti-Furoncles listé, Furoncle non listé; facultatif conservé."
-      }
+      },
+      "review_decision": "divergence_pending"
     },
     {
       "potion": "Furoncle",
@@ -717,7 +730,9 @@
       "pdf_text_review": {
         "pdf_page": 119,
         "note": "Détergents magiques et Nettoie-Tout magique listés; dilution conservée."
-      }
+      },
+      "review_decision": "text_supported_reference_only",
+      "reference_ingredient": "Sécrétion de Bandimon"
     },
     {
       "potion": "Phéromones",
@@ -814,7 +829,9 @@
       "pdf_text_review": {
         "pdf_page": 121,
         "note": "Philtre dégonflant listé, variation singulier/pluriel."
-      }
+      },
+      "review_decision": "text_supported_reference_only",
+      "reference_ingredient": "Venin de raie des rivière"
     },
     {
       "potion": "Rejutage",
@@ -1142,7 +1159,9 @@
       "pdf_text_review": {
         "pdf_page": 109,
         "note": "Antidote aux poisons rares, Doigts agiles et Potion de l’Œil Vif explicitement listés."
-      }
+      },
+      "review_decision": "text_supported_reference_only",
+      "reference_ingredient": "Dard de Billywig"
     },
     {
       "potion": "Doigts agiles",
@@ -1892,7 +1911,9 @@
       "pdf_text_review": {
         "pdf_page": 111,
         "note": "Brume de Pensine listée, variante orthographique."
-      }
+      },
+      "review_decision": "text_supported_reference_only",
+      "reference_ingredient": "Fèves sopophoriques"
     },
     {
       "potion": "Brume de Pensine",
@@ -2014,7 +2035,9 @@
       "pdf_text_review": {
         "pdf_page": 112,
         "note": "Mémoire et Potion Exstimulo listées."
-      }
+      },
+      "review_decision": "text_supported_reference_only",
+      "reference_ingredient": "Galanthus Nivalis"
     },
     {
       "potion": "Mémoire",
@@ -2405,7 +2428,9 @@
       "pdf_text_review": {
         "pdf_page": 109,
         "note": "Antidote aux poisons rares, Doigts agiles et Potion de l’Œil Vif explicitement listés."
-      }
+      },
+      "review_decision": "text_supported_reference_only",
+      "reference_ingredient": "Dard de Billywig"
     },
     {
       "potion": "Potion de l’œil-vif",
@@ -2684,7 +2709,9 @@
       "pdf_text_review": {
         "pdf_page": 114,
         "note": "Vérification listée, variante orthographique."
-      }
+      },
+      "review_decision": "text_supported_reference_only",
+      "reference_ingredient": "Mauve douce"
     },
     {
       "potion": "Vérification",
@@ -2795,7 +2822,9 @@
       "pdf_text_review": {
         "pdf_page": 107,
         "note": "Antidote aux poisons rares explicitement listé."
-      }
+      },
+      "review_decision": "text_supported_reference_only",
+      "reference_ingredient": "Carapace de Cisburine"
     },
     {
       "potion": "Antidote aux poisons rares",
@@ -2819,7 +2848,9 @@
       "pdf_text_review": {
         "pdf_page": 109,
         "note": "Antidote aux poisons rares, Doigts agiles et Potion de l’Œil Vif explicitement listés."
-      }
+      },
+      "review_decision": "text_supported_reference_only",
+      "reference_ingredient": "Dard de Billywig"
     },
     {
       "potion": "Antidote aux poisons rares",
@@ -3072,7 +3103,8 @@
       "pdf_text_review": {
         "pdf_page": 105,
         "note": "Occulus non listé; Oculi cura listé, ne pas confondre."
-      }
+      },
+      "review_decision": "divergence_pending"
     },
     {
       "potion": "Occulus",
@@ -3096,7 +3128,9 @@
       "pdf_text_review": {
         "pdf_page": 114,
         "note": "Engrais magiques et Occulus listés; liquéfaction conservée."
-      }
+      },
+      "review_decision": "text_supported_reference_only",
+      "reference_ingredient": "Mandragore cuite"
     },
     {
       "potion": "Philtre d’amour avancé",
@@ -3420,7 +3454,9 @@
       "pdf_text_review": {
         "pdf_page": 112,
         "note": "Mémoire et Potion Exstimulo listées."
-      }
+      },
+      "review_decision": "text_supported_reference_only",
+      "reference_ingredient": "Galanthus Nivalis"
     },
     {
       "potion": "Potion Exstimulo",
@@ -3488,7 +3524,9 @@
       "pdf_text_review": {
         "pdf_page": 109,
         "note": "Remède à la Dragoncelle explicitement listé; poudre non précisée dans cette table."
-      }
+      },
+      "review_decision": "text_supported_reference_only",
+      "reference_ingredient": "Cristal de roche"
     },
     {
       "potion": "Remède à la Dragoncelle",
@@ -3872,7 +3910,8 @@
       "pdf_text_review": {
         "pdf_page": 110,
         "note": "Conscience non listée dans la table inverse; divergence à conserver."
-      }
+      },
+      "review_decision": "divergence_pending"
     },
     {
       "potion": "Conscience",
@@ -4220,13 +4259,15 @@
       "review_category": "preparation",
       "recipe_index_checked": true,
       "recipe_page": 92,
-      "review_candidate": "Verveine",
-      "candidate_catalogue_page": 114,
+      "review_candidate": "Infusion de verveine",
+      "candidate_catalogue_page": 106,
       "review_evidence": "recipe_and_catalogue_text_index_only",
       "pdf_text_review": {
-        "pdf_page": 121,
-        "note": "Candidat incorrect : Infusion de verveine est une entrée distincte listant Philtre revigorant (PDF113)."
-      }
+        "pdf_page": 113,
+        "note": "Entrée distincte, Philtre revigorant listé."
+      },
+      "review_decision": "text_supported_reference_only",
+      "reference_ingredient": "Infusion de verveine"
     },
     {
       "potion": "Philtre revigorant",
@@ -4778,5 +4819,9 @@
     "candidate_to_verify": 12,
     "preparation": 11,
     "special_or_variable": 11
+  },
+  "consolidation": {
+    "text_supported": 19,
+    "policy": "Référence documentaire uniquement; mention imprimée, préparation et facultativité conservées. Aucun débit automatique."
   }
 }
