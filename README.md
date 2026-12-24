@@ -136,3 +136,5 @@ Recette initiative : opposition fictive résiduelle clôturée (CI 51488911701, 
 Initiative initiale : CI 51489040043 réussie, sauvegarde 0906416 vérifiée, d6=6, score 18, 2,27 s. Relance fictive autorisée déclenchée 63b74c82718141fdde53c74882b267582026e24b ; vérifier CI puis application atomique des deux opérations. Aucune bascule.
 
 Relance initiative : CI 51489156197 réussie, sauvegarde a4547f8c80a822412050747151dab6f6b02ec847 vérifiée, d6=4, score 18, bonus +2 contrôlé, 1.84 s. Application atomique fictive déclenchée ba0ad6fda1ae0a71c9a4f085aa612c676ebbd374. Vérifier CI, réserve et deux opérations appliquées, registre des jets inchangé, puis rejet du rejeu. Aucune bascule.
+
+Application initiative : CI 51489260689 réussie, sauvegarde cac81db4d6ee3bb5f80aadbb82e2f7cf4bb554b5 vérifiée, deux opérations appliquées, réserve fictive 0/5, registre des jets inchangé, 2.69 s. Double application déclenchée f52bf547ee8959f0a35be2be93243cc1a8ca7531 ; vérifier rejet et absence de sauvegarde, puis consolidation fougue ordinaire. Aucune bascule.
