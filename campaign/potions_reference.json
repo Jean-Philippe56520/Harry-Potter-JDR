@@ -1,0 +1,470 @@
+{
+  "source": "Geek-It v1.12",
+  "status": "partial_index_not_runtime",
+  "rarity_codes": {
+    "C": "Communs",
+    "R": "Rares",
+    "RR": "Rarissimes"
+  },
+  "entries": [
+    {
+      "page": 83,
+      "level": 1,
+      "rarity": "R",
+      "targets": [
+        "P"
+      ],
+      "name": "Acné",
+      "malus": -10
+    },
+    {
+      "page": 83,
+      "level": 1,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Amnésie",
+      "malus": -10
+    },
+    {
+      "page": 83,
+      "level": 1,
+      "rarity": "R",
+      "targets": [
+        "P"
+      ],
+      "name": "Anti-acné",
+      "malus": -10
+    },
+    {
+      "page": 83,
+      "level": 1,
+      "rarity": "C",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Anti-furoncle",
+      "malus": -10
+    },
+    {
+      "page": 83,
+      "level": 1,
+      "rarity": "R",
+      "targets": [
+        "="
+      ],
+      "name": "Cirassure",
+      "malus": -10
+    },
+    {
+      "page": 83,
+      "level": 1,
+      "rarity": "C",
+      "targets": [
+        "O"
+      ],
+      "name": "Détergents magiques",
+      "malus": -10
+    },
+    {
+      "page": 83,
+      "level": 1,
+      "rarity": "RR",
+      "targets": [
+        "A"
+      ],
+      "name": "Doxicide",
+      "malus": -10
+    },
+    {
+      "page": 83,
+      "level": 1,
+      "rarity": "C",
+      "targets": [
+        "V"
+      ],
+      "name": "Engrais magiques",
+      "malus": -10
+    },
+    {
+      "page": 83,
+      "level": 1,
+      "rarity": "R",
+      "targets": [
+        "P"
+      ],
+      "name": "Fergus Fungal Budge",
+      "malus": -10
+    },
+    {
+      "page": 83,
+      "level": 1,
+      "rarity": "C",
+      "targets": [
+        "V"
+      ],
+      "name": "Fertilisant",
+      "malus": -10
+    },
+    {
+      "page": 83,
+      "level": 1,
+      "rarity": "C",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Furoncle",
+      "malus": -10
+    },
+    {
+      "page": 83,
+      "level": 1,
+      "rarity": "C",
+      "targets": [
+        "A",
+        "O",
+        "P"
+      ],
+      "name": "Glue",
+      "malus": -10
+    },
+    {
+      "page": 83,
+      "level": 1,
+      "rarity": "C",
+      "targets": [
+        "V"
+      ],
+      "name": "Herbicide",
+      "malus": -10
+    },
+    {
+      "page": 83,
+      "level": 1,
+      "rarity": "RR",
+      "targets": [
+        "P"
+      ],
+      "name": "Langue de miel",
+      "malus": -10
+    },
+    {
+      "page": 84,
+      "level": 1,
+      "rarity": "C",
+      "targets": [
+        "P"
+      ],
+      "name": "Lissenplis",
+      "malus": -10
+    },
+    {
+      "page": 84,
+      "level": 1,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Lumière aveuglante",
+      "malus": -10
+    },
+    {
+      "page": 84,
+      "level": 1,
+      "rarity": "C",
+      "targets": [
+        "O"
+      ],
+      "name": "Nettoie-Tout magique",
+      "malus": -10
+    },
+    {
+      "page": 84,
+      "level": 1,
+      "rarity": "RR",
+      "targets": [
+        "A"
+      ],
+      "name": "Phéromones",
+      "malus": -10
+    },
+    {
+      "page": 84,
+      "level": 1,
+      "rarity": "C",
+      "targets": [
+        "A",
+        "P",
+        "V"
+      ],
+      "name": "Philtre dégonflant",
+      "malus": -10
+    },
+    {
+      "page": 84,
+      "level": 1,
+      "rarity": "R",
+      "targets": [
+        "V"
+      ],
+      "name": "Rejutage",
+      "malus": -10
+    },
+    {
+      "page": 84,
+      "level": 1,
+      "rarity": "C",
+      "targets": [
+        "O"
+      ],
+      "name": "Solution de développement",
+      "malus": -10
+    },
+    {
+      "page": 84,
+      "level": 2,
+      "rarity": "C",
+      "targets": [
+        "A"
+      ],
+      "name": "Aliments magiques",
+      "malus": -20
+    },
+    {
+      "page": 84,
+      "level": 2,
+      "rarity": "R",
+      "targets": [
+        "A"
+      ],
+      "name": "Baume à bec",
+      "malus": -20
+    },
+    {
+      "page": 84,
+      "level": 2,
+      "rarity": "R",
+      "targets": [
+        "X"
+      ],
+      "name": "Brume opaque",
+      "malus": -20
+    },
+    {
+      "page": 84,
+      "level": 2,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Caféine",
+      "malus": -20
+    },
+    {
+      "page": 84,
+      "level": 2,
+      "rarity": "R",
+      "targets": [
+        "P"
+      ],
+      "name": "Cataplasme contre les morsures de Murlap",
+      "malus": -20
+    },
+    {
+      "page": 84,
+      "level": 2,
+      "rarity": "RR",
+      "targets": [
+        "P"
+      ],
+      "name": "Cinq sens",
+      "malus": -20
+    },
+    {
+      "page": 84,
+      "level": 2,
+      "rarity": "R",
+      "targets": [
+        "P"
+      ],
+      "name": "Doigts agiles",
+      "malus": -20
+    },
+    {
+      "page": 84,
+      "level": 2,
+      "rarity": "R",
+      "targets": [
+        "A"
+      ],
+      "name": "Dragonfortant",
+      "malus": -20
+    },
+    {
+      "page": 84,
+      "level": 2,
+      "rarity": "C",
+      "targets": [
+        "A",
+        "P",
+        "V"
+      ],
+      "name": "Enflure",
+      "malus": -20
+    },
+    {
+      "page": 84,
+      "level": 2,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Essence de Murlap",
+      "malus": -20
+    },
+    {
+      "page": 85,
+      "level": 2,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Goutte désopilante",
+      "malus": -20
+    },
+    {
+      "page": 85,
+      "level": 2,
+      "rarity": "C",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Hérisser les cheveux",
+      "malus": -20
+    },
+    {
+      "page": 85,
+      "level": 2,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "O",
+        "P",
+        "V"
+      ],
+      "name": "Mélange de bile de tatou",
+      "malus": -20
+    },
+    {
+      "page": 85,
+      "level": 2,
+      "rarity": "RR",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Oculi cura",
+      "malus": -20
+    },
+    {
+      "page": 85,
+      "level": 2,
+      "rarity": "RR",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Philtre d’amour ordinaire",
+      "malus": -20
+    },
+    {
+      "page": 85,
+      "level": 2,
+      "rarity": "R",
+      "targets": [
+        "A"
+      ],
+      "name": "Pommade soignante pour sabot",
+      "malus": -20
+    },
+    {
+      "page": 85,
+      "level": 2,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Pimentine",
+      "malus": -20
+    },
+    {
+      "page": 85,
+      "level": 2,
+      "rarity": "C",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Potion anti-paralysie",
+      "malus": -20
+    },
+    {
+      "page": 85,
+      "level": 2,
+      "rarity": "C",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Potion de Bomboeil",
+      "malus": -20
+    },
+    {
+      "page": 85,
+      "level": 2,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Potion de protection contre le feu",
+      "malus": -20
+    },
+    {
+      "page": 85,
+      "level": 2,
+      "rarity": "R",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Potion n°113",
+      "malus": -20
+    },
+    {
+      "page": 85,
+      "level": 2,
+      "rarity": "RR",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "name": "Poussos",
+      "malus": -20
+    }
+  ],
+  "notes": [
+    "Effets, recettes et contrôle visuel restant à intégrer.",
+    "Rareté imprimée conservée même si elle diffère des ingrédients individuels."
+  ]
+}
