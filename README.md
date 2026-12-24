@@ -177,3 +177,5 @@ Bestiaire : CI deuxième lot 51493006471 réussie. Troisième lot (7 profils, pa
 CI troisième lot 51493265713 réussie. Quatrième lot : Centaure, Abraxan, Ethonan, Gronian (pages imprimées 28–30), total 22 profils, commit 533e4742b4c246df10def8b96ada79548fd78098, relecture JSON conforme. Classification variable XX–XXXX conservée et PV de référence repris tels que publiés. Contrôle visuel et CI à confirmer. Reprendre Sombral page imprimée 30–31. Aucune bascule.
 
 CI quatrième lot 51493414130 réussie. Cinquième lot : Sombral, Chaporouge, Chimère (pages imprimées 30–32), total 25 profils, commit df3e34ad4c0f32396f586f6dcb0837ad8c0ed629, relecture JSON conforme. Contrôle visuel et recoupement officiel encore requis ; CI à confirmer. Reprendre page imprimée 33. Aucune bascule.
+
+CI cinquième lot 51493687924 réussie. Sixième lot : Ciseburine, Clabbert, Crabe de feu, Croup (pages imprimées 33–35), total 29 profils, commit bcaaae50292cc332a2097e7a7ffa5f20f04aef6c, relecture JSON conforme. Chance du jet de flamme non indiquée : null, sans invention. Contrôle visuel et recoupement officiel encore requis ; CI à confirmer. Reprendre page imprimée 36. Aucune bascule.
