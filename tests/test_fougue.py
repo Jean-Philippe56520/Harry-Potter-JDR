@@ -53,7 +53,9 @@ class FougueTests(unittest.TestCase):
         closure={"kind":"annual","closed":True,"school_year":1983,"date":"1984-07-01","source":ref,"closure_source":ref}
         start={"kind":"scenario_start","started":True,"school_year":1984,"date":"1984-09-01","source":next_ref,"closure_source":next_ref}
         docs=dict.fromkeys(PATHS,"Closure fixture\nStart fixture")
+        docs[PATHS[0]] += "\nFougue4/5"
         updated={k:v+"\nFougue: 1" for k,v in docs.items()}
+        updated[PATHS[0]]=docs[PATHS[0]].replace("Fougue4/5","Fougue1/5")
         args=dict(closure=closure,start=start,as_of="1984-09-01",expected_head="a"*40,documents=docs,updated_documents=updated,old_ledger="[]",old_operations={})
         result,tx=prepare_scenario_reset(4,**args)
         self.assertEqual(result,1)
@@ -65,3 +67,5 @@ class FougueTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             prepare_scenario_reset(4,**{**args,"updated_documents":docs})
         self.assertEqual(args["old_operations"],{})
+        with self.assertRaises(ValueError):
+            prepare_scenario_reset(4,**{**args,"updated_documents":{**updated,PATHS[0]:docs[PATHS[0]]}})
