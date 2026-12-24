@@ -171,3 +171,5 @@ Complément joueur : avant validation, préparer les référentiels mécaniques 
 Bestiaire : premier lot partiel dans campaign/bestiary_reference.json (5 profils arachnides, Geek-It v1.2, pages imprimées 17–19). Données mécaniques extraites, références de pages conservées ; contrôle visuel des tableaux et couverture restante à terminer. Aucun raccord moteur ni changement de campagne. Commit d1be2d2570506eca4bad292a4789cf725f911c68.
 
 CI premier lot 51492838423 réussie. Bestiaire étendu à 11 profils (pages imprimées 17–23), commit d6beab6357377e0e9075035fc8c10f1b478bfacc, relecture conforme. Extraction textuelle contrôlée, vérification visuelle encore requise avant activation. Prochain lot page imprimée 24. Aucune bascule.
+
+Bestiaire : CI deuxième lot 51493006471 réussie. Troisième lot (7 profils, pages imprimées 24–27) ajouté, commit 5715b4e, relecture conforme, total 18 profils. Contrôle visuel encore requis, CI troisième lot à confirmer. Prochain lot page imprimée 28. Aucune bascule.
