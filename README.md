@@ -531,3 +531,6 @@ Extraction Actions 51626766986 exploitée. Deux sous-types corrigés dans spells
 
 ### Lot 6 — clôture de la revue documentaire ciblée
 27/27 anomalies ciblées examinées, extraction finale 51627470400 réussie. SORT-015 reste un arbitrage mécanique ; SORT-021 cible non renseignée ; ECOLE-003 notation imprimée confirmée ; LIVRE-002 disponibilité conditionnelle par ouvrage. Revue documentaire close, sans activation. Prochaine étape : consolider le questionnaire et les recommandations, puis validation explicite. Révision 40 inchangée.
+
+### Lot 6 — consolidation finale
+Registre de référence du questionnaire : campaign/arbitration_final.json. 42 questions, 31 anomalies sorties du questionnaire, 59 anomalies couvertes par les questions ; 90 identifiants couverts exactement une fois. Les recommandations ne sont pas des décisions. Aucun changement moteur ou campagne. Prochaine étape : questionnaire interactif et confirmation explicite.
