@@ -90,3 +90,5 @@ Recette distante : CI 51483405888 réussie sur 1d42b80, branche test-recette-fin
 Raccord runtime : workflow JSON transactionnel isolé e679b33, requête de recette f4e5671. Actions check/roll uniquement pour cette recette, classification explicite, refus de révision obsolète, résultat public filtré. CI à contrôler avant extension aux autres commandes et activation. Aucune fusion des données de recette.
 
 Raccord JSON : CI 51483738044 réussie, résultat public récupéré (test fictif seuil 50, jet 87, échec), transaction 1,60 s, sauvegarde 83ea525 vérifiée à distance. Rejeu par modification de format JSON déclenché, résultat à comparer. Aucun changement de campagne.
+
+Rejeu JSON : CI 51483857192 réussie, résultat identique (87/50), transaction 1,62 s, sauvegarde a6c8d04. Registre de jets strictement identique. Restent extension du routage, latence totale et validation finale.
