@@ -94,3 +94,5 @@ Raccord JSON : CI 51483738044 réussie, résultat public récupéré (test ficti
 Rejeu JSON : CI 51483857192 réussie, résultat identique (87/50), transaction 1,62 s, sauvegarde a6c8d04. Registre de jets strictement identique. Restent extension du routage, latence totale et validation finale.
 
 Extension runtime isolé : 14 actions générales autorisées, dont sorts, opposition, résistance, initiative, dégâts et récupération. Les actions apprentissage, fougue et progression restent exclues du routage générique pour préserver leurs passerelles. Test opposition déclenché ; CI à confirmer. Aucune activation sur main.
+
+CI opposition 51484127643 réussie, sauvegarde b2cdee3, transaction 2,25 s. Routage isolé learning (dont décision fougue) et progression attestée ajouté, sortie privée par défaut. Recette spécifique encore requise, notamment application des conséquences. Aucun changement de campagne.
