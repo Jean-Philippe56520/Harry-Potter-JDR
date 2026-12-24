@@ -1743,3 +1743,6 @@ RECETTE FICTIVE
 
 
 - learning-routine-1983-10-04-0 | study | 60 min | d100 29 / 65 | success | Recette fictive uniquement
+
+
+- learning-routine-1983-10-05-0 | study | 60 min | no roll | Recette fictive uniquement : 60 minutes sans jet
