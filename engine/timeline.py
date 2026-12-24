@@ -55,3 +55,25 @@ def recurring_windows(schedule, start, end):
                                "activity":item["activity"],"status":item["status"]})
         day += timedelta(days=1)
     return sorted(result,key=lambda item:(item["start"],item["id"]))
+
+
+def campaign_window(state, start, end, *, confirmed_events=()):
+    """Read-only candidate planning; unresolved dates and conditions stay pending."""
+    schedule = state["schedule"]
+    routine = recurring_windows(schedule["recurring"], start, end)
+    events = list(confirmed_events)
+    pending = []
+    for item in routine:
+        if item["status"] == "habitual_adjustable":
+            events.append(Event(item["id"], item["start"], "routine", requires_player=True))
+        else:
+            pending.append(item)
+    for index, item in enumerate(schedule["deadlines"]):
+        if item.get("date") and item.get("time") and item["status"] == "planned":
+            events.append(Event(f"deadline-{index}", item["date"]+"T"+item["time"],
+                                "deadline", requires_player=True))
+        else:
+            pending.append(item)
+    planned, stop = plan_window(start, end, events, fougue=state["lucius"]["fougue"])
+    return {"planned": planned, "stop": stop, "pending": pending,
+            "routine": routine}
