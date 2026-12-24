@@ -947,6 +947,376 @@
       "page": 107,
       "name": "Menthe",
       "rarity": "C"
+    },
+    {
+      "page": 108,
+      "name": "Menthe poivrée",
+      "rarity": "C"
+    },
+    {
+      "page": 108,
+      "name": "Miel",
+      "rarity": "C"
+    },
+    {
+      "page": 108,
+      "name": "Millepertuis",
+      "rarity": "C"
+    },
+    {
+      "page": 108,
+      "name": "Moly",
+      "rarity": "R"
+    },
+    {
+      "page": 108,
+      "name": "Mortius",
+      "rarity": "R"
+    },
+    {
+      "page": 108,
+      "name": "Mouche à viande",
+      "rarity": "C"
+    },
+    {
+      "page": 108,
+      "name": "Mucus de Veracrasse",
+      "rarity": "C"
+    },
+    {
+      "page": 108,
+      "name": "Muguet",
+      "rarity": "C"
+    },
+    {
+      "page": 108,
+      "name": "Nux Myristica",
+      "rarity": "RR"
+    },
+    {
+      "page": 108,
+      "name": "Œil d’anguille",
+      "rarity": "C"
+    },
+    {
+      "page": 108,
+      "name": "Œil de Boullu",
+      "rarity": "R"
+    },
+    {
+      "page": 108,
+      "name": "Œil de dragon",
+      "rarity": "RR"
+    },
+    {
+      "page": 108,
+      "name": "Œil de poisson-ballon",
+      "rarity": "R"
+    },
+    {
+      "page": 108,
+      "name": "Œil de scarabée",
+      "rarity": "C"
+    },
+    {
+      "page": 108,
+      "name": "Œil de triton",
+      "rarity": "R"
+    },
+    {
+      "page": 108,
+      "name": "Œuf de Doxy",
+      "rarity": "R"
+    },
+    {
+      "page": 108,
+      "name": "Œuf de Runespoor",
+      "rarity": "R"
+    },
+    {
+      "page": 108,
+      "name": "Œuf de Serpencendre",
+      "rarity": "RR"
+    },
+    {
+      "page": 109,
+      "name": "Œufs d’Occamy",
+      "rarity": "RR"
+    },
+    {
+      "page": 109,
+      "name": "Œufs pourris",
+      "rarity": "C"
+    },
+    {
+      "page": 109,
+      "name": "Oignon de Pungous",
+      "rarity": "R"
+    },
+    {
+      "page": 109,
+      "name": "Ongle de dragon de Russie",
+      "rarity": "R"
+    },
+    {
+      "page": 109,
+      "name": "Ortie séchée",
+      "rarity": "C"
+    },
+    {
+      "page": 109,
+      "name": "Os",
+      "rarity": "C"
+    },
+    {
+      "page": 109,
+      "name": "Pâquerette",
+      "rarity": "C"
+    },
+    {
+      "page": 109,
+      "name": "Passiflore",
+      "rarity": "R"
+    },
+    {
+      "page": 109,
+      "name": "Patte de lézard",
+      "rarity": "C"
+    },
+    {
+      "page": 109,
+      "name": "Peau de serpent d’arbre du Cap",
+      "rarity": "RR"
+    },
+    {
+      "page": 109,
+      "name": "Pellicule",
+      "rarity": "C"
+    },
+    {
+      "page": 109,
+      "name": "Pensée sauvage",
+      "rarity": "C"
+    },
+    {
+      "page": 109,
+      "name": "Pétale de rose",
+      "rarity": "C"
+    },
+    {
+      "page": 109,
+      "name": "Phosphore blanc",
+      "rarity": "R"
+    },
+    {
+      "page": 109,
+      "name": "Piment rouge africain",
+      "rarity": "R"
+    },
+    {
+      "page": 109,
+      "name": "Piquants de Noueux",
+      "rarity": "R"
+    },
+    {
+      "page": 109,
+      "name": "Plantain",
+      "rarity": "C"
+    },
+    {
+      "page": 109,
+      "name": "Plume de hibou grand-duc",
+      "rarity": "C"
+    },
+    {
+      "page": 109,
+      "name": "Plume de Focifère",
+      "rarity": "RR"
+    },
+    {
+      "page": 109,
+      "name": "Plume de paon",
+      "rarity": "C"
+    },
+    {
+      "page": 110,
+      "name": "Plume de phénix",
+      "rarity": "R"
+    },
+    {
+      "page": 110,
+      "name": "Plume de Jobarbille",
+      "rarity": "RR"
+    },
+    {
+      "page": 110,
+      "name": "Plume de vautour",
+      "rarity": "R"
+    },
+    {
+      "page": 110,
+      "name": "Poil de chauve-souris",
+      "rarity": "C"
+    },
+    {
+      "page": 110,
+      "name": "Poil de Boursouf",
+      "rarity": "R"
+    },
+    {
+      "page": 110,
+      "name": "Poils de Chartier",
+      "rarity": "R"
+    },
+    {
+      "page": 110,
+      "name": "Poils de chat",
+      "rarity": "C"
+    },
+    {
+      "page": 110,
+      "name": "Poils de Croup",
+      "rarity": "R"
+    },
+    {
+      "page": 110,
+      "name": "Poils de Loup-garou",
+      "rarity": "RR"
+    },
+    {
+      "page": 110,
+      "name": "Poivre moulu",
+      "rarity": "C"
+    },
+    {
+      "page": 110,
+      "name": "Pollen",
+      "rarity": "C"
+    },
+    {
+      "page": 110,
+      "name": "Polygonum",
+      "rarity": "C"
+    },
+    {
+      "page": 110,
+      "name": "Porridge du Pasteur",
+      "rarity": "RR"
+    },
+    {
+      "page": 110,
+      "name": "Poudre de chair de vipère",
+      "rarity": "R"
+    },
+    {
+      "page": 110,
+      "name": "Poudre de peau de gaucher",
+      "rarity": "R"
+    },
+    {
+      "page": 110,
+      "name": "Poudre de pierre de lune",
+      "rarity": "RR"
+    },
+    {
+      "page": 110,
+      "name": "Poudre de racines d’asphodèle",
+      "rarity": "C"
+    },
+    {
+      "page": 110,
+      "name": "Poudre de raifort",
+      "rarity": "C"
+    },
+    {
+      "page": 110,
+      "name": "Poudre de verrue",
+      "rarity": "R"
+    },
+    {
+      "page": 111,
+      "name": "Poudre de pieuvre",
+      "rarity": "C"
+    },
+    {
+      "page": 111,
+      "name": "Poussière de perle",
+      "rarity": "C"
+    },
+    {
+      "page": 111,
+      "name": "Pus de Bubobulb",
+      "rarity": "R"
+    },
+    {
+      "page": 111,
+      "name": "Pustule de Clabbert",
+      "rarity": "RR"
+    },
+    {
+      "page": 111,
+      "name": "Queue d'Éruptif",
+      "rarity": "RR"
+    },
+    {
+      "page": 111,
+      "name": "Queue de Malagrif tacheté",
+      "rarity": "R"
+    },
+    {
+      "page": 111,
+      "name": "Queue de rat",
+      "rarity": "C"
+    },
+    {
+      "page": 111,
+      "name": "Racine de mandragore",
+      "rarity": "R"
+    },
+    {
+      "page": 111,
+      "name": "Racine de valériane",
+      "rarity": "C"
+    },
+    {
+      "page": 111,
+      "name": "Racine de Rêve",
+      "rarity": "R"
+    },
+    {
+      "page": 111,
+      "name": "Rate de rat",
+      "rarity": "C"
+    },
+    {
+      "page": 111,
+      "name": "Rate de triton",
+      "rarity": "R"
+    },
+    {
+      "page": 111,
+      "name": "Raisin de couleuvre",
+      "rarity": "R"
+    },
+    {
+      "page": 111,
+      "name": "Reishi",
+      "rarity": "R"
+    },
+    {
+      "page": 111,
+      "name": "Résine",
+      "rarity": "C"
+    },
+    {
+      "page": 111,
+      "name": "Rose de Jéricho",
+      "rarity": "R"
+    },
+    {
+      "page": 111,
+      "name": "Rosée de lune",
+      "rarity": "C"
     }
   ],
   "notes": [
