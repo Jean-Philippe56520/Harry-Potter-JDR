@@ -75,5 +75,6 @@ jobs:
               return prepare_resolution(req,ref,docs,ledger,ops)
           result,sha=run_transaction(prepare,**kw)
           public=public_result(req,result,Ledger.load(read(sha,LEDGER_PATH))) if mode=='general' else None
-          print(json.dumps(dict(id=req.get('id'),mode=mode,saved=sha,public_result=public,seconds=round(time.monotonic()-start,2))))
+          operation_id = 'learning-' + envelope['options']['slot_id'] if mode in ('study_hours', 'learning') else req.get('id')
+          print(json.dumps(dict(id=operation_id,mode=mode,saved=sha,public_result=public,seconds=round(time.monotonic()-start,2))))
           PY
