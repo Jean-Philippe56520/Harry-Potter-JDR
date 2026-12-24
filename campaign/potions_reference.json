@@ -1,6 +1,6 @@
 {
   "source": "Geek-It v1.12",
-  "status": "partial_effects_not_runtime",
+  "status": "effects_and_ingredients_indexed_not_runtime",
   "rarity_codes": {
     "C": "Communs",
     "R": "Rares",
@@ -2148,7 +2148,15 @@
       ],
       "name": "Onguent d'amnésie du Dr Oubbly",
       "malus": -50,
-      "effect": "Atténue pensées pour contrer attaques mentales"
+      "effect": "Atténue pensées pour contrer attaques mentales",
+      "ingredients_printed": [
+        "Brin de valériane",
+        "Eau du fleuve Léthé",
+        "Gelée de pétrole",
+        "Infusion d’absinthe",
+        "Lotos",
+        "Venin de Démonzémerveille"
+      ]
     },
     {
       "page": 92,
@@ -2159,7 +2167,14 @@
       ],
       "name": "Philtre de Paix",
       "malus": -50,
-      "effect": "Supprime malus de stress, 1 jour; mauvais dosage sommeil potentiellement irréversible"
+      "effect": "Supprime malus de stress, 1 jour; mauvais dosage sommeil potentiellement irréversible",
+      "ingredients_printed": [
+        "Corne de licorne",
+        "Épine de porc-épic",
+        "Poudre de pierre de lune",
+        "Racine de valériane",
+        "Sirop d’ellébore"
+      ]
     },
     {
       "page": 92,
@@ -2171,7 +2186,10 @@
       ],
       "name": "Philtre de mandragore",
       "malus": -50,
-      "effect": "Guérit pétrification"
+      "effect": "Guérit pétrification",
+      "ingredients_printed": [
+        "Mandragore cuite"
+      ]
     },
     {
       "page": 92,
@@ -2182,7 +2200,15 @@
       ],
       "name": "Philtre de Mort Vivante",
       "malus": -50,
-      "effect": "Sommeil, incubation 1d4+1 min, durée 2d4+2 jours, VIR 18; erreur potentiellement mortelle; antidote Wiggenweld"
+      "effect": "Sommeil, incubation 1d4+1 min, durée 2d4+2 jours, VIR 18; erreur potentiellement mortelle; antidote Wiggenweld",
+      "ingredients_printed": [
+        "Eau standard pour potion",
+        "Poudre de racine d’Asphodèle",
+        "Infusion d’armoise (ou d’absinthe)",
+        "Racine de valériane",
+        "Fèves sopophoriques",
+        "Cervelle de paresseux"
+      ]
     },
     {
       "page": 92,
@@ -2193,7 +2219,13 @@
       ],
       "name": "Philtre revigorant",
       "malus": -50,
-      "effect": "Annule dégâts non létaux, +2 PV temporaires, 1d6+1 h; minimum 1 PV après expiration"
+      "effect": "Annule dégâts non létaux, +2 PV temporaires, 1d6+1 h; minimum 1 PV après expiration",
+      "ingredients_printed": [
+        "Cranson",
+        "Eau de miel",
+        "Infusion de vervaine",
+        "Livèche"
+      ]
     },
     {
       "page": 92,
@@ -2205,7 +2237,13 @@
       ],
       "name": "Potion de cautérisation",
       "malus": -50,
-      "effect": "Arrête saignements, referme plaies, +1 PV; erreur aggrave blessures"
+      "effect": "Arrête saignements, referme plaies, +1 PV; erreur aggrave blessures",
+      "ingredients_printed": [
+        "Bétoine",
+        "Clou de Girofle",
+        "Sang de dragon",
+        "Vigne"
+      ]
     },
     {
       "page": 92,
@@ -2217,7 +2255,15 @@
       ],
       "name": "Potion de haine",
       "malus": -50,
-      "effect": "Révèle défauts de la cible, 1d6+1 h; antidote philtre d'amour"
+      "effect": "Révèle défauts de la cible, 1d6+1 h; antidote philtre d'amour",
+      "ingredients_printed": [
+        "Épine de rose",
+        "Menthe poivrée",
+        "Œuf de Serpencendre",
+        "Pétale de rose",
+        "Poudre de pierre de lune",
+        "Poussière de perle"
+      ]
     },
     {
       "page": 92,
@@ -2228,7 +2274,13 @@
       ],
       "name": "Potion de restauration n°3",
       "malus": -50,
-      "effect": "Restaure 1d4+1 PV non létaux et 1 PV létal"
+      "effect": "Restaure 1d4+1 PV non létaux et 1 PV létal",
+      "ingredients_printed": [
+        "Bourgeon de châtaigner",
+        "Bourgeon de sorbier",
+        "Saule blanc",
+        "Sang de dragon"
+      ]
     },
     {
       "page": 92,
@@ -2242,7 +2294,12 @@
       ],
       "name": "Potion jaillissante",
       "malus": -50,
-      "effect": "Explosion au contact de matière hors fiole, détruit objets, 2d6+2 dégâts aux vivants"
+      "effect": "Explosion au contact de matière hors fiole, détruit objets, 2d6+2 dégâts aux vivants",
+      "ingredients_printed": [
+        "Corne d’Éruptif",
+        "Fluide explosif",
+        "Queue d’Éruptif"
+      ]
     },
     {
       "page": 92,
@@ -2253,7 +2310,10 @@
       ],
       "name": "Potion Tue-Loup",
       "malus": -50,
-      "effect": "Atténue symptômes lycanthropie à pleine lune, 24 h"
+      "effect": "Atténue symptômes lycanthropie à pleine lune, 24 h",
+      "ingredients_printed": [
+        "Aconit"
+      ]
     },
     {
       "page": 92,
@@ -2265,7 +2325,11 @@
       ],
       "name": "Solution de force",
       "malus": -50,
-      "effect": "FOR +2d6+2, 1d6+1 h"
+      "effect": "FOR +2d6+2, 1d6+1 h",
+      "ingredients_printed": [
+        "Griffe de griffon",
+        "Sang de Salamandre"
+      ]
     },
     {
       "page": 92,
@@ -2276,7 +2340,15 @@
       ],
       "name": "Solution scintillante",
       "malus": -50,
-      "effect": "Réflexion, méditation et souvenirs +20%, 2d4+2 h"
+      "effect": "Réflexion, méditation et souvenirs +20%, 2d4+2 h",
+      "ingredients_printed": [
+        "Ailes de fées",
+        "Champignon vénéneux sauteur",
+        "Cervelle de crapaud",
+        "Œuf de runespoor",
+        "Griffe de dragon",
+        "Poudre de pierre de lune"
+      ]
     },
     {
       "page": 93,
@@ -2287,7 +2359,15 @@
         "P"
       ],
       "malus": -50,
-      "effect": "Sérum de vérité, résistances possibles dont Occlumancie; préparation un cycle lunaire."
+      "effect": "Sérum de vérité, résistances possibles dont Occlumancie; préparation un cycle lunaire.",
+      "ingredients_printed": [
+        "Corne de licorne",
+        "Chrysanthème",
+        "Eau de source",
+        "Pensée sauvage",
+        "Plume de Jobarbille",
+        "Poudre de pierre de lune"
+      ]
     },
     {
       "page": 93,
@@ -2300,7 +2380,26 @@
         "P"
       ],
       "malus": -50,
-      "effect": "Soin 1d4+1 PV puis 1 PV par heure pendant 3 heures."
+      "effect": "Soin 1d4+1 PV puis 1 PV par heure pendant 3 heures.",
+      "ingredients_printed": [
+        "Aconit",
+        "Baie explosive",
+        "Bave de dards de Billywig",
+        "Cervelle de paresseux",
+        "Corne de licorne",
+        "Crocs de Cisburine",
+        "Dictame",
+        "Eau de miel",
+        "Écorce de wiggentree",
+        "Épines de poisson-diable",
+        "Jus de Horglup",
+        "Mandragore cuite",
+        "Menthe",
+        "Moly",
+        "Mucus de Veracrasse",
+        "Rosée du matin",
+        "Sang de salamandre"
+      ]
     },
     {
       "page": 93,
@@ -2311,7 +2410,10 @@
         "P"
       ],
       "malus": -100,
-      "effect": "Prolonge la vie; consommation régulière nécessaire."
+      "effect": "Prolonge la vie; consommation régulière nécessaire.",
+      "ingredients_printed": [
+        "Pierre philosophale"
+      ]
     },
     {
       "page": 93,
@@ -2322,7 +2424,15 @@
         "Potion"
       ],
       "malus": null,
-      "effect": "Pérennise les effets compatibles."
+      "effect": "Pérennise les effets compatibles.",
+      "ingredients_printed": [
+        "Acanthe",
+        "Larme de phénix",
+        "Plume de phénix",
+        "Reishi",
+        "Résine",
+        "Rose de Jéricho"
+      ]
     },
     {
       "page": 93,
@@ -2334,7 +2444,14 @@
         "P"
       ],
       "malus": -90,
-      "effect": "Soigne les afflictions et prolonge la vie."
+      "effect": "Soigne les afflictions et prolonge la vie.",
+      "ingredients_printed": [
+        "Sel",
+        "Sel d’ammoniaque",
+        "Soufre natif",
+        "Urine",
+        "Vinaigre"
+      ]
     },
     {
       "page": 93,
@@ -2346,7 +2463,10 @@
         "P"
       ],
       "malus": -65,
-      "effect": "Douleurs violentes puis mort; incubation 1d4 h, VIR 18"
+      "effect": "Douleurs violentes puis mort; incubation 1d4 h, VIR 18",
+      "ingredients_printed": [
+        "Calice de la mort"
+      ]
     },
     {
       "page": 93,
@@ -2358,7 +2478,10 @@
         "P"
       ],
       "malus": -75,
-      "effect": "1d4+1 dégâts/round jusqu'à la mort, coma; durée 2d4+2 h, incubation 1d6 rounds, VIR 22; soins magiques inefficaces avant élimination"
+      "effect": "1d4+1 dégâts/round jusqu'à la mort, coma; durée 2d4+2 h, incubation 1d6 rounds, VIR 22; soins magiques inefficaces avant élimination",
+      "ingredients_printed": [
+        "Sanguinaire"
+      ]
     },
     {
       "page": 93,
@@ -2369,7 +2492,13 @@
         "P"
       ],
       "malus": -60,
-      "effect": "Critiques 001–010 et inversion de dé comme fougue sans conséquence d'échec; 1 heure."
+      "effect": "Critiques 001–010 et inversion de dé comme fougue sans conséquence d'échec; 1 heure.",
+      "ingredients_printed": [
+        "Caprice du Niffleur",
+        "Ganglion de sorcière",
+        "Porridge du Pasteur",
+        "Tomatagoria"
+      ]
     },
     {
       "page": 93,
@@ -2381,7 +2510,13 @@
         "P"
       ],
       "malus": -70,
-      "effect": "Protection contre le brasier pourpre durant POU heures."
+      "effect": "Protection contre le brasier pourpre durant POU heures.",
+      "ingredients_printed": [
+        "Champignon explosif",
+        "Sang de Salamandre",
+        "Poudre de verrue",
+        "Spécial : sort des flammes noires"
+      ]
     },
     {
       "page": 93,
@@ -2392,7 +2527,12 @@
         "P"
       ],
       "malus": -70,
-      "effect": "Restaure le corps perdu."
+      "effect": "Restaure le corps perdu.",
+      "ingredients_printed": [
+        "Chair d’un serviteur",
+        "Os du père",
+        "Sang d’un ennemi"
+      ]
     },
     {
       "page": 93,
@@ -2403,7 +2543,10 @@
         "Varie"
       ],
       "malus": null,
-      "effect": "Création et combinaison libres."
+      "effect": "Création et combinaison libres.",
+      "ingredients_printed": [
+        "Variable"
+      ]
     }
   ],
   "notes": [
