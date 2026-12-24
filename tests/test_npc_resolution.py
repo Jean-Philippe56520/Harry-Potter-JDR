@@ -59,3 +59,24 @@ class NPCResolutionTests(unittest.TestCase):
             again,_=prepare_snapshot_npc_resolution(self.item,self.registry,self.req,**args)
             self.assertEqual(result,again)
             die.assert_called_once_with(100)
+
+    def test_active_actor_pinned(self):
+        from dataclasses import asdict
+        from engine.npc_resolution import prepare_active_npc_resolution
+        from engine.save import LEDGER_PATH
+        sha="a"*40
+        path="campaign/private/npc_records/actor.json"
+        files={**dict.fromkeys(PATHS,"old"),LEDGER_PATH:"[]",OPERATIONS_PATH:"{}",path:json.dumps(asdict(self.registry.get("actor")))}
+        def read(p, ref):
+            self.assertEqual(ref,sha)
+            return files[p]
+        args=dict(sha=sha,read=read,now=self.now,completed=[],cleared_obstacles=[])
+        with patch("engine.ledger.roll",return_value=42) as die:
+            result,tx=prepare_active_npc_resolution(self.item,self.req,**args)
+            self.assertEqual(tx.expected_head,sha)
+            die.assert_called_once_with(100)
+        files[path]=json.dumps({**asdict(self.registry.get("actor")),"id":"wrong"})
+        with patch("engine.ledger.roll") as die:
+            with self.assertRaises(ValueError):
+                prepare_active_npc_resolution(self.item,self.req,**args)
+            die.assert_not_called()
