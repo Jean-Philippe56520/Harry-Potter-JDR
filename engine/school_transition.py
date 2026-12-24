@@ -37,3 +37,29 @@ def plan_attested_transition(records, *, decisions, closure, documents, as_of):
         raise ValueError("Future annual closure")
     verify_documentary_sources([closure], documents)
     return plan_transition(records, closed=True, decisions=decisions)
+
+
+def prepare_annual_transition(records, *, decisions, closure, as_of,
+                              expected_head, documents, updated_documents,
+                              old_ledger, old_operations):
+    """Prepare a single annual transition and its application marker."""
+    from .operations import signature, validate_operations
+    from .complete_save import prepare_complete
+    from .ledger import Ledger
+    from datetime import date
+    validate_operations(old_operations)
+    year = closure["school_year"]
+    if type(year) is not int or date.fromisoformat(closure["date"]).year != year + 1:
+        raise ValueError("Invalid school year closure identity")
+    key = "annual-transition-" + str(year)
+    if key in old_operations:
+        raise ValueError("Annual transition already recorded")
+    result = plan_attested_transition(records, decisions=decisions, closure=closure,
+                                      documents=documents, as_of=as_of)
+    if updated_documents == documents:
+        raise ValueError("Annual transition must update campaign documents")
+    operations = deepcopy(old_operations)
+    operations[key] = {"signature": signature({"closure":closure,"decisions":decisions}),
+                       "result":result,"applied":True}
+    return result, prepare_complete(key, expected_head, documents, updated_documents,
+                                    old_ledger, Ledger.load(old_ledger), old_operations, operations)
