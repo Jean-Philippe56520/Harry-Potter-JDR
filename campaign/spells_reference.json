@@ -1396,6 +1396,556 @@
       "duration": "permanente",
       "extreme": null,
       "subtype": null
+    },
+    {
+      "page": 121,
+      "level": 2,
+      "name": "Annulation de métamorphose",
+      "type": "M",
+      "incantation": "Réparifagex",
+      "targets": [
+        "A",
+        "O",
+        "P",
+        "V"
+      ],
+      "fc": 15,
+      "fe": null,
+      "effect": "Annule uniquement une métamorphose incomplète",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 121,
+      "level": 2,
+      "name": "Anti-maléfice de Bloque-Jambe",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Annule Bloque-Jambe",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 121,
+      "level": 2,
+      "name": "Anti-maléfice de Conjonctivite",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Annule Conjonctivite",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 121,
+      "level": 2,
+      "name": "Anti-maléfice de Grande-Tête",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Annule Grande-Tête",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 121,
+      "level": 2,
+      "name": "Anti-Maléfice de Melofors",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Annule Melofors",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 121,
+      "level": 2,
+      "name": "Anti-maléfice de Videntrailles",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Annule Videntrailles",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 121,
+      "level": 2,
+      "name": "Anti-ouverture",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Contre ouverture; variante propre à chaque sort",
+      "duration": "POU jours",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 121,
+      "level": 2,
+      "name": "Anti-Sort général",
+      "type": "E",
+      "incantation": "Finite incantatem",
+      "targets": [
+        "S"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Opposition POU/POU; exclut sous-type Maléfice",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 121,
+      "level": 2,
+      "name": "Apparition d’objet",
+      "type": "M",
+      "incantation": "Inanimatus Apparitus",
+      "targets": [
+        "O"
+      ],
+      "fc": 15,
+      "fe": [
+        5,
+        25
+      ],
+      "effect": "Révèle objet invisible",
+      "duration": "permanente",
+      "extreme": "Tous objets invisibles rayon POU m",
+      "subtype": null
+    },
+    {
+      "page": 121,
+      "level": 2,
+      "name": "Ascension",
+      "type": "E",
+      "incantation": "Ascendio",
+      "targets": [
+        "P"
+      ],
+      "fc": 15,
+      "fe": [
+        5,
+        25
+      ],
+      "effect": "Bond max POU/2 m ou remontée à la surface",
+      "duration": null,
+      "extreme": "POU m",
+      "subtype": null
+    },
+    {
+      "page": 121,
+      "level": 2,
+      "name": "Bloque-Jambe",
+      "type": "S",
+      "incantation": "Locomotor mortis",
+      "targets": [
+        "P"
+      ],
+      "fc": 20,
+      "fe": [
+        10,
+        30
+      ],
+      "effect": "Immobilise jambes",
+      "duration": "variable rounds",
+      "extreme": "variable heures",
+      "subtype": "Maléfice"
+    },
+    {
+      "page": 121,
+      "level": 2,
+      "name": "Brouillard",
+      "type": "E",
+      "incantation": "Nebulus",
+      "targets": [],
+      "fc": 20,
+      "fe": [
+        10,
+        20
+      ],
+      "effect": "Rayon POU×2 m; observation PER×2",
+      "duration": "variable heures",
+      "extreme": "Rayon POU×3 m; +2 h; PER×1",
+      "subtype": null
+    },
+    {
+      "page": 121,
+      "level": 2,
+      "name": "Changement de couleur",
+      "type": "E",
+      "incantation": "Colovaria",
+      "targets": [
+        "A",
+        "O",
+        "P",
+        "V"
+      ],
+      "fc": 25,
+      "fe": null,
+      "effect": "Modifie couleur",
+      "duration": "POU/2 h",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 121,
+      "level": 2,
+      "name": "Charmer",
+      "type": "E",
+      "incantation": "Delecto",
+      "targets": [
+        "P"
+      ],
+      "fc": 20,
+      "fe": [
+        10,
+        30
+      ],
+      "effect": "Opposition APP/POU; délai de réutilisation égal à durée du charme",
+      "duration": "1d6+1 rounds",
+      "extreme": "2d6+2 rounds",
+      "subtype": null
+    },
+    {
+      "page": 121,
+      "level": 2,
+      "name": "Cherche propriétaire",
+      "type": "E",
+      "incantation": "Avensegium",
+      "targets": [
+        "O"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Objet indique puis rejoint propriétaire",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 121,
+      "level": 2,
+      "name": "Cheveux drus",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 20,
+      "fe": [
+        10,
+        30
+      ],
+      "effect": "Observation PER×2",
+      "duration": "permanente",
+      "extreme": "PER×1; déplacement -10%",
+      "subtype": null
+    },
+    {
+      "page": 121,
+      "level": 2,
+      "name": "Colle",
+      "type": "S",
+      "incantation": "Agglutino",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 20,
+      "fe": [
+        10,
+        30
+      ],
+      "effect": "Immobilise pieds; FOR×3 pour libération",
+      "duration": "variable heures",
+      "extreme": "FOR×4; +1 h",
+      "subtype": null
+    },
+    {
+      "page": 122,
+      "level": 2,
+      "name": "Conjonctivite",
+      "type": "S",
+      "incantation": "Conjonctivitis",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Vision PER×1; antidote Oculus",
+      "duration": null,
+      "extreme": null,
+      "subtype": "Maléfice"
+    },
+    {
+      "page": 122,
+      "level": 2,
+      "name": "Couleurs d’encre clignotantes",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Modifie couleur encre, ponctuellement ou continuellement",
+      "duration": "permanente ou non",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 122,
+      "level": 2,
+      "name": "Couleur des cheveux",
+      "type": "M",
+      "incantation": "Crinus Muto",
+      "targets": [
+        "P"
+      ],
+      "fc": 15,
+      "fe": null,
+      "effect": "Modifie couleur cheveux",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 122,
+      "level": 2,
+      "name": "Coupe-Griffes",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "A"
+      ],
+      "fc": 10,
+      "fe": null,
+      "effect": "Coupe griffes",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 122,
+      "level": 2,
+      "name": "Création mineure",
+      "type": "M",
+      "incantation": null,
+      "targets": [
+        "X"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Crée matière inerte, objets simples ou flammes",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 122,
+      "level": 2,
+      "name": "Cuisant",
+      "type": "S",
+      "incantation": null,
+      "targets": [
+        "P"
+      ],
+      "fc": 20,
+      "fe": [
+        10,
+        30
+      ],
+      "effect": "APP -5",
+      "duration": "variable heures",
+      "extreme": "APP -6; +1 h",
+      "subtype": null
+    },
+    {
+      "page": 122,
+      "level": 2,
+      "name": "Danse endiablée",
+      "type": "S",
+      "incantation": "Tarentallegra",
+      "targets": [
+        "O",
+        "P"
+      ],
+      "fc": 30,
+      "fe": [
+        15,
+        45
+      ],
+      "effect": "Actions -40%; magie -20%",
+      "duration": "1d4+2 rounds",
+      "extreme": "Actions -50%; magie -30%; +1 round",
+      "subtype": null
+    },
+    {
+      "page": 122,
+      "level": 2,
+      "name": "Décélération",
+      "type": "E",
+      "incantation": "Aresto Momentum",
+      "targets": [
+        "A",
+        "O",
+        "P",
+        "V"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Dégâts chute 1d3-1 minimum 1",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 122,
+      "level": 2,
+      "name": "Déplacement",
+      "type": "E",
+      "incantation": "Mobili « nom »",
+      "targets": [
+        "A",
+        "O",
+        "P",
+        "V"
+      ],
+      "fc": 35,
+      "fe": [
+        20,
+        45
+      ],
+      "effect": "Télékinésie objet ou personne inconsciente; POU×5 kg",
+      "duration": "volontaire",
+      "extreme": "POU×10 kg",
+      "subtype": null
+    },
+    {
+      "page": 122,
+      "level": 2,
+      "name": "Désarmement",
+      "type": "E",
+      "incantation": "Expelliarmus",
+      "targets": [
+        "P"
+      ],
+      "fc": 20,
+      "fe": null,
+      "effect": "Opposition POU/POU; éjecte objet tenu",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 122,
+      "level": 2,
+      "name": "Descente",
+      "type": "E",
+      "incantation": "Descendo",
+      "targets": [
+        "O"
+      ],
+      "fc": 15,
+      "fe": null,
+      "effect": "Fait descendre ou tomber objets",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 122,
+      "level": 2,
+      "name": "Discrétion",
+      "type": "E",
+      "incantation": "Sonus evanesco",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 30,
+      "fe": [
+        15,
+        45
+      ],
+      "effect": "Discrétion +30%",
+      "duration": "1d4+2 h",
+      "extreme": "+40%; +1 h",
+      "subtype": null
+    },
+    {
+      "page": 122,
+      "level": 2,
+      "name": "Ectoplasmus",
+      "type": "E",
+      "incantation": "Ectoplasmus",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 20,
+      "fe": [
+        10,
+        30
+      ],
+      "effect": "Nettoie ectoplasme; 1d4+1 dégâts existence esprit/non-être",
+      "duration": null,
+      "extreme": "1d4+3 dégâts",
+      "subtype": null
+    },
+    {
+      "page": 122,
+      "level": 2,
+      "name": "Élasticité",
+      "type": "M",
+      "incantation": "Elasticum",
+      "targets": [
+        "P"
+      ],
+      "fc": 25,
+      "fe": [
+        15,
+        35
+      ],
+      "effect": "Allongement 1 m; FOR -1",
+      "duration": "1 h",
+      "extreme": "2 m; FOR -2; 2 h",
+      "subtype": null
     }
   ]
 }
