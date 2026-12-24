@@ -1136,6 +1136,200 @@
         },
         "pursues_wounded_prey": true
       }
+    },
+    {
+      "name": "Ciseburine",
+      "pages": [
+        33
+      ],
+      "classification": 2,
+      "characteristics": {
+        "FOR": "1d4",
+        "CON": "2d6",
+        "TAI": "1",
+        "PER": "3d6",
+        "DEX": "2d6+6",
+        "INT": "1",
+        "APP": "1d4",
+        "POU": "1d6"
+      },
+      "movement": 1,
+      "hp_reference": "8",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 10,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 40,
+        "Athlétisme": 20,
+        "Discrétion": 50,
+        "Esquive": 40,
+        "Survie": 20,
+        "Vigilance": 30
+      },
+      "abilities": {
+        "magic_detection": true,
+        "electricity_detection": true,
+        "feeds_on": "magie des objets, sinon électricité",
+        "magic_saturation": "forte résistance aux traitements, non chiffrée"
+      }
+    },
+    {
+      "name": "Clabbert",
+      "pages": [
+        33,
+        34
+      ],
+      "classification": 2,
+      "characteristics": {
+        "FOR": "2d6+1",
+        "CON": "2d6+1",
+        "TAI": "2d4",
+        "PER": "4d6+4",
+        "DEX": "4d6+4",
+        "INT": "1d4",
+        "APP": "1d4",
+        "POU": "2d4"
+      },
+      "movement": 5,
+      "hp_reference": "6-7",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 30,
+          "damage": "1"
+        },
+        {
+          "name": "Griffes",
+          "chance": 30,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 80,
+        "Artisanat (fabrication de nid)": 55,
+        "Athlétisme": 55,
+        "Camouflage": 50,
+        "Discrétion": 50,
+        "Empathie": 50,
+        "Esquive": 40,
+        "Fouille": 50,
+        "Orientation": 60,
+        "Survie": 55,
+        "Vigilance": 60
+      },
+      "abilities": {
+        "climbing_and_swimming": {
+          "normal": "automatic",
+          "medium": "automatic",
+          "difficult": "medium"
+        },
+        "danger_detection": "alerte de proximité sans identification ni distance précise",
+        "nest_building": true
+      }
+    },
+    {
+      "name": "Crabe de feu",
+      "pages": [
+        34,
+        35
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "3d6",
+        "CON": "3d6",
+        "TAI": "2d6",
+        "PER": "2d6",
+        "DEX": "1d6",
+        "INT": "1d4",
+        "APP": "3d6+3",
+        "POU": "2d6"
+      },
+      "movement": 4,
+      "hp_reference": "8-9",
+      "attacks": [
+        {
+          "name": "Pince",
+          "chance": 25,
+          "damage": "1"
+        },
+        {
+          "name": "Jet de flamme",
+          "chance": null,
+          "damage": "1d6-1"
+        }
+      ],
+      "armor_reduction": 3,
+      "skills": {
+        "Acrobatie": 20,
+        "Athlétisme": 25,
+        "Discrétion": 20,
+        "Esquive": 40,
+        "Orientation": 20,
+        "Survie": 30,
+        "Vigilance": 30
+      },
+      "abilities": {
+        "swimming_movement": 6,
+        "handling_check": "DEXx4",
+        "handling_failure_damage": 1,
+        "fire_resistance": "naturel et magique",
+        "own_flame_immunity": true,
+        "fire_attack": {
+          "range_m": 2,
+          "avoid_ignition": "POUx5"
+        },
+        "pet_requires_permit": true
+      }
+    },
+    {
+      "name": "Croup",
+      "pages": [
+        35
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "2d6",
+        "CON": "3d6",
+        "TAI": "2d6",
+        "PER": "3d6+1",
+        "DEX": "4d6",
+        "INT": "1d4-1",
+        "APP": "1d6",
+        "POU": "2d6"
+      },
+      "movement": 11,
+      "hp_reference": "8-9",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 40,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 45,
+        "Athlétisme": 45,
+        "Discrétion": 40,
+        "Esquive": 45,
+        "Fouille": 35,
+        "Pistage": 50,
+        "Survie": 20,
+        "Vigilance": 50
+      },
+      "abilities": {
+        "smell_check": "PERx5",
+        "detects_muggles": true,
+        "tracking_requires_perception": true,
+        "omnivorous_scavenger": true,
+        "pet_requires_permit": true
+      }
     }
   ]
 }
