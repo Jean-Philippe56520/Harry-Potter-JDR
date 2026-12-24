@@ -40,3 +40,22 @@ class NPCResolutionTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     prepare_npc_resolution(item,self.registry,req,**self.args)
             die.assert_not_called()
+
+    def test_pinned_resolution(self):
+        from engine.npc_resolution import prepare_snapshot_npc_resolution
+        from engine.save import LEDGER_PATH
+        sha="a"*40
+        files={**dict.fromkeys(PATHS,"old"),LEDGER_PATH:"[]",OPERATIONS_PATH:"{}"}
+        calls=[]
+        def read(path, ref):
+            calls.append((path,ref))
+            return files[path]
+        args=dict(sha=sha,read=read,now=self.now,completed=[],cleared_obstacles=[])
+        with patch("engine.ledger.roll",return_value=42) as die:
+            result,tx=prepare_snapshot_npc_resolution(self.item,self.registry,self.req,**args)
+            self.assertEqual(tx.expected_head,sha)
+            self.assertEqual(calls,[(path,sha) for path in files])
+            files.update(tx.files)
+            again,_=prepare_snapshot_npc_resolution(self.item,self.registry,self.req,**args)
+            self.assertEqual(result,again)
+            die.assert_called_once_with(100)
