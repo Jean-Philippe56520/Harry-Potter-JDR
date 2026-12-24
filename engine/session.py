@@ -49,10 +49,10 @@ def prepare_general_fougue(request, expected_head, documents, old_ledger, old_op
         raise ValueError("Invalid threshold")
     points = request["points"]
     if not authorize_decision(points, important=True,
-                              decision=request.get("spend"), authority=request.get("authority")):
+                              decision=request.get("spend", request.get("decision")), authority=request.get("authority")):
         raise ValueError("Explicit spending required")
     key = request["id"]
-    if not key.startswith("fougue-"):
+    if not key:
         raise ValueError("Invalid fougue operation identity")
     existing = old_operations.get(key)
     if existing is not None:
@@ -80,9 +80,9 @@ def prepare_general_fougue_application(request, expected_head, previous, *,
     key = request["id"]
     entry = old_operations.get(key)
     if (request["action"] != "fougue" or request.get("secret") is not False
-            or not key.startswith("fougue-") or entry is None
+            or not key or entry is None
             or entry["signature"] != signature(request) or entry["applied"]
-            or request.get("spend") is not True or request.get("authority") != "player"):
+            or request.get("spend", request.get("decision")) is not True or request.get("authority") != "player"):
         raise ValueError("Invalid pending public fougue operation")
     points = request["points"]
     validate(points)
