@@ -13,7 +13,7 @@ class CampaignFougueTests(unittest.TestCase):
         self.ops = {"test-fougue": dict(signature=signature(self.req),
                     result=dict(remaining=0, original=72, reversed=27), applied=False)}
 
-    @patch("engine.campaign_fougue.prepare_resolution")
+    @patch("engine.session.prepare_resolution")
     def test_authorized(self, resolve):
         prepare_fougue(self.req, "head", self.docs, "[]", {})
         resolve.assert_called_once()
@@ -24,14 +24,16 @@ class CampaignFougueTests(unittest.TestCase):
             with self.subTest(changes=changes), self.assertRaises(ValueError):
                 prepare_fougue(dict(self.req, **changes), "head", self.docs, "[]", {})
 
-    @patch("engine.campaign_fougue.prepare_application")
+    @patch("engine.session.prepare_application")
     def test_application(self, apply):
-        result, tx = apply_fougue(self.req, "head", self.docs, "[]", self.ops,
+        apply.return_value = object()
+        ledger = '[{"id":"test-fougue","sides":100,"result":72,"secret":false}]'
+        result, tx = apply_fougue(self.req, "head", self.docs, ledger, self.ops,
             invert=True, state_before="fougue 1/5", state_after="fougue 0/5",
             consequences="Test fictif")
         self.assertEqual(result.roll, 27)
         self.assertEqual(apply.call_args.args[3][PATHS[0]], "fougue 0/5")
-        self.assertEqual(apply.call_args.args[4], "[]")
+        self.assertEqual(apply.call_args.args[4], ledger)
 
     def test_duplicate(self):
         self.ops["test-fougue"]["applied"] = True
