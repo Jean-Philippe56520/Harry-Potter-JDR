@@ -51,3 +51,26 @@ class NPCRegistry:
 
     def candidate_names(self):
         return tuple(sorted(record["name"] for record in self._candidates.values()))
+
+
+def load_active_registry(sha, read, npc_ids):
+    """Load explicitly selected active records, never migration candidates."""
+    import json
+    import re
+    from datetime import date
+    if not isinstance(sha, str) or not re.fullmatch(r"[0-9a-f]{40}", sha):
+        raise ValueError("Immutable Git SHA required")
+    registry = NPCRegistry()
+    for npc_id in npc_ids:
+        if not isinstance(npc_id, str) or not re.fullmatch(r"[A-Za-z0-9_-]+", npc_id):
+            raise ValueError("Invalid NPC identity")
+        data = json.loads(read("campaign/private/npc_records/" + npc_id + ".json", sha))
+        if data.get("id") != npc_id or npc_id in registry._records:
+            raise ValueError("NPC identity mismatch or duplicate")
+        npc = NPC(**data)
+        for fact in npc.active.values():
+            date.fromisoformat(fact["as_of"])
+            if not fact["source"] or "value" not in fact:
+                raise ValueError("Missing active fact provenance")
+        registry._records[npc_id] = npc
+    return registry
