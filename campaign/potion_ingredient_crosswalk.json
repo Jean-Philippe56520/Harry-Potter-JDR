@@ -1,0 +1,4460 @@
+{
+  "status": "audit_only_not_runtime",
+  "source_blobs": {
+    "potions": "2abfd886e463b07019e1a0d88c7a78647a4c9c5d",
+    "ingredients": "f517090a2194d24a8617558244b7b52008aa37c1"
+  },
+  "normalization": "Unicode accents, case, apostrophes, whitespace only; no fuzzy matching",
+  "counts": {
+    "exact": 486,
+    "normalized": 37,
+    "unresolved": 112
+  },
+  "rows": [
+    {
+      "potion": "Acné",
+      "index": 0,
+      "mention": "Beurre",
+      "status": "exact",
+      "ingredient": "Beurre"
+    },
+    {
+      "potion": "Acné",
+      "index": 1,
+      "mention": "Bubonox",
+      "status": "exact",
+      "ingredient": "Bubonox"
+    },
+    {
+      "potion": "Acné",
+      "index": 2,
+      "mention": "Mucus de Veracrasse",
+      "status": "exact",
+      "ingredient": "Mucus de Veracrasse"
+    },
+    {
+      "potion": "Acné",
+      "index": 3,
+      "mention": "Ortie",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Acné",
+      "index": 4,
+      "mention": "Sébum",
+      "status": "exact",
+      "ingredient": "Sébum"
+    },
+    {
+      "potion": "Amnésie",
+      "index": 0,
+      "mention": "Baies de gui",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Amnésie",
+      "index": 1,
+      "mention": "Brins de valériane",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Amnésie",
+      "index": 2,
+      "mention": "Eau du fleuve Léthé",
+      "status": "normalized",
+      "ingredient": "Eau du fleuve Lethé"
+    },
+    {
+      "potion": "Amnésie",
+      "index": 3,
+      "mention": "Ingrédient Standard",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Anti-acné",
+      "index": 0,
+      "mention": "Dent de dragon",
+      "status": "exact",
+      "ingredient": "Dent de dragon"
+    },
+    {
+      "potion": "Anti-acné",
+      "index": 1,
+      "mention": "Pus de Bubobulb",
+      "status": "exact",
+      "ingredient": "Pus de Bubobulb"
+    },
+    {
+      "potion": "Anti-furoncle",
+      "index": 0,
+      "mention": "Crochets de serpent (ou épine de Sharak)",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Anti-furoncle",
+      "index": 1,
+      "mention": "Épines de porc-épic",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Anti-furoncle",
+      "index": 2,
+      "mention": "Limaces à cornes",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Anti-furoncle",
+      "index": 3,
+      "mention": "Mucus de Veracrasse",
+      "status": "exact",
+      "ingredient": "Mucus de Veracrasse"
+    },
+    {
+      "potion": "Anti-furoncle",
+      "index": 4,
+      "mention": "Oignon de Pungous (facultatif)",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Anti-furoncle",
+      "index": 5,
+      "mention": "Orties séchées",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Cirassure",
+      "index": 0,
+      "mention": "Carapace de Pagure",
+      "status": "exact",
+      "ingredient": "Carapace de Pagure"
+    },
+    {
+      "potion": "Cirassure",
+      "index": 1,
+      "mention": "Cire",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Cirassure",
+      "index": 2,
+      "mention": "Feuille de mandragore",
+      "status": "exact",
+      "ingredient": "Feuille de mandragore"
+    },
+    {
+      "potion": "Cirassure",
+      "index": 3,
+      "mention": "Plume de hibou Grand-Duc",
+      "status": "normalized",
+      "ingredient": "Plume de hibou grand-duc"
+    },
+    {
+      "potion": "Détergents magiques",
+      "index": 0,
+      "mention": "Alcool",
+      "status": "exact",
+      "ingredient": "Alcool"
+    },
+    {
+      "potion": "Détergents magiques",
+      "index": 1,
+      "mention": "Lavande",
+      "status": "exact",
+      "ingredient": "Lavande"
+    },
+    {
+      "potion": "Détergents magiques",
+      "index": 2,
+      "mention": "Poudre de pieuvre",
+      "status": "exact",
+      "ingredient": "Poudre de pieuvre"
+    },
+    {
+      "potion": "Détergents magiques",
+      "index": 3,
+      "mention": "Sécrétions de Bandimon (très diluées)",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Doxicide",
+      "index": 0,
+      "mention": "Coquille de Musard",
+      "status": "exact",
+      "ingredient": "Coquille de Musard"
+    },
+    {
+      "potion": "Doxicide",
+      "index": 1,
+      "mention": "Essence de ciguë",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Doxicide",
+      "index": 2,
+      "mention": "Essence de ciguë aquatique",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Doxicide",
+      "index": 3,
+      "mention": "Foie de dragon",
+      "status": "exact",
+      "ingredient": "Foie de dragon"
+    },
+    {
+      "potion": "Doxicide",
+      "index": 4,
+      "mention": "Sécrétion de Bandimon",
+      "status": "exact",
+      "ingredient": "Sécrétion de Bandimon"
+    },
+    {
+      "potion": "Doxicide",
+      "index": 5,
+      "mention": "Teinture de tormentille",
+      "status": "exact",
+      "ingredient": "Teinture de tormentille"
+    },
+    {
+      "potion": "Engrais magiques",
+      "index": 0,
+      "mention": "Algue sèche",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Engrais magiques",
+      "index": 1,
+      "mention": "Bouse de dragon",
+      "status": "exact",
+      "ingredient": "Bouse de dragon"
+    },
+    {
+      "potion": "Engrais magiques",
+      "index": 2,
+      "mention": "Cervelle de paresseux (ou de macaque)",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Engrais magiques",
+      "index": 3,
+      "mention": "Hippocampes volants",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Engrais magiques",
+      "index": 4,
+      "mention": "Mandragore cuite liquéfiée",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Engrais magiques",
+      "index": 5,
+      "mention": "Œil de Boullu",
+      "status": "exact",
+      "ingredient": "Œil de Boullu"
+    },
+    {
+      "potion": "Engrais magiques",
+      "index": 6,
+      "mention": "Os",
+      "status": "exact",
+      "ingredient": "Os"
+    },
+    {
+      "potion": "Engrais magiques",
+      "index": 7,
+      "mention": "Rates de rat",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Engrais magiques",
+      "index": 8,
+      "mention": "Thorax de libellule grillés en poudre",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Fergus Fungal Budge",
+      "index": 0,
+      "mention": "Huile de Neem",
+      "status": "exact",
+      "ingredient": "Huile de Neem"
+    },
+    {
+      "potion": "Fergus Fungal Budge",
+      "index": 1,
+      "mention": "Impatiente du Cap",
+      "status": "exact",
+      "ingredient": "Impatiente du Cap"
+    },
+    {
+      "potion": "Fergus Fungal Budge",
+      "index": 2,
+      "mention": "Jus d’oignon",
+      "status": "exact",
+      "ingredient": "Jus d’oignon"
+    },
+    {
+      "potion": "Fertilisant",
+      "index": 0,
+      "mention": "Bouse de dragon",
+      "status": "exact",
+      "ingredient": "Bouse de dragon"
+    },
+    {
+      "potion": "Fertilisant",
+      "index": 1,
+      "mention": "Kelp",
+      "status": "exact",
+      "ingredient": "Kelp"
+    },
+    {
+      "potion": "Fertilisant",
+      "index": 2,
+      "mention": "Œil de Boullu",
+      "status": "exact",
+      "ingredient": "Œil de Boullu"
+    },
+    {
+      "potion": "Fertilisant",
+      "index": 3,
+      "mention": "Os",
+      "status": "exact",
+      "ingredient": "Os"
+    },
+    {
+      "potion": "Fertilisant",
+      "index": 4,
+      "mention": "Rate de rat",
+      "status": "exact",
+      "ingredient": "Rate de rat"
+    },
+    {
+      "potion": "Fertilisant",
+      "index": 5,
+      "mention": "Bouse de dragon",
+      "status": "exact",
+      "ingredient": "Bouse de dragon"
+    },
+    {
+      "potion": "Furoncle",
+      "index": 0,
+      "mention": "Crochets de serpent (ou épine de Sharak)",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Furoncle",
+      "index": 1,
+      "mention": "Épines de porc-épic",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Furoncle",
+      "index": 2,
+      "mention": "Limaces à cornes",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Furoncle",
+      "index": 3,
+      "mention": "Mucus de Veracrasse",
+      "status": "exact",
+      "ingredient": "Mucus de Veracrasse"
+    },
+    {
+      "potion": "Furoncle",
+      "index": 4,
+      "mention": "Oignon de Pungous (facultatif)",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Furoncle",
+      "index": 5,
+      "mention": "Orties séchées",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Glue",
+      "index": 0,
+      "mention": "Bicarbonate de soude",
+      "status": "exact",
+      "ingredient": "Bicarbonate de soude"
+    },
+    {
+      "potion": "Glue",
+      "index": 1,
+      "mention": "Eau",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Glue",
+      "index": 2,
+      "mention": "Farine",
+      "status": "exact",
+      "ingredient": "Farine"
+    },
+    {
+      "potion": "Glue",
+      "index": 3,
+      "mention": "Fécule",
+      "status": "exact",
+      "ingredient": "Fécule"
+    },
+    {
+      "potion": "Glue",
+      "index": 4,
+      "mention": "Poudre de pieuvre",
+      "status": "exact",
+      "ingredient": "Poudre de pieuvre"
+    },
+    {
+      "potion": "Glue",
+      "index": 5,
+      "mention": "Vinaigre",
+      "status": "exact",
+      "ingredient": "Vinaigre"
+    },
+    {
+      "potion": "Herbicide",
+      "index": 0,
+      "mention": "Épines de poisson-diable",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Herbicide",
+      "index": 1,
+      "mention": "Ingrédients standards",
+      "status": "exact",
+      "ingredient": "Ingrédients standards"
+    },
+    {
+      "potion": "Herbicide",
+      "index": 2,
+      "mention": "Jus de Horglup",
+      "status": "exact",
+      "ingredient": "Jus de Horglup"
+    },
+    {
+      "potion": "Herbicide",
+      "index": 3,
+      "mention": "Mucus de Veracrasse",
+      "status": "exact",
+      "ingredient": "Mucus de Veracrasse"
+    },
+    {
+      "potion": "Langue de miel",
+      "index": 0,
+      "mention": "Alcool",
+      "status": "exact",
+      "ingredient": "Alcool"
+    },
+    {
+      "potion": "Langue de miel",
+      "index": 1,
+      "mention": "Cannelle",
+      "status": "exact",
+      "ingredient": "Cannelle"
+    },
+    {
+      "potion": "Langue de miel",
+      "index": 2,
+      "mention": "Gingembre",
+      "status": "exact",
+      "ingredient": "Gingembre"
+    },
+    {
+      "potion": "Langue de miel",
+      "index": 3,
+      "mention": "Herbe des chantres",
+      "status": "exact",
+      "ingredient": "Herbe des chantres"
+    },
+    {
+      "potion": "Langue de miel",
+      "index": 4,
+      "mention": "Mauve",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Langue de miel",
+      "index": 5,
+      "mention": "Miel",
+      "status": "exact",
+      "ingredient": "Miel"
+    },
+    {
+      "potion": "Langue de miel",
+      "index": 6,
+      "mention": "Plantain",
+      "status": "exact",
+      "ingredient": "Plantain"
+    },
+    {
+      "potion": "Langue de miel",
+      "index": 7,
+      "mention": "Sauge",
+      "status": "exact",
+      "ingredient": "Sauge"
+    },
+    {
+      "potion": "Lissenplis",
+      "index": 0,
+      "mention": "Cheveux de dragon asiatique",
+      "status": "exact",
+      "ingredient": "Cheveux de dragon asiatique"
+    },
+    {
+      "potion": "Lissenplis",
+      "index": 1,
+      "mention": "Gelée de pétrole",
+      "status": "exact",
+      "ingredient": "Gelée de pétrole"
+    },
+    {
+      "potion": "Lissenplis",
+      "index": 2,
+      "mention": "Gomas Barbadensis",
+      "status": "exact",
+      "ingredient": "Gomas Barbadensis"
+    },
+    {
+      "potion": "Lumière aveuglante",
+      "index": 0,
+      "mention": "Charbon",
+      "status": "exact",
+      "ingredient": "Charbon"
+    },
+    {
+      "potion": "Lumière aveuglante",
+      "index": 1,
+      "mention": "Chou puant",
+      "status": "exact",
+      "ingredient": "Chou puant"
+    },
+    {
+      "potion": "Lumière aveuglante",
+      "index": 2,
+      "mention": "Corne de dragon",
+      "status": "exact",
+      "ingredient": "Corne de dragon"
+    },
+    {
+      "potion": "Lumière aveuglante",
+      "index": 3,
+      "mention": "Salpêtre",
+      "status": "exact",
+      "ingredient": "Salpêtre"
+    },
+    {
+      "potion": "Lumière aveuglante",
+      "index": 4,
+      "mention": "Soufre",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Lumière aveuglante",
+      "index": 5,
+      "mention": "Phosphore",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Nettoie-Tout magique",
+      "index": 0,
+      "mention": "Alcool",
+      "status": "exact",
+      "ingredient": "Alcool"
+    },
+    {
+      "potion": "Nettoie-Tout magique",
+      "index": 1,
+      "mention": "Lavande",
+      "status": "exact",
+      "ingredient": "Lavande"
+    },
+    {
+      "potion": "Nettoie-Tout magique",
+      "index": 2,
+      "mention": "Poudre de pieuvre",
+      "status": "exact",
+      "ingredient": "Poudre de pieuvre"
+    },
+    {
+      "potion": "Nettoie-Tout magique",
+      "index": 3,
+      "mention": "Sécrétions de Bandimon (très diluée)",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Phéromones",
+      "index": 0,
+      "mention": "Alcool",
+      "status": "exact",
+      "ingredient": "Alcool"
+    },
+    {
+      "potion": "Phéromones",
+      "index": 1,
+      "mention": "Bourrache",
+      "status": "exact",
+      "ingredient": "Bourrache"
+    },
+    {
+      "potion": "Phéromones",
+      "index": 2,
+      "mention": "Lavande",
+      "status": "exact",
+      "ingredient": "Lavande"
+    },
+    {
+      "potion": "Phéromones",
+      "index": 3,
+      "mention": "Mauve",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Phéromones",
+      "index": 4,
+      "mention": "Sang de Dragon",
+      "status": "normalized",
+      "ingredient": "Sang de dragon"
+    },
+    {
+      "potion": "Phéromones",
+      "index": 5,
+      "mention": "Sauge",
+      "status": "exact",
+      "ingredient": "Sauge"
+    },
+    {
+      "potion": "Phéromones",
+      "index": 6,
+      "mention": "Teinture de Thym",
+      "status": "normalized",
+      "ingredient": "Teinture de thym"
+    },
+    {
+      "potion": "Phéromones",
+      "index": 7,
+      "mention": "Sécrétions de l’insecte à attirer (spécial)",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Philtre dégonflant",
+      "index": 0,
+      "mention": "Gingembre",
+      "status": "exact",
+      "ingredient": "Gingembre"
+    },
+    {
+      "potion": "Philtre dégonflant",
+      "index": 1,
+      "mention": "Lavande",
+      "status": "exact",
+      "ingredient": "Lavande"
+    },
+    {
+      "potion": "Philtre dégonflant",
+      "index": 2,
+      "mention": "Ortie",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Philtre dégonflant",
+      "index": 3,
+      "mention": "Venin de raie des rivières",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Rejutage",
+      "index": 0,
+      "mention": "Algue séchée",
+      "status": "exact",
+      "ingredient": "Algue séchée"
+    },
+    {
+      "potion": "Rejutage",
+      "index": 1,
+      "mention": "Bouse de dragon",
+      "status": "exact",
+      "ingredient": "Bouse de dragon"
+    },
+    {
+      "potion": "Rejutage",
+      "index": 2,
+      "mention": "Eau de source",
+      "status": "exact",
+      "ingredient": "Eau de source"
+    },
+    {
+      "potion": "Rejutage",
+      "index": 3,
+      "mention": "Lewisie",
+      "status": "exact",
+      "ingredient": "Lewisie"
+    },
+    {
+      "potion": "Rejutage",
+      "index": 4,
+      "mention": "Tête de coquelicot",
+      "status": "exact",
+      "ingredient": "Tête de coquelicot"
+    },
+    {
+      "potion": "Solution de développement",
+      "index": 0,
+      "mention": "Alchémille",
+      "status": "exact",
+      "ingredient": "Alchémille"
+    },
+    {
+      "potion": "Solution de développement",
+      "index": 1,
+      "mention": "Eponge",
+      "status": "normalized",
+      "ingredient": "Éponge"
+    },
+    {
+      "potion": "Solution de développement",
+      "index": 2,
+      "mention": "Hyposulfite de sodium",
+      "status": "exact",
+      "ingredient": "Hyposulfite de sodium"
+    },
+    {
+      "potion": "Solution de développement",
+      "index": 3,
+      "mention": "Pensée sauvage",
+      "status": "exact",
+      "ingredient": "Pensée sauvage"
+    },
+    {
+      "potion": "Solution de développement",
+      "index": 4,
+      "mention": "Plume de Jobarbille",
+      "status": "exact",
+      "ingredient": "Plume de Jobarbille"
+    },
+    {
+      "potion": "Aliments magiques",
+      "index": 0,
+      "mention": "Beurre",
+      "status": "exact",
+      "ingredient": "Beurre"
+    },
+    {
+      "potion": "Aliments magiques",
+      "index": 1,
+      "mention": "Brin de valériane",
+      "status": "exact",
+      "ingredient": "Brin de valériane"
+    },
+    {
+      "potion": "Aliments magiques",
+      "index": 2,
+      "mention": "Corne de dragon",
+      "status": "exact",
+      "ingredient": "Corne de dragon"
+    },
+    {
+      "potion": "Aliments magiques",
+      "index": 3,
+      "mention": "Cranson",
+      "status": "exact",
+      "ingredient": "Cranson"
+    },
+    {
+      "potion": "Aliments magiques",
+      "index": 4,
+      "mention": "Eau standard pour potions",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Aliments magiques",
+      "index": 5,
+      "mention": "Kelp",
+      "status": "exact",
+      "ingredient": "Kelp"
+    },
+    {
+      "potion": "Aliments magiques",
+      "index": 6,
+      "mention": "Fruits/Viande selon l’animal (spécial)",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Baume à bec",
+      "index": 0,
+      "mention": "Cire d’abeille",
+      "status": "exact",
+      "ingredient": "Cire d’abeille"
+    },
+    {
+      "potion": "Baume à bec",
+      "index": 1,
+      "mention": "Dent de dragon",
+      "status": "exact",
+      "ingredient": "Dent de dragon"
+    },
+    {
+      "potion": "Baume à bec",
+      "index": 2,
+      "mention": "Os",
+      "status": "exact",
+      "ingredient": "Os"
+    },
+    {
+      "potion": "Baume à bec",
+      "index": 3,
+      "mention": "Plume de paon",
+      "status": "exact",
+      "ingredient": "Plume de paon"
+    },
+    {
+      "potion": "Brume opaque",
+      "index": 0,
+      "mention": "Bicarbonate de soude",
+      "status": "exact",
+      "ingredient": "Bicarbonate de soude"
+    },
+    {
+      "potion": "Brume opaque",
+      "index": 1,
+      "mention": "Sang de salamandre",
+      "status": "exact",
+      "ingredient": "Sang de salamandre"
+    },
+    {
+      "potion": "Brume opaque",
+      "index": 2,
+      "mention": "Sel d’ammoniaque",
+      "status": "exact",
+      "ingredient": "Sel d’ammoniaque"
+    },
+    {
+      "potion": "Brume opaque",
+      "index": 3,
+      "mention": "Sucre",
+      "status": "exact",
+      "ingredient": "Sucre"
+    },
+    {
+      "potion": "Caféine",
+      "index": 0,
+      "mention": "Corne de dragon",
+      "status": "exact",
+      "ingredient": "Corne de dragon"
+    },
+    {
+      "potion": "Caféine",
+      "index": 1,
+      "mention": "Graine de café",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Caféine",
+      "index": 2,
+      "mention": "Guarana",
+      "status": "exact",
+      "ingredient": "Guarana"
+    },
+    {
+      "potion": "Caféine",
+      "index": 3,
+      "mention": "Piment rouge africain",
+      "status": "exact",
+      "ingredient": "Piment rouge africain"
+    },
+    {
+      "potion": "Caféine",
+      "index": 4,
+      "mention": "Poudre de pieuvre",
+      "status": "exact",
+      "ingredient": "Poudre de pieuvre"
+    },
+    {
+      "potion": "Caféine",
+      "index": 5,
+      "mention": "Sucre",
+      "status": "exact",
+      "ingredient": "Sucre"
+    },
+    {
+      "potion": "Cataplasme contre les morsures de Murlap",
+      "index": 0,
+      "mention": "Agripaume",
+      "status": "exact",
+      "ingredient": "Agripaume"
+    },
+    {
+      "potion": "Cataplasme contre les morsures de Murlap",
+      "index": 1,
+      "mention": "Distillat de camphre",
+      "status": "exact",
+      "ingredient": "Distillat de camphre"
+    },
+    {
+      "potion": "Cataplasme contre les morsures de Murlap",
+      "index": 2,
+      "mention": "Fougère",
+      "status": "exact",
+      "ingredient": "Fougère"
+    },
+    {
+      "potion": "Cataplasme contre les morsures de Murlap",
+      "index": 3,
+      "mention": "Menthe",
+      "status": "exact",
+      "ingredient": "Menthe"
+    },
+    {
+      "potion": "Cataplasme contre les morsures de Murlap",
+      "index": 4,
+      "mention": "Millepertuis",
+      "status": "exact",
+      "ingredient": "Millepertuis"
+    },
+    {
+      "potion": "Cataplasme contre les morsures de Murlap",
+      "index": 5,
+      "mention": "Plantain",
+      "status": "exact",
+      "ingredient": "Plantain"
+    },
+    {
+      "potion": "Cataplasme contre les morsures de Murlap",
+      "index": 6,
+      "mention": "Sauge",
+      "status": "exact",
+      "ingredient": "Sauge"
+    },
+    {
+      "potion": "Cinq sens",
+      "index": 0,
+      "mention": "Langue de Boursouf",
+      "status": "exact",
+      "ingredient": "Langue de Boursouf"
+    },
+    {
+      "potion": "Cinq sens",
+      "index": 1,
+      "mention": "Œil d'anguille",
+      "status": "normalized",
+      "ingredient": "Œil d’anguille"
+    },
+    {
+      "potion": "Cinq sens",
+      "index": 2,
+      "mention": "Peau de serpent d'arbre du Cap",
+      "status": "normalized",
+      "ingredient": "Peau de serpent d’arbre du Cap"
+    },
+    {
+      "potion": "Cinq sens",
+      "index": 3,
+      "mention": "Sang de dragon",
+      "status": "exact",
+      "ingredient": "Sang de dragon"
+    },
+    {
+      "potion": "Cinq sens",
+      "index": 4,
+      "mention": "Zinc",
+      "status": "exact",
+      "ingredient": "Zinc"
+    },
+    {
+      "potion": "Doigts agiles",
+      "index": 0,
+      "mention": "Bulbe sauteur",
+      "status": "exact",
+      "ingredient": "Bulbe sauteur"
+    },
+    {
+      "potion": "Doigts agiles",
+      "index": 1,
+      "mention": "Dards de Bilyvig",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Doigts agiles",
+      "index": 2,
+      "mention": "Guarana",
+      "status": "exact",
+      "ingredient": "Guarana"
+    },
+    {
+      "potion": "Doigts agiles",
+      "index": 3,
+      "mention": "Impatiente du Cap",
+      "status": "exact",
+      "ingredient": "Impatiente du Cap"
+    },
+    {
+      "potion": "Doigts agiles",
+      "index": 4,
+      "mention": "Jus d’araignée sauteuses",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Dragonfortant",
+      "index": 0,
+      "mention": "Plume de hibou grand-duc",
+      "status": "exact",
+      "ingredient": "Plume de hibou grand-duc"
+    },
+    {
+      "potion": "Dragonfortant",
+      "index": 1,
+      "mention": "Plumes de paon",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Dragonfortant",
+      "index": 2,
+      "mention": "Verrues de crapaud violet géant",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Enflure",
+      "index": 0,
+      "mention": "Foie de chauve-souris",
+      "status": "exact",
+      "ingredient": "Foie de chauve-souris"
+    },
+    {
+      "potion": "Enflure",
+      "index": 1,
+      "mention": "Œil de poisson ballon",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Enflure",
+      "index": 2,
+      "mention": "Ortie séchée",
+      "status": "exact",
+      "ingredient": "Ortie séchée"
+    },
+    {
+      "potion": "Essence de Murlap",
+      "index": 0,
+      "mention": "Tentacule de Murlap",
+      "status": "exact",
+      "ingredient": "Tentacule de Murlap"
+    },
+    {
+      "potion": "Goutte désopilante",
+      "index": 0,
+      "mention": "Feuilles d'Alihotsy",
+      "status": "normalized",
+      "ingredient": "Feuilles d’Alihotsy"
+    },
+    {
+      "potion": "Hérisser les cheveux",
+      "index": 0,
+      "mention": "Dard de Billywig",
+      "status": "exact",
+      "ingredient": "Dard de Billywig"
+    },
+    {
+      "potion": "Hérisser les cheveux",
+      "index": 1,
+      "mention": "Épine de porc-épic",
+      "status": "exact",
+      "ingredient": "Épine de porc-épic"
+    },
+    {
+      "potion": "Hérisser les cheveux",
+      "index": 2,
+      "mention": "Queue de rat",
+      "status": "exact",
+      "ingredient": "Queue de rat"
+    },
+    {
+      "potion": "Mélange de bile de tatou",
+      "index": 0,
+      "mention": "Aile de chauve-souris",
+      "status": "exact",
+      "ingredient": "Aile de chauve-souris"
+    },
+    {
+      "potion": "Mélange de bile de tatou",
+      "index": 1,
+      "mention": "Aconit",
+      "status": "exact",
+      "ingredient": "Aconit"
+    },
+    {
+      "potion": "Mélange de bile de tatou",
+      "index": 2,
+      "mention": "Armoise",
+      "status": "exact",
+      "ingredient": "Armoise"
+    },
+    {
+      "potion": "Mélange de bile de tatou",
+      "index": 3,
+      "mention": "Armotentia",
+      "status": "exact",
+      "ingredient": "Armotentia"
+    },
+    {
+      "potion": "Mélange de bile de tatou",
+      "index": 4,
+      "mention": "Bile de tatou",
+      "status": "exact",
+      "ingredient": "Bile de tatou"
+    },
+    {
+      "potion": "Mélange de bile de tatou",
+      "index": 5,
+      "mention": "Eau standard pour potion",
+      "status": "exact",
+      "ingredient": "Eau standard pour potion"
+    },
+    {
+      "potion": "Mélange de bile de tatou",
+      "index": 6,
+      "mention": "Venin d’Acromentule",
+      "status": "exact",
+      "ingredient": "Venin d’Acromentule"
+    },
+    {
+      "potion": "Oculi cura",
+      "index": 0,
+      "mention": "Armoise",
+      "status": "exact",
+      "ingredient": "Armoise"
+    },
+    {
+      "potion": "Oculi cura",
+      "index": 1,
+      "mention": "Dictame",
+      "status": "exact",
+      "ingredient": "Dictame"
+    },
+    {
+      "potion": "Oculi cura",
+      "index": 2,
+      "mention": "Œil de dragon",
+      "status": "exact",
+      "ingredient": "Œil de dragon"
+    },
+    {
+      "potion": "Philtre d’amour ordinaire",
+      "index": 0,
+      "mention": "Épine de rose",
+      "status": "exact",
+      "ingredient": "Épine de rose"
+    },
+    {
+      "potion": "Philtre d’amour ordinaire",
+      "index": 1,
+      "mention": "Menthe poivrée",
+      "status": "exact",
+      "ingredient": "Menthe poivrée"
+    },
+    {
+      "potion": "Philtre d’amour ordinaire",
+      "index": 2,
+      "mention": "Œuf de Serpencendre",
+      "status": "exact",
+      "ingredient": "Œuf de Serpencendre"
+    },
+    {
+      "potion": "Philtre d’amour ordinaire",
+      "index": 3,
+      "mention": "Pétale de rose",
+      "status": "exact",
+      "ingredient": "Pétale de rose"
+    },
+    {
+      "potion": "Philtre d’amour ordinaire",
+      "index": 4,
+      "mention": "Poudre de pierre de lune",
+      "status": "exact",
+      "ingredient": "Poudre de pierre de lune"
+    },
+    {
+      "potion": "Philtre d’amour ordinaire",
+      "index": 5,
+      "mention": "Poussière de perle",
+      "status": "exact",
+      "ingredient": "Poussière de perle"
+    },
+    {
+      "potion": "Pommade soignante pour sabot",
+      "index": 0,
+      "mention": "Beurre de karité",
+      "status": "exact",
+      "ingredient": "Beurre de karité"
+    },
+    {
+      "potion": "Pommade soignante pour sabot",
+      "index": 1,
+      "mention": "Cire d’abeille",
+      "status": "exact",
+      "ingredient": "Cire d’abeille"
+    },
+    {
+      "potion": "Pommade soignante pour sabot",
+      "index": 2,
+      "mention": "Griffes de dragon",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Pommade soignante pour sabot",
+      "index": 3,
+      "mention": "Huile de ricin",
+      "status": "exact",
+      "ingredient": "Huile de ricin"
+    },
+    {
+      "potion": "Pimentine",
+      "index": 0,
+      "mention": "Corne de Bicorne",
+      "status": "normalized",
+      "ingredient": "Corne de bicorne"
+    },
+    {
+      "potion": "Pimentine",
+      "index": 1,
+      "mention": "Impatiente du Cap",
+      "status": "exact",
+      "ingredient": "Impatiente du Cap"
+    },
+    {
+      "potion": "Pimentine",
+      "index": 2,
+      "mention": "Racine de mandragore",
+      "status": "exact",
+      "ingredient": "Racine de mandragore"
+    },
+    {
+      "potion": "Potion anti-paralysie",
+      "index": 0,
+      "mention": "Camomille",
+      "status": "exact",
+      "ingredient": "Camomille"
+    },
+    {
+      "potion": "Potion anti-paralysie",
+      "index": 1,
+      "mention": "Cannelle",
+      "status": "exact",
+      "ingredient": "Cannelle"
+    },
+    {
+      "potion": "Potion anti-paralysie",
+      "index": 2,
+      "mention": "Gingembre",
+      "status": "exact",
+      "ingredient": "Gingembre"
+    },
+    {
+      "potion": "Potion anti-paralysie",
+      "index": 3,
+      "mention": "Teinture de thym",
+      "status": "exact",
+      "ingredient": "Teinture de thym"
+    },
+    {
+      "potion": "Potion anti-paralysie",
+      "index": 4,
+      "mention": "Valériane",
+      "status": "exact",
+      "ingredient": "Valériane"
+    },
+    {
+      "potion": "Potion de Bomboeil",
+      "index": 0,
+      "mention": "Œil d’anguille",
+      "status": "exact",
+      "ingredient": "Œil d’anguille"
+    },
+    {
+      "potion": "Potion de Bomboeil",
+      "index": 1,
+      "mention": "Œil de scarabée",
+      "status": "exact",
+      "ingredient": "Œil de scarabée"
+    },
+    {
+      "potion": "Potion de protection contre le feu",
+      "index": 0,
+      "mention": "Champignon explosif",
+      "status": "exact",
+      "ingredient": "Champignon explosif"
+    },
+    {
+      "potion": "Potion de protection contre le feu",
+      "index": 1,
+      "mention": "Sang de Salamandre",
+      "status": "normalized",
+      "ingredient": "Sang de salamandre"
+    },
+    {
+      "potion": "Potion de protection contre le feu",
+      "index": 2,
+      "mention": "Poudre de verrue",
+      "status": "exact",
+      "ingredient": "Poudre de verrue"
+    },
+    {
+      "potion": "Potion n°113",
+      "index": 0,
+      "mention": "Plumes de Jobarbille",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Potion n°113",
+      "index": 1,
+      "mention": "Sirop d’arnica",
+      "status": "exact",
+      "ingredient": "Sirop d’arnica"
+    },
+    {
+      "potion": "Poussos",
+      "index": 0,
+      "mention": "Chou mordeur de Chine",
+      "status": "exact",
+      "ingredient": "Chou mordeur de Chine"
+    },
+    {
+      "potion": "Poussos",
+      "index": 1,
+      "mention": "Œil de poisson-ballon",
+      "status": "exact",
+      "ingredient": "Œil de poisson-ballon"
+    },
+    {
+      "potion": "Poussos",
+      "index": 2,
+      "mention": "Œil de scarabée",
+      "status": "exact",
+      "ingredient": "Œil de scarabée"
+    },
+    {
+      "potion": "Poussos",
+      "index": 3,
+      "mention": "Thorax de scarabées",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Raconfortant",
+      "index": 0,
+      "mention": "Plume de hibou grand-duc",
+      "status": "exact",
+      "ingredient": "Plume de hibou grand-duc"
+    },
+    {
+      "potion": "Raconfortant",
+      "index": 1,
+      "mention": "Plumes de paon",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Raconfortant",
+      "index": 2,
+      "mention": "Poils de rat",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Raconfortant",
+      "index": 3,
+      "mention": "Verrues de crapaud violet géant",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Regermination",
+      "index": 0,
+      "mention": "Algue séchée",
+      "status": "exact",
+      "ingredient": "Algue séchée"
+    },
+    {
+      "potion": "Regermination",
+      "index": 1,
+      "mention": "Bouse de dragon",
+      "status": "exact",
+      "ingredient": "Bouse de dragon"
+    },
+    {
+      "potion": "Regermination",
+      "index": 2,
+      "mention": "Eau de source",
+      "status": "exact",
+      "ingredient": "Eau de source"
+    },
+    {
+      "potion": "Regermination",
+      "index": 3,
+      "mention": "Écaille de dragon",
+      "status": "exact",
+      "ingredient": "Écaille de dragon"
+    },
+    {
+      "potion": "Regermination",
+      "index": 4,
+      "mention": "Fougère",
+      "status": "exact",
+      "ingredient": "Fougère"
+    },
+    {
+      "potion": "Regermination",
+      "index": 5,
+      "mention": "Menthe",
+      "status": "exact",
+      "ingredient": "Menthe"
+    },
+    {
+      "potion": "Remontant de Pomfresh",
+      "index": 0,
+      "mention": "Eau de source",
+      "status": "exact",
+      "ingredient": "Eau de source"
+    },
+    {
+      "potion": "Remontant de Pomfresh",
+      "index": 1,
+      "mention": "Essence de Consoude",
+      "status": "exact",
+      "ingredient": "Essence de Consoude"
+    },
+    {
+      "potion": "Remontant de Pomfresh",
+      "index": 2,
+      "mention": "Essence de Rue",
+      "status": "normalized",
+      "ingredient": "Essence de rue"
+    },
+    {
+      "potion": "Remontant de Pomfresh",
+      "index": 3,
+      "mention": "Gingembre",
+      "status": "exact",
+      "ingredient": "Gingembre"
+    },
+    {
+      "potion": "Remontant de Pomfresh",
+      "index": 4,
+      "mention": "Infusion de verveine",
+      "status": "exact",
+      "ingredient": "Infusion de verveine"
+    },
+    {
+      "potion": "Remontant de Pomfresh",
+      "index": 5,
+      "mention": "Livèche",
+      "status": "exact",
+      "ingredient": "Livèche"
+    },
+    {
+      "potion": "Volubilis",
+      "index": 0,
+      "mention": "Eau de miel",
+      "status": "exact",
+      "ingredient": "Eau de miel"
+    },
+    {
+      "potion": "Volubilis",
+      "index": 1,
+      "mention": "Ellébore",
+      "status": "exact",
+      "ingredient": "Ellébore"
+    },
+    {
+      "potion": "Volubilis",
+      "index": 2,
+      "mention": "Mandragore cuite",
+      "status": "exact",
+      "ingredient": "Mandragore cuite"
+    },
+    {
+      "potion": "Volubilis",
+      "index": 3,
+      "mention": "Menthe poivrée",
+      "status": "exact",
+      "ingredient": "Menthe poivrée"
+    },
+    {
+      "potion": "Volubilis",
+      "index": 4,
+      "mention": "Sirop d’ellébore",
+      "status": "normalized",
+      "ingredient": "Sirop d'ellébore"
+    },
+    {
+      "potion": "Antidote aux poisons courants",
+      "index": 0,
+      "mention": "Baies de gui",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Antidote aux poisons courants",
+      "index": 1,
+      "mention": "Bézoard",
+      "status": "exact",
+      "ingredient": "Bézoard"
+    },
+    {
+      "potion": "Antidote aux poisons courants",
+      "index": 2,
+      "mention": "Huile de ricin",
+      "status": "exact",
+      "ingredient": "Huile de ricin"
+    },
+    {
+      "potion": "Antidote aux poisons courants",
+      "index": 3,
+      "mention": "Corne de licorne",
+      "status": "exact",
+      "ingredient": "Corne de licorne"
+    },
+    {
+      "potion": "Antidote aux poisons courants",
+      "index": 4,
+      "mention": "Eau de miel",
+      "status": "exact",
+      "ingredient": "Eau de miel"
+    },
+    {
+      "potion": "Antidote aux poisons courants",
+      "index": 5,
+      "mention": "Ingrédient Standard",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Antidote aux poisons courants",
+      "index": 6,
+      "mention": "Mandragore cuite",
+      "status": "exact",
+      "ingredient": "Mandragore cuite"
+    },
+    {
+      "potion": "Antidote aux poisons courants",
+      "index": 7,
+      "mention": "Menthe poivrée",
+      "status": "exact",
+      "ingredient": "Menthe poivrée"
+    },
+    {
+      "potion": "Antidote aux poisons courants",
+      "index": 8,
+      "mention": "Rosée de lune",
+      "status": "exact",
+      "ingredient": "Rosée de lune"
+    },
+    {
+      "potion": "Apocyn",
+      "index": 0,
+      "mention": "Apocyn",
+      "status": "exact",
+      "ingredient": "Apocyn"
+    },
+    {
+      "potion": "Baume d'asclépiade tubéreuse",
+      "index": 0,
+      "mention": "Asclépiade tubéreuse",
+      "status": "exact",
+      "ingredient": "Asclépiade tubéreuse"
+    },
+    {
+      "potion": "Baume d'asclépiade tubéreuse",
+      "index": 1,
+      "mention": "Cire d’abeille",
+      "status": "exact",
+      "ingredient": "Cire d’abeille"
+    },
+    {
+      "potion": "Baume de lewisie brûlante",
+      "index": 0,
+      "mention": "Lewisie",
+      "status": "exact",
+      "ingredient": "Lewisie"
+    },
+    {
+      "potion": "Beauté",
+      "index": 0,
+      "mention": "Ailes de fée",
+      "status": "exact",
+      "ingredient": "Ailes de fée"
+    },
+    {
+      "potion": "Beauté",
+      "index": 1,
+      "mention": "Alchémille",
+      "status": "exact",
+      "ingredient": "Alchémille"
+    },
+    {
+      "potion": "Beauté",
+      "index": 2,
+      "mention": "Crin de licorne",
+      "status": "exact",
+      "ingredient": "Crin de licorne"
+    },
+    {
+      "potion": "Beauté",
+      "index": 3,
+      "mention": "Peau de serpent d’arbre du Cap",
+      "status": "exact",
+      "ingredient": "Peau de serpent d’arbre du Cap"
+    },
+    {
+      "potion": "Beauté",
+      "index": 4,
+      "mention": "Pétale de rose",
+      "status": "exact",
+      "ingredient": "Pétale de rose"
+    },
+    {
+      "potion": "Beauté",
+      "index": 5,
+      "mention": "Gingembre",
+      "status": "exact",
+      "ingredient": "Gingembre"
+    },
+    {
+      "potion": "Beauté",
+      "index": 6,
+      "mention": "Rosée du matin",
+      "status": "exact",
+      "ingredient": "Rosée du matin"
+    },
+    {
+      "potion": "Beauté illusoire",
+      "index": 0,
+      "mention": "Ailes de fée",
+      "status": "exact",
+      "ingredient": "Ailes de fée"
+    },
+    {
+      "potion": "Beauté illusoire",
+      "index": 1,
+      "mention": "Alchémille",
+      "status": "exact",
+      "ingredient": "Alchémille"
+    },
+    {
+      "potion": "Beauté illusoire",
+      "index": 2,
+      "mention": "Crin de licorne",
+      "status": "exact",
+      "ingredient": "Crin de licorne"
+    },
+    {
+      "potion": "Beauté illusoire",
+      "index": 3,
+      "mention": "Peau de serpent d’arbre du Cap",
+      "status": "exact",
+      "ingredient": "Peau de serpent d’arbre du Cap"
+    },
+    {
+      "potion": "Beauté illusoire",
+      "index": 4,
+      "mention": "Pétale de rose",
+      "status": "exact",
+      "ingredient": "Pétale de rose"
+    },
+    {
+      "potion": "Beauté illusoire",
+      "index": 5,
+      "mention": "Gingembre",
+      "status": "exact",
+      "ingredient": "Gingembre"
+    },
+    {
+      "potion": "Beauté illusoire",
+      "index": 6,
+      "mention": "Rosée du matin",
+      "status": "exact",
+      "ingredient": "Rosée du matin"
+    },
+    {
+      "potion": "Brume de Pensine",
+      "index": 0,
+      "mention": "Dent de dragon",
+      "status": "exact",
+      "ingredient": "Dent de dragon"
+    },
+    {
+      "potion": "Brume de Pensine",
+      "index": 1,
+      "mention": "Eau du fleuve Léthé",
+      "status": "normalized",
+      "ingredient": "Eau du fleuve Lethé"
+    },
+    {
+      "potion": "Brume de Pensine",
+      "index": 2,
+      "mention": "Fèves sopoporifiques",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Brume de Pensine",
+      "index": 3,
+      "mention": "Pensée sauvage",
+      "status": "exact",
+      "ingredient": "Pensée sauvage"
+    },
+    {
+      "potion": "Brume de Pensine",
+      "index": 4,
+      "mention": "Plume de Jobarbille",
+      "status": "exact",
+      "ingredient": "Plume de Jobarbille"
+    },
+    {
+      "potion": "Brume de Pensine",
+      "index": 5,
+      "mention": "Sauge",
+      "status": "exact",
+      "ingredient": "Sauge"
+    },
+    {
+      "potion": "Duplication",
+      "index": 0,
+      "mention": "Alcool",
+      "status": "exact",
+      "ingredient": "Alcool"
+    },
+    {
+      "potion": "Duplication",
+      "index": 1,
+      "mention": "Cheveux de jumeaux véritables",
+      "status": "exact",
+      "ingredient": "Cheveux de jumeaux véritables"
+    },
+    {
+      "potion": "Duplication",
+      "index": 2,
+      "mention": "Corne de Bicorne",
+      "status": "normalized",
+      "ingredient": "Corne de bicorne"
+    },
+    {
+      "potion": "Duplication",
+      "index": 3,
+      "mention": "Éponge",
+      "status": "exact",
+      "ingredient": "Éponge"
+    },
+    {
+      "potion": "Duplication",
+      "index": 4,
+      "mention": "Plume de Jobarbille",
+      "status": "exact",
+      "ingredient": "Plume de Jobarbille"
+    },
+    {
+      "potion": "Essence de trompettes d’anges",
+      "index": 0,
+      "mention": "Trompettes des anges",
+      "status": "exact",
+      "ingredient": "Trompettes des anges"
+    },
+    {
+      "potion": "Infusion infecte",
+      "index": 0,
+      "mention": "Calocère cornue",
+      "status": "exact",
+      "ingredient": "Calocère cornue"
+    },
+    {
+      "potion": "Infusion infecte",
+      "index": 1,
+      "mention": "Champignon vénéneux sauteur",
+      "status": "exact",
+      "ingredient": "Champignon vénéneux sauteur"
+    },
+    {
+      "potion": "Infusion infecte",
+      "index": 2,
+      "mention": "Chou puant",
+      "status": "exact",
+      "ingredient": "Chou puant"
+    },
+    {
+      "potion": "Infusion infecte",
+      "index": 3,
+      "mention": "Jus de Horglup",
+      "status": "exact",
+      "ingredient": "Jus de Horglup"
+    },
+    {
+      "potion": "Infusion infecte",
+      "index": 4,
+      "mention": "Plume de vautour",
+      "status": "exact",
+      "ingredient": "Plume de vautour"
+    },
+    {
+      "potion": "Infusion infecte",
+      "index": 5,
+      "mention": "Poudre de raifort",
+      "status": "exact",
+      "ingredient": "Poudre de raifort"
+    },
+    {
+      "potion": "Mémoire",
+      "index": 0,
+      "mention": "Galantus Nivalis",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Mémoire",
+      "index": 1,
+      "mention": "Mandragore cuite",
+      "status": "exact",
+      "ingredient": "Mandragore cuite"
+    },
+    {
+      "potion": "Mémoire",
+      "index": 2,
+      "mention": "Plume de Jobarbille",
+      "status": "exact",
+      "ingredient": "Plume de Jobarbille"
+    },
+    {
+      "potion": "Mémoire",
+      "index": 3,
+      "mention": "Sauge",
+      "status": "exact",
+      "ingredient": "Sauge"
+    },
+    {
+      "potion": "Neutralisation",
+      "index": 0,
+      "mention": "Alcool",
+      "status": "exact",
+      "ingredient": "Alcool"
+    },
+    {
+      "potion": "Neutralisation",
+      "index": 1,
+      "mention": "Corne de Grapcorne",
+      "status": "exact",
+      "ingredient": "Corne de Grapcorne"
+    },
+    {
+      "potion": "Neutralisation",
+      "index": 2,
+      "mention": "Eau de source",
+      "status": "exact",
+      "ingredient": "Eau de source"
+    },
+    {
+      "potion": "Neutralisation",
+      "index": 3,
+      "mention": "Écaille de dragon",
+      "status": "exact",
+      "ingredient": "Écaille de dragon"
+    },
+    {
+      "potion": "Neutralisation",
+      "index": 4,
+      "mention": "Ingrédients standards",
+      "status": "exact",
+      "ingredient": "Ingrédients standards"
+    },
+    {
+      "potion": "Neutralisation",
+      "index": 5,
+      "mention": "Moly",
+      "status": "exact",
+      "ingredient": "Moly"
+    },
+    {
+      "potion": "Philtre calmant",
+      "index": 0,
+      "mention": "Cœur de crocodile",
+      "status": "exact",
+      "ingredient": "Cœur de crocodile"
+    },
+    {
+      "potion": "Philtre calmant",
+      "index": 1,
+      "mention": "Lavande",
+      "status": "exact",
+      "ingredient": "Lavande"
+    },
+    {
+      "potion": "Philtre calmant",
+      "index": 2,
+      "mention": "Menthe poivrée",
+      "status": "exact",
+      "ingredient": "Menthe poivrée"
+    },
+    {
+      "potion": "Philtre d’Embrouille",
+      "index": 0,
+      "mention": "Achillée sternutatoire",
+      "status": "exact",
+      "ingredient": "Achillée sternutatoire"
+    },
+    {
+      "potion": "Philtre d’Embrouille",
+      "index": 1,
+      "mention": "Cranson",
+      "status": "exact",
+      "ingredient": "Cranson"
+    },
+    {
+      "potion": "Philtre d’Embrouille",
+      "index": 2,
+      "mention": "Livèche",
+      "status": "exact",
+      "ingredient": "Livèche"
+    },
+    {
+      "potion": "Philtre de confusion",
+      "index": 0,
+      "mention": "Achillée sternutatoire",
+      "status": "exact",
+      "ingredient": "Achillée sternutatoire"
+    },
+    {
+      "potion": "Philtre de confusion",
+      "index": 1,
+      "mention": "Cranson",
+      "status": "exact",
+      "ingredient": "Cranson"
+    },
+    {
+      "potion": "Philtre de confusion",
+      "index": 2,
+      "mention": "Livèche",
+      "status": "exact",
+      "ingredient": "Livèche"
+    },
+    {
+      "potion": "Philtre calmant pour Chartier",
+      "index": 0,
+      "mention": "Cœur de crocodile",
+      "status": "exact",
+      "ingredient": "Cœur de crocodile"
+    },
+    {
+      "potion": "Philtre calmant pour Chartier",
+      "index": 1,
+      "mention": "Lavande",
+      "status": "exact",
+      "ingredient": "Lavande"
+    },
+    {
+      "potion": "Philtre calmant pour Chartier",
+      "index": 2,
+      "mention": "Menthe poivrée",
+      "status": "exact",
+      "ingredient": "Menthe poivrée"
+    },
+    {
+      "potion": "Philtre calmant pour Chartier",
+      "index": 3,
+      "mention": "Poils de Chartier",
+      "status": "exact",
+      "ingredient": "Poils de Chartier"
+    },
+    {
+      "potion": "Poison d’Actée en épi",
+      "index": 0,
+      "mention": "Baies d’Actée en épi",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Poison de raisin de couleuvre",
+      "index": 0,
+      "mention": "Raisin de couleuvre",
+      "status": "exact",
+      "ingredient": "Raisin de couleuvre"
+    },
+    {
+      "potion": "Poison de vieillissement",
+      "index": 0,
+      "mention": "Chenilles",
+      "status": "exact",
+      "ingredient": "Chenilles"
+    },
+    {
+      "potion": "Poison de vieillissement",
+      "index": 1,
+      "mention": "Ciguë aquatique",
+      "status": "exact",
+      "ingredient": "Ciguë aquatique"
+    },
+    {
+      "potion": "Poison de vieillissement",
+      "index": 2,
+      "mention": "Figue de figuier d’Abyssinie",
+      "status": "exact",
+      "ingredient": "Figue de figuier d’Abyssinie"
+    },
+    {
+      "potion": "Poison de vieillissement",
+      "index": 3,
+      "mention": "Jus de Sangsues",
+      "status": "normalized",
+      "ingredient": "Jus de sangsues"
+    },
+    {
+      "potion": "Poison de vieillissement",
+      "index": 4,
+      "mention": "Pâquerette",
+      "status": "exact",
+      "ingredient": "Pâquerette"
+    },
+    {
+      "potion": "Poison de vieillissement",
+      "index": 5,
+      "mention": "Rates de rat",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Poison pernicieux",
+      "index": 0,
+      "mention": "Aconit",
+      "status": "exact",
+      "ingredient": "Aconit"
+    },
+    {
+      "potion": "Poison pernicieux",
+      "index": 1,
+      "mention": "Œuf de Doxy",
+      "status": "exact",
+      "ingredient": "Œuf de Doxy"
+    },
+    {
+      "potion": "Poison pernicieux",
+      "index": 2,
+      "mention": "Sanguinaire",
+      "status": "exact",
+      "ingredient": "Sanguinaire"
+    },
+    {
+      "potion": "Pommade pommadante Grégoire",
+      "index": 0,
+      "mention": "Baie de gui",
+      "status": "exact",
+      "ingredient": "Baie de gui"
+    },
+    {
+      "potion": "Pommade pommadante Grégoire",
+      "index": 1,
+      "mention": "Brin de valériane",
+      "status": "exact",
+      "ingredient": "Brin de valériane"
+    },
+    {
+      "potion": "Pommade pommadante Grégoire",
+      "index": 2,
+      "mention": "Eau du fleuve Léthé",
+      "status": "normalized",
+      "ingredient": "Eau du fleuve Lethé"
+    },
+    {
+      "potion": "Pommade pommadante Grégoire",
+      "index": 3,
+      "mention": "Muguet",
+      "status": "exact",
+      "ingredient": "Muguet"
+    },
+    {
+      "potion": "Pommade pommadante Grégoire",
+      "index": 4,
+      "mention": "Sang de dragon",
+      "status": "exact",
+      "ingredient": "Sang de dragon"
+    },
+    {
+      "potion": "Pommade pommadante Grégoire",
+      "index": 5,
+      "mention": "Vigne",
+      "status": "exact",
+      "ingredient": "Vigne"
+    },
+    {
+      "potion": "Potion à priser",
+      "index": 0,
+      "mention": "Achillée sternutatoire",
+      "status": "exact",
+      "ingredient": "Achillée sternutatoire"
+    },
+    {
+      "potion": "Potion à priser",
+      "index": 1,
+      "mention": "Menthe poivrée",
+      "status": "exact",
+      "ingredient": "Menthe poivrée"
+    },
+    {
+      "potion": "Potion à priser",
+      "index": 2,
+      "mention": "Poivre",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Potion à priser",
+      "index": 3,
+      "mention": "Pollen",
+      "status": "exact",
+      "ingredient": "Pollen"
+    },
+    {
+      "potion": "Potion à priser",
+      "index": 4,
+      "mention": "Sauge",
+      "status": "exact",
+      "ingredient": "Sauge"
+    },
+    {
+      "potion": "Potion à priser",
+      "index": 5,
+      "mention": "soufre natif",
+      "status": "normalized",
+      "ingredient": "Soufre natif"
+    },
+    {
+      "potion": "Potion d’ataraxie",
+      "index": 0,
+      "mention": "Coprin narcotique",
+      "status": "exact",
+      "ingredient": "Coprin narcotique"
+    },
+    {
+      "potion": "Potion d’ataraxie",
+      "index": 1,
+      "mention": "Brin de Valériane",
+      "status": "normalized",
+      "ingredient": "Brin de valériane"
+    },
+    {
+      "potion": "Potion d’ataraxie",
+      "index": 2,
+      "mention": "Eau du fleuve Léthé",
+      "status": "normalized",
+      "ingredient": "Eau du fleuve Lethé"
+    },
+    {
+      "potion": "Potion d’ataraxie",
+      "index": 3,
+      "mention": "Lotos",
+      "status": "exact",
+      "ingredient": "Lotos"
+    },
+    {
+      "potion": "Potion d’ataraxie",
+      "index": 4,
+      "mention": "Racine de Rêve",
+      "status": "exact",
+      "ingredient": "Racine de Rêve"
+    },
+    {
+      "potion": "Potion d’ataraxie",
+      "index": 5,
+      "mention": "Racine de valériane",
+      "status": "exact",
+      "ingredient": "Racine de valériane"
+    },
+    {
+      "potion": "Potion de l’œil-vif",
+      "index": 0,
+      "mention": "Aconit",
+      "status": "exact",
+      "ingredient": "Aconit"
+    },
+    {
+      "potion": "Potion de l’œil-vif",
+      "index": 1,
+      "mention": "Crochets de serpent",
+      "status": "exact",
+      "ingredient": "Crochets de serpent"
+    },
+    {
+      "potion": "Potion de l’œil-vif",
+      "index": 2,
+      "mention": "Dards Billywig",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Potion de l’œil-vif",
+      "index": 3,
+      "mention": "Ingrédient Standard",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Potion de restauration n°1",
+      "index": 0,
+      "mention": "Bourgeon de châtaigner",
+      "status": "exact",
+      "ingredient": "Bourgeon de châtaigner"
+    },
+    {
+      "potion": "Potion de restauration n°1",
+      "index": 1,
+      "mention": "Bourgeon de sorbier",
+      "status": "exact",
+      "ingredient": "Bourgeon de sorbier"
+    },
+    {
+      "potion": "Potion de restauration n°1",
+      "index": 2,
+      "mention": "Saule blanc",
+      "status": "exact",
+      "ingredient": "Saule blanc"
+    },
+    {
+      "potion": "Potion de restauration n°1",
+      "index": 3,
+      "mention": "Sang de lézard",
+      "status": "exact",
+      "ingredient": "Sang de lézard"
+    },
+    {
+      "potion": "Potion de vieillissement",
+      "index": 0,
+      "mention": "Banane",
+      "status": "exact",
+      "ingredient": "Banane"
+    },
+    {
+      "potion": "Potion de vieillissement",
+      "index": 1,
+      "mention": "Rate de triton",
+      "status": "exact",
+      "ingredient": "Rate de triton"
+    },
+    {
+      "potion": "Potion fortifiante",
+      "index": 0,
+      "mention": "Aile de fée",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Potion fortifiante",
+      "index": 1,
+      "mention": "Hippocampe volant",
+      "status": "exact",
+      "ingredient": "Hippocampe volant"
+    },
+    {
+      "potion": "Potion fortifiante",
+      "index": 2,
+      "mention": "Œuf de Doxy",
+      "status": "exact",
+      "ingredient": "Œuf de Doxy"
+    },
+    {
+      "potion": "Potion fortifiante",
+      "index": 3,
+      "mention": "Thorax de libellule",
+      "status": "exact",
+      "ingredient": "Thorax de libellule"
+    },
+    {
+      "potion": "Potion n°7",
+      "index": 0,
+      "mention": "Épine de poisson-diable",
+      "status": "exact",
+      "ingredient": "Épine de poisson-diable"
+    },
+    {
+      "potion": "Potion n°7",
+      "index": 1,
+      "mention": "Feuille de Tentacula vénéneuse",
+      "status": "exact",
+      "ingredient": "Feuille de Tentacula vénéneuse"
+    },
+    {
+      "potion": "Ratatinage",
+      "index": 0,
+      "mention": "Chenilles",
+      "status": "exact",
+      "ingredient": "Chenilles"
+    },
+    {
+      "potion": "Ratatinage",
+      "index": 1,
+      "mention": "Ciguë aquatique",
+      "status": "exact",
+      "ingredient": "Ciguë aquatique"
+    },
+    {
+      "potion": "Ratatinage",
+      "index": 2,
+      "mention": "Figue de figuier d’Abyssinie",
+      "status": "exact",
+      "ingredient": "Figue de figuier d’Abyssinie"
+    },
+    {
+      "potion": "Ratatinage",
+      "index": 3,
+      "mention": "Jus de Sangsues",
+      "status": "normalized",
+      "ingredient": "Jus de sangsues"
+    },
+    {
+      "potion": "Ratatinage",
+      "index": 4,
+      "mention": "Pâquerette",
+      "status": "exact",
+      "ingredient": "Pâquerette"
+    },
+    {
+      "potion": "Ratatinage",
+      "index": 5,
+      "mention": "Rates de rat",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Régénération sanguine",
+      "index": 0,
+      "mention": "Bourgeon de châtaigner",
+      "status": "exact",
+      "ingredient": "Bourgeon de châtaigner"
+    },
+    {
+      "potion": "Régénération sanguine",
+      "index": 1,
+      "mention": "Bourgeon de sorbier",
+      "status": "exact",
+      "ingredient": "Bourgeon de sorbier"
+    },
+    {
+      "potion": "Régénération sanguine",
+      "index": 2,
+      "mention": "Sang de dragon",
+      "status": "exact",
+      "ingredient": "Sang de dragon"
+    },
+    {
+      "potion": "Régénération sanguine",
+      "index": 3,
+      "mention": "Vigne",
+      "status": "exact",
+      "ingredient": "Vigne"
+    },
+    {
+      "potion": "Somnifère",
+      "index": 0,
+      "mention": "Brin de valériane",
+      "status": "exact",
+      "ingredient": "Brin de valériane"
+    },
+    {
+      "potion": "Somnifère",
+      "index": 1,
+      "mention": "Ingrédients standards",
+      "status": "exact",
+      "ingredient": "Ingrédients standards"
+    },
+    {
+      "potion": "Somnifère",
+      "index": 2,
+      "mention": "Lavande",
+      "status": "exact",
+      "ingredient": "Lavande"
+    },
+    {
+      "potion": "Somnifère",
+      "index": 3,
+      "mention": "Mucus de Veracrasse",
+      "status": "exact",
+      "ingredient": "Mucus de Veracrasse"
+    },
+    {
+      "potion": "Somnifère pour Croup",
+      "index": 0,
+      "mention": "Brin de valériane",
+      "status": "exact",
+      "ingredient": "Brin de valériane"
+    },
+    {
+      "potion": "Somnifère pour Croup",
+      "index": 1,
+      "mention": "Ingrédients standards",
+      "status": "exact",
+      "ingredient": "Ingrédients standards"
+    },
+    {
+      "potion": "Somnifère pour Croup",
+      "index": 2,
+      "mention": "Lavande",
+      "status": "exact",
+      "ingredient": "Lavande"
+    },
+    {
+      "potion": "Somnifère pour Croup",
+      "index": 3,
+      "mention": "Mucus de Veracrasse",
+      "status": "exact",
+      "ingredient": "Mucus de Veracrasse"
+    },
+    {
+      "potion": "Somnifère pour Croup",
+      "index": 4,
+      "mention": "Poils de Croup",
+      "status": "exact",
+      "ingredient": "Poils de Croup"
+    },
+    {
+      "potion": "Vérification",
+      "index": 0,
+      "mention": "Charbon",
+      "status": "exact",
+      "ingredient": "Charbon"
+    },
+    {
+      "potion": "Vérification",
+      "index": 1,
+      "mention": "Chrysope",
+      "status": "exact",
+      "ingredient": "Chrysope"
+    },
+    {
+      "potion": "Vérification",
+      "index": 2,
+      "mention": "Corne de dragon",
+      "status": "exact",
+      "ingredient": "Corne de dragon"
+    },
+    {
+      "potion": "Vérification",
+      "index": 3,
+      "mention": "Eau de source",
+      "status": "exact",
+      "ingredient": "Eau de source"
+    },
+    {
+      "potion": "Vérification",
+      "index": 4,
+      "mention": "Éponge",
+      "status": "exact",
+      "ingredient": "Éponge"
+    },
+    {
+      "potion": "Vérification",
+      "index": 5,
+      "mention": "Mauve douche",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Vérification",
+      "index": 6,
+      "mention": "Muguet",
+      "status": "exact",
+      "ingredient": "Muguet"
+    },
+    {
+      "potion": "Verni protecteur",
+      "index": 0,
+      "mention": "Cire",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Verni protecteur",
+      "index": 1,
+      "mention": "Huile de Neem",
+      "status": "exact",
+      "ingredient": "Huile de Neem"
+    },
+    {
+      "potion": "Verni protecteur",
+      "index": 2,
+      "mention": "Écailles de dragon",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Verni protecteur",
+      "index": 3,
+      "mention": "Sève de Verni du Japon",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Aiguise méninges",
+      "index": 0,
+      "mention": "Bile de tatou",
+      "status": "exact",
+      "ingredient": "Bile de tatou"
+    },
+    {
+      "potion": "Aiguise méninges",
+      "index": 1,
+      "mention": "Gingembre",
+      "status": "exact",
+      "ingredient": "Gingembre"
+    },
+    {
+      "potion": "Aiguise méninges",
+      "index": 2,
+      "mention": "Œil de scarabée",
+      "status": "exact",
+      "ingredient": "Œil de scarabée"
+    },
+    {
+      "potion": "Aiguise méninges",
+      "index": 3,
+      "mention": "Rate de triton",
+      "status": "exact",
+      "ingredient": "Rate de triton"
+    },
+    {
+      "potion": "Aiguise méninges",
+      "index": 4,
+      "mention": "Thorax de scarabée",
+      "status": "exact",
+      "ingredient": "Thorax de scarabée"
+    },
+    {
+      "potion": "Antidote aux philtres d’amour",
+      "index": 0,
+      "mention": "Écorce de wiggentree",
+      "status": "exact",
+      "ingredient": "Écorce de wiggentree"
+    },
+    {
+      "potion": "Antidote aux philtres d’amour",
+      "index": 1,
+      "mention": "Extrait de Ravegourde",
+      "status": "exact",
+      "ingredient": "Extrait de Ravegourde"
+    },
+    {
+      "potion": "Antidote aux philtres d’amour",
+      "index": 2,
+      "mention": "Huile de ricin",
+      "status": "exact",
+      "ingredient": "Huile de ricin"
+    },
+    {
+      "potion": "Antidote aux poisons rares",
+      "index": 0,
+      "mention": "Carapaces de Ciseburine",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Antidote aux poisons rares",
+      "index": 1,
+      "mention": "Corne de Grapcorne",
+      "status": "exact",
+      "ingredient": "Corne de Grapcorne"
+    },
+    {
+      "potion": "Antidote aux poisons rares",
+      "index": 2,
+      "mention": "Dars de Billywig",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Antidote aux poisons rares",
+      "index": 3,
+      "mention": "Graines de feu",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Crache-Flammes",
+      "index": 0,
+      "mention": "Brins de valériane",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Crache-Flammes",
+      "index": 1,
+      "mention": "Corne de dragon",
+      "status": "exact",
+      "ingredient": "Corne de dragon"
+    },
+    {
+      "potion": "Crache-Flammes",
+      "index": 2,
+      "mention": "Graine de feu",
+      "status": "exact",
+      "ingredient": "Graine de feu"
+    },
+    {
+      "potion": "Crache-Flammes",
+      "index": 3,
+      "mention": "Lavande",
+      "status": "exact",
+      "ingredient": "Lavande"
+    },
+    {
+      "potion": "Crache-Flammes",
+      "index": 4,
+      "mention": "Menthe",
+      "status": "exact",
+      "ingredient": "Menthe"
+    },
+    {
+      "potion": "Élixir malveillant",
+      "index": 0,
+      "mention": "Aconit",
+      "status": "exact",
+      "ingredient": "Aconit"
+    },
+    {
+      "potion": "Élixir malveillant",
+      "index": 1,
+      "mention": "Armotentia",
+      "status": "exact",
+      "ingredient": "Armotentia"
+    },
+    {
+      "potion": "Élixir malveillant",
+      "index": 2,
+      "mention": "Chiendent étoilé",
+      "status": "exact",
+      "ingredient": "Chiendent étoilé"
+    },
+    {
+      "potion": "Élixir malveillant",
+      "index": 3,
+      "mention": "Goudron",
+      "status": "exact",
+      "ingredient": "Goudron"
+    },
+    {
+      "potion": "Élixir malveillant",
+      "index": 4,
+      "mention": "Huile de ricin",
+      "status": "exact",
+      "ingredient": "Huile de ricin"
+    },
+    {
+      "potion": "Encre magique",
+      "index": 0,
+      "mention": "Acanthe",
+      "status": "exact",
+      "ingredient": "Acanthe"
+    },
+    {
+      "potion": "Encre magique",
+      "index": 1,
+      "mention": "Chrysope",
+      "status": "exact",
+      "ingredient": "Chrysope"
+    },
+    {
+      "potion": "Encre magique",
+      "index": 2,
+      "mention": "Chèvrefeuille",
+      "status": "exact",
+      "ingredient": "Chèvrefeuille"
+    },
+    {
+      "potion": "Encre magique",
+      "index": 3,
+      "mention": "Écaille de dragon",
+      "status": "exact",
+      "ingredient": "Écaille de dragon"
+    },
+    {
+      "potion": "Encre magique",
+      "index": 4,
+      "mention": "Plume de phénix",
+      "status": "exact",
+      "ingredient": "Plume de phénix"
+    },
+    {
+      "potion": "Encre magique",
+      "index": 5,
+      "mention": "Sang de dragon",
+      "status": "exact",
+      "ingredient": "Sang de dragon"
+    },
+    {
+      "potion": "Encre magique",
+      "index": 6,
+      "mention": "Spécial : Sang des deux contractants",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Énergie magique",
+      "index": 0,
+      "mention": "Algues séchées",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Énergie magique",
+      "index": 1,
+      "mention": "Baie explosive",
+      "status": "exact",
+      "ingredient": "Baie explosive"
+    },
+    {
+      "potion": "Énergie magique",
+      "index": 2,
+      "mention": "Charbon",
+      "status": "exact",
+      "ingredient": "Charbon"
+    },
+    {
+      "potion": "Énergie magique",
+      "index": 3,
+      "mention": "Chou puant",
+      "status": "exact",
+      "ingredient": "Chou puant"
+    },
+    {
+      "potion": "Énergie magique",
+      "index": 4,
+      "mention": "Limace de feu",
+      "status": "exact",
+      "ingredient": "Limace de feu"
+    },
+    {
+      "potion": "Énergie magique",
+      "index": 5,
+      "mention": "Luciole",
+      "status": "exact",
+      "ingredient": "Luciole"
+    },
+    {
+      "potion": "Énergie magique",
+      "index": 6,
+      "mention": "Sang de salamandre",
+      "status": "exact",
+      "ingredient": "Sang de salamandre"
+    },
+    {
+      "potion": "Énergie magique",
+      "index": 7,
+      "mention": "Poudre de pieuvre",
+      "status": "exact",
+      "ingredient": "Poudre de pieuvre"
+    },
+    {
+      "potion": "Gaz étrangleur",
+      "index": 0,
+      "mention": "Feuille de Tentacula vénéneuse",
+      "status": "exact",
+      "ingredient": "Feuille de Tentacula vénéneuse"
+    },
+    {
+      "potion": "Gaz étrangleur",
+      "index": 1,
+      "mention": "Fèves sopophoriques",
+      "status": "exact",
+      "ingredient": "Fèves sopophoriques"
+    },
+    {
+      "potion": "Gaz étrangleur",
+      "index": 2,
+      "mention": "Filet du diable",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Gaz étrangleur",
+      "index": 3,
+      "mention": "Racine de valériane",
+      "status": "exact",
+      "ingredient": "Racine de valériane"
+    },
+    {
+      "potion": "Gaz étrangleur",
+      "index": 4,
+      "mention": "Tentacule de strangulot",
+      "status": "normalized",
+      "ingredient": "Tentacule de Strangulot"
+    },
+    {
+      "potion": "Occulus",
+      "index": 0,
+      "mention": "Corne de licorne",
+      "status": "exact",
+      "ingredient": "Corne de licorne"
+    },
+    {
+      "potion": "Occulus",
+      "index": 1,
+      "mention": "Eau de source",
+      "status": "exact",
+      "ingredient": "Eau de source"
+    },
+    {
+      "potion": "Occulus",
+      "index": 2,
+      "mention": "Infusion d'armoise",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Occulus",
+      "index": 3,
+      "mention": "Infusion d’absinthe",
+      "status": "exact",
+      "ingredient": "Infusion d’absinthe"
+    },
+    {
+      "potion": "Occulus",
+      "index": 4,
+      "mention": "Mandragore cuite liquéfiée",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Philtre d’amour avancé",
+      "index": 0,
+      "mention": "Épine de rose",
+      "status": "exact",
+      "ingredient": "Épine de rose"
+    },
+    {
+      "potion": "Philtre d’amour avancé",
+      "index": 1,
+      "mention": "Menthe poivrée",
+      "status": "exact",
+      "ingredient": "Menthe poivrée"
+    },
+    {
+      "potion": "Philtre d’amour avancé",
+      "index": 2,
+      "mention": "Œuf de Serpencendre",
+      "status": "exact",
+      "ingredient": "Œuf de Serpencendre"
+    },
+    {
+      "potion": "Philtre d’amour avancé",
+      "index": 3,
+      "mention": "Pétale de rose",
+      "status": "exact",
+      "ingredient": "Pétale de rose"
+    },
+    {
+      "potion": "Philtre d’amour avancé",
+      "index": 4,
+      "mention": "Poudre de pierre de lune",
+      "status": "exact",
+      "ingredient": "Poudre de pierre de lune"
+    },
+    {
+      "potion": "Philtre d’amour avancé",
+      "index": 5,
+      "mention": "Poussière de perle",
+      "status": "exact",
+      "ingredient": "Poussière de perle"
+    },
+    {
+      "potion": "Polynectar",
+      "index": 0,
+      "mention": "Chrysopes",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Polynectar",
+      "index": 1,
+      "mention": "Corne de bicorne",
+      "status": "exact",
+      "ingredient": "Corne de bicorne"
+    },
+    {
+      "potion": "Polynectar",
+      "index": 2,
+      "mention": "Peau de serpent d'arbre du Cap",
+      "status": "normalized",
+      "ingredient": "Peau de serpent d’arbre du Cap"
+    },
+    {
+      "potion": "Polynectar",
+      "index": 3,
+      "mention": "Polygonum",
+      "status": "exact",
+      "ingredient": "Polygonum"
+    },
+    {
+      "potion": "Polynectar",
+      "index": 4,
+      "mention": "Sangsues",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Polynectar",
+      "index": 5,
+      "mention": "Sisymbre",
+      "status": "exact",
+      "ingredient": "Sisymbre"
+    },
+    {
+      "potion": "Polynectar",
+      "index": 6,
+      "mention": "Spécial : Élément du corps de la personne dont on souhaite prendre l'apparence",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Potion contre la toux",
+      "index": 0,
+      "mention": "Corne de Licorne",
+      "status": "normalized",
+      "ingredient": "Corne de licorne"
+    },
+    {
+      "potion": "Potion contre la toux",
+      "index": 1,
+      "mention": "Mauve douce",
+      "status": "exact",
+      "ingredient": "Mauve douce"
+    },
+    {
+      "potion": "Potion contre la toux",
+      "index": 2,
+      "mention": "Menthe",
+      "status": "exact",
+      "ingredient": "Menthe"
+    },
+    {
+      "potion": "Potion contre la toux",
+      "index": 3,
+      "mention": "Miel",
+      "status": "exact",
+      "ingredient": "Miel"
+    },
+    {
+      "potion": "Potion contre la toux",
+      "index": 4,
+      "mention": "Racine de Mandragore",
+      "status": "normalized",
+      "ingredient": "Racine de mandragore"
+    },
+    {
+      "potion": "Potion contre la toux",
+      "index": 5,
+      "mention": "Teinture de Thym",
+      "status": "normalized",
+      "ingredient": "Teinture de thym"
+    },
+    {
+      "potion": "Potion d’atténuation",
+      "index": 0,
+      "mention": "Armoise",
+      "status": "exact",
+      "ingredient": "Armoise"
+    },
+    {
+      "potion": "Potion d’atténuation",
+      "index": 1,
+      "mention": "Dictame",
+      "status": "exact",
+      "ingredient": "Dictame"
+    },
+    {
+      "potion": "Potion d’atténuation",
+      "index": 2,
+      "mention": "Foie de dragon",
+      "status": "exact",
+      "ingredient": "Foie de dragon"
+    },
+    {
+      "potion": "Potion d’atténuation",
+      "index": 3,
+      "mention": "Pus de Bubobulb",
+      "status": "exact",
+      "ingredient": "Pus de Bubobulb"
+    },
+    {
+      "potion": "Potion d’hilarité",
+      "index": 0,
+      "mention": "Ailes de Billywig",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Potion d’hilarité",
+      "index": 1,
+      "mention": "Eau de source",
+      "status": "exact",
+      "ingredient": "Eau de source"
+    },
+    {
+      "potion": "Potion d’hilarité",
+      "index": 2,
+      "mention": "Feuille d’Alihotsy",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Potion d’hilarité",
+      "index": 3,
+      "mention": "Piquant de noueux",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Potion d’hilarité",
+      "index": 4,
+      "mention": "Poils de Boursouf",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Potion d’hilarité",
+      "index": 5,
+      "mention": "Poudre de raifort",
+      "status": "exact",
+      "ingredient": "Poudre de raifort"
+    },
+    {
+      "potion": "Potion d’hilarité",
+      "index": 6,
+      "mention": "Spécial : des rires",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Poison de mélancolie",
+      "index": 0,
+      "mention": "Ailes de Billywig",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Poison de mélancolie",
+      "index": 1,
+      "mention": "Eau de source",
+      "status": "exact",
+      "ingredient": "Eau de source"
+    },
+    {
+      "potion": "Poison de mélancolie",
+      "index": 2,
+      "mention": "Feuille d’Alihotsy",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Poison de mélancolie",
+      "index": 3,
+      "mention": "Piquant de noueux",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Poison de mélancolie",
+      "index": 4,
+      "mention": "Poils de Boursouf",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Poison de mélancolie",
+      "index": 5,
+      "mention": "Poudre de raifort",
+      "status": "exact",
+      "ingredient": "Poudre de raifort"
+    },
+    {
+      "potion": "Potion de restauration n°2",
+      "index": 0,
+      "mention": "Bourgeon de châtaigner",
+      "status": "exact",
+      "ingredient": "Bourgeon de châtaigner"
+    },
+    {
+      "potion": "Potion de restauration n°2",
+      "index": 1,
+      "mention": "Bourgeon de sorbier",
+      "status": "exact",
+      "ingredient": "Bourgeon de sorbier"
+    },
+    {
+      "potion": "Potion de restauration n°2",
+      "index": 2,
+      "mention": "Saule blanc",
+      "status": "exact",
+      "ingredient": "Saule blanc"
+    },
+    {
+      "potion": "Potion de restauration n°2",
+      "index": 3,
+      "mention": "Sang de salamandre",
+      "status": "exact",
+      "ingredient": "Sang de salamandre"
+    },
+    {
+      "potion": "Potion Exstimulo",
+      "index": 0,
+      "mention": "Crin de Licorne, Gronian ou d’Abraxan",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Potion Exstimulo",
+      "index": 1,
+      "mention": "Lewisie",
+      "status": "exact",
+      "ingredient": "Lewisie"
+    },
+    {
+      "potion": "Potion Exstimulo",
+      "index": 2,
+      "mention": "Galantus nivalis",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Potion Exstimulo",
+      "index": 3,
+      "mention": "Sang de Re’em",
+      "status": "exact",
+      "ingredient": "Sang de Re’em"
+    },
+    {
+      "potion": "Potion laxative",
+      "index": 0,
+      "mention": "Aigremoine",
+      "status": "exact",
+      "ingredient": "Aigremoine"
+    },
+    {
+      "potion": "Potion laxative",
+      "index": 1,
+      "mention": "Cendres de noyer cendré",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Potion laxative",
+      "index": 2,
+      "mention": "Mauve douce",
+      "status": "exact",
+      "ingredient": "Mauve douce"
+    },
+    {
+      "potion": "Potion n°86",
+      "index": 0,
+      "mention": "Ellébore",
+      "status": "exact",
+      "ingredient": "Ellébore"
+    },
+    {
+      "potion": "Potion n°86",
+      "index": 1,
+      "mention": "Pierre de lune",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Remède à la Dragoncelle",
+      "index": 0,
+      "mention": "Corne de licorne",
+      "status": "exact",
+      "ingredient": "Corne de licorne"
+    },
+    {
+      "potion": "Remède à la Dragoncelle",
+      "index": 1,
+      "mention": "Cristal de roche en poudre",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Remède à la Dragoncelle",
+      "index": 2,
+      "mention": "Sang de dragon",
+      "status": "exact",
+      "ingredient": "Sang de dragon"
+    },
+    {
+      "potion": "Remède à la Dragoncelle",
+      "index": 3,
+      "mention": "Verrues de crapaud violet géant",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Sommeil sans rêve",
+      "index": 0,
+      "mention": "Coprin narcotique",
+      "status": "exact",
+      "ingredient": "Coprin narcotique"
+    },
+    {
+      "potion": "Sommeil sans rêve",
+      "index": 1,
+      "mention": "Brin de valériane",
+      "status": "exact",
+      "ingredient": "Brin de valériane"
+    },
+    {
+      "potion": "Sommeil sans rêve",
+      "index": 2,
+      "mention": "Eau du fleuve Léthé",
+      "status": "normalized",
+      "ingredient": "Eau du fleuve Lethé"
+    },
+    {
+      "potion": "Sommeil sans rêve",
+      "index": 3,
+      "mention": "Lotos",
+      "status": "exact",
+      "ingredient": "Lotos"
+    },
+    {
+      "potion": "Sommeil sans rêve",
+      "index": 4,
+      "mention": "Racine de Rêve",
+      "status": "exact",
+      "ingredient": "Racine de Rêve"
+    },
+    {
+      "potion": "Sommeil sans rêve",
+      "index": 5,
+      "mention": "Racine de valériane",
+      "status": "exact",
+      "ingredient": "Racine de valériane"
+    },
+    {
+      "potion": "Traitement des morsures de chiens fous",
+      "index": 0,
+      "mention": "Agripaume",
+      "status": "exact",
+      "ingredient": "Agripaume"
+    },
+    {
+      "potion": "Traitement des morsures de chiens fous",
+      "index": 1,
+      "mention": "Bétoine",
+      "status": "exact",
+      "ingredient": "Bétoine"
+    },
+    {
+      "potion": "Traitement des morsures de chiens fous",
+      "index": 2,
+      "mention": "Centaurée",
+      "status": "exact",
+      "ingredient": "Centaurée"
+    },
+    {
+      "potion": "Traitement des morsures de chiens fous",
+      "index": 3,
+      "mention": "Distillat de camphre",
+      "status": "exact",
+      "ingredient": "Distillat de camphre"
+    },
+    {
+      "potion": "Traitement des morsures de chiens fous",
+      "index": 4,
+      "mention": "Essence de myrrhe",
+      "status": "exact",
+      "ingredient": "Essence de myrrhe"
+    },
+    {
+      "potion": "Traitement des morsures de chiens fous",
+      "index": 5,
+      "mention": "Essence de Rue",
+      "status": "normalized",
+      "ingredient": "Essence de rue"
+    },
+    {
+      "potion": "Traitement des morsures de chiens fous",
+      "index": 6,
+      "mention": "Fougère",
+      "status": "exact",
+      "ingredient": "Fougère"
+    },
+    {
+      "potion": "Traitement des morsures de chiens fous",
+      "index": 7,
+      "mention": "Mélisse",
+      "status": "exact",
+      "ingredient": "Mélisse"
+    },
+    {
+      "potion": "Traitement des morsures de chiens fous",
+      "index": 8,
+      "mention": "Menthe",
+      "status": "exact",
+      "ingredient": "Menthe"
+    },
+    {
+      "potion": "Traitement des morsures de chiens fous",
+      "index": 9,
+      "mention": "Millepertuis",
+      "status": "exact",
+      "ingredient": "Millepertuis"
+    },
+    {
+      "potion": "Traitement des morsures de chiens fous",
+      "index": 10,
+      "mention": "Plantain",
+      "status": "exact",
+      "ingredient": "Plantain"
+    },
+    {
+      "potion": "Traitement des morsures de chiens fous",
+      "index": 11,
+      "mention": "Poudre de chair de vipère",
+      "status": "exact",
+      "ingredient": "Poudre de chair de vipère"
+    },
+    {
+      "potion": "Traitement des morsures de chiens fous",
+      "index": 12,
+      "mention": "Sauge",
+      "status": "exact",
+      "ingredient": "Sauge"
+    },
+    {
+      "potion": "Traitement des morsures de chiens fous",
+      "index": 13,
+      "mention": "verveine",
+      "status": "normalized",
+      "ingredient": "Verveine"
+    },
+    {
+      "potion": "Traitement des morsures de chiens fous",
+      "index": 14,
+      "mention": "Vin blanc",
+      "status": "exact",
+      "ingredient": "Vin blanc"
+    },
+    {
+      "potion": "Traitement des morsures de chiens fous",
+      "index": 15,
+      "mention": "White spirit",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Transfert",
+      "index": 0,
+      "mention": "Cire",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Transfert",
+      "index": 1,
+      "mention": "Carapace de Cisburine",
+      "status": "exact",
+      "ingredient": "Carapace de Cisburine"
+    },
+    {
+      "potion": "Transfert",
+      "index": 2,
+      "mention": "Huile de Neem",
+      "status": "exact",
+      "ingredient": "Huile de Neem"
+    },
+    {
+      "potion": "Transfert",
+      "index": 3,
+      "mention": "Huile de ricin",
+      "status": "exact",
+      "ingredient": "Huile de ricin"
+    },
+    {
+      "potion": "Transfert",
+      "index": 4,
+      "mention": "Huile de rose",
+      "status": "exact",
+      "ingredient": "Huile de rose"
+    },
+    {
+      "potion": "Transfert",
+      "index": 5,
+      "mention": "Résine",
+      "status": "exact",
+      "ingredient": "Résine"
+    },
+    {
+      "potion": "Transfert",
+      "index": 6,
+      "mention": "Sang de salamandre",
+      "status": "exact",
+      "ingredient": "Sang de salamandre"
+    },
+    {
+      "potion": "Amortentia",
+      "index": 0,
+      "mention": "Épine de rose",
+      "status": "exact",
+      "ingredient": "Épine de rose"
+    },
+    {
+      "potion": "Amortentia",
+      "index": 1,
+      "mention": "Menthe poivrée",
+      "status": "exact",
+      "ingredient": "Menthe poivrée"
+    },
+    {
+      "potion": "Amortentia",
+      "index": 2,
+      "mention": "Œuf de Serpencendre",
+      "status": "exact",
+      "ingredient": "Œuf de Serpencendre"
+    },
+    {
+      "potion": "Amortentia",
+      "index": 3,
+      "mention": "Pétale de rose",
+      "status": "exact",
+      "ingredient": "Pétale de rose"
+    },
+    {
+      "potion": "Amortentia",
+      "index": 4,
+      "mention": "Poudre de pierre de lune",
+      "status": "exact",
+      "ingredient": "Poudre de pierre de lune"
+    },
+    {
+      "potion": "Amortentia",
+      "index": 5,
+      "mention": "Poussière de perle",
+      "status": "exact",
+      "ingredient": "Poussière de perle"
+    },
+    {
+      "potion": "Babillage",
+      "index": 0,
+      "mention": "Aconit",
+      "status": "exact",
+      "ingredient": "Aconit"
+    },
+    {
+      "potion": "Babillage",
+      "index": 1,
+      "mention": "Brin de valériane",
+      "status": "exact",
+      "ingredient": "Brin de valériane"
+    },
+    {
+      "potion": "Babillage",
+      "index": 2,
+      "mention": "Dictame",
+      "status": "exact",
+      "ingredient": "Dictame"
+    },
+    {
+      "potion": "Baume des pâquerettes",
+      "index": 0,
+      "mention": "Pâquerette",
+      "status": "exact",
+      "ingredient": "Pâquerette"
+    },
+    {
+      "potion": "Breuvage de champignons mortels",
+      "index": 0,
+      "mention": "Calice de la mort",
+      "status": "exact",
+      "ingredient": "Calice de la mort"
+    },
+    {
+      "potion": "Combinaison",
+      "index": 0,
+      "mention": "Acanthe",
+      "status": "exact",
+      "ingredient": "Acanthe"
+    },
+    {
+      "potion": "Combinaison",
+      "index": 1,
+      "mention": "Chèvrefeuille",
+      "status": "exact",
+      "ingredient": "Chèvrefeuille"
+    },
+    {
+      "potion": "Combinaison",
+      "index": 2,
+      "mention": "Crin de cheval",
+      "status": "exact",
+      "ingredient": "Crin de cheval"
+    },
+    {
+      "potion": "Combinaison",
+      "index": 3,
+      "mention": "Goudron",
+      "status": "exact",
+      "ingredient": "Goudron"
+    },
+    {
+      "potion": "Combinaison",
+      "index": 4,
+      "mention": "Résine",
+      "status": "exact",
+      "ingredient": "Résine"
+    },
+    {
+      "potion": "Combinaison",
+      "index": 5,
+      "mention": "Tourbillon rouge",
+      "status": "exact",
+      "ingredient": "Tourbillon rouge"
+    },
+    {
+      "potion": "Conscience",
+      "index": 0,
+      "mention": "Brin de valériane",
+      "status": "exact",
+      "ingredient": "Brin de valériane"
+    },
+    {
+      "potion": "Conscience",
+      "index": 1,
+      "mention": "Cervelle de crapaud",
+      "status": "exact",
+      "ingredient": "Cervelle de crapaud"
+    },
+    {
+      "potion": "Conscience",
+      "index": 2,
+      "mention": "Coprin narcotique",
+      "status": "exact",
+      "ingredient": "Coprin narcotique"
+    },
+    {
+      "potion": "Conscience",
+      "index": 3,
+      "mention": "Fèves sopophoriques",
+      "status": "exact",
+      "ingredient": "Fèves sopophoriques"
+    },
+    {
+      "potion": "Conscience",
+      "index": 4,
+      "mention": "Eau de fleuve Lethé",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Conscience",
+      "index": 5,
+      "mention": "Racine de rêve",
+      "status": "normalized",
+      "ingredient": "Racine de Rêve"
+    },
+    {
+      "potion": "Conscience",
+      "index": 6,
+      "mention": "Rosée de lune",
+      "status": "exact",
+      "ingredient": "Rosée de lune"
+    },
+    {
+      "potion": "Décoction hoqueteuse",
+      "index": 0,
+      "mention": "Bulbe sauteur",
+      "status": "exact",
+      "ingredient": "Bulbe sauteur"
+    },
+    {
+      "potion": "Décoction hoqueteuse",
+      "index": 1,
+      "mention": "Champignon vénéneux sauteur",
+      "status": "exact",
+      "ingredient": "Champignon vénéneux sauteur"
+    },
+    {
+      "potion": "Décoction hoqueteuse",
+      "index": 2,
+      "mention": "Jus d’araignée sauteuse",
+      "status": "exact",
+      "ingredient": "Jus d’araignée sauteuse"
+    },
+    {
+      "potion": "Décoction hoqueteuse",
+      "index": 3,
+      "mention": "Mélisse",
+      "status": "exact",
+      "ingredient": "Mélisse"
+    },
+    {
+      "potion": "Elixir cérébral de Baruffio",
+      "index": 0,
+      "mention": "Champignon vénéneux sauteur",
+      "status": "exact",
+      "ingredient": "Champignon vénéneux sauteur"
+    },
+    {
+      "potion": "Elixir cérébral de Baruffio",
+      "index": 1,
+      "mention": "Cervelle de crapaud (ou de grenouille)",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Elixir cérébral de Baruffio",
+      "index": 2,
+      "mention": "Œuf de runespoor",
+      "status": "normalized",
+      "ingredient": "Œuf de Runespoor"
+    },
+    {
+      "potion": "Elixir cérébral de Baruffio",
+      "index": 3,
+      "mention": "Griffe de dragon",
+      "status": "exact",
+      "ingredient": "Griffe de dragon"
+    },
+    {
+      "potion": "Elixir d’Euphorie",
+      "index": 0,
+      "mention": "Épines de porc-épic",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Elixir d’Euphorie",
+      "index": 1,
+      "mention": "Fèves sopophoriques",
+      "status": "exact",
+      "ingredient": "Fèves sopophoriques"
+    },
+    {
+      "potion": "Elixir d’Euphorie",
+      "index": 2,
+      "mention": "Figue de figuier d’Abyssinie",
+      "status": "exact",
+      "ingredient": "Figue de figuier d’Abyssinie"
+    },
+    {
+      "potion": "Elixir d’Euphorie",
+      "index": 3,
+      "mention": "Infusion d’armoise (ou d’absinthe)",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Elixir d’Euphorie",
+      "index": 4,
+      "mention": "Menthe (ou menthe poivrée)",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Essence de dictame",
+      "index": 0,
+      "mention": "Dictame",
+      "status": "exact",
+      "ingredient": "Dictame"
+    },
+    {
+      "potion": "Essence de folie",
+      "index": 0,
+      "mention": "Absinthe",
+      "status": "exact",
+      "ingredient": "Absinthe"
+    },
+    {
+      "potion": "Essence de folie",
+      "index": 1,
+      "mention": "Amanite tue-mouche",
+      "status": "exact",
+      "ingredient": "Amanite tue-mouche"
+    },
+    {
+      "potion": "Essence de folie",
+      "index": 2,
+      "mention": "Cervelle de crapaud",
+      "status": "exact",
+      "ingredient": "Cervelle de crapaud"
+    },
+    {
+      "potion": "Essence de folie",
+      "index": 3,
+      "mention": "Œil d’insecte",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Essence de folie",
+      "index": 4,
+      "mention": "Plume de Focifère",
+      "status": "exact",
+      "ingredient": "Plume de Focifère"
+    },
+    {
+      "potion": "Felix Felicis",
+      "index": 0,
+      "mention": "Essence de Rue",
+      "status": "normalized",
+      "ingredient": "Essence de rue"
+    },
+    {
+      "potion": "Felix Felicis",
+      "index": 1,
+      "mention": "Bulbe de Gloire des Neiges",
+      "status": "exact",
+      "ingredient": "Bulbe de Gloire des Neiges"
+    },
+    {
+      "potion": "Felix Felicis",
+      "index": 2,
+      "mention": "Œuf d’Occamy",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Felix Felicis",
+      "index": 3,
+      "mention": "Œuf de Serpencendre",
+      "status": "exact",
+      "ingredient": "Œuf de Serpencendre"
+    },
+    {
+      "potion": "Felix Felicis",
+      "index": 4,
+      "mention": "Teinture de thym",
+      "status": "exact",
+      "ingredient": "Teinture de thym"
+    },
+    {
+      "potion": "Felix Felicis",
+      "index": 5,
+      "mention": "Tentacule de Murlap",
+      "status": "exact",
+      "ingredient": "Tentacule de Murlap"
+    },
+    {
+      "potion": "Onguent d'amnésie du Dr Oubbly",
+      "index": 0,
+      "mention": "Brin de valériane",
+      "status": "exact",
+      "ingredient": "Brin de valériane"
+    },
+    {
+      "potion": "Onguent d'amnésie du Dr Oubbly",
+      "index": 1,
+      "mention": "Eau du fleuve Léthé",
+      "status": "normalized",
+      "ingredient": "Eau du fleuve Lethé"
+    },
+    {
+      "potion": "Onguent d'amnésie du Dr Oubbly",
+      "index": 2,
+      "mention": "Gelée de pétrole",
+      "status": "exact",
+      "ingredient": "Gelée de pétrole"
+    },
+    {
+      "potion": "Onguent d'amnésie du Dr Oubbly",
+      "index": 3,
+      "mention": "Infusion d’absinthe",
+      "status": "exact",
+      "ingredient": "Infusion d’absinthe"
+    },
+    {
+      "potion": "Onguent d'amnésie du Dr Oubbly",
+      "index": 4,
+      "mention": "Lotos",
+      "status": "exact",
+      "ingredient": "Lotos"
+    },
+    {
+      "potion": "Onguent d'amnésie du Dr Oubbly",
+      "index": 5,
+      "mention": "Venin de Démonzémerveille",
+      "status": "exact",
+      "ingredient": "Venin de Démonzémerveille"
+    },
+    {
+      "potion": "Philtre de Paix",
+      "index": 0,
+      "mention": "Corne de licorne",
+      "status": "exact",
+      "ingredient": "Corne de licorne"
+    },
+    {
+      "potion": "Philtre de Paix",
+      "index": 1,
+      "mention": "Épine de porc-épic",
+      "status": "exact",
+      "ingredient": "Épine de porc-épic"
+    },
+    {
+      "potion": "Philtre de Paix",
+      "index": 2,
+      "mention": "Poudre de pierre de lune",
+      "status": "exact",
+      "ingredient": "Poudre de pierre de lune"
+    },
+    {
+      "potion": "Philtre de Paix",
+      "index": 3,
+      "mention": "Racine de valériane",
+      "status": "exact",
+      "ingredient": "Racine de valériane"
+    },
+    {
+      "potion": "Philtre de Paix",
+      "index": 4,
+      "mention": "Sirop d’ellébore",
+      "status": "normalized",
+      "ingredient": "Sirop d'ellébore"
+    },
+    {
+      "potion": "Philtre de mandragore",
+      "index": 0,
+      "mention": "Mandragore cuite",
+      "status": "exact",
+      "ingredient": "Mandragore cuite"
+    },
+    {
+      "potion": "Philtre de Mort Vivante",
+      "index": 0,
+      "mention": "Eau standard pour potion",
+      "status": "exact",
+      "ingredient": "Eau standard pour potion"
+    },
+    {
+      "potion": "Philtre de Mort Vivante",
+      "index": 1,
+      "mention": "Poudre de racine d’Asphodèle",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Philtre de Mort Vivante",
+      "index": 2,
+      "mention": "Infusion d’armoise (ou d’absinthe)",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Philtre de Mort Vivante",
+      "index": 3,
+      "mention": "Racine de valériane",
+      "status": "exact",
+      "ingredient": "Racine de valériane"
+    },
+    {
+      "potion": "Philtre de Mort Vivante",
+      "index": 4,
+      "mention": "Fèves sopophoriques",
+      "status": "exact",
+      "ingredient": "Fèves sopophoriques"
+    },
+    {
+      "potion": "Philtre de Mort Vivante",
+      "index": 5,
+      "mention": "Cervelle de paresseux",
+      "status": "exact",
+      "ingredient": "Cervelle de paresseux"
+    },
+    {
+      "potion": "Philtre revigorant",
+      "index": 0,
+      "mention": "Cranson",
+      "status": "exact",
+      "ingredient": "Cranson"
+    },
+    {
+      "potion": "Philtre revigorant",
+      "index": 1,
+      "mention": "Eau de miel",
+      "status": "exact",
+      "ingredient": "Eau de miel"
+    },
+    {
+      "potion": "Philtre revigorant",
+      "index": 2,
+      "mention": "Infusion de vervaine",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Philtre revigorant",
+      "index": 3,
+      "mention": "Livèche",
+      "status": "exact",
+      "ingredient": "Livèche"
+    },
+    {
+      "potion": "Potion de cautérisation",
+      "index": 0,
+      "mention": "Bétoine",
+      "status": "exact",
+      "ingredient": "Bétoine"
+    },
+    {
+      "potion": "Potion de cautérisation",
+      "index": 1,
+      "mention": "Clou de Girofle",
+      "status": "exact",
+      "ingredient": "Clou de Girofle"
+    },
+    {
+      "potion": "Potion de cautérisation",
+      "index": 2,
+      "mention": "Sang de dragon",
+      "status": "exact",
+      "ingredient": "Sang de dragon"
+    },
+    {
+      "potion": "Potion de cautérisation",
+      "index": 3,
+      "mention": "Vigne",
+      "status": "exact",
+      "ingredient": "Vigne"
+    },
+    {
+      "potion": "Potion de haine",
+      "index": 0,
+      "mention": "Épine de rose",
+      "status": "exact",
+      "ingredient": "Épine de rose"
+    },
+    {
+      "potion": "Potion de haine",
+      "index": 1,
+      "mention": "Menthe poivrée",
+      "status": "exact",
+      "ingredient": "Menthe poivrée"
+    },
+    {
+      "potion": "Potion de haine",
+      "index": 2,
+      "mention": "Œuf de Serpencendre",
+      "status": "exact",
+      "ingredient": "Œuf de Serpencendre"
+    },
+    {
+      "potion": "Potion de haine",
+      "index": 3,
+      "mention": "Pétale de rose",
+      "status": "exact",
+      "ingredient": "Pétale de rose"
+    },
+    {
+      "potion": "Potion de haine",
+      "index": 4,
+      "mention": "Poudre de pierre de lune",
+      "status": "exact",
+      "ingredient": "Poudre de pierre de lune"
+    },
+    {
+      "potion": "Potion de haine",
+      "index": 5,
+      "mention": "Poussière de perle",
+      "status": "exact",
+      "ingredient": "Poussière de perle"
+    },
+    {
+      "potion": "Potion de restauration n°3",
+      "index": 0,
+      "mention": "Bourgeon de châtaigner",
+      "status": "exact",
+      "ingredient": "Bourgeon de châtaigner"
+    },
+    {
+      "potion": "Potion de restauration n°3",
+      "index": 1,
+      "mention": "Bourgeon de sorbier",
+      "status": "exact",
+      "ingredient": "Bourgeon de sorbier"
+    },
+    {
+      "potion": "Potion de restauration n°3",
+      "index": 2,
+      "mention": "Saule blanc",
+      "status": "exact",
+      "ingredient": "Saule blanc"
+    },
+    {
+      "potion": "Potion de restauration n°3",
+      "index": 3,
+      "mention": "Sang de dragon",
+      "status": "exact",
+      "ingredient": "Sang de dragon"
+    },
+    {
+      "potion": "Potion jaillissante",
+      "index": 0,
+      "mention": "Corne d’Éruptif",
+      "status": "exact",
+      "ingredient": "Corne d’Éruptif"
+    },
+    {
+      "potion": "Potion jaillissante",
+      "index": 1,
+      "mention": "Fluide explosif",
+      "status": "exact",
+      "ingredient": "Fluide explosif"
+    },
+    {
+      "potion": "Potion jaillissante",
+      "index": 2,
+      "mention": "Queue d’Éruptif",
+      "status": "normalized",
+      "ingredient": "Queue d'Éruptif"
+    },
+    {
+      "potion": "Potion Tue-Loup",
+      "index": 0,
+      "mention": "Aconit",
+      "status": "exact",
+      "ingredient": "Aconit"
+    },
+    {
+      "potion": "Solution de force",
+      "index": 0,
+      "mention": "Griffe de griffon",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Solution de force",
+      "index": 1,
+      "mention": "Sang de Salamandre",
+      "status": "normalized",
+      "ingredient": "Sang de salamandre"
+    },
+    {
+      "potion": "Solution scintillante",
+      "index": 0,
+      "mention": "Ailes de fées",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Solution scintillante",
+      "index": 1,
+      "mention": "Champignon vénéneux sauteur",
+      "status": "exact",
+      "ingredient": "Champignon vénéneux sauteur"
+    },
+    {
+      "potion": "Solution scintillante",
+      "index": 2,
+      "mention": "Cervelle de crapaud",
+      "status": "exact",
+      "ingredient": "Cervelle de crapaud"
+    },
+    {
+      "potion": "Solution scintillante",
+      "index": 3,
+      "mention": "Œuf de runespoor",
+      "status": "normalized",
+      "ingredient": "Œuf de Runespoor"
+    },
+    {
+      "potion": "Solution scintillante",
+      "index": 4,
+      "mention": "Griffe de dragon",
+      "status": "exact",
+      "ingredient": "Griffe de dragon"
+    },
+    {
+      "potion": "Solution scintillante",
+      "index": 5,
+      "mention": "Poudre de pierre de lune",
+      "status": "exact",
+      "ingredient": "Poudre de pierre de lune"
+    },
+    {
+      "potion": "Veritaserum",
+      "index": 0,
+      "mention": "Corne de licorne",
+      "status": "exact",
+      "ingredient": "Corne de licorne"
+    },
+    {
+      "potion": "Veritaserum",
+      "index": 1,
+      "mention": "Chrysanthème",
+      "status": "exact",
+      "ingredient": "Chrysanthème"
+    },
+    {
+      "potion": "Veritaserum",
+      "index": 2,
+      "mention": "Eau de source",
+      "status": "exact",
+      "ingredient": "Eau de source"
+    },
+    {
+      "potion": "Veritaserum",
+      "index": 3,
+      "mention": "Pensée sauvage",
+      "status": "exact",
+      "ingredient": "Pensée sauvage"
+    },
+    {
+      "potion": "Veritaserum",
+      "index": 4,
+      "mention": "Plume de Jobarbille",
+      "status": "exact",
+      "ingredient": "Plume de Jobarbille"
+    },
+    {
+      "potion": "Veritaserum",
+      "index": 5,
+      "mention": "Poudre de pierre de lune",
+      "status": "exact",
+      "ingredient": "Poudre de pierre de lune"
+    },
+    {
+      "potion": "Wiggenweld",
+      "index": 0,
+      "mention": "Aconit",
+      "status": "exact",
+      "ingredient": "Aconit"
+    },
+    {
+      "potion": "Wiggenweld",
+      "index": 1,
+      "mention": "Baie explosive",
+      "status": "exact",
+      "ingredient": "Baie explosive"
+    },
+    {
+      "potion": "Wiggenweld",
+      "index": 2,
+      "mention": "Bave de dards de Billywig",
+      "status": "exact",
+      "ingredient": "Bave de dards de Billywig"
+    },
+    {
+      "potion": "Wiggenweld",
+      "index": 3,
+      "mention": "Cervelle de paresseux",
+      "status": "exact",
+      "ingredient": "Cervelle de paresseux"
+    },
+    {
+      "potion": "Wiggenweld",
+      "index": 4,
+      "mention": "Corne de licorne",
+      "status": "exact",
+      "ingredient": "Corne de licorne"
+    },
+    {
+      "potion": "Wiggenweld",
+      "index": 5,
+      "mention": "Crocs de Cisburine",
+      "status": "exact",
+      "ingredient": "Crocs de Cisburine"
+    },
+    {
+      "potion": "Wiggenweld",
+      "index": 6,
+      "mention": "Dictame",
+      "status": "exact",
+      "ingredient": "Dictame"
+    },
+    {
+      "potion": "Wiggenweld",
+      "index": 7,
+      "mention": "Eau de miel",
+      "status": "exact",
+      "ingredient": "Eau de miel"
+    },
+    {
+      "potion": "Wiggenweld",
+      "index": 8,
+      "mention": "Écorce de wiggentree",
+      "status": "exact",
+      "ingredient": "Écorce de wiggentree"
+    },
+    {
+      "potion": "Wiggenweld",
+      "index": 9,
+      "mention": "Épines de poisson-diable",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Wiggenweld",
+      "index": 10,
+      "mention": "Jus de Horglup",
+      "status": "exact",
+      "ingredient": "Jus de Horglup"
+    },
+    {
+      "potion": "Wiggenweld",
+      "index": 11,
+      "mention": "Mandragore cuite",
+      "status": "exact",
+      "ingredient": "Mandragore cuite"
+    },
+    {
+      "potion": "Wiggenweld",
+      "index": 12,
+      "mention": "Menthe",
+      "status": "exact",
+      "ingredient": "Menthe"
+    },
+    {
+      "potion": "Wiggenweld",
+      "index": 13,
+      "mention": "Moly",
+      "status": "exact",
+      "ingredient": "Moly"
+    },
+    {
+      "potion": "Wiggenweld",
+      "index": 14,
+      "mention": "Mucus de Veracrasse",
+      "status": "exact",
+      "ingredient": "Mucus de Veracrasse"
+    },
+    {
+      "potion": "Wiggenweld",
+      "index": 15,
+      "mention": "Rosée du matin",
+      "status": "exact",
+      "ingredient": "Rosée du matin"
+    },
+    {
+      "potion": "Wiggenweld",
+      "index": 16,
+      "mention": "Sang de salamandre",
+      "status": "exact",
+      "ingredient": "Sang de salamandre"
+    },
+    {
+      "potion": "Élixir de longue vie",
+      "index": 0,
+      "mention": "Pierre philosophale",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Élixirs éternels",
+      "index": 0,
+      "mention": "Acanthe",
+      "status": "exact",
+      "ingredient": "Acanthe"
+    },
+    {
+      "potion": "Élixirs éternels",
+      "index": 1,
+      "mention": "Larme de phénix",
+      "status": "exact",
+      "ingredient": "Larme de phénix"
+    },
+    {
+      "potion": "Élixirs éternels",
+      "index": 2,
+      "mention": "Plume de phénix",
+      "status": "exact",
+      "ingredient": "Plume de phénix"
+    },
+    {
+      "potion": "Élixirs éternels",
+      "index": 3,
+      "mention": "Reishi",
+      "status": "exact",
+      "ingredient": "Reishi"
+    },
+    {
+      "potion": "Élixirs éternels",
+      "index": 4,
+      "mention": "Résine",
+      "status": "exact",
+      "ingredient": "Résine"
+    },
+    {
+      "potion": "Élixirs éternels",
+      "index": 5,
+      "mention": "Rose de Jéricho",
+      "status": "exact",
+      "ingredient": "Rose de Jéricho"
+    },
+    {
+      "potion": "Panacée",
+      "index": 0,
+      "mention": "Sel",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Panacée",
+      "index": 1,
+      "mention": "Sel d’ammoniaque",
+      "status": "exact",
+      "ingredient": "Sel d’ammoniaque"
+    },
+    {
+      "potion": "Panacée",
+      "index": 2,
+      "mention": "Soufre natif",
+      "status": "exact",
+      "ingredient": "Soufre natif"
+    },
+    {
+      "potion": "Panacée",
+      "index": 3,
+      "mention": "Urine",
+      "status": "exact",
+      "ingredient": "Urine"
+    },
+    {
+      "potion": "Panacée",
+      "index": 4,
+      "mention": "Vinaigre",
+      "status": "exact",
+      "ingredient": "Vinaigre"
+    },
+    {
+      "potion": "Philtre du Calice de la Mort",
+      "index": 0,
+      "mention": "Calice de la mort",
+      "status": "exact",
+      "ingredient": "Calice de la mort"
+    },
+    {
+      "potion": "Poison Sang-Dragon",
+      "index": 0,
+      "mention": "Sanguinaire",
+      "status": "exact",
+      "ingredient": "Sanguinaire"
+    },
+    {
+      "potion": "Potentiel-absolu",
+      "index": 0,
+      "mention": "Caprice du Niffleur",
+      "status": "exact",
+      "ingredient": "Caprice du Niffleur"
+    },
+    {
+      "potion": "Potentiel-absolu",
+      "index": 1,
+      "mention": "Ganglion de sorcière",
+      "status": "exact",
+      "ingredient": "Ganglion de sorcière"
+    },
+    {
+      "potion": "Potentiel-absolu",
+      "index": 2,
+      "mention": "Porridge du Pasteur",
+      "status": "exact",
+      "ingredient": "Porridge du Pasteur"
+    },
+    {
+      "potion": "Potentiel-absolu",
+      "index": 3,
+      "mention": "Tomatagoria",
+      "status": "exact",
+      "ingredient": "Tomatagoria"
+    },
+    {
+      "potion": "Potion des flammes violettes",
+      "index": 0,
+      "mention": "Champignon explosif",
+      "status": "exact",
+      "ingredient": "Champignon explosif"
+    },
+    {
+      "potion": "Potion des flammes violettes",
+      "index": 1,
+      "mention": "Sang de Salamandre",
+      "status": "normalized",
+      "ingredient": "Sang de salamandre"
+    },
+    {
+      "potion": "Potion des flammes violettes",
+      "index": 2,
+      "mention": "Poudre de verrue",
+      "status": "exact",
+      "ingredient": "Poudre de verrue"
+    },
+    {
+      "potion": "Potion des flammes violettes",
+      "index": 3,
+      "mention": "Spécial : sort des flammes noires",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Potion de régénération",
+      "index": 0,
+      "mention": "Chair d’un serviteur",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Potion de régénération",
+      "index": 1,
+      "mention": "Os du père",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Potion de régénération",
+      "index": 2,
+      "mention": "Sang d’un ennemi",
+      "status": "unresolved",
+      "ingredient": null
+    },
+    {
+      "potion": "Recherches en potions",
+      "index": 0,
+      "mention": "Variable",
+      "status": "unresolved",
+      "ingredient": null
+    }
+  ]
+}
