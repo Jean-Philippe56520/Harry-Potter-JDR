@@ -1,0 +1,256 @@
+{
+  "status": "pending_review",
+  "source": "campaign/bestiary_reference.json",
+  "cases": [
+    {
+      "id": "BEST-001",
+      "subject": "Magyar à pointes",
+      "pages": [
+        44
+      ],
+      "issue": "Divergence souffle tableau/description à arbitrer",
+      "decision": null
+    },
+    {
+      "id": "BEST-002",
+      "subject": "Noir des Hébrides",
+      "pages": [
+        45
+      ],
+      "issue": "Divergence souffle tableau/description à arbitrer",
+      "decision": null
+    },
+    {
+      "id": "BEST-003",
+      "subject": "Norvégien à crête",
+      "pages": [
+        46
+      ],
+      "issue": "FOR : formule publiée 4d6+26, moyenne imprimée 30 incohérente",
+      "decision": null
+    },
+    {
+      "id": "BEST-004",
+      "subject": "Suédois à museau court",
+      "pages": [
+        49
+      ],
+      "issue": "Souffle tableau 6d6+6, description 6d6 ; arbitrage différé.",
+      "decision": null
+    },
+    {
+      "id": "BEST-005",
+      "subject": "Vert gallois",
+      "pages": [
+        50
+      ],
+      "issue": "Souffle tableau 5d6, description 6d6 ; arbitrage différé.",
+      "decision": null
+    },
+    {
+      "id": "BEST-006",
+      "subject": "Hippocampe monture",
+      "pages": [
+        69
+      ],
+      "issue": "La remarque compare à 1d4, alors que le profil classique indique 1d4+1.",
+      "decision": null
+    },
+    {
+      "id": "BEST-007",
+      "subject": "Jackalope",
+      "pages": [
+        72
+      ],
+      "issue": "TAI 2d4+1, moyenne imprimée 8 incohérente.",
+      "decision": null
+    },
+    {
+      "id": "BEST-008",
+      "subject": "Kappa sans eau de force",
+      "pages": [
+        74
+      ],
+      "issue": "INT 2-3 publié sans formule; armure non répétée dans la variante.",
+      "decision": null
+    },
+    {
+      "id": "BEST-009",
+      "subject": "Leucrotta",
+      "pages": [
+        75
+      ],
+      "issue": "Vigilance 85% au tableau et bonus +25% décrit; cumul à arbitrer.",
+      "decision": null
+    },
+    {
+      "id": "BEST-010",
+      "subject": "Limace de feu",
+      "pages": [
+        77
+      ],
+      "issue": "FOR formule publiée, moyenne incohérente.",
+      "decision": null
+    },
+    {
+      "id": "BEST-011",
+      "subject": "Manticore",
+      "pages": [
+        80
+      ],
+      "issue": "Seuil du dard non indiqué; PER et APP moyennes imprimées incohérentes.",
+      "decision": null
+    },
+    {
+      "id": "BEST-012",
+      "subject": "Matagot",
+      "pages": [
+        81
+      ],
+      "issue": "Intervalle imprimé 020–000, pourcentage annoncé 80%.",
+      "decision": null
+    },
+    {
+      "id": "BEST-013",
+      "subject": "Murlap",
+      "pages": [
+        83
+      ],
+      "issue": "Intervalle imprimé 78–000, pourcentage annoncé 25%.",
+      "decision": null
+    },
+    {
+      "id": "BEST-014",
+      "subject": "Occamy (petite taille)",
+      "pages": [
+        86,
+        87
+      ],
+      "issue": "Moyenne APP imprimée 12, formule conservée.",
+      "decision": null
+    },
+    {
+      "id": "BEST-015",
+      "subject": "Occamy (grande taille)",
+      "pages": [
+        87
+      ],
+      "issue": "PV et moyenne CON imprimés conservés malgré incohérence avec formule.",
+      "decision": null
+    },
+    {
+      "id": "BEST-016",
+      "subject": "Phénix",
+      "pages": [
+        88,
+        89
+      ],
+      "issue": "Moyenne INT imprimée 12, formule conservée.",
+      "decision": null
+    },
+    {
+      "id": "BEST-017",
+      "subject": "Qilin",
+      "pages": [
+        90,
+        91
+      ],
+      "issue": "Moyennes PER et INT imprimées 18-19, formules conservées.",
+      "decision": null
+    },
+    {
+      "id": "BEST-018",
+      "subject": "Salamandre géante d’Amazonie",
+      "pages": [
+        95
+      ],
+      "issue": "Classification propre non indiquée.",
+      "decision": null
+    },
+    {
+      "id": "BEST-019",
+      "subject": "Scroutt à pétard",
+      "pages": [
+        96,
+        97
+      ],
+      "issue": "Intervalle de résistance et moyennes PER/DEX divergents.",
+      "decision": null
+    },
+    {
+      "id": "BEST-020",
+      "subject": "Serpent de mer",
+      "pages": [
+        99
+      ],
+      "issue": "PV imprimés 18 malgré CON/TAI.",
+      "decision": null
+    },
+    {
+      "id": "BEST-021",
+      "subject": "Snallygaster",
+      "pages": [
+        100,
+        101
+      ],
+      "issue": "Pourcentage et intervalle de résistance divergents.",
+      "decision": null
+    },
+    {
+      "id": "BEST-022",
+      "subject": "Vampirmite",
+      "pages": [
+        106
+      ],
+      "issue": "Moyenne FOR imprimée 2–4.",
+      "decision": null
+    },
+    {
+      "id": "BEST-023",
+      "subject": "Verlieu",
+      "pages": [
+        108
+      ],
+      "issue": "FOR peut donner 0 selon formule; moyenne imprimée 1–2.",
+      "decision": null
+    },
+    {
+      "id": "BEST-024",
+      "subject": "Veracrasse",
+      "pages": [
+        108
+      ],
+      "issue": "PV imprimés conservés; POU formule peut donner 0.",
+      "decision": null
+    },
+    {
+      "id": "BEST-025",
+      "subject": "Vivet doré",
+      "pages": [
+        109
+      ],
+      "issue": "Classification liée à la protection; PV imprimés 1.",
+      "decision": null
+    },
+    {
+      "id": "BEST-026",
+      "subject": "Vouivre",
+      "pages": [
+        109,
+        110
+      ],
+      "issue": "PV imprimés 34–35 malgré CON/TAI.",
+      "decision": null
+    },
+    {
+      "id": "BEST-027",
+      "subject": "Zouwu",
+      "pages": [
+        112,
+        113
+      ],
+      "issue": "Moyennes FOR/PER/DEX divergentes; intervalle résistance 025–000.",
+      "decision": null
+    }
+  ]
+}
