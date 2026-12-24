@@ -57,7 +57,7 @@ def recurring_windows(schedule, start, end):
     return sorted(result,key=lambda item:(item["start"],item["id"]))
 
 
-def campaign_window(state, start, end, *, confirmed_events=()):
+def campaign_window(state, start, end, *, confirmed_events=(), calendar=None):
     """Read-only candidate planning; unresolved dates and conditions stay pending."""
     schedule = state["schedule"]
     routine = recurring_windows(schedule["recurring"], start, end)
@@ -74,6 +74,35 @@ def campaign_window(state, start, end, *, confirmed_events=()):
                                 "deadline", requires_player=True))
         else:
             pending.append(item)
+    pending.extend(reference_windows(state, calendar, start, end))
     planned, stop = plan_window(start, end, events, fougue=state["lucius"]["fougue"])
     return {"planned": planned, "stop": stop, "pending": pending,
             "routine": routine}
+
+
+def reference_windows(state, calendar, start, end):
+    """Expose overlapping date-only references; never invent times or closures."""
+    lower, upper = datetime.fromisoformat(start).date(), datetime.fromisoformat(end).date()
+    if upper < lower:
+        raise ValueError("Reversed date window")
+    result = []
+    def add(kind, identity, dates, status):
+        first, last = map(lambda value: datetime.fromisoformat(value).date(), dates)
+        if last < first:
+            raise ValueError("Reversed reference window")
+        if first <= upper and last >= lower:
+            result.append({"kind":kind,"id":identity,"window":list(dates),"status":status})
+    if calendar is not None:
+        projection = calendar["projection_1983_1984"]
+        if projection["status"] != "planning_only":
+            raise ValueError("Unsupported calendar authority")
+        for item in projection["experience"]:
+            add("experience",f"xp-{item['week']}",item["window"],"requires_attested_closure")
+        for name, dates in projection["holidays"].items():
+            add("holiday",name,dates,"planning_only")
+        add("exams","exams",projection["exams"],"planning_only")
+    match = state.get("quidditch",{}).get("planned_first_match")
+    if match:
+        add("quidditch","first-match",[match["date"]]*2,
+            "date_only_announced" if match["announced"] else "prepared_not_announced")
+    return result
