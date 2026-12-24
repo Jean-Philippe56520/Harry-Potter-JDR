@@ -15,4 +15,4 @@ Inventaire des PDF importés le 24/12/2026. Présence et identifiants Git vérif
 - [Harry-Potter-JdR-v1.12.pdf](manuels/Harry-Potter-JdR-v1.12.pdf) — 6764042 octets — blob `7d546647fbb6663e8a0af536d91e3933d73a1587`
 - [Maladies-blessures-empoisonnements-maledictions.pdf](manuels/Maladies-blessures-empoisonnements-maledictions.pdf) — 2852218 octets — blob `c4b1c4499ce9c2c530207428fd956956e9da3c73`
 
-12 PDF présents ; vérifier l'écart avec l'inventaire initial de 13. Le connecteur peut limiter la lecture binaire ; conserver la Bibliothèque comme solution de repli.
+12 PDF présents ; le 13e document est déclaré non bloquant par le joueur le 24/12/2026. Le connecteur peut limiter la lecture binaire ; conserver la Bibliothèque comme solution de repli.

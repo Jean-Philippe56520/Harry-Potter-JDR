@@ -462,3 +462,7 @@ Lot 1 : raccord prodiges validé par CI 51582188069 ; exhaustivité du chargemen
 
 ## Sources PDF centralisées — 24/12/2026
 12 PDF importés et rangés dans [sources/INDEX.md](sources/INDEX.md). Consulter cet index en priorité pour localiser les originaux ; Bibliothèque ChatGPT en repli si lecture binaire impossible. Écart de 1 document avec l'inventaire initial à vérifier. Le lot 2B reste à valider ; aucune modification de l'état actif.
+
+
+## Lot 2B — contre-vérification terminée (24/12/2026)
+144 entrées tarifaires conformes aux pages imprimées 218–220 (42/48/54), y compris devises, composants et unités ; aucune correction de montant. Manuel local vérifié identique au blob Git 7d546647fbb6663e8a0af536d91e3933d73a1587. Le 13e PDF manquant est non bloquant (décision joueur). Aucun run push trouvé pour le commit de rangement 0fab1baba ; dernière CI observée 51582657117 réussie sur dc44b346. Prochain Go : lot 2C, contrôle ciblé des référentiels, puis 2D–2E. Révision 40 inchangée.

@@ -1365,11 +1365,9 @@
     "minister": 2008
   },
   "notes": [
-    "Symboles monétaires absents de l'extraction textuelle : ne pas utiliser les montants pour débiter avant vérification visuelle.",
-    "Autres catégories et prix composés à compléter.",
     "Disponibilité historique des balais à vérifier indépendamment du prix.",
-    "P218 vérifiée visuellement : yeux d’insectes 5 Noises, 41 autres tarifs en Gallions. Autres catégories non vérifiées.",
     "P219–220 : 37 devises confirmées et 65 nouvelles lignes tarifaires; prix composites et unités conservés. Ne pas utiliser printed_amount seul pour les prix composites. Disponibilité chronologique des balais à contrôler.",
-    "Fin des tarifs p220 : PDF228–232 correspondent au chapitre 32, écoles étrangères, et non à des tarifs supplémentaires. Disponibilité chronologique distincte du prix catalogue; aucune date de lancement déduite du nom commercial."
+    "Fin des tarifs p220 : PDF228–232 correspondent au chapitre 32, écoles étrangères, et non à des tarifs supplémentaires. Disponibilité chronologique distincte du prix catalogue; aucune date de lancement déduite du nom commercial.",
+    "Contre-vérification visuelle 24/12/2026 : 144 entrées, montants, devises, composants, fourchette et unités conformes aux pages imprimées 218–220 (PDF 225–227). PDF de la Bibliothèque identique au blob Git 7d546647fbb6663e8a0af536d91e3933d73a1587. Aucun changement tarifaire. Les protections et descriptions non tarifaires restent à consulter à l'usage. Les prix catalogue ne valent pas autorisation de débit ni disponibilité historique."
   ]
 }
