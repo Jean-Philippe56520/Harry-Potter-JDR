@@ -1,9 +1,37 @@
 {
-  "request": {
-    "id": "recette-opposition-1",
-    "action": "opposition",
-    "first_threshold": 60,
-    "second_threshold": 40,
-    "secret": false
+  "mode": "learning",
+  "state": {
+    "lucius": {
+      "fougue": 0
+    },
+    "schedule": {
+      "deadlines": [],
+      "recurring": [
+        {
+          "activity": "study",
+          "days": [
+            2
+          ],
+          "start": "17:00",
+          "end": "18:00",
+          "status": "habitual_adjustable",
+          "learning_tracks": [
+            "study"
+          ]
+        }
+      ]
+    }
+  },
+  "start": "1983-10-04T17:00",
+  "end": "1983-10-04T18:00",
+  "options": {
+    "slot_id": "routine-1983-10-04-0",
+    "track": "study",
+    "minutes": 60,
+    "intelligence": 16,
+    "penalty": 15,
+    "prerequisites_confirmed": true,
+    "attendance_confirmed": true,
+    "important_roll": true
   }
 }
