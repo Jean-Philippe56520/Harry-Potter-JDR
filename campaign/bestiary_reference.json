@@ -3244,6 +3244,448 @@
         "night_vision": true
       },
       "category": "familier sauvage"
+    },
+    {
+      "name": "Vlad",
+      "pages": [
+        61,
+        62
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "6",
+        "CON": "14",
+        "TAI": "8",
+        "PER": "17",
+        "DEX": "14",
+        "INT": "7",
+        "APP": "8",
+        "POU": "10"
+      },
+      "movement": 12,
+      "hp_reference": "11",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 40,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 60,
+        "Athlétisme": 20,
+        "Discrétion": 65,
+        "Esquive": 45,
+        "Orientation": 60,
+        "Survie": 25,
+        "Vigilance": 45,
+        "Voler": 75
+      },
+      "abilities": {
+        "hearing_multiplier": 5,
+        "echolocation": true,
+        "infection_virulence": 10,
+        "infection_days": 7,
+        "strength_loss": "1d6+1",
+        "constitution_loss": "1d4+1",
+        "feeding_bonus": 10,
+        "feeding_bonus_hours": 1,
+        "death_at_zero_strength_or_constitution": true,
+        "blood_vision": true
+      }
+    },
+    {
+      "name": "Fangieux",
+      "pages": [
+        62
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "2d6",
+        "CON": "3d6+4",
+        "TAI": "2d6",
+        "PER": "3d6",
+        "DEX": "3d6",
+        "INT": "1d4",
+        "APP": "1d4",
+        "POU": "2d4"
+      },
+      "movement": 5,
+      "hp_reference": "10-11",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 25,
+          "damage": "1d3"
+        }
+      ],
+      "armor_reduction": 1,
+      "skills": {
+        "Acrobatie": 30,
+        "Athlétisme": 25,
+        "Discrétion": 40,
+        "Esquive": 35,
+        "Orientation": 25,
+        "Survie": 40,
+        "Vigilance": 55
+      },
+      "abilities": {
+        "stationary_stealth_bonus": 30,
+        "swimming": "normal et moyen automatiques; difficile devient moyen"
+      }
+    },
+    {
+      "name": "Farfadet",
+      "pages": [
+        63
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "1d4",
+        "CON": "1d4",
+        "TAI": "1d4",
+        "PER": "3d6",
+        "DEX": "4d6+6",
+        "INT": "2d6",
+        "APP": "3d6",
+        "POU": "3d6"
+      },
+      "movement": 5,
+      "hp_reference": "2-3",
+      "attacks": [],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 60,
+        "Athlétisme": 25,
+        "Discrétion": 60,
+        "Esquive": 55,
+        "Orientation": 25,
+        "Survie": 10,
+        "Vigilance": 55
+      },
+      "abilities": {
+        "human_speech": true,
+        "temporary_gold": true
+      }
+    },
+    {
+      "name": "Fée",
+      "pages": [
+        63
+      ],
+      "classification": 2,
+      "characteristics": {
+        "FOR": "1d4-1",
+        "CON": "1d4-1",
+        "TAI": "1d4-1",
+        "PER": "3d6",
+        "DEX": "4d6+8",
+        "INT": "1d4",
+        "APP": "4d6+2",
+        "POU": "2d6"
+      },
+      "movement": 3,
+      "hp_reference": "1-2",
+      "attacks": [],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 50,
+        "Athlétisme": 15,
+        "Discrétion": 55,
+        "Esquive": 50,
+        "Orientation": 20,
+        "Survie": 10,
+        "Vigilance": 55,
+        "Voler": 35
+      },
+      "abilities": {
+        "minor_invisibility_stealth_bonus": 30
+      }
+    },
+    {
+      "name": "Fléreur",
+      "pages": [
+        64
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "2d6+1",
+        "CON": "2d6+2",
+        "TAI": "2d6+1",
+        "PER": "3d6+4",
+        "DEX": "4d6+2",
+        "INT": "2d6+2",
+        "APP": "3d6",
+        "POU": "2d6+2"
+      },
+      "movement": 9,
+      "hp_reference": "8-9",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 40,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 55,
+        "Athlétisme": 50,
+        "Discrétion": 60,
+        "Esquive": 35,
+        "Orientation": 30,
+        "Survie": 45,
+        "Vigilance": 45
+      },
+      "abilities": {
+        "perception_multiplier": 5,
+        "danger_intensity": true,
+        "fall_damage": "1 par 3 m à partir de 6 m",
+        "night_vision": true
+      }
+    },
+    {
+      "name": "Demi-Fléreur",
+      "pages": [
+        64
+      ],
+      "classification": 2,
+      "characteristics": {
+        "FOR": "2d4+1",
+        "CON": "2d6+1",
+        "TAI": "2d6",
+        "PER": "3d6+2",
+        "DEX": "4d6",
+        "INT": "2d6",
+        "APP": "3d6",
+        "POU": "2d6+1"
+      },
+      "movement": 8,
+      "hp_reference": "7-8",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 35,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 60,
+        "Athlétisme": 50,
+        "Discrétion": 60,
+        "Esquive": 30,
+        "Orientation": 30,
+        "Survie": 40,
+        "Vigilance": 40
+      },
+      "abilities": {
+        "sight_multiplier": 5,
+        "other_senses_multiplier": 4,
+        "danger_intensity": false,
+        "fall_damage": "1 par 3 m à partir de 6 m",
+        "night_vision": true
+      }
+    },
+    {
+      "name": "Focifère",
+      "pages": [
+        65
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "1d4",
+        "CON": "1d4+1",
+        "TAI": "1d4+1",
+        "PER": "2d6+6",
+        "DEX": "3d6+4",
+        "INT": "1d4",
+        "APP": "3d6+4",
+        "POU": "3d6"
+      },
+      "movement": 4,
+      "hp_reference": "3-4",
+      "attacks": [],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 45,
+        "Athlétisme": 15,
+        "Discrétion": 15,
+        "Esquive": 50,
+        "Orientation": 20,
+        "Survie": 15,
+        "Vigilance": 50,
+        "Voler": 50,
+        "Chant": 60
+      },
+      "abilities": {
+        "song_exposure_hours": 1,
+        "resistance_multiplier": 3,
+        "reflection_penalty": 50,
+        "permanent_after": "plusieurs semaines",
+        "silencing_interval_months": 1
+      }
+    },
+    {
+      "name": "Gnome",
+      "pages": [
+        65
+      ],
+      "classification": 2,
+      "characteristics": {
+        "FOR": "1d4",
+        "CON": "1d4",
+        "TAI": "2d4+1",
+        "PER": "2d6+2",
+        "DEX": "3d6",
+        "INT": "1d4-1",
+        "APP": "1d4",
+        "POU": "1d4"
+      },
+      "movement": 4,
+      "hp_reference": "4-5",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 20,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 50,
+        "Athlétisme": 20,
+        "Discrétion": 15,
+        "Esquive": 35,
+        "Orientation": 10,
+        "Survie": 15,
+        "Vigilance": 40
+      },
+      "abilities": {
+        "digging_bonus": 20,
+        "own_tunnel_orientation_automatic": true
+      }
+    },
+    {
+      "name": "Goule",
+      "pages": [
+        66
+      ],
+      "classification": 2,
+      "characteristics": {
+        "FOR": "3d6",
+        "CON": "2d6",
+        "TAI": "3d6+6",
+        "PER": "2d6+2",
+        "DEX": "1d6+3",
+        "INT": "1d4-1",
+        "APP": "2d4",
+        "POU": "1d4"
+      },
+      "movement": 5,
+      "hp_reference": "13-14",
+      "attacks": [
+        {
+          "name": "Morsure/griffe",
+          "chance": 20,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 20,
+        "Athlétisme": 20,
+        "Discrétion": 5,
+        "Esquive": 15,
+        "Orientation": 10,
+        "Survie": 25,
+        "Vigilance": 40
+      },
+      "abilities": {
+        "hysteria_d100_min": 91,
+        "hysteria_duration_minutes": "1d4"
+      }
+    },
+    {
+      "name": "Goule caméléon",
+      "pages": [
+        66
+      ],
+      "classification": 2,
+      "characteristics": {
+        "FOR": "3d6",
+        "CON": "2d6",
+        "TAI": "3d6+6",
+        "PER": "2d6+2",
+        "DEX": "1d6+3",
+        "INT": "1d4-1",
+        "APP": "2d4",
+        "POU": "1d4"
+      },
+      "movement": 5,
+      "hp_reference": "13-14",
+      "attacks": [
+        {
+          "name": "Morsure/griffe",
+          "chance": 20,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 20,
+        "Athlétisme": 20,
+        "Discrétion": 5,
+        "Esquive": 15,
+        "Orientation": 10,
+        "Survie": 25,
+        "Vigilance": 40
+      },
+      "abilities": {
+        "hysteria_d100_min": 91,
+        "hysteria_duration_minutes": "1d4",
+        "object_possession": true
+      }
+    },
+    {
+      "name": "Goule meurtrière",
+      "pages": [
+        66
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "3d6+2",
+        "CON": "2d6+2",
+        "TAI": "3d6+6",
+        "PER": "2d6+4",
+        "DEX": "1d6+5",
+        "INT": "1d4",
+        "APP": "2d4",
+        "POU": "1d4+2"
+      },
+      "movement": 7,
+      "hp_reference": "12-13",
+      "attacks": [
+        {
+          "name": "Morsure/griffe",
+          "chance": 35,
+          "damage": "1d3"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 30,
+        "Athlétisme": 30,
+        "Discrétion": 15,
+        "Esquive": 25,
+        "Orientation": 20,
+        "Survie": 35,
+        "Vigilance": 45
+      },
+      "abilities": {
+        "hysteria_on_human_encounter": true
+      }
     }
   ]
 }
