@@ -1,31 +1,14 @@
 {
-  "mode": "initiative_fougue_apply",
-  "original": {
-    "id": "recette-initiative-1",
-    "action": "initiative",
-    "secret": false,
-    "initiative": {
-      "dexterity": 12,
-      "kind": "classic",
-      "bonus": 0
-    }
-  },
+  "mode": "fougue",
   "request": {
-    "id": "recette-initiative-1-fougue",
-    "action": "initiative_fougue",
+    "id": "fougue-consolidation-recette",
+    "action": "fougue",
     "secret": false,
-    "previous": {
-      "die": 6,
-      "priority": 3,
-      "score": 18
-    },
     "points": 1,
+    "important": true,
+    "risky": false,
     "spend": true,
-    "authority": "player"
-  },
-  "options": {
-    "state_before": "fougue1/5",
-    "state_after": "fougue0/5",
-    "consequences": "Recette fictive uniquement : initiative relancee, bonus +2 et consommation unique."
+    "authority": "player",
+    "threshold": 50
   }
 }
