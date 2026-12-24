@@ -1,37 +1,21 @@
 {
-  "mode": "learning",
-  "state": {
-    "lucius": {
-      "fougue": 0
+  "mode": "learning_apply",
+  "request": {
+    "id": "learning-routine-1983-10-04-0",
+    "action": "learning",
+    "learning": {
+      "intelligence": 16,
+      "penalty": 15
     },
-    "schedule": {
-      "deadlines": [],
-      "recurring": [
-        {
-          "activity": "study",
-          "days": [
-            2
-          ],
-          "start": "17:00",
-          "end": "18:00",
-          "status": "habitual_adjustable",
-          "learning_tracks": [
-            "study"
-          ]
-        }
-      ]
+    "study": {
+      "track": "study",
+      "minutes": 60
     }
   },
-  "start": "1983-10-04T17:00",
-  "end": "1983-10-04T18:00",
   "options": {
-    "slot_id": "routine-1983-10-04-0",
-    "track": "study",
-    "minutes": 60,
-    "intelligence": 16,
-    "penalty": 15,
-    "prerequisites_confirmed": true,
-    "attendance_confirmed": true,
-    "important_roll": true
+    "state_before": "RECETTE FICTIVE",
+    "state_after": "RECETTE FICTIVE - ETUDE APPLIQUEE",
+    "consequences": "Recette fictive uniquement",
+    "private_consequences": "MARQUEUR PRIVE RECETTE"
   }
 }
