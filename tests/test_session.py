@@ -102,3 +102,24 @@ class SessionTests(unittest.TestCase):
                 prepare_general_fougue_application(req, "b"*40, docs,
                     **dict(options, state_after="Fougue 0/5"))
             die.assert_called_once_with(100)
+
+
+    def test_fougue_gateway_guards(self):
+        from engine.session import prepare_general_fougue
+        docs = dict.fromkeys(PATHS, "Fougue 1/5")
+        req = dict(id="fougue-fixture", action="fougue", secret=False,
+                   threshold=50, points=1, spend=True, authority="player")
+        with patch("engine.ledger.roll") as die:
+            for changes in (dict(id="learning-fixture"), dict(decision=False)):
+                with self.assertRaises(ValueError):
+                    prepare_general_fougue(dict(req, **changes), "a"*40, docs, "[]", {})
+            die.assert_not_called()
+
+    def test_pending_reroll_blocks_generic_application(self):
+        from engine.operations import signature
+        docs = dict.fromkeys(PATHS, "old")
+        ops = {key: dict(signature=signature({"id":key}), result={}, applied=False)
+               for key in ("initiative-fixture", "initiative-fixture-fougue")}
+        with self.assertRaisesRegex(ValueError, "atomically"):
+            prepare_application("initiative-fixture", "a"*40, docs,
+                                {k:v+" new" for k,v in docs.items()}, "[]", ops)
