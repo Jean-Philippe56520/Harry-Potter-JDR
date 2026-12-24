@@ -58,6 +58,28 @@ jobs:
           def prepare(ref,docs,ledger,ops):
               if ref!=os.environ['GITHUB_SHA']:
                   raise RuntimeError('Revision obsolete')
+              if mode=='general_apply':
+                  from engine.operations import signature
+                  key=req['id']
+                  if req['action'] not in ('check','roll','spell','opposition','innate','silent','resistance','initiative','extreme','damage','recover','weekly_recovery','protection_duration','brawl_damage'):
+                      raise ValueError('Action hors recette')
+                  if type(req.get('secret')) is not bool or ops[key]['signature']!=signature(req):
+                      raise ValueError('Requete non conforme')
+                  opt=envelope['options']
+                  before,after,note=(opt[k] for k in ('state_before','state_after','consequences'))
+                  private=opt.get('private_consequences','')
+                  if not all(isinstance(v,str) and v.strip() for v in (before,after,note)) or not isinstance(private,str):
+                      raise ValueError('Consequences explicites requises')
+                  if before==after or docs[PATHS[0]].count(before)!=1:
+                      raise ValueError('Extrait ambigu ou inchange')
+                  if req['secret']:
+                      raise ValueError('Application secrete hors recette publique')
+                  updated=dict(docs)
+                  updated[PATHS[0]]=docs[PATHS[0]].replace(before,after,1)
+                  entry='\n\n- '+key+' | '+note+'\n'
+                  updated[PATHS[1]]+=entry
+                  updated[PATHS[2]]+=entry+('\n'+private+'\n' if private else '')
+                  return None,prepare_application(key,ref,docs,updated,ledger,ops)
               if mode=='learning':
                   from engine.campaign_learning import prepare_learning
                   return prepare_learning(envelope['state'],envelope['start'],envelope['end'],ref,docs,ledger,ops,**envelope['options'])
