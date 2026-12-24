@@ -1,15 +1,13 @@
 {
-  "mode": "general_apply",
+  "mode": "general",
   "request": {
-    "id": "recette-opposition-1",
-    "action": "opposition",
-    "first_threshold": 60,
-    "second_threshold": 40,
-    "secret": false
-  },
-  "options": {
-    "state_before": "fougue0/5",
-    "state_after": "fougue0/5\n\nRecette fictive : opposition terminee, second gagnant.",
-    "consequences": "Recette fictive : second gagnant, resultat deja persiste."
+    "id": "recette-initiative-1",
+    "action": "initiative",
+    "secret": false,
+    "initiative": {
+      "dexterity": 12,
+      "kind": "classic",
+      "bonus": 0
+    }
   }
 }
