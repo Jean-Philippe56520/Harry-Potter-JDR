@@ -1,15 +1,19 @@
 """Fabrication et apprentissage des potions, Geek-It v1.12 p. 94-95.
 Calcul uniquement : aucune consommation, attribution ou sauvegarde.
 """
-from .checks import check
+from .checks import check, resolve
 
-def potion_check(skill, malus, modifier=0):
+def potion_threshold(skill, malus, modifier=0):
     """Malus signe du catalogue; modificateur contextuel valide par le MJ."""
     if any(type(v) is not int for v in (skill, malus, modifier)):
         raise ValueError("Competence et difficulte entieres requises")
     if malus > 0:
         raise ValueError("Malus positif interdit")
-    return check(skill + malus + modifier)
+    return skill + malus + modifier
+
+def potion_check(skill, malus, modifier=0, *, value=None):
+    target = potion_threshold(skill, malus, modifier)
+    return check(target) if value is None else resolve(target, value)
 
 def eternal_malus(level):
     if type(level) is not int or level < 1:
