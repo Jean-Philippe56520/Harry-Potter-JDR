@@ -3300,6 +3300,525 @@
       "duration": "permanente",
       "extreme": null,
       "subtype": null
+    },
+    {
+      "page": 128,
+      "level": 3,
+      "name": "Cridurut",
+      "type": "E",
+      "incantation": "Cridurut",
+      "targets": [
+        "X"
+      ],
+      "fc": 25,
+      "fe": [
+        10,
+        35
+      ],
+      "effect": "Alarme si personne entre; diamètre maximal POU m",
+      "duration": "1 jour",
+      "extreme": "Alarme mentale limitée aux personnes dans zone",
+      "subtype": null
+    },
+    {
+      "page": 128,
+      "level": 3,
+      "name": "Crottes de nez",
+      "type": "S",
+      "incantation": "Mucus ad Nauseam",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 25,
+      "fe": [
+        10,
+        35
+      ],
+      "effect": "Nez coule; odorat impossible; effort et communication -10%",
+      "duration": "variable h",
+      "extreme": "Magie -25%; +2 h",
+      "subtype": "Maléfice"
+    },
+    {
+      "page": 128,
+      "level": 3,
+      "name": "Découpe",
+      "type": "M",
+      "incantation": "Diffindo / Cracbadabum",
+      "targets": [
+        "O"
+      ],
+      "fc": 25,
+      "fe": null,
+      "effect": "Sectionne matière en deux",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 128,
+      "level": 3,
+      "name": "Déflexion",
+      "type": "S",
+      "incantation": "Flexus",
+      "targets": [
+        "S"
+      ],
+      "fc": 35,
+      "fe": [
+        25,
+        45
+      ],
+      "effect": "Dévie sort niveau 3 ou inférieur vers autre cible; opposition POU/POU",
+      "duration": null,
+      "extreme": "Niveau 4 ou inférieur",
+      "subtype": null
+    },
+    {
+      "page": 128,
+      "level": 3,
+      "name": "Désillusion",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 50,
+      "fe": [
+        35,
+        60
+      ],
+      "effect": "Camouflage mimétique de personne ou créature",
+      "duration": "variable h",
+      "extreme": "+2d4+2 h",
+      "subtype": null
+    },
+    {
+      "page": 128,
+      "level": 3,
+      "name": "Diminution",
+      "type": "S",
+      "incantation": "Diminuedo",
+      "targets": [
+        "A",
+        "O",
+        "P",
+        "V"
+      ],
+      "fc": 30,
+      "fe": [
+        20,
+        40
+      ],
+      "effect": "Réduit cible à environ 30 cm",
+      "duration": "POU min",
+      "extreme": "1 cm; POU×2 min",
+      "subtype": null
+    },
+    {
+      "page": 128,
+      "level": 3,
+      "name": "Durcissement",
+      "type": "E",
+      "incantation": "Duro",
+      "targets": [
+        "O"
+      ],
+      "fc": 15,
+      "fe": [
+        5,
+        25
+      ],
+      "effect": "Change objet en pierre; maximum 5 dm³",
+      "duration": "1d6+2 h",
+      "extreme": "10 dm³; +1 h",
+      "subtype": null
+    },
+    {
+      "page": 128,
+      "level": 3,
+      "name": "Ebublio",
+      "type": "S",
+      "incantation": "Ebublio",
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Bulle magique; sortie FOR×4",
+      "duration": "POU rounds",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 128,
+      "level": 3,
+      "name": "Écran de fumée",
+      "type": "E",
+      "incantation": "Fumos",
+      "targets": [
+        "X"
+      ],
+      "fc": 30,
+      "fe": [
+        20,
+        40
+      ],
+      "effect": "Rayon POU m; observation PER×1; irritation yeux et toux, effort difficile",
+      "duration": "variable min",
+      "extreme": "Rayon POU×2 m; +2 min; respiration 1 dégât non létal",
+      "subtype": null
+    },
+    {
+      "page": 128,
+      "level": 3,
+      "name": "Empreintes",
+      "type": "E",
+      "incantation": "Appare Vestigium",
+      "targets": [
+        "X"
+      ],
+      "fc": 25,
+      "fe": null,
+      "effect": "Révèle traces de passage, activités magiques récentes et images des êtres ayant croisé la piste",
+      "duration": "volontaire",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 128,
+      "level": 3,
+      "name": "Étincelles bleues",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "A",
+        "O",
+        "P",
+        "V"
+      ],
+      "fc": 35,
+      "fe": [
+        30,
+        40
+      ],
+      "effect": "1d4 dégâts non létaux; opposition POU/DEX; grande quantité gêne respiration et visibilité",
+      "duration": null,
+      "extreme": "1d4+1 dégâts non létaux",
+      "subtype": null
+    },
+    {
+      "page": 128,
+      "level": 3,
+      "name": "Explosion d’objets",
+      "type": "E",
+      "incantation": "Bombarda",
+      "targets": [
+        "O"
+      ],
+      "fc": 20,
+      "fe": [
+        10,
+        30
+      ],
+      "effect": "Détruit petit objet magique ou non; bruit; maximum 2 dm³",
+      "duration": null,
+      "extreme": "10 dm³",
+      "subtype": null
+    },
+    {
+      "page": 128,
+      "level": 3,
+      "name": "Explosion de caisse",
+      "type": "E",
+      "incantation": "Cistem Aperio",
+      "targets": [],
+      "fc": 30,
+      "fe": null,
+      "effect": "Ouvre caisse en faisant exploser couvercle",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 128,
+      "level": 3,
+      "name": "Flottement",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "A",
+        "O",
+        "P",
+        "V"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Déplace lentement cible à 1–2 m du sol; cesse à destination",
+      "duration": null,
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 129,
+      "level": 3,
+      "name": "Furoncles",
+      "type": "S",
+      "incantation": "Furunculus",
+      "targets": [
+        "P"
+      ],
+      "fc": 25,
+      "fe": [
+        10,
+        35
+      ],
+      "effect": "Furoncles; perte 2 PV; APP divisée par 2; récupération PV après dissipation et repos",
+      "duration": "variable h",
+      "extreme": "Perte 3 PV; APP réduite de 3/4",
+      "subtype": "Maléfice"
+    },
+    {
+      "page": 129,
+      "level": 3,
+      "name": "Gemino",
+      "type": "S",
+      "incantation": "Gemino",
+      "targets": [
+        "O"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Copie visuelle sans propriétés magiques; seul lanceur arrête duplication continue durant 1d4 jours",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": "Maléfice"
+    },
+    {
+      "page": 129,
+      "level": 3,
+      "name": "Glacius",
+      "type": "E",
+      "incantation": "Glacius",
+      "targets": [
+        "A",
+        "O",
+        "P"
+      ],
+      "fc": 30,
+      "fe": [
+        20,
+        40
+      ],
+      "effect": "Glace immobilise cible; gèle surfaces liquides",
+      "duration": "1d6+1 rounds",
+      "extreme": "1d6+1 h",
+      "subtype": null
+    },
+    {
+      "page": 129,
+      "level": 3,
+      "name": "Glu-Perpétuelle",
+      "type": "E",
+      "incantation": null,
+      "targets": [
+        "O"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Fixe objet de manière inamovible",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 129,
+      "level": 3,
+      "name": "Grandes-Dents",
+      "type": "S",
+      "incantation": "Dentes augmento",
+      "targets": [
+        "P"
+      ],
+      "fc": 30,
+      "fe": [
+        20,
+        40
+      ],
+      "effect": "Croissance dents; magie -25%; APP -2",
+      "duration": "variable jours",
+      "extreme": "Magie -40%; APP -3",
+      "subtype": null
+    },
+    {
+      "page": 129,
+      "level": 3,
+      "name": "Herbivicus",
+      "type": "E",
+      "incantation": "Herbivicus",
+      "targets": [
+        "P"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Accélère croissance végétaux; eau et nourriture nécessaires à survie",
+      "duration": "volontaire",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 129,
+      "level": 3,
+      "name": "Hibou en jumelles de théâtre",
+      "type": "M",
+      "incantation": "Strigiforma",
+      "targets": [
+        "A"
+      ],
+      "fc": 35,
+      "fe": null,
+      "effect": "Métamorphose hibou en jumelles de théâtre",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 129,
+      "level": 3,
+      "name": "Impassibilité",
+      "type": "E",
+      "incantation": "Impassibilis",
+      "targets": [
+        "O"
+      ],
+      "fc": 25,
+      "fe": null,
+      "effect": "Empêche tout passage à travers objet enchanté",
+      "duration": "variable h",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 129,
+      "level": 3,
+      "name": "Invisibilité (Animal)",
+      "type": "S",
+      "incantation": "Animalis evanesco",
+      "targets": [
+        "A"
+      ],
+      "fc": 30,
+      "fe": [
+        20,
+        40
+      ],
+      "effect": "Animal invisible; PER×1 pour percer; discrétion +60%",
+      "duration": "1 jour",
+      "extreme": "Discrétion +75%",
+      "subtype": null
+    },
+    {
+      "page": 129,
+      "level": 3,
+      "name": "Invisibilité (Objet)",
+      "type": "S",
+      "incantation": "Objectum evanesco",
+      "targets": [
+        "O"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Objet invisible; PER×1 pour percer",
+      "duration": "1 jour",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 129,
+      "level": 3,
+      "name": "Invisibilité (Plante)",
+      "type": "S",
+      "incantation": "Vegetus evanesco",
+      "targets": [
+        "V"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Plante invisible; PER×1 pour percer",
+      "duration": "1 jour",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 129,
+      "level": 3,
+      "name": "Lapifors",
+      "type": "M",
+      "incantation": "Lapifors",
+      "targets": [
+        "O"
+      ],
+      "fc": 30,
+      "fe": null,
+      "effect": "Objet ou petit animal transformé en lapin vivant de même taille",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 129,
+      "level": 3,
+      "name": "Lien",
+      "type": "E",
+      "incantation": "Protéiforme",
+      "targets": [
+        "O"
+      ],
+      "fc": 25,
+      "fe": null,
+      "effect": "Objets liés; modification de l'un répercutée sur tous",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": null
+    },
+    {
+      "page": 129,
+      "level": 3,
+      "name": "Maléfice de la peau en cornflakes",
+      "type": "S",
+      "incantation": "Pellis frumentum glebulae",
+      "targets": [
+        "P"
+      ],
+      "fc": 25,
+      "fe": [
+        10,
+        35
+      ],
+      "effect": "Démangeaisons; APP -2; 1 dégât non létal; actions -10%",
+      "duration": "permanente",
+      "extreme": "APP -3; 2 dégâts non létaux; actions -15%",
+      "subtype": "Maléfice"
+    },
+    {
+      "page": 129,
+      "level": 3,
+      "name": "Maléfice des Jambespongieuses",
+      "type": "S",
+      "incantation": null,
+      "targets": [
+        "A",
+        "P"
+      ],
+      "fc": 35,
+      "fe": null,
+      "effect": "Actions utilisant jambes -50%; déplacement 1",
+      "duration": "permanente",
+      "extreme": null,
+      "subtype": "Maléfice"
     }
   ]
 }
