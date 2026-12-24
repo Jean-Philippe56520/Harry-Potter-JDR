@@ -26,7 +26,7 @@ def plan_window(start, end, events, *, fougue):
         instant = datetime.fromisoformat(event.at)
         if event.confirmed and lower <= instant <= upper:
             eligible.append((instant,event))
-    eligible.sort(key=lambda pair:(pair[0],pair[1].id))
+    eligible.sort(key=lambda pair:(pair[0], not (pair[1].requires_player or (pair[1].important_roll and fougue > 0)), pair[1].id))
     planned = []
     for instant,event in eligible:
         if event.requires_player or (event.important_roll and fougue > 0):
