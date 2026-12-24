@@ -146,3 +146,5 @@ Consolidation fougue ordinaire : passerelle unique session.py, adaptateur compat
 CI consolidation 51490278881 réussie sur 2d5d507. Session et adaptateur synchronisés sur test-recette-finale (95c2f94, 1f4146e), relectures conformes. Test distant de la passerelle consolidée et audit des gardes restent nécessaires. Le fichier de tests ciblés est absent de la branche isolée ; tests main validés. Aucune bascule.
 
 Recette distante fougue consolidée : réserve fictive préparée 66ec592, résolution déclenchée e1e3eaafd5d83aea2e31821bd44bdc65a83f7f7b, requête relue conforme. Contrôler CI et sauvegarde avant application, puis audit des gardes. Aucune bascule.
+
+Recette consolidée : CI 51490561989 réussie, sauvegarde 446371a vérifiée, jet fictif 10/inversé 01, 1,65 s. Application avec inversion déclenchée 1b0d22bb6adb3c17c856aed21e02da112788f88f, requête relue conforme. Vérifier CI, réserve, registre inchangé et rejet du double apply avant audit final. Aucune bascule.
