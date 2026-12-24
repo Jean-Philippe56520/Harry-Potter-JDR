@@ -49,16 +49,25 @@ jobs:
           envelope=json.loads(Path('runtime/request.json').read_text())
           if head()!=os.environ['GITHUB_SHA']:
               raise RuntimeError('Requete obsolete')
-          req=envelope['request']
-          if req['action'] not in ('check','roll','spell','opposition','innate','silent','resistance','initiative','extreme','damage','recover','weekly_recovery','protection_duration','brawl_damage'):
+          mode=envelope.get('mode','general')
+          req=envelope.get('request',{})
+          if mode=='general' and req['action'] not in ('check','roll','spell','opposition','innate','silent','resistance','initiative','extreme','damage','recover','weekly_recovery','protection_duration','brawl_damage'):
               raise ValueError('Action hors recette')
-          if type(req.get('secret')) is not bool:
+          if mode=='general' and type(req.get('secret')) is not bool:
               raise ValueError('Classification obligatoire')
           def prepare(ref,docs,ledger,ops):
               if ref!=os.environ['GITHUB_SHA']:
                   raise RuntimeError('Revision obsolete')
+              if mode=='learning':
+                  from engine.campaign_learning import prepare_learning
+                  return prepare_learning(envelope['state'],envelope['start'],envelope['end'],ref,docs,ledger,ops,**envelope['options'])
+              if mode=='progression':
+                  from engine.campaign_progression import prepare_attested_progression
+                  return prepare_attested_progression(req,ref,docs,ledger,ops,**envelope['options'])
+              if mode!='general':
+                  raise ValueError('Mode inconnu')
               return prepare_resolution(req,ref,docs,ledger,ops)
           result,sha=run_transaction(prepare,**kw)
-          public=public_result(req,result,Ledger.load(read(sha,LEDGER_PATH)))
-          print(json.dumps(dict(id=req['id'],saved=sha,public_result=public,seconds=round(time.monotonic()-start,2))))
+          public=public_result(req,result,Ledger.load(read(sha,LEDGER_PATH))) if mode=='general' else None
+          print(json.dumps(dict(id=req.get('id'),mode=mode,saved=sha,public_result=public,seconds=round(time.monotonic()-start,2))))
           PY
