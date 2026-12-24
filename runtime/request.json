@@ -1,5 +1,5 @@
 {
-  "mode": "fougue",
+  "mode": "fougue_apply",
   "request": {
     "id": "fougue-consolidation-recette",
     "action": "fougue",
@@ -10,5 +10,11 @@
     "spend": true,
     "authority": "player",
     "threshold": 50
+  },
+  "options": {
+    "invert": true,
+    "state_before": "fougue1/5",
+    "state_after": "fougue0/5",
+    "consequences": "Recette fictive de la passerelle consolidée."
   }
 }
