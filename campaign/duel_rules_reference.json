@@ -29,8 +29,8 @@
     }
   },
   "types": {
-    "a": "premier effet non blessant",
-    "b": "incapacité sans blessure létale",
+    "a": "premier effet non annulé par sauvegarde, tout dégât disqualifiant",
+    "b": "mise hors combat, sorts blessants ou mortels interdits, dégât indirect létal disqualifiant",
     "c": "première perte de PV, sorts mortels interdits",
     "d": "mort, normalement interdit"
   },
@@ -975,6 +975,20 @@
   "arbitrations": [
     "Informulés sans restriction p195 mais modalités p199 permettent interdiction.",
     "Lévitation de corps figure à deux niveaux ; conserver les deux entrées.",
-    "Club officiel dès troisième année ; ne pas modifier les pratiques historiques."
+    "Club officiel dès troisième année ; ne pas modifier les pratiques historiques.",
+    "Type b interdit les sorts blessants mais précise dégâts indirects létaux pour disqualification."
+  ],
+  "procedure": [
+    "défi accepté individuellement",
+    "arbitre",
+    "témoins et seconds",
+    "type",
+    "modalités",
+    "position",
+    "déclaration du sort",
+    "décompte",
+    "initiative",
+    "résolution",
+    "passe suivante"
   ]
 }
