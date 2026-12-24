@@ -1,1 +1,1 @@
-{"lot5-test-public": {"applied": false, "result": {"outcome": "success", "roll": 38, "threshold": 66}, "signature": "c5cddafd7ecb3c4e96ecb4b28f511db10961a9a15afabdd44b07e1573963b8ce"}}
+{"lot5-test-public": {"applied": false, "result": {"outcome": "success", "roll": 38, "threshold": 66}, "signature": "c5cddafd7ecb3c4e96ecb4b28f511db10961a9a15afabdd44b07e1573963b8ce"}, "npc-lot5-test": {"applied": false, "result": {"outcome": "failure", "roll": 59, "threshold": 50}, "signature": "597f83c7d0d1cf59b2d95fdd325c454079bea879ee96778b9c01309096ff4f7f"}}
