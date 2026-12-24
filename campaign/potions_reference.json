@@ -1,6 +1,6 @@
 {
   "source": "Geek-It v1.12",
-  "status": "partial",
+  "status": "partial_effects_not_runtime",
   "rarity_codes": {
     "C": "Communs",
     "R": "Rares",
@@ -19,7 +19,8 @@
         "P"
       ],
       "name": "Acné",
-      "malus": -10
+      "malus": -10,
+      "effect": "APP -1d4; incubation 1d6 rounds; durée 1d4+1 jours; VIR 5"
     },
     {
       "page": 83,
@@ -30,7 +31,8 @@
         "P"
       ],
       "name": "Amnésie",
-      "malus": -10
+      "malus": -10,
+      "effect": "Perte de mémoire comparable à Oubliettes"
     },
     {
       "page": 83,
@@ -40,7 +42,8 @@
         "P"
       ],
       "name": "Anti-acné",
-      "malus": -10
+      "malus": -10,
+      "effect": "Supprime acné; APP +1 pendant 24 h"
     },
     {
       "page": 83,
@@ -51,7 +54,8 @@
         "P"
       ],
       "name": "Anti-furoncle",
-      "malus": -10
+      "malus": -10,
+      "effect": "Supprime furoncles en quelques minutes; inverse si mal préparée"
     },
     {
       "page": 83,
@@ -61,7 +65,8 @@
         "="
       ],
       "name": "Cirassure",
-      "malus": -10
+      "malus": -10,
+      "effect": "Vol en balai et Quidditch +5% pendant 1d4+1 heures"
     },
     {
       "page": 83,
@@ -71,7 +76,8 @@
         "O"
       ],
       "name": "Détergents magiques",
-      "malus": -10
+      "malus": -10,
+      "effect": "Nettoyage spécialisé plus efficace que Nettoie-Tout"
     },
     {
       "page": 83,
@@ -81,7 +87,8 @@
         "A"
       ],
       "name": "Doxicide",
-      "malus": -10
+      "malus": -10,
+      "effect": "Paralyse Doxys; humain actions physiques -5%; incubation 1d6 rounds; durée 2d4+2 jours; VIR 5"
     },
     {
       "page": 83,
@@ -91,7 +98,8 @@
         "V"
       ],
       "name": "Engrais magiques",
-      "malus": -10
+      "malus": -10,
+      "effect": "Croissance végétale extraordinaire; ingrédients variables"
     },
     {
       "page": 83,
@@ -101,7 +109,8 @@
         "P"
       ],
       "name": "Fergus Fungal Budge",
-      "malus": -10
+      "malus": -10,
+      "effect": "Traite teigne; durée 1 jour"
     },
     {
       "page": 83,
@@ -111,7 +120,8 @@
         "V"
       ],
       "name": "Fertilisant",
-      "malus": -10
+      "malus": -10,
+      "effect": "Résistance végétale aux maladies et parasites; croissance accélérée"
     },
     {
       "page": 83,
@@ -122,7 +132,8 @@
         "P"
       ],
       "name": "Furoncle",
-      "malus": -10
+      "malus": -10,
+      "effect": "PV -1 et APP -1; incubation 1d6 rounds; durée non indiquée; VIR 6"
     },
     {
       "page": 83,
@@ -134,7 +145,8 @@
         "P"
       ],
       "name": "Glue",
-      "malus": -10
+      "malus": -10,
+      "effect": "Colle de FOR 2d6+6 pendant 1d4+1 jours"
     },
     {
       "page": 83,
@@ -144,7 +156,8 @@
         "V"
       ],
       "name": "Herbicide",
-      "malus": -10
+      "malus": -10,
+      "effect": "Abîme ou détruit plantes"
     },
     {
       "page": 83,
@@ -154,7 +167,8 @@
         "P"
       ],
       "name": "Langue de miel",
-      "malus": -10
+      "malus": -10,
+      "effect": "Persuasion +20% pendant 1d4+1 heures"
     },
     {
       "page": 84,
@@ -164,7 +178,8 @@
         "P"
       ],
       "name": "Lissenplis",
-      "malus": -10
+      "malus": -10,
+      "effect": "APP +1 pendant 24 h"
     },
     {
       "page": 84,
@@ -175,7 +190,8 @@
         "P"
       ],
       "name": "Lumière aveuglante",
-      "malus": -10
+      "malus": -10,
+      "effect": "Aveugle cibles proches 1d4-1 rounds"
     },
     {
       "page": 84,
@@ -185,7 +201,8 @@
         "O"
       ],
       "name": "Nettoie-Tout magique",
-      "malus": -10
+      "malus": -10,
+      "effect": "Nettoie objets"
     },
     {
       "page": 84,
@@ -195,7 +212,8 @@
         "A"
       ],
       "name": "Phéromones",
-      "malus": -10
+      "malus": -10,
+      "effect": "Attire insectes sur plus de 2 km; spécifique à chaque espèce"
     },
     {
       "page": 84,
@@ -207,7 +225,8 @@
         "V"
       ],
       "name": "Philtre dégonflant",
-      "malus": -10
+      "malus": -10,
+      "effect": "Contre Enflure"
     },
     {
       "page": 84,
@@ -217,7 +236,8 @@
         "V"
       ],
       "name": "Rejutage",
-      "malus": -10
+      "malus": -10,
+      "effect": "Rétablit production de jus d'une plante morte"
     },
     {
       "page": 84,
@@ -227,7 +247,8 @@
         "O"
       ],
       "name": "Solution de développement",
-      "malus": -10
+      "malus": -10,
+      "effect": "Anime photographies, y compris pellicules moldues"
     },
     {
       "page": 84,
@@ -237,7 +258,8 @@
         "A"
       ],
       "name": "Aliments magiques",
-      "malus": -20
+      "malus": -20,
+      "effect": "Nourrit animal 1 jour et calme stress"
     },
     {
       "page": 84,
@@ -247,7 +269,8 @@
         "A"
       ],
       "name": "Baume à bec",
-      "malus": -20
+      "malus": -20,
+      "effect": "Soigne bec; application horaire 10 h; si échec sérum salé et recommencer; exclut hippogriffes et griffons"
     },
     {
       "page": 84,
@@ -257,7 +280,8 @@
         "X"
       ],
       "name": "Brume opaque",
-      "malus": -20
+      "malus": -20,
+      "effect": "Brouillard opaque sur environ 20 m pendant 1 h"
     },
     {
       "page": 84,
@@ -268,7 +292,8 @@
         "P"
       ],
       "name": "Caféine",
-      "malus": -20
+      "malus": -20,
+      "effect": "Empêche sommeil 24 h; fatigue ensuite; agitation"
     },
     {
       "page": 84,
@@ -278,7 +303,8 @@
         "P"
       ],
       "name": "Cataplasme contre les morsures de Murlap",
-      "malus": -20
+      "malus": -20,
+      "effect": "Soigne immédiatement morsures de Murlap et effets secondaires"
     },
     {
       "page": 84,
@@ -288,7 +314,8 @@
         "P"
       ],
       "name": "Cinq sens",
-      "malus": -20
+      "malus": -20,
+      "effect": "Compétences perception PERx5; vision nocturne; 1 h"
     },
     {
       "page": 84,
@@ -298,7 +325,8 @@
         "P"
       ],
       "name": "Doigts agiles",
-      "malus": -20
+      "malus": -20,
+      "effect": "DEX +1d6 pendant 1d4+1 heures"
     },
     {
       "page": 84,
@@ -308,7 +336,8 @@
         "A"
       ],
       "name": "Dragonfortant",
-      "malus": -20
+      "malus": -20,
+      "effect": "Dragon: PV +2d4+2 et soigne maladies"
     },
     {
       "page": 84,
@@ -320,7 +349,8 @@
         "V"
       ],
       "name": "Enflure",
-      "malus": -20
+      "malus": -20,
+      "effect": "Taille multipliée par 3"
     },
     {
       "page": 84,
@@ -331,7 +361,8 @@
         "P"
       ],
       "name": "Essence de Murlap",
-      "malus": -20
+      "malus": -20,
+      "effect": "PV +1; supprime douleur; possible pilosité violette oreilles"
     },
     {
       "page": 85,
