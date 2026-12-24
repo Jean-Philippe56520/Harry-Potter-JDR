@@ -22,3 +22,15 @@ def prepare_application(key, expected_head, previous, updated, old_ledger, old_o
     ledger = Ledger.load(old_ledger)
     return prepare_complete(key, expected_head, previous, updated,
                             old_ledger, ledger, old_operations, operations)
+
+
+def run_transaction(prepare, *, head, read, tree, commit, move):
+    """Load one revision, prepare using existing mechanics, publish and verify."""
+    from .campaign_snapshot import load_snapshot
+    from .git_publish import publish
+    sha, documents, ledger, operations = load_snapshot(head(), lambda path, ref: read(ref, path))
+    result, tx = prepare(sha, documents, ledger, operations)
+    if tx.expected_head != sha:
+        raise ValueError("Transaction snapshot mismatch")
+    saved = publish(tx, head=head, tree=tree, commit=commit, move=move, read=read)
+    return result, saved
