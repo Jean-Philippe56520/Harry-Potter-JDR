@@ -205,3 +205,5 @@ Contrôle demandé du livre de base v1.12 : arborescence main vérifiée, règle
 CI lot 16 51540473196 réussie. Lot 17 : sept profils pages imprimées 76–79, total 97, commit 005563387785ff746a45f9ca65ae012821aae39a, relecture JSON conforme. Contrôle visuel restant. Classification louveteau non publiée : null ; moyenne FOR limace incohérente, formule conservée. Reprendre p.80. CI à confirmer. Aucune bascule.
 
 CI lot 17 51540697652 réussie. Lot 18 : cinq profils pages imprimées 80–83, total 102, commit 58782fb008a11601563aa9317ccf58187c871c86, relecture JSON conforme. Dard Manticore seuil non publié : null ; intervalles de résistance Matagot et Murlap à arbitrer. Contrôle visuel restant. Reprendre p.84. CI à confirmer. Aucune bascule.
+
+CI lot 18 51540896504 réussie. Lot 19 : dix profils pages imprimées 84–89, total 112, commit 9a4e73713bc2aa9c7f9ad36211c1e7b1cbe8737b, relecture JSON conforme. Trois tailles Occamy distinctes; moyennes incohérentes et dégâts non chiffrés conservés. Contrôle visuel restant. Reprendre p.90. CI à confirmer. Aucune bascule.
