@@ -1,0 +1,6 @@
+{
+  "id": "recette-interactive-001",
+  "action": "check",
+  "threshold": 66,
+  "secret": false
+}
