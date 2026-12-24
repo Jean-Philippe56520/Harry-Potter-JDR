@@ -74,3 +74,21 @@ class TransitionTests(unittest.TestCase):
         self.assertEqual(verify_transition_rosters(old,new,before,"",documented_removals=["test"]),new)
         departed = plan_transition(old, closed=True, decisions={"a":"leave"})
         self.assertEqual(verify_transition_rosters(old,departed,before,""),departed)
+
+    def test_annual_growth(self):
+        from engine.school_transition import annual_growth
+        attrs = dict(FOR=12,CON=11,TAI=11,INT=16,POU=15,PER=13,APP=12,DEX=12)
+        for year in range(1,8):
+            result = annual_growth(attrs, completed_year=year, closed=True)
+            self.assertEqual(result["attributes"]["FOR"],12+int(year<=5))
+            self.assertEqual(result["max_hp"],11+int(year<=5))
+            self.assertEqual(result["damage_bonus"],"1d3" if year<=5 else "0")
+            self.assertEqual(result["idea"],80)
+            self.assertEqual(result["luck"],75)
+        with self.assertRaises(ValueError):
+            annual_growth(attrs, completed_year=2, closed=False)
+        old = {"a":{"school_year":5,"attributes":attrs,"hp":8}}
+        new = plan_transition(old, closed=True, decisions={"a":"promote"})
+        self.assertEqual(new["a"]["max_hp"],12)
+        self.assertEqual(new["a"]["hp"],8)
+        self.assertEqual(attrs["FOR"],12)

@@ -23,6 +23,8 @@ def plan_transition(records, *, closed, decisions):
             item["school_status"] = "departed"
         elif decision != "retain":
             raise ValueError("Invalid school transition")
+        if decision == "promote" and "attributes" in record:
+            item.update(annual_growth(record["attributes"], completed_year=year, closed=closed))
         result[key] = item
     return result
 
@@ -118,3 +120,22 @@ def verify_transition_rosters(records, result, before, after, *, documented_remo
         if name in new and new[name] != result[key]["school_year"]:
             raise ValueError("Updated roster year mismatch")
     return result
+
+
+def annual_growth(attributes, *, completed_year, closed):
+    """Geek-It 7.1 / 22.1.2: base attributes only, no healing or new rolls."""
+    if closed is not True or type(completed_year) is not int or not 1 <= completed_year <= 7:
+        raise ValueError("Attested completed year required")
+    if set(attributes) != {"FOR","CON","TAI","INT","POU","PER","APP","DEX"} or any(
+            type(v) is not int or v < 1 for v in attributes.values()):
+        raise ValueError("Complete base attributes required")
+    updated = dict(attributes)
+    if completed_year <= 5:
+        for key in ("FOR","CON","TAI"):
+            updated[key] += 1
+    total = updated["FOR"] + updated["TAI"]
+    if total > 60:
+        raise ValueError("Damage bonus outside documented table")
+    bonus = "0" if total <= 24 else "1d3" if total <= 32 else "1d6" if total <= 40 else "2d6"
+    return {"attributes":updated, "max_hp":(updated["CON"]+updated["TAI"]+1)//2,
+            "damage_bonus":bonus, "idea":updated["INT"]*5, "luck":updated["POU"]*5}
