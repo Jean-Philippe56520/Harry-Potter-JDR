@@ -4374,6 +4374,302 @@
         "steel_immunity": true,
         "source_note": "Vigilance 85% au tableau et bonus +25% décrit; cumul à arbitrer."
       }
+    },
+    {
+      "name": "Licheur",
+      "pages": [
+        76
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "2d6+3",
+        "CON": "2d6+3",
+        "TAI": "2d6",
+        "PER": "2d6+5",
+        "DEX": "5d6+10",
+        "INT": "1d4",
+        "APP": "2d6",
+        "POU": "2d6"
+      },
+      "movement": 22,
+      "hp_reference": "8-9",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 50,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 70,
+        "Athlétisme": 50,
+        "Discrétion": 55,
+        "Esquive": 60,
+        "Orientation": 30,
+        "Survie": 35,
+        "Vigilance": 45
+      },
+      "abilities": {
+        "fear": "Chien blanc immaculé : fuite définitive du lieu"
+      }
+    },
+    {
+      "name": "Licorne",
+      "pages": [
+        76,
+        77
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "2d6+10",
+        "CON": "3d6+6",
+        "TAI": "4d6+14",
+        "PER": "4d6+6",
+        "DEX": "3d6+2",
+        "INT": "2d6",
+        "APP": "4d6+16",
+        "POU": "3d6+4"
+      },
+      "movement": 15,
+      "hp_reference": "22-23",
+      "attacks": [
+        {
+          "name": "Sabots",
+          "chance": 35,
+          "damage": "3d6"
+        }
+      ],
+      "armor_reduction": 4,
+      "skills": {
+        "Acrobatie": 55,
+        "Athlétisme": 50,
+        "Discrétion": 65,
+        "Esquive": 40,
+        "Orientation": 30,
+        "Survie": 40,
+        "Vigilance": 55
+      },
+      "abilities": {
+        "jump_m": 9,
+        "athletics_auto": [
+          "normal",
+          "moyen"
+        ],
+        "athletics_difficult_as": "moyen",
+        "regeneration_hp_day": 5,
+        "rest_multiplier": 3,
+        "magic_fear_pou_multiplier": 1,
+        "trample_damage": "2d4",
+        "spell_failure_percent": 50,
+        "spell_effect_multiplier": 0.5,
+        "permanent_spell_duration": "minutes"
+      }
+    },
+    {
+      "name": "Limace de feu",
+      "pages": [
+        77
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "1d4-1",
+        "CON": "1d4",
+        "TAI": "1",
+        "PER": "1d6",
+        "DEX": "1d6",
+        "INT": "1",
+        "APP": "1d4",
+        "POU": "2d4+1"
+      },
+      "movement": 1,
+      "hp_reference": "2-3",
+      "attacks": [],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 10,
+        "Athlétisme": 5,
+        "Discrétion": 15,
+        "Esquive": 15,
+        "Orientation": 25,
+        "Survie": 15,
+        "Vigilance": 30
+      },
+      "abilities": {
+        "flame_damage": 1,
+        "ignition_resistance_pou_multiplier": 5,
+        "fire_immunity": true,
+        "cold_magic_fatal": true,
+        "source_note": "FOR formule publiée, moyenne incohérente."
+      }
+    },
+    {
+      "name": "Loup-garou",
+      "pages": [
+        78
+      ],
+      "classification": 5,
+      "characteristics": {
+        "FOR": "2d6+5",
+        "CON": "3d6",
+        "TAI": "2d6+1",
+        "PER": "3d6+2",
+        "DEX": "2d6+9",
+        "INT": "3d6",
+        "APP": "3d6+2",
+        "POU": "3d6"
+      },
+      "movement": 12,
+      "hp_reference": "8-9",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 40,
+          "damage": "1d6"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 45,
+        "Athlétisme": 50,
+        "Discrétion": 55,
+        "Esquive": 40,
+        "Orientation": 45,
+        "Survie": 45,
+        "Vigilance": 55,
+        "Pistage": 55
+      },
+      "abilities": {
+        "full_moon_only": true,
+        "reduced_intelligence": true,
+        "hostility_humans": true,
+        "smell_per_multiplier": 5,
+        "tracking": true
+      }
+    },
+    {
+      "name": "Louveteau de loup-garou",
+      "pages": [
+        78
+      ],
+      "classification": null,
+      "characteristics": {
+        "FOR": "2d6+1",
+        "CON": "2d6",
+        "TAI": "2d4+1",
+        "PER": "2d6+2",
+        "DEX": "2d6+7",
+        "INT": "2d6+2",
+        "APP": "3d6+1",
+        "POU": "2d6+2"
+      },
+      "movement": 10,
+      "hp_reference": "6-7",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 35,
+          "damage": "1d6"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 35,
+        "Athlétisme": 40,
+        "Discrétion": 45,
+        "Esquive": 30,
+        "Orientation": 30,
+        "Survie": 25,
+        "Vigilance": 35,
+        "Pistage": 55
+      },
+      "abilities": {
+        "human_intelligence": true,
+        "smell_per_multiplier": 5,
+        "tracking": true
+      }
+    },
+    {
+      "name": "Lutin de Cornouaille",
+      "pages": [
+        79
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "2d6+1",
+        "CON": "2d6",
+        "TAI": "2d6",
+        "PER": "3d6+3",
+        "DEX": "3d6+5",
+        "INT": "2d4+1",
+        "APP": "2d4+1",
+        "POU": "2d6+1"
+      },
+      "movement": 3,
+      "hp_reference": "7",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 25,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 50,
+        "Athlétisme": 30,
+        "Discrétion": 15,
+        "Esquive": 45,
+        "Orientation": 20,
+        "Survie": 20,
+        "Vigilance": 35
+      },
+      "abilities": {
+        "flight": true,
+        "air_movement": 18
+      }
+    },
+    {
+      "name": "Malagrif tacheté",
+      "pages": [
+        79
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "2d4+2",
+        "CON": "2d4+2",
+        "TAI": "1d4",
+        "PER": "2d6",
+        "DEX": "2d6+3",
+        "INT": "1d4",
+        "APP": "1d6",
+        "POU": "2d4+1"
+      },
+      "movement": 3,
+      "hp_reference": "7",
+      "attacks": [
+        {
+          "name": "Morsure/Pinces",
+          "chance": 25,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 2,
+      "skills": {
+        "Acrobatie": 20,
+        "Athlétisme": 15,
+        "Discrétion": 25,
+        "Esquive": 35,
+        "Orientation": 20,
+        "Survie": 15,
+        "Vigilance": 35
+      },
+      "abilities": {
+        "venom_virulence": 14,
+        "misfortune_duration_days": "1d6+1",
+        "luck_percent": 5,
+        "automatic_random_target": true
+      }
     }
   ]
 }
