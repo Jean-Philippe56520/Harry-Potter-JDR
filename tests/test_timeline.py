@@ -19,3 +19,17 @@ class TimelineTests(unittest.TestCase):
         result=recurring_windows(schedule,"1983-10-04T12:00","1983-10-11T18:00")
         self.assertEqual(len(result),2)
         self.assertEqual(result[0]["status"],"habitual_adjustable")
+
+
+    def test_campaign_schedule_read_only(self):
+        from engine.timeline import campaign_window
+        from copy import deepcopy
+        state = {"lucius":{"fougue":0},"schedule":{"recurring":[
+            {"activity":"study","days":[2],"start":"17:00","end":"18:00","status":"habitual_adjustable"},
+            {"activity":"club","days":[2],"start":"16:00","end":"17:00","status":"reconfirm"}],
+            "deadlines":[{"relative":"next class","status":"pending"}]}}
+        before = deepcopy(state)
+        result = campaign_window(state,"1983-10-04T12:00","1983-10-04T19:00")
+        self.assertEqual(result["stop"].at,"1983-10-04T17:00:00")
+        self.assertEqual(len(result["pending"]),2)
+        self.assertEqual(state,before)
