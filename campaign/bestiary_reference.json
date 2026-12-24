@@ -1,0 +1,225 @@
+{
+  "source": {
+    "file": "Bestiaire-animaux-fantastiques.pdf",
+    "version": "1.2",
+    "publisher": "Geek-It",
+    "page_offset": 1
+  },
+  "status": "partial",
+  "entries": [
+    {
+      "name": "Acromentule jeune",
+      "pages": [
+        17
+      ],
+      "classification": 5,
+      "characteristics": {
+        "FOR": "2d6",
+        "CON": "2d6",
+        "TAI": "1d6",
+        "PER": "2d6",
+        "DEX": "2d6",
+        "INT": "1d6",
+        "APP": "2d6",
+        "POU": "1d4"
+      },
+      "movement": 6,
+      "hp_reference": "5-6",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 40,
+          "damage": "1d4"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 50,
+        "Athlétisme": 50,
+        "Esquive": 35,
+        "Discrétion": 80,
+        "Orientation": 30,
+        "Survie": 45,
+        "Vigilance": 55
+      },
+      "web_strength": 10,
+      "bestiality_check": "POU x 1",
+      "venom": {
+        "incubation_rounds": 6,
+        "damage_per_minute": "1d3",
+        "virulence": 14,
+        "secondary": "fièvre"
+      }
+    },
+    {
+      "name": "Acromentule adulte",
+      "pages": [
+        17,
+        18
+      ],
+      "classification": 5,
+      "characteristics": {
+        "FOR": "3d6+2",
+        "CON": "3d6+2",
+        "TAI": "2d6+1",
+        "PER": "3d6+1",
+        "DEX": "3d6",
+        "INT": "2d6",
+        "APP": "3d6",
+        "POU": "1d6+1"
+      },
+      "movement": 8,
+      "hp_reference": "10-11",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 40,
+          "damage": "1d6"
+        }
+      ],
+      "armor_reduction": 1,
+      "skills": {
+        "Acrobatie": 60,
+        "Athlétisme": 50,
+        "Esquive": 45,
+        "Discrétion": 80,
+        "Orientation": 40,
+        "Survie": 55,
+        "Vigilance": 60
+      },
+      "web_strength": 12,
+      "bestiality_check": "POU x 1",
+      "venom": {
+        "incubation_rounds": 5,
+        "damage_per_minute": "1d4",
+        "virulence": 15,
+        "secondary": "fièvre"
+      }
+    },
+    {
+      "name": "Acromentule âgée",
+      "pages": [
+        18
+      ],
+      "classification": 5,
+      "characteristics": {
+        "FOR": "4d6+6",
+        "CON": "3d6+6",
+        "TAI": "4d6+6",
+        "PER": "3d6+4",
+        "DEX": "3d6+2",
+        "INT": "2d6+2",
+        "APP": "3d6+3",
+        "POU": "2d4+2"
+      },
+      "movement": 12,
+      "hp_reference": "20",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 40,
+          "damage": "2d6"
+        }
+      ],
+      "armor_reduction": 2,
+      "skills": {
+        "Acrobatie": 70,
+        "Athlétisme": 60,
+        "Esquive": 55,
+        "Discrétion": 80,
+        "Orientation": 50,
+        "Survie": 65,
+        "Vigilance": 65,
+        "Commandement": 50
+      },
+      "web_strength": 14,
+      "bestiality_check": "POU x 1",
+      "venom": {
+        "incubation_rounds": 5,
+        "damage_per_minute": "1d4+1",
+        "virulence": 17,
+        "secondary": "fièvre"
+      }
+    },
+    {
+      "name": "Araignée agrandie magiquement",
+      "pages": [
+        19
+      ],
+      "classification": 2,
+      "characteristics": {
+        "FOR": "1d6",
+        "CON": "1d6",
+        "TAI": "2",
+        "PER": "3d6",
+        "DEX": "3d6",
+        "INT": "1",
+        "APP": "2d6",
+        "POU": "1"
+      },
+      "movement": 6,
+      "hp_reference": "3",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 30,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 40,
+        "Athlétisme": 35,
+        "Esquive": 25,
+        "Discrétion": 80,
+        "Orientation": 25,
+        "Survie": 40,
+        "Vigilance": 50
+      },
+      "web_strength": 7
+    },
+    {
+      "name": "Araignée venimeuse",
+      "pages": [
+        19
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "1d6",
+        "CON": "1d6",
+        "TAI": "1d4",
+        "PER": "2d6",
+        "DEX": "2d6+1",
+        "INT": "1",
+        "APP": "1d6",
+        "POU": "1d6"
+      },
+      "movement": 6,
+      "hp_reference": "3-4",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 35,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 45,
+        "Athlétisme": 40,
+        "Esquive": 35,
+        "Discrétion": 60,
+        "Orientation": 20,
+        "Survie": 40,
+        "Vigilance": 50
+      },
+      "web_strength": 9,
+      "venom": {
+        "incubation_hours": 1,
+        "damage_per_round": "1d2",
+        "virulence": 12,
+        "secondary": "vive douleur"
+      }
+    }
+  ]
+}
