@@ -1,0 +1,29 @@
+name: Recette GPT lot 7
+on:
+  push:
+    branches: [recette-lot7]
+    paths: ['.github/workflows/recette-lot7.yml']
+permissions:
+  contents: read
+jobs:
+  moteur:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python - <<'PY'
+          import json, subprocess, sys
+          req = {"id":"lot7-gpt-probe","action":"check","threshold":66,"secret":False}
+          payload = {"request":req,"ledger":[],"operations":{}}
+          def run(p):
+              return json.loads(subprocess.check_output([sys.executable,"-m","engine.cli"],input=json.dumps(p).encode()))
+          a=run(payload)
+          b=run({"request":req,"ledger":a["ledger"],"operations":a["operations"]})
+          assert a["result"] == b["result"]
+          assert a["ledger"] == b["ledger"]
+          assert a["public_result"] == a["result"]
+          print("LOT7_GPT_PROBE",json.dumps(a["public_result"]))
+          PY
