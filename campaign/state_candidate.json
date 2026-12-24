@@ -1174,7 +1174,25 @@
       "Charlotte selon disponibilité"
     ],
     "policy": "déplacer si obligations ou événements; aucun progrès automatique; échéances privées à vérifier séparément",
-    "source_text": "## PLANNING — engagements et échéances\n| Créneau confirmé / habituel | Activité |\n|---|---|\n| Lundi et jeudi 17–18h, dimanche 14–15h | Wren (perception, enchantements, compétences et sorts selon règles) |\n| Dimanche 14–15h (inclus dans Wren) + mardi, jeudi, dimanche 20–21h | Ancrage de conscience : 4h/semaine au total ; créneaux personnels prévus, adaptables aux devoirs, autres engagements conservés |\n| Mardi 17–18h | Cornelius |\n| Jeudi 16h–16h45 | Flitwick |\n| Mercredi et samedi 17–19h | Recherche Cecily et révisions BUSE (prioritaires) |\n| Vendredi 17–19h selon disponibilité | Rogue / Cecily |\n| Samedi 11h30–12h30 | Phaedra, entraînement collectif autorisé au petit local |\n| Lundi et mercredi 20–21h | Abracadabra : contre-malédictions (2h/semaine, apprentissage ciblé) |\n| Mardi et vendredi 21–22h | Nouveaux sorts (2h/semaine) |\n| Samedi 10–11h | Animagus discret (1h) |\n| Dimanche 10–10h30 | Fourchelangue discret |\n| Samedi 12h30–12h45 | Coordination groupe |\n| Samedi 14–16h | MMM (à reconfirmer) |\n\n- Créneaux personnels proposés pour appliquer les volumes validés, à déplacer si devoirs, repas, rendez-vous ou événements ; entretien Taliesin du lundi 3 octobre effectué ; séance contre-malédictions effectuée. Hagrid dimanche et Charlotte selon disponibilité. Pas d'admission duel automatique. Marianne diplômée. Aucun progrès sans résolution.\n- Jeudi 16h : essai Mobilicorpus multiple supervisé par Flitwick, Charlotte et Edmund volontaires. Mercredi préparer notes avec Cecily puis fixer rendez-vous Flitwick. Prochain DCFM : relancer Calder pour rapport et directives du gardien, dernière rencontre Marius. Avant Toussaint : rapport Béatrix. Noël : restituer Abracadabra, bilan règlement. Wycliffe : offre écrite attendue, aucune acceptation ni retrait formel. Deux options scolaires en deuxième période. Quidditch : calendrier à annoncer, premier match prévu S/G 5 novembre.\n- Préférence joueur : faire vivre les cours intermaisons de deuxième année et les camarades de même promotion, varier matières/maisons, descriptions et initiatives, sans scènes routinières interminables (04).\n\n"
+    "source_text": "## PLANNING — engagements et échéances\n| Créneau confirmé / habituel | Activité |\n|---|---|\n| Lundi et jeudi 17–18h, dimanche 14–15h | Wren (perception, enchantements, compétences et sorts selon règles) |\n| Dimanche 14–15h (inclus dans Wren) + mardi, jeudi, dimanche 20–21h | Ancrage de conscience : 4h/semaine au total ; créneaux personnels prévus, adaptables aux devoirs, autres engagements conservés |\n| Mardi 17–18h | Cornelius |\n| Jeudi 16h–16h45 | Flitwick |\n| Mercredi et samedi 17–19h | Recherche Cecily et révisions BUSE (prioritaires) |\n| Vendredi 17–19h selon disponibilité | Rogue / Cecily |\n| Samedi 11h30–12h30 | Phaedra, entraînement collectif autorisé au petit local |\n| Lundi et mercredi 20–21h | Abracadabra : contre-malédictions (2h/semaine, apprentissage ciblé) |\n| Mardi et vendredi 21–22h | Nouveaux sorts (2h/semaine) |\n| Samedi 10–11h | Animagus discret (1h) |\n| Dimanche 10–10h30 | Fourchelangue discret |\n| Samedi 12h30–12h45 | Coordination groupe |\n| Samedi 14–16h | MMM (à reconfirmer) |\n\n- Créneaux personnels proposés pour appliquer les volumes validés, à déplacer si devoirs, repas, rendez-vous ou événements ; entretien Taliesin du lundi 3 octobre effectué ; séance contre-malédictions effectuée. Hagrid dimanche et Charlotte selon disponibilité. Pas d'admission duel automatique. Marianne diplômée. Aucun progrès sans résolution.\n- Jeudi 16h : essai Mobilicorpus multiple supervisé par Flitwick, Charlotte et Edmund volontaires. Mercredi préparer notes avec Cecily puis fixer rendez-vous Flitwick. Prochain DCFM : relancer Calder pour rapport et directives du gardien, dernière rencontre Marius. Avant Toussaint : rapport Béatrix. Noël : restituer Abracadabra, bilan règlement. Wycliffe : offre écrite attendue, aucune acceptation ni retrait formel. Deux options scolaires en deuxième période. Quidditch : calendrier à annoncer, premier match prévu S/G 5 novembre.\n- Préférence joueur : faire vivre les cours intermaisons de deuxième année et les camarades de même promotion, varier matières/maisons, descriptions et initiatives, sans scènes routinières interminables (04).\n\n",
+    "school_participation": [
+      {
+        "id": "ordinary-classes",
+        "kind": "course",
+        "status": "timetable_unattested",
+        "source": "campaign/05_ETAT_ACTUEL.md#planning"
+      },
+      {
+        "id": "mmm-membership",
+        "kind": "club",
+        "status": "member_session_reconfirm"
+      },
+      {
+        "id": "duel-membership",
+        "kind": "club",
+        "status": "not_admitted"
+      }
+    ]
   },
   "projects": {
     "reference": "campaign/05_ETAT_ACTUEL.md",

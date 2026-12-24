@@ -76,3 +76,14 @@ class TimelineTests(unittest.TestCase):
         self.assertIsNone(result["stop"])
         self.assertEqual(result["planned"], [])
         self.assertEqual(state, before)
+
+
+class StructuredSchoolParticipationTest(unittest.TestCase):
+    def test_school_participation_uses_structured_data(self):
+        from engine.timeline import school_participation
+        state = {"schedule": {"school_participation": [{"id": "custom", "kind": "club", "status": "pending"}]}}
+        result = school_participation(state)
+        self.assertEqual(result, state["schedule"]["school_participation"])
+        result[0]["status"] = "changed"
+        self.assertEqual(state["schedule"]["school_participation"][0]["status"], "pending")
+        self.assertEqual(school_participation({"schedule": {}}), [])
