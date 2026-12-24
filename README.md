@@ -498,3 +498,6 @@ CI raccord initial 51623579620 réussie. Le chemin run_transaction synchronise l
 
 ## Lot 4C — interface MJ–Python
 Adaptateur transactionnel MJ, visibilité explicite, projection joueur séparée, refus des contextes périmés et des actions privées exposées. Voir [contrat](MJ_INTERFACE.md). CI à confirmer ; callbacks Git réels et recette aux lots 4D–4E. Révision 40 inchangée.
+
+## Lot 4D — transport Git réel
+CI 4C réussie. Adaptateur REST et tests ajoutés. Essai réel des primitives Git sur branche isolée : cinq fichiers vérifiés, arbre inchangé. Voir [rapport](LOT_4D.md). CI du nouveau code et recette intégrale restent à vérifier. Rev40 intacte.
