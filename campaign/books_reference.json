@@ -793,6 +793,179 @@
       "bonus": "Histoire de la magie:1",
       "price": null,
       "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 73,
+      "name": "Petit peuple, grands projets",
+      "hours": 55,
+      "bonus": "Histoire de la magie:1d4; Connaissance (gobelins):1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 73,
+      "name": "Biographie d’Ulric le Follingue",
+      "hours": 30,
+      "bonus": "Histoire de la magie:1d4-1; durée par volume",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 73,
+      "name": "Biographie de Harry Potter Volume 1 à 7",
+      "hours": 30,
+      "bonus": "Histoire de la magie:1d4 par volume",
+      "price": null,
+      "availability": "requires_chronological_confirmation",
+      "chronology_note": "Ne pas proposer en 1982–1983 sans confirmation; contenu potentiellement postérieur."
+    },
+    {
+      "page": 73,
+      "name": "Les Cicatrices de Salem",
+      "hours": 50,
+      "bonus": "Histoire de la magie:1d4+1",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 73,
+      "name": "Les Grands Sorciers du XXe siècle",
+      "hours": 42,
+      "bonus": "Histoire de la magie:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 73,
+      "name": "Histoire des préfets célèbres",
+      "hours": 41,
+      "bonus": "Histoire de la magie:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 73,
+      "name": "Le dernier combat de Bigfoot",
+      "hours": 41,
+      "bonus": "Histoire de la magie:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation",
+      "chronology_note": "Ne pas proposer en 1982–1983 sans confirmation; contenu potentiellement postérieur."
+    },
+    {
+      "page": 73,
+      "name": "Les cicatrices de Salem",
+      "hours": 44,
+      "bonus": "Histoire de la magie:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 73,
+      "name": "Les sites historiques de la sorcellerie",
+      "hours": 42,
+      "bonus": "Histoire de la magie:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 73,
+      "name": "Les grands évènements de la sorcellerie au XXe siècle",
+      "hours": 41,
+      "bonus": "Histoire de la magie:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 73,
+      "name": "Les grandes découvertes magiques",
+      "hours": 46,
+      "bonus": "Histoire de la magie:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 73,
+      "name": "Histoire de la magie moderne",
+      "hours": 45,
+      "bonus": "Histoire de la magie:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 73,
+      "name": "Étude des récents progrès de la sorcellerie",
+      "hours": 45,
+      "bonus": "Histoire de la magie:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 73,
+      "name": "Dictionnaire du chiffre-monogramme dans les styles Moyen-age et Renaissance, et couronnes nobiliaires universelles",
+      "hours": 61,
+      "bonus": "Histoire de la magie:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 73,
+      "name": "Une histoire entièrement illustrée du tapis volant",
+      "hours": 44,
+      "bonus": "Histoire de la magie:1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 73,
+      "name": "Il volait comme un fou",
+      "hours": 54,
+      "bonus": "Histoire de la magie:1d4/2; Connaissance (Quidditch):1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 73,
+      "name": "Armando Dippet : maître ou crétin",
+      "hours": 31,
+      "bonus": "Histoire de la magie:1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 73,
+      "name": "Vie et mensonges d’Albus Dumbledore",
+      "hours": 32,
+      "bonus": "Histoire de la magie:1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation",
+      "chronology_note": "Ne pas proposer en 1982–1983 sans confirmation; contenu potentiellement postérieur."
+    },
+    {
+      "page": 73,
+      "name": "Ma vie de Moldue",
+      "hours": 55,
+      "bonus": "Histoire de la magie:1d4/2; Connaissance des Moldus (S):1d4",
+      "price": null,
+      "availability": "requires_chronological_confirmation"
+    },
+    {
+      "page": 73,
+      "name": "Rogue : fripouille ou saint ?",
+      "hours": 33,
+      "bonus": "Histoire de la magie:1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation",
+      "chronology_note": "Ne pas proposer en 1982–1983 sans confirmation; contenu potentiellement postérieur."
+    },
+    {
+      "page": 73,
+      "name": "Biographie de Harry Potter par Rita Skeeter",
+      "hours": 40,
+      "bonus": "Histoire de la magie:1d4/2",
+      "price": null,
+      "availability": "requires_chronological_confirmation",
+      "chronology_note": "Ne pas proposer en 1982–1983 sans confirmation; contenu potentiellement postérieur."
     }
   ],
   "notes": [
