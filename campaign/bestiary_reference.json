@@ -2406,6 +2406,844 @@
         "flight": true,
         "source_note": "Souffle tableau 5d6, description 6d6 ; arbitrage différé."
       }
+    },
+    {
+      "name": "Dukuwaqa",
+      "pages": [
+        52
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "4d6+6",
+        "CON": "4d6+6",
+        "TAI": "4d6+6",
+        "PER": "3d6+2",
+        "DEX": "3d6",
+        "INT": "3d6",
+        "APP": "3d6+2",
+        "POU": "3d6+6"
+      },
+      "movement": 12,
+      "hp_reference": "20",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 55,
+          "damage": "2d6"
+        }
+      ],
+      "armor_reduction": 4,
+      "skills": {
+        "Acrobatie": 40,
+        "Athlétisme": 60,
+        "Discrétion": 40,
+        "Esquive": 40,
+        "Orientation": 30,
+        "Survie": 45,
+        "Vigilance": 50,
+        "Psychologie": 40
+      },
+      "abilities": {
+        "swimming_auto": [
+          "normal",
+          "moyen"
+        ],
+        "swimming_difficult": "moyen",
+        "shapeshift": "humain ou requin, mêmes caractéristiques, aucun malus de milieu"
+      }
+    },
+    {
+      "name": "Erkling",
+      "pages": [
+        52
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "2d6",
+        "CON": "2d6",
+        "TAI": "1d4+1",
+        "PER": "3d6+4",
+        "DEX": "3d6+2",
+        "INT": "1d4",
+        "APP": "1d4",
+        "POU": "2d6"
+      },
+      "movement": 6,
+      "hp_reference": "5-6",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 40,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 55,
+        "Athlétisme": 35,
+        "Discrétion": 65,
+        "Esquive": 25,
+        "Orientation": 25,
+        "Survie": 20,
+        "Vigilance": 40
+      },
+      "abilities": {
+        "child_lure_resistance": "POUx2",
+        "child_detection": "PERx3",
+        "child_detection_radius_km": 1
+      }
+    },
+    {
+      "name": "Éruptif",
+      "pages": [
+        53
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "6d6+13",
+        "CON": "4d6+1",
+        "TAI": "4d6+16",
+        "PER": "4d6+4",
+        "DEX": "2d6+9",
+        "INT": "1d4",
+        "APP": "2d6",
+        "POU": "4d6+1"
+      },
+      "movement": 18,
+      "hp_reference": "22-23",
+      "attacks": [
+        {
+          "name": "Corne",
+          "chance": 55,
+          "damage": "5d6+2"
+        }
+      ],
+      "armor_reduction": 10,
+      "skills": {
+        "Acrobatie": 10,
+        "Athlétisme": 95,
+        "Discrétion": 10,
+        "Esquive": 10,
+        "Orientation": 20,
+        "Survie": 30,
+        "Vigilance": 40
+      },
+      "abilities": {
+        "unstoppable_charge": true,
+        "exceptional_endurance": true,
+        "magic_failure_percent": 75,
+        "magic_effect": "moitié; permanent devient variable en minutes",
+        "horn_contact": "mort immédiate par explosion, aucune sauvegarde",
+        "ingredients": [
+          "corne",
+          "venin",
+          "queue"
+        ],
+        "ingredient_class": "B"
+      }
+    },
+    {
+      "name": "Merrow",
+      "pages": [
+        54
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "3d6+2",
+        "CON": "3d6",
+        "TAI": "3d6+4",
+        "PER": "3d6+2",
+        "DEX": "3d6+6",
+        "INT": "3d6+2",
+        "APP": "3d6+3",
+        "POU": "2d6"
+      },
+      "movement": 15,
+      "hp_reference": "12-13",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 30,
+          "damage": "1"
+        },
+        {
+          "name": "Griffes",
+          "chance": 30,
+          "damage": "1"
+        },
+        {
+          "name": "Armes de poing",
+          "chance": 50,
+          "damage": "variable"
+        }
+      ],
+      "armor_reduction": 1,
+      "skills": {
+        "Acrobatie": 60,
+        "Athlétisme": 60,
+        "Discrétion": 60,
+        "Esquive": 70,
+        "Orientation": 55,
+        "Survie": 65,
+        "Vigilance": 65,
+        "Fouille": 40,
+        "Psychologie": 45,
+        "Art (Musique)": 60,
+        "Commandement": 50,
+        "Dressage/Soin": 60,
+        "Persuasion/baratin": 60,
+        "Empathie": 50
+      },
+      "abilities": {
+        "swimming_auto": [
+          "normal",
+          "moyen"
+        ],
+        "swimming_difficult": "moyen"
+      }
+    },
+    {
+      "name": "Selkie",
+      "pages": [
+        55
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "3d6+1",
+        "CON": "3d6",
+        "TAI": "3d6+5",
+        "PER": "3d6+2",
+        "DEX": "3d6+6",
+        "INT": "3d6+2",
+        "APP": "3d6+5",
+        "POU": "2d6"
+      },
+      "movement": 15,
+      "hp_reference": "13-14",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 30,
+          "damage": "1"
+        },
+        {
+          "name": "Griffes",
+          "chance": 30,
+          "damage": "1"
+        },
+        {
+          "name": "Armes de poing",
+          "chance": 50,
+          "damage": "variable"
+        }
+      ],
+      "armor_reduction": 1,
+      "skills": {
+        "Acrobatie": 55,
+        "Athlétisme": 65,
+        "Discrétion": 55,
+        "Esquive": 65,
+        "Orientation": 55,
+        "Survie": 65,
+        "Vigilance": 65,
+        "Fouille": 40,
+        "Psychologie": 50,
+        "Art (Musique)": 60,
+        "Commandement": 50,
+        "Dressage/Soin": 60,
+        "Persuasion/baratin": 60,
+        "Empathie": 55
+      },
+      "abilities": {
+        "swimming_auto": [
+          "normal"
+        ],
+        "swimming_difficult": "moyen"
+      }
+    },
+    {
+      "name": "Sirène et Triton",
+      "pages": [
+        55,
+        56
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "3d6",
+        "CON": "2d6+3",
+        "TAI": "3d6+4",
+        "PER": "3d6+4",
+        "DEX": "4d6+4",
+        "INT": "3d6+3",
+        "APP": "4d6+10",
+        "POU": "3d6+3"
+      },
+      "movement": 15,
+      "hp_reference": "13-14",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 30,
+          "damage": "1+1d3"
+        },
+        {
+          "name": "Griffes",
+          "chance": 30,
+          "damage": "1+1d3"
+        },
+        {
+          "name": "Armes de poing",
+          "chance": 50,
+          "damage": "variable"
+        }
+      ],
+      "armor_reduction": 1,
+      "skills": {
+        "Acrobatie": 55,
+        "Athlétisme": 65,
+        "Discrétion": 55,
+        "Esquive": 65,
+        "Orientation": 55,
+        "Survie": 65,
+        "Vigilance": 65,
+        "Fouille": 40,
+        "Psychologie": 50,
+        "Art (Musique)": 60,
+        "Commandement": 50,
+        "Dressage/Soin": 60,
+        "Persuasion/baratin": 60,
+        "Empathie": 55,
+        "Art (Chant)": 65
+      },
+      "abilities": {
+        "swimming_auto": [
+          "normal",
+          "moyen"
+        ],
+        "swimming_difficult": "moyen",
+        "fascination": {
+          "opposition": "APP/POU",
+          "max_targets": "POU",
+          "after_duration_hours": "1d6+1",
+          "already_in_love_failure_percent": 75,
+          "excludes": "cibles en combat ou incapables d'entendre"
+        }
+      }
+    },
+    {
+      "name": "Araignée (familier)",
+      "pages": [
+        57
+      ],
+      "classification": null,
+      "characteristics": {
+        "FOR": "1d4+1",
+        "CON": "1d6+1",
+        "TAI": "1d4+1",
+        "PER": "2d6",
+        "DEX": "2d6+2",
+        "INT": "1d4",
+        "APP": "1d4+1",
+        "POU": "1d4+1"
+      },
+      "movement": 4,
+      "hp_reference": "3-4",
+      "attacks": [
+        {
+          "name": "Mandibules",
+          "chance": 15,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 45,
+        "Athlétisme": 15,
+        "Discrétion": 60,
+        "Esquive": 40,
+        "Orientation": 30,
+        "Survie": 20,
+        "Vigilance": 40,
+        "Fouille": 20
+      },
+      "abilities": {
+        "climb_auto": true,
+        "web_touch": "PERx6"
+      },
+      "category": "familier"
+    },
+    {
+      "name": "Chat",
+      "pages": [
+        57
+      ],
+      "classification": null,
+      "characteristics": {
+        "FOR": "2d4",
+        "CON": "2d6",
+        "TAI": "2d4+1",
+        "PER": "3d6+2",
+        "DEX": "3d6+2",
+        "INT": "1d6+1",
+        "APP": "3d6",
+        "POU": "1d6+1"
+      },
+      "movement": 8,
+      "hp_reference": "6-7",
+      "attacks": [
+        {
+          "name": "Morsure / Griffes",
+          "chance": 30,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 60,
+        "Athlétisme": 40,
+        "Discrétion": 65,
+        "Esquive": 35,
+        "Orientation": 30,
+        "Survie": 30,
+        "Vigilance": 40
+      },
+      "abilities": {
+        "fall_damage": "1 par 3 m à partir de 6 m",
+        "night_vision": true
+      },
+      "category": "familier"
+    },
+    {
+      "name": "Chauve-souris",
+      "pages": [
+        58
+      ],
+      "classification": null,
+      "characteristics": {
+        "FOR": "1d4",
+        "CON": "3d6",
+        "TAI": "2d4",
+        "PER": "3d6+4",
+        "DEX": "3d6",
+        "INT": "1d6",
+        "APP": "2d6",
+        "POU": "2d6"
+      },
+      "movement": 10,
+      "hp_reference": "7-8",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 30,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 60,
+        "Discrétion": 60,
+        "Esquive": 35,
+        "Orientation": 55,
+        "Survie": 30,
+        "Vigilance": 40,
+        "Voler": 75
+      },
+      "abilities": {
+        "echolocation": true,
+        "hearing": "PERx5"
+      },
+      "category": "familier"
+    },
+    {
+      "name": "Chouette et Hibou",
+      "pages": [
+        58
+      ],
+      "classification": null,
+      "characteristics": {
+        "FOR": "2d6+2",
+        "CON": "1d6+2",
+        "TAI": "2d6+3",
+        "PER": "2d6",
+        "DEX": "3d6",
+        "INT": "1d6",
+        "APP": "3d6",
+        "POU": "1d6"
+      },
+      "movement": 10,
+      "hp_reference": "7-8",
+      "attacks": [
+        {
+          "name": "Bec / Serres",
+          "chance": 35,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 60,
+        "Athlétisme": 35,
+        "Discrétion": 65,
+        "Esquive": 35,
+        "Orientation": 50,
+        "Survie": 30,
+        "Vigilance": 40,
+        "Voler": 75
+      },
+      "abilities": {
+        "air_dodge_bonus": 10,
+        "silent_flight": true
+      },
+      "category": "familier"
+    },
+    {
+      "name": "Corbeau",
+      "pages": [
+        58
+      ],
+      "classification": null,
+      "characteristics": {
+        "FOR": "2d6+1",
+        "CON": "1d6+2",
+        "TAI": "2d6+2",
+        "PER": "2d6",
+        "DEX": "2d6+2",
+        "INT": "1d6",
+        "APP": "2d6+2",
+        "POU": "1d6+1"
+      },
+      "movement": 9,
+      "hp_reference": "7-8",
+      "attacks": [
+        {
+          "name": "Bec / Serres",
+          "chance": 35,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 45,
+        "Athlétisme": 20,
+        "Discrétion": 45,
+        "Esquive": 40,
+        "Orientation": 20,
+        "Survie": 25,
+        "Vigilance": 50,
+        "Fouille": 40
+      },
+      "abilities": {
+        "sound_imitation": true,
+        "hearing": "PERx5"
+      },
+      "category": "familier"
+    },
+    {
+      "name": "Crapaud",
+      "pages": [
+        58
+      ],
+      "classification": null,
+      "characteristics": {
+        "FOR": "1d4",
+        "CON": "3d6+4",
+        "TAI": "2d4",
+        "PER": "2d6+1",
+        "DEX": "3d6",
+        "INT": "1d4",
+        "APP": "2d4",
+        "POU": "2d6"
+      },
+      "movement": 6,
+      "hp_reference": "9-10",
+      "attacks": [],
+      "armor_reduction": 1,
+      "skills": {
+        "Acrobatie": 45,
+        "Athlétisme": 45,
+        "Discrétion": 30,
+        "Esquive": 40,
+        "Orientation": 20,
+        "Survie": 25,
+        "Vigilance": 40
+      },
+      "abilities": {
+        "swimming_auto": [
+          "normal",
+          "moyen"
+        ],
+        "swimming_difficult": "moyen",
+        "poison_disease_virulence_modifier": -2
+      },
+      "category": "familier"
+    },
+    {
+      "name": "Furet",
+      "pages": [
+        59
+      ],
+      "classification": null,
+      "characteristics": {
+        "FOR": "1d6+1",
+        "CON": "1d6+1",
+        "TAI": "2d4",
+        "PER": "3d6",
+        "DEX": "3d6+3",
+        "INT": "1d6+2",
+        "APP": "2d6+3",
+        "POU": "2d6+2"
+      },
+      "movement": 7,
+      "hp_reference": "4-5",
+      "attacks": [
+        {
+          "name": "Morsure / Griffes",
+          "chance": 35,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 40,
+        "Athlétisme": 25,
+        "Discrétion": 50,
+        "Esquive": 40,
+        "Orientation": 20,
+        "Survie": 25,
+        "Vigilance": 50,
+        "Fouille": 35
+      },
+      "abilities": {
+        "reverse_light_penalties": true
+      },
+      "category": "familier"
+    },
+    {
+      "name": "Lézard",
+      "pages": [
+        59
+      ],
+      "classification": null,
+      "characteristics": {
+        "FOR": "1d4",
+        "CON": "2d6+1",
+        "TAI": "1d4",
+        "PER": "3d6+2",
+        "DEX": "3d6+3",
+        "INT": "1d4",
+        "APP": "2d4",
+        "POU": "1d6"
+      },
+      "movement": 6,
+      "hp_reference": "5-6",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 25,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 1,
+      "skills": {
+        "Acrobatie": 45,
+        "Athlétisme": 45,
+        "Discrétion": 55,
+        "Esquive": 40,
+        "Orientation": 25,
+        "Survie": 40,
+        "Vigilance": 55
+      },
+      "abilities": {
+        "smell": "PERx5",
+        "climb_auto": [
+          "normal",
+          "moyen"
+        ],
+        "climb_difficult": "moyen"
+      },
+      "category": "familier"
+    },
+    {
+      "name": "Rat",
+      "pages": [
+        59
+      ],
+      "classification": null,
+      "characteristics": {
+        "FOR": "1d4",
+        "CON": "2d6+3",
+        "TAI": "1d4",
+        "PER": "3d6+2",
+        "DEX": "3d6+2",
+        "INT": "1d4",
+        "APP": "2d4",
+        "POU": "1d6"
+      },
+      "movement": 4,
+      "hp_reference": "6-7",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 25,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 45,
+        "Athlétisme": 35,
+        "Discrétion": 55,
+        "Esquive": 45,
+        "Orientation": 25,
+        "Survie": 40,
+        "Vigilance": 55,
+        "Fouille": 35
+      },
+      "abilities": {
+        "escape_bonus": 5,
+        "poison_disease_virulence_modifier": -2
+      },
+      "category": "familier"
+    },
+    {
+      "name": "Serpent",
+      "pages": [
+        59
+      ],
+      "classification": null,
+      "characteristics": {
+        "FOR": "1d6",
+        "CON": "1d6",
+        "TAI": "1d6",
+        "PER": "2d6",
+        "DEX": "3d6+3",
+        "INT": "1d6",
+        "APP": "2d6",
+        "POU": "1d4"
+      },
+      "movement": 5,
+      "hp_reference": "3-4",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 30,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 50,
+        "Athlétisme": 40,
+        "Discrétion": 60,
+        "Esquive": 30,
+        "Orientation": 35,
+        "Survie": 35,
+        "Vigilance": 40
+      },
+      "abilities": {
+        "smell": "PERx5",
+        "acrobatics_auto": [
+          "normal",
+          "moyen"
+        ],
+        "acrobatics_difficult": "moyen"
+      },
+      "category": "familier"
+    },
+    {
+      "name": "Nixe",
+      "pages": [
+        60
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "7",
+        "CON": "8",
+        "TAI": "7",
+        "PER": "14",
+        "DEX": "16",
+        "INT": "10",
+        "APP": "8",
+        "POU": "12"
+      },
+      "movement": 12,
+      "hp_reference": "8",
+      "attacks": [
+        {
+          "name": "Morsure / Griffes",
+          "chance": 30,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 1,
+      "skills": {
+        "Acrobatie": 50,
+        "Athlétisme": 40,
+        "Discrétion": 45,
+        "Esquive": 45,
+        "Orientation": 45,
+        "Survie": 25,
+        "Vigilance": 50,
+        "Pistage": 50
+      },
+      "abilities": {
+        "camouflage_static_bonus": 40,
+        "camouflage_moving_bonus": 20,
+        "regeneration_daily": 1,
+        "rest_regeneration_multiplier": 2,
+        "smell": "PERx5",
+        "muggle_detection": true,
+        "tracking": true
+      },
+      "category": "familier sauvage"
+    },
+    {
+      "name": "Ombrea",
+      "pages": [
+        61
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "8",
+        "CON": "10",
+        "TAI": "12",
+        "PER": "14",
+        "DEX": "15",
+        "INT": "10",
+        "APP": "12",
+        "POU": "10"
+      },
+      "movement": 11,
+      "hp_reference": "11",
+      "attacks": [
+        {
+          "name": "Morsure",
+          "chance": 40,
+          "damage": "1d3"
+        },
+        {
+          "name": "Griffes",
+          "chance": 40,
+          "damage": "1"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 60,
+        "Athlétisme": 60,
+        "Discrétion": 60,
+        "Esquive": 45,
+        "Orientation": 30,
+        "Survie": 25,
+        "Vigilance": 45
+      },
+      "abilities": {
+        "shadow_movement_m_per_round": 9,
+        "shadow_stealth_bonus": 40,
+        "fall_damage": "1 par 3 m à partir de 6 m",
+        "night_vision": true
+      },
+      "category": "familier sauvage"
     }
   ]
 }
