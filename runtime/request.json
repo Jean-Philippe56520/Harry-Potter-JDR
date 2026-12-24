@@ -1,12 +1,39 @@
 {
-  "mode": "general_apply",
-  "request": {
-    "id": "recette-confidentielle-1",
-    "action": "check",
-    "threshold": 50,
-    "secret": true
+  "mode": "learning",
+  "state": {
+    "lucius": {
+      "fougue": 1
+    },
+    "schedule": {
+      "deadlines": [],
+      "recurring": [
+        {
+          "activity": "study",
+          "days": [
+            3
+          ],
+          "start": "17:00",
+          "end": "18:00",
+          "status": "habitual_adjustable",
+          "learning_tracks": [
+            "study"
+          ]
+        }
+      ]
+    }
   },
+  "start": "1983-10-19T17:00",
+  "end": "1983-10-19T18:00",
   "options": {
-    "private_consequences": "MARQUEUR FICTIF APPLICATION CONFIDENTIELLE"
+    "slot_id": "routine-1983-10-19-0",
+    "track": "study",
+    "minutes": 60,
+    "intelligence": 16,
+    "penalty": 0,
+    "prerequisites_confirmed": true,
+    "attendance_confirmed": true,
+    "important_roll": true,
+    "fougue_decision": true,
+    "fougue_authority": "player"
   }
 }
