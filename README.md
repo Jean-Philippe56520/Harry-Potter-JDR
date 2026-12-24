@@ -565,3 +565,6 @@ Base auditée : 309fb3cb73f4a2b890f3fa86321de926b7b7abf2. CI 51629634842 réussi
 - Les tests ne prouvent pas la collation exhaustive des PDF ni une session narrative complète. Ne pas fusionner recette-lot5.
 
 Statut : audit initial réalisé, activation NON autorisée. Prochain travail : recette du déclenchement GPT et instructions projet révisées ; validation explicite du joueur après contrôle.
+
+### Lot 7 — instructions et déclenchement
+Instructions GitHub révisées dans campaign/01_INSTRUCTIONS_PROJET.md. Sonde CLI déclenchée depuis GPT sur recette-lot7, commit a11e583191229ae218ba2b95dfb15749fb3a696c ; résultat à contrôler. Aucune activation.
