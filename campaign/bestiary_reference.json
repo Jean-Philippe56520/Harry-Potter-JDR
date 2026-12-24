@@ -3686,6 +3686,314 @@
       "abilities": {
         "hysteria_on_human_encounter": true
       }
+    },
+    {
+      "name": "Grapcorne",
+      "pages": [
+        67
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "5d6+10",
+        "CON": "5d6",
+        "TAI": "4d6+16",
+        "PER": "4d6+2",
+        "DEX": "4d6+5",
+        "INT": "3d6+4",
+        "APP": "2d6+10",
+        "POU": "2d6+3"
+      },
+      "movement": 18,
+      "hp_reference": "23-24",
+      "attacks": [
+        {
+          "name": "Cornes",
+          "chance": 60,
+          "damage": "4d6"
+        },
+        {
+          "name": "Griffes",
+          "chance": 60,
+          "damage": "2d6"
+        },
+        {
+          "name": "Morsure",
+          "chance": 60,
+          "damage": "3d6"
+        }
+      ],
+      "armor_reduction": 15,
+      "skills": {
+        "Acrobatie": 65,
+        "Athlétisme": 75,
+        "Discrétion": 30,
+        "Esquive": 15,
+        "Orientation": 55,
+        "Survie": 60,
+        "Vigilance": 65,
+        "Pistage": 70
+      },
+      "abilities": {
+        "aggression_resist_pou_multiplier": 1,
+        "athletics_auto": [
+          "normal",
+          "moyen"
+        ],
+        "athletics_difficult_as": "moyen",
+        "endurance": "Course prolongée sans fatigue",
+        "regeneration_hp_per_day": 1,
+        "rest_regeneration_multiplier": 2,
+        "spell_block_percent": 80,
+        "remaining_spell_effect_multiplier": 0.5,
+        "permanent_spell_duration": "minutes",
+        "tracking_requires_perception": true
+      }
+    },
+    {
+      "name": "Griffon",
+      "pages": [
+        68
+      ],
+      "classification": 4,
+      "characteristics": {
+        "FOR": "3d6+6",
+        "CON": "3d6+4",
+        "TAI": "3d6+6",
+        "PER": "3d6+2",
+        "DEX": "2d6+3",
+        "INT": "1d6+1",
+        "APP": "2d6+1",
+        "POU": "2d6+1"
+      },
+      "movement": {
+        "sol": 8,
+        "vol": 15
+      },
+      "hp_reference": "14-15",
+      "attacks": [
+        {
+          "name": "Bec/Griffes",
+          "chance": 50,
+          "damage": "2d6"
+        }
+      ],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 65,
+        "Athlétisme": 50,
+        "Discrétion": 60,
+        "Esquive": 40,
+        "Orientation": 30,
+        "Survie": 40,
+        "Vigilance": 45,
+        "Voler": 60
+      },
+      "abilities": {
+        "jump_meters": 9,
+        "athletics_auto": [
+          "normal",
+          "moyen"
+        ],
+        "athletics_difficult_as": "moyen",
+        "flight_carry": true
+      }
+    },
+    {
+      "name": "Grinchebourdon",
+      "pages": [
+        68
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "1d4-1",
+        "CON": "2d6",
+        "TAI": "1",
+        "PER": "3d6",
+        "DEX": "4d6+2",
+        "INT": "1",
+        "APP": "2d4",
+        "POU": "2d4+1"
+      },
+      "movement": 1,
+      "hp_reference": "4",
+      "attacks": [],
+      "armor_reduction": 0,
+      "skills": {
+        "Acrobatie": 60,
+        "Athlétisme": 15,
+        "Discrétion": 30,
+        "Esquive": 45,
+        "Orientation": 45,
+        "Survie": 10,
+        "Vigilance": 25,
+        "Voler": 50
+      },
+      "abilities": {
+        "secretion_action_pou_multiplier": 2,
+        "failed_action": "inaction",
+        "flight": true,
+        "antidote": "Hystérie due à Alihotsy"
+      }
+    },
+    {
+      "name": "Hippocampe",
+      "pages": [
+        69
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "3d6+6",
+        "CON": "3d6+4",
+        "TAI": "3d6+6",
+        "PER": "3d6+2",
+        "DEX": "2d6+3",
+        "INT": "1d6+1",
+        "APP": "2d6+1",
+        "POU": "2d6+1"
+      },
+      "movement": {
+        "sol": 3,
+        "eau": 17
+      },
+      "hp_reference": "14-15",
+      "attacks": [
+        {
+          "name": "Tête",
+          "chance": 45,
+          "damage": "2d3"
+        }
+      ],
+      "armor_reduction": 1,
+      "skills": {
+        "Acrobatie": 65,
+        "Athlétisme": 50,
+        "Discrétion": 60,
+        "Esquive": 40,
+        "Orientation": 25,
+        "Survie": 35,
+        "Vigilance": 45
+      },
+      "abilities": {
+        "head_charge_damage": "1d4+1",
+        "knockback_meters": "1d6+3",
+        "stun_resist_con_multiplier": 3,
+        "stun_penalty": 20,
+        "stun_rounds": "1d4+2",
+        "swimming_auto": [
+          "normal",
+          "moyen"
+        ],
+        "swimming_difficult_as": "moyen"
+      }
+    },
+    {
+      "name": "Hippocampe monture",
+      "pages": [
+        69
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "3d6+8",
+        "CON": "3d6+6",
+        "TAI": "3d6+6",
+        "PER": "3d6+2",
+        "DEX": "2d6+4",
+        "INT": "1d6+1",
+        "APP": "2d6+1",
+        "POU": "2d6+1"
+      },
+      "movement": {
+        "sol": 4,
+        "eau": 18
+      },
+      "hp_reference": "16-17",
+      "attacks": [
+        {
+          "name": "Tête",
+          "chance": 45,
+          "damage": "2d3+1"
+        }
+      ],
+      "armor_reduction": 1,
+      "skills": {
+        "Acrobatie": 65,
+        "Athlétisme": 60,
+        "Discrétion": 65,
+        "Esquive": 45,
+        "Orientation": 30,
+        "Survie": 40,
+        "Vigilance": 45
+      },
+      "abilities": {
+        "head_charge_damage": "1d4+2",
+        "knockback_meters": "1d6+3",
+        "stun_resist_con_multiplier": 3,
+        "stun_penalty": 20,
+        "stun_rounds": "1d4+2",
+        "swimming_auto": [
+          "normal",
+          "moyen"
+        ],
+        "swimming_difficult_as": "moyen",
+        "source_note": "La remarque compare à 1d4, alors que le profil classique indique 1d4+1."
+      }
+    },
+    {
+      "name": "Hippogriffe",
+      "pages": [
+        70
+      ],
+      "classification": 3,
+      "characteristics": {
+        "FOR": "3d6+6",
+        "CON": "3d6+4",
+        "TAI": "5d6+3",
+        "PER": "3d6+4",
+        "DEX": "3d6+4",
+        "INT": "2d4+1",
+        "APP": "2d6+3",
+        "POU": "3d6+2"
+      },
+      "movement": {
+        "sol": 15,
+        "vol": 20
+      },
+      "hp_reference": "17-18",
+      "attacks": [
+        {
+          "name": "Bec",
+          "chance": 45,
+          "damage": "2d6"
+        },
+        {
+          "name": "Pattes",
+          "chance": 40,
+          "damage": "1d6"
+        }
+      ],
+      "armor_reduction": 2,
+      "skills": {
+        "Acrobatie": 65,
+        "Athlétisme": 55,
+        "Discrétion": 55,
+        "Esquive": 40,
+        "Orientation": 30,
+        "Survie": 50,
+        "Vigilance": 50,
+        "Voler": 70
+      },
+      "abilities": {
+        "dive_attack_bonus": 10,
+        "dive_damage_bonus": "1d6+2",
+        "sight_per_multiplier": 6,
+        "flight_auto": [
+          "normal",
+          "moyen"
+        ],
+        "flight_difficult_as": "moyen",
+        "flight_carry": true,
+        "approach": "Contact visuel et salut réciproque avant approche."
+      }
     }
   ]
 }
