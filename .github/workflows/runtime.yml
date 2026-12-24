@@ -85,6 +85,12 @@ jobs:
                   updated[PATHS[1]]+=entry
                   updated[PATHS[2]]+=entry+('\n'+private+'\n' if private else '')
                   return None,prepare_application(key,ref,docs,updated,ledger,ops)
+              if mode=='initiative_fougue':
+                  from engine.campaign_initiative import prepare_initiative_fougue
+                  return prepare_initiative_fougue(envelope['original'],req,ref,docs,ledger,ops)
+              if mode=='initiative_fougue_apply':
+                  from engine.campaign_initiative import apply_initiative_fougue
+                  return apply_initiative_fougue(envelope['original'],req,ref,docs,ledger,ops,**envelope['options'])
               if mode=='fougue':
                   from engine.campaign_fougue import prepare_fougue
                   return prepare_fougue(req,ref,docs,ledger,ops)
@@ -109,7 +115,7 @@ jobs:
                   raise ValueError('Mode inconnu')
               return prepare_resolution(req,ref,docs,ledger,ops)
           result,sha=run_transaction(prepare,**kw)
-          public=public_result(req,result,Ledger.load(read(sha,LEDGER_PATH))) if mode in ('general','fougue','fougue_apply') else None
+          public=public_result(req,result,Ledger.load(read(sha,LEDGER_PATH))) if mode in ('general','fougue','fougue_apply','initiative_fougue','initiative_fougue_apply') else None
           operation_id = 'learning-' + envelope['options']['slot_id'] if mode in ('study_hours', 'learning') else req.get('id')
           print(json.dumps(dict(id=operation_id,mode=mode,saved=sha,public_result=public,seconds=round(time.monotonic()-start,2))))
           PY
