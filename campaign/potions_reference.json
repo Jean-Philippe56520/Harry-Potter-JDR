@@ -1235,7 +1235,8 @@
         "P"
       ],
       "name": "Amortentia",
-      "malus": -50
+      "malus": -50,
+      "effect": "Attirance obsessionnelle simulant l'amour; incubation 1 h, VIR 15, durée 1 jour"
     },
     {
       "page": 91,
@@ -1246,7 +1247,8 @@
         "P"
       ],
       "name": "Babillage",
-      "malus": -30
+      "malus": -30,
+      "effect": "Parole incompréhensible, compétences de parole -50%, 1d4 h"
     },
     {
       "page": 91,
@@ -1257,7 +1259,8 @@
         "P"
       ],
       "name": "Baume des pâquerettes",
-      "malus": -50
+      "malus": -50,
+      "effect": "Double récupération de PV au repos, réduit douleur, application quotidienne"
     },
     {
       "page": 91,
@@ -1268,7 +1271,8 @@
         "P"
       ],
       "name": "Breuvage de champignons mortels",
-      "malus": -50
+      "malus": -50,
+      "effect": "Perte 1 PV/h et 1d4-2 CON; incubation 1d6 min, VIR 18, durée 2d4+2 h / permanente"
     },
     {
       "page": 91,
@@ -1278,7 +1282,8 @@
         "O"
       ],
       "name": "Combinaison",
-      "malus": -60
+      "malus": -60,
+      "effect": "Combine effets de sorts et potions; effets aléatoires secondaires possibles"
     },
     {
       "page": 91,
@@ -1288,7 +1293,8 @@
         "O"
       ],
       "name": "Conscience",
-      "malus": -50
+      "malus": -50,
+      "effect": "Stocke souvenir de Pensine ou esprit extrait pour donner conscience à un objet, INT 1d6"
     },
     {
       "page": 91,
@@ -1299,7 +1305,8 @@
         "P"
       ],
       "name": "Décoction hoqueteuse",
-      "malus": -50
+      "malus": -50,
+      "effect": "Endurance -30%, magie -10%, fatigue ensuite; incubation 1d6 rounds, durée 1d6+1 h"
     },
     {
       "page": 91,
@@ -1310,7 +1317,8 @@
         "P"
       ],
       "name": "Elixir cérébral de Baruffio",
-      "malus": -50
+      "malus": -50,
+      "effect": "Réflexion et méditation +25%, besoin de sommeil réduit, 2d6+6 h"
     },
     {
       "page": 91,
@@ -1321,7 +1329,8 @@
         "P"
       ],
       "name": "Elixir d’Euphorie",
-      "malus": -50
+      "malus": -50,
+      "effect": "Empêche émotions négatives, 1d6+1 h"
     },
     {
       "page": 91,
@@ -1333,7 +1342,8 @@
         "P"
       ],
       "name": "Essence de dictame",
-      "malus": -50
+      "malus": -50,
+      "effect": "Restaure 2d4+1 PV, soigne désartibulation; surdose potentiellement mortelle ou incapacitante"
     },
     {
       "page": 91,
@@ -1344,7 +1354,8 @@
         "P"
       ],
       "name": "Essence de folie",
-      "malus": -50
+      "malus": -50,
+      "effect": "Interactions -30%, comportement erratique; incubation 2d4+2 min, durée 2d4+2 h, VIR 16"
     },
     {
       "page": 91,
@@ -1354,7 +1365,8 @@
         "P"
       ],
       "name": "Felix Felicis",
-      "malus": -50
+      "malus": -50,
+      "effect": "Chance x10, 1d6+1 h; imprudence, vertiges, excès de confiance; fabrication presque six mois"
     },
     {
       "page": 92,
@@ -1365,7 +1377,8 @@
         "P"
       ],
       "name": "Onguent d'amnésie du Dr Oubbly",
-      "malus": -50
+      "malus": -50,
+      "effect": "Atténue pensées pour contrer attaques mentales"
     },
     {
       "page": 92,
@@ -1375,7 +1388,8 @@
         "P"
       ],
       "name": "Philtre de Paix",
-      "malus": -50
+      "malus": -50,
+      "effect": "Supprime malus de stress, 1 jour; mauvais dosage sommeil potentiellement irréversible"
     },
     {
       "page": 92,
@@ -1386,7 +1400,8 @@
         "P"
       ],
       "name": "Philtre de mandragore",
-      "malus": -50
+      "malus": -50,
+      "effect": "Guérit pétrification"
     },
     {
       "page": 92,
@@ -1396,7 +1411,8 @@
         "P"
       ],
       "name": "Philtre de Mort Vivante",
-      "malus": -50
+      "malus": -50,
+      "effect": "Sommeil, incubation 1d4+1 min, durée 2d4+2 jours, VIR 18; erreur potentiellement mortelle; antidote Wiggenweld"
     },
     {
       "page": 92,
@@ -1406,7 +1422,8 @@
         "P"
       ],
       "name": "Philtre revigorant",
-      "malus": -50
+      "malus": -50,
+      "effect": "Annule dégâts non létaux, +2 PV temporaires, 1d6+1 h; minimum 1 PV après expiration"
     },
     {
       "page": 92,
@@ -1417,7 +1434,8 @@
         "P"
       ],
       "name": "Potion de cautérisation",
-      "malus": -50
+      "malus": -50,
+      "effect": "Arrête saignements, referme plaies, +1 PV; erreur aggrave blessures"
     },
     {
       "page": 92,
@@ -1428,7 +1446,8 @@
         "P"
       ],
       "name": "Potion de haine",
-      "malus": -50
+      "malus": -50,
+      "effect": "Révèle défauts de la cible, 1d6+1 h; antidote philtre d'amour"
     },
     {
       "page": 92,
@@ -1438,7 +1457,8 @@
         "P"
       ],
       "name": "Potion de restauration n°3",
-      "malus": -50
+      "malus": -50,
+      "effect": "Restaure 1d4+1 PV non létaux et 1 PV létal"
     },
     {
       "page": 92,
@@ -1451,7 +1471,8 @@
         "V"
       ],
       "name": "Potion jaillissante",
-      "malus": -50
+      "malus": -50,
+      "effect": "Explosion au contact de matière hors fiole, détruit objets, 2d6+2 dégâts aux vivants"
     },
     {
       "page": 92,
@@ -1461,7 +1482,8 @@
         "P"
       ],
       "name": "Potion Tue-Loup",
-      "malus": -50
+      "malus": -50,
+      "effect": "Atténue symptômes lycanthropie à pleine lune, 24 h"
     },
     {
       "page": 92,
@@ -1472,7 +1494,8 @@
         "P"
       ],
       "name": "Solution de force",
-      "malus": -50
+      "malus": -50,
+      "effect": "FOR +2d6+2, 1d6+1 h"
     },
     {
       "page": 92,
@@ -1482,7 +1505,8 @@
         "P"
       ],
       "name": "Solution scintillante",
-      "malus": -50
+      "malus": -50,
+      "effect": "Réflexion, méditation et souvenirs +20%, 2d4+2 h"
     },
     {
       "page": 93,
@@ -1551,7 +1575,8 @@
         "A",
         "P"
       ],
-      "malus": -65
+      "malus": -65,
+      "effect": "Douleurs violentes puis mort; incubation 1d4 h, VIR 18"
     },
     {
       "page": 93,
@@ -1562,7 +1587,8 @@
         "A",
         "P"
       ],
-      "malus": -75
+      "malus": -75,
+      "effect": "1d4+1 dégâts/round jusqu'à la mort, coma; durée 2d4+2 h, incubation 1d6 rounds, VIR 22; soins magiques inefficaces avant élimination"
     },
     {
       "page": 93,
