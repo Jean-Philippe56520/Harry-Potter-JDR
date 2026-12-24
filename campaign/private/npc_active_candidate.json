@@ -98,7 +98,10 @@
         "mj_continuity_1376": {
           "value": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur.",
           "as_of": "1983-10-04",
-          "source": "campaign/09_CHRONIQUE_MJ.md:1376"
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur."
+          }
         },
         "position:lucius_promotion": {
           "value": "Favorable au retour de Lucius parmi les Émérites ; décision non acquise.",
@@ -141,12 +144,18 @@
         "mj_continuity_1375": {
           "value": "- Occasion hebdomadaire S du 2 octobre clôturée par désescalade de Flint au déjeuner du 3, aucun point perdu. Bevis Trask ensuite neutralisé et menacé par Lucius en salle commune ; libéré sans blessure constatée. Témoins Flint, Phaedra, Dorian et Catrin (partie avant la fin) ; suites éventuelles non établies, respecter leurs profils et savoirs. Alistair prévenu ; aucune sanction ni réaction de Calista acquise.",
           "as_of": "1983-10-04",
-          "source": "campaign/09_CHRONIQUE_MJ.md:1375"
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Occasion hebdomadaire S du 2 octobre clôturée par désescalade de Flint au déjeuner du 3, aucun point perdu. Bevis Trask ensuite neutralisé et menacé par Lucius en salle commune ; libéré sans blessure constatée. Témoins Flint, Phaedra, Dorian et Catrin (partie avant la fin) ; suites éventuelles non établies, respecter leurs profils et savoirs. Alistair prévenu ; aucune sanction ni réaction de Calista acquise."
+          }
         },
         "mj_continuity_1376": {
           "value": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur.",
           "as_of": "1983-10-04",
-          "source": "campaign/09_CHRONIQUE_MJ.md:1376"
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur."
+          }
         },
         "position:house_reform": {
           "value": "Soutient le texte de réforme ; adoption non acquise.",
@@ -205,7 +214,10 @@
         "mj_continuity_1376": {
           "value": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur.",
           "as_of": "1983-10-04",
-          "source": "campaign/09_CHRONIQUE_MJ.md:1376"
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur."
+          }
         },
         "position:house_reform": {
           "value": "Soutient le texte de réforme au 4 octobre ; adoption non acquise.",
@@ -248,7 +260,10 @@
         "mj_continuity_1375": {
           "value": "- Occasion hebdomadaire S du 2 octobre clôturée par désescalade de Flint au déjeuner du 3, aucun point perdu. Bevis Trask ensuite neutralisé et menacé par Lucius en salle commune ; libéré sans blessure constatée. Témoins Flint, Phaedra, Dorian et Catrin (partie avant la fin) ; suites éventuelles non établies, respecter leurs profils et savoirs. Alistair prévenu ; aucune sanction ni réaction de Calista acquise.",
           "as_of": "1983-10-04",
-          "source": "campaign/09_CHRONIQUE_MJ.md:1375"
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Occasion hebdomadaire S du 2 octobre clôturée par désescalade de Flint au déjeuner du 3, aucun point perdu. Bevis Trask ensuite neutralisé et menacé par Lucius en salle commune ; libéré sans blessure constatée. Témoins Flint, Phaedra, Dorian et Catrin (partie avant la fin) ; suites éventuelles non établies, respecter leurs profils et savoirs. Alistair prévenu ; aucune sanction ni réaction de Calista acquise."
+          }
         },
         "position:house_reform": {
           "value": "Soutient le texte de réforme au 4 octobre ; adoption non acquise.",
@@ -329,7 +344,10 @@
         "mj_continuity_1376": {
           "value": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur.",
           "as_of": "1983-10-04",
-          "source": "campaign/09_CHRONIQUE_MJ.md:1376"
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur."
+          }
         }
       }
     },
@@ -364,12 +382,18 @@
         "mj_continuity_1375": {
           "value": "- Occasion hebdomadaire S du 2 octobre clôturée par désescalade de Flint au déjeuner du 3, aucun point perdu. Bevis Trask ensuite neutralisé et menacé par Lucius en salle commune ; libéré sans blessure constatée. Témoins Flint, Phaedra, Dorian et Catrin (partie avant la fin) ; suites éventuelles non établies, respecter leurs profils et savoirs. Alistair prévenu ; aucune sanction ni réaction de Calista acquise.",
           "as_of": "1983-10-04",
-          "source": "campaign/09_CHRONIQUE_MJ.md:1375"
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Occasion hebdomadaire S du 2 octobre clôturée par désescalade de Flint au déjeuner du 3, aucun point perdu. Bevis Trask ensuite neutralisé et menacé par Lucius en salle commune ; libéré sans blessure constatée. Témoins Flint, Phaedra, Dorian et Catrin (partie avant la fin) ; suites éventuelles non établies, respecter leurs profils et savoirs. Alistair prévenu ; aucune sanction ni réaction de Calista acquise."
+          }
         },
         "mj_continuity_1376": {
           "value": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur.",
           "as_of": "1983-10-04",
-          "source": "campaign/09_CHRONIQUE_MJ.md:1376"
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur."
+          }
         },
         "objective:rank": {
           "value": "Souhaite remonter dans la hiérarchie.",
@@ -412,12 +436,18 @@
         "mj_continuity_1375": {
           "value": "- Occasion hebdomadaire S du 2 octobre clôturée par désescalade de Flint au déjeuner du 3, aucun point perdu. Bevis Trask ensuite neutralisé et menacé par Lucius en salle commune ; libéré sans blessure constatée. Témoins Flint, Phaedra, Dorian et Catrin (partie avant la fin) ; suites éventuelles non établies, respecter leurs profils et savoirs. Alistair prévenu ; aucune sanction ni réaction de Calista acquise.",
           "as_of": "1983-10-04",
-          "source": "campaign/09_CHRONIQUE_MJ.md:1375"
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Occasion hebdomadaire S du 2 octobre clôturée par désescalade de Flint au déjeuner du 3, aucun point perdu. Bevis Trask ensuite neutralisé et menacé par Lucius en salle commune ; libéré sans blessure constatée. Témoins Flint, Phaedra, Dorian et Catrin (partie avant la fin) ; suites éventuelles non établies, respecter leurs profils et savoirs. Alistair prévenu ; aucune sanction ni réaction de Calista acquise."
+          }
         },
         "mj_continuity_1376": {
           "value": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur.",
           "as_of": "1983-10-04",
-          "source": "campaign/09_CHRONIQUE_MJ.md:1376"
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur."
+          }
         }
       }
     },
@@ -452,7 +482,10 @@
         "mj_continuity_1376": {
           "value": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur.",
           "as_of": "1983-10-04",
-          "source": "campaign/09_CHRONIQUE_MJ.md:1376"
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur."
+          }
         },
         "objective:fairness": {
           "value": "Souhaite éviter les sanctions injustes.",
@@ -1679,37 +1712,58 @@
         "identity": {
           "value": "- Identité attestée : Neal Johnson, première année de Poufsouffle, sang-mêlé, originaire de Greenock. Ses progrès récents suscitent des commentaires. Ne pas confondre réputation et aptitude permanente.",
           "as_of": "1983-10-04",
-          "source": "campaign/09_CHRONIQUE_MJ.md:1357"
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Identité attestée : Neal Johnson, première année de Poufsouffle, sang-mêlé, originaire de Greenock. Ses progrès récents suscitent des commentaires. Ne pas confondre réputation et aptitude permanente."
+          }
         },
         "appearance": {
           "value": "- Apparence (création MJ) : silhouette menue, cheveux châtains courts, tenue scolaire soignée mais sans recherche de distinction.",
           "as_of": "1983-10-04",
-          "source": "campaign/09_CHRONIQUE_MJ.md:1358"
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Apparence (création MJ) : silhouette menue, cheveux châtains courts, tenue scolaire soignée mais sans recherche de distinction."
+          }
         },
         "personality": {
           "value": "- Personnalité (création MJ) : appliqué, sensible au jugement de ses camarades, réservé avec les inconnus, plus disert lorsqu’il parle de ses études. Apprécie les encouragements sincères ; se ferme face aux interrogatoires insistants ou aux humiliations. Ni naïveté ni loyauté automatique envers Lucius.",
           "as_of": "1983-10-04",
-          "source": "campaign/09_CHRONIQUE_MJ.md:1359"
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Personnalité (création MJ) : appliqué, sensible au jugement de ses camarades, réservé avec les inconnus, plus disert lorsqu’il parle de ses études. Apprécie les encouragements sincères ; se ferme face aux interrogatoires insistants ou aux humiliations. Ni naïveté ni loyauté automatique envers Lucius."
+          }
         },
         "objectives": {
           "value": "- Objectifs ordinaires : réussir sa première année, être reconnu pour ses efforts et trouver sa place parmi ses camarades. Les objectifs et comportements spécifiques du scénario restent prioritaires.",
           "as_of": "1983-10-04",
-          "source": "campaign/09_CHRONIQUE_MJ.md:1360"
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Objectifs ordinaires : réussir sa première année, être reconnu pour ses efforts et trouver sa place parmi ses camarades. Les objectifs et comportements spécifiques du scénario restent prioritaires."
+          }
         },
         "relations": {
           "value": "- Relations : fréquente naturellement les élèves de sa promotion à Poufsouffle ; aucun ami intime nommé ni lien privilégié avec Thomas Whitmore ou Lucius n’est établi. Thomas peut faciliter une présentation, sans présumer de son succès. Construire les relations en jeu selon les rencontres effectives.",
           "as_of": "1983-10-04",
-          "source": "campaign/09_CHRONIQUE_MJ.md:1361"
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Relations : fréquente naturellement les élèves de sa promotion à Poufsouffle ; aucun ami intime nommé ni lien privilégié avec Thomas Whitmore ou Lucius n’est établi. Thomas peut faciliter une présentation, sans présumer de son succès. Construire les relations en jeu selon les rencontres effectives."
+          }
         },
         "constraints": {
           "value": "- Ressources et limites : accès ordinaire d’un élève de première année aux cours et à la bibliothèque. Aucun don, sort, score, équipement exceptionnel ou connaissance supplémentaire attribué par cette maintenance. Pour toute résolution chiffrée, consulter la source officielle et le dossier 10 ; si une valeur manque, appliquer le protocole de création PNJ avant le jet, sans ajustement en fonction de Lucius.",
           "as_of": "1983-10-04",
-          "source": "campaign/09_CHRONIQUE_MJ.md:1362"
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Ressources et limites : accès ordinaire d’un élève de première année aux cours et à la bibliothèque. Aucun don, sort, score, équipement exceptionnel ou connaissance supplémentaire attribué par cette maintenance. Pour toute résolution chiffrée, consulter la source officielle et le dossier 10 ; si une valeur manque, appliquer le protocole de création PNJ avant le jet, sans ajustement en fonction de Lucius."
+          }
         },
         "knowledge_constraints": {
           "value": "- Savoir : distinguer strictement ses connaissances personnelles, les rumeurs publiques et les informations confidentielles du scénario. Ne pas transformer une rumeur en fait avéré. Réactions autonomes et proportionnées ; aucune rencontre ni issue imposée.",
           "as_of": "1983-10-04",
-          "source": "campaign/09_CHRONIQUE_MJ.md:1363"
+          "source": {
+            "path": "campaign/09_CHRONIQUE_MJ.md",
+            "quote": "- Savoir : distinguer strictement ses connaissances personnelles, les rumeurs publiques et les informations confidentielles du scénario. Ne pas transformer une rumeur en fait avéré. Réactions autonomes et proportionnées ; aucune rencontre ni issue imposée."
+          }
         }
       }
     },
