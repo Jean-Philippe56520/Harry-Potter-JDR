@@ -169,7 +169,8 @@ class TransitionTests(unittest.TestCase):
         from unittest.mock import patch
         from engine.ledger import Ledger
         prodigies = dict(present=dict.fromkeys(HOUSES,0),
-                        eligible={h:{1:[],7:[]} for h in HOUSES})
+                        eligible={h:{1:[],7:[]} for h in HOUSES},
+                        continuing={h:[] for h in HOUSES}, source=ref2)
         from engine.npc_registry import NPCRegistry, load_active_registry
         registry = load_active_registry(args['expected_head'], lambda path, sha: self.fail('Unexpected read'), [])
         with patch('engine.ledger.roll') as roll:
@@ -189,3 +190,21 @@ class TransitionTests(unittest.TestCase):
         self.assertEqual(final["annual-transition-1983"],ops["annual-transition-1983"])
         with self.assertRaises(ValueError):
             prepare_new_year(**{**args,"old_operations":final},prodigies=prodigies)
+
+
+    def test_continuing_prodigies(self):
+        from engine.prodigies import validate_present
+        path = "campaign/09_CHRONIQUE_MJ.md"
+        source = {"path":path,"quote":"Synthetic roster"}
+        docs = {path:source["quote"]}
+        records = {"pj":{"name":"Fixture PJ","house":"Serpentard","school_year":3,"prodigy":True},
+                   "old":{"name":"Graduate","house":"Serpentard","school_year":None,"prodigy":True}}
+        present = {"Serpentard":1}
+        continuing = {"Serpentard":["Fixture PJ"]}
+        eligible = {"Serpentard":{1:[],7:[]}}
+        self.assertTrue(validate_present(present,continuing,eligible,records,source=source,documents=docs))
+        for counts, names, candidates in (({"Serpentard":0},{"Serpentard":[]},eligible),
+            (present,continuing,{"Serpentard":{1:["Fixture PJ"],7:[]}}),
+            (present,{"Serpentard":["Graduate"]},eligible)):
+            with self.assertRaises(ValueError):
+                validate_present(counts,names,candidates,records,source=source,documents=docs)

@@ -77,3 +77,37 @@ def validate_eligible_registry(eligible, registry):
                 if actual_house != house or type(actual_year) is not int or actual_year != year:
                     raise ValueError("Candidate cohort mismatch")
     return True
+
+
+def validate_present(present, continuing, eligible, annual_records, *, source, documents):
+    """Count explicitly attested continuing prodigies, including the PJ."""
+    from .periods import verify_documentary_sources
+    verify_documentary_sources([{"source": source, "closure_source": source}], documents)
+    if set(continuing) != set(present):
+        raise ValueError("Complete continuing house lists required")
+    records = {}
+    for record in annual_records.values():
+        name = record["name"].casefold()
+        if name in records:
+            raise ValueError("Duplicate annual identity")
+        records[name] = record
+    seen = set()
+    candidates = {name.casefold() for cohorts in eligible.values()
+                  for names in cohorts.values() for name in names}
+    for house, names in continuing.items():
+        if not isinstance(names, (list, tuple)) or len(names) != present[house]:
+            raise ValueError("Continuing count mismatch")
+        for name in names:
+            key = name.casefold()
+            record = records.get(key, {})
+            if (key in seen or key in candidates or record.get("house") != house
+                    or type(record.get("school_year")) is not int
+                    or not 1 <= record["school_year"] <= 7
+                    or record.get("prodigy") is not True):
+                raise ValueError("Unconfirmed continuing prodigy")
+            seen.add(key)
+    expected = {key for key, record in records.items()
+                if record.get("prodigy") is True and record.get("school_year") is not None}
+    if seen != expected:
+        raise ValueError("Continuing prodigy omitted")
+    return True
