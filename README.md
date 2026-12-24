@@ -501,3 +501,6 @@ Adaptateur transactionnel MJ, visibilité explicite, projection joueur séparée
 
 ## Lot 4D — transport Git réel
 CI 4C réussie. Adaptateur REST et tests ajoutés. Essai réel des primitives Git sur branche isolée : cinq fichiers vérifiés, arbre inchangé. Voir [rapport](LOT_4D.md). CI du nouveau code et recette intégrale restent à vérifier. Rev40 intacte.
+
+## Lot 4E — recette intégrée
+CI 4D réussie. Tests transverses ajoutés dans `tests/test_lot4e_integration.py`. Voir [rapport](LOT_4E.md). CI 4E à vérifier ; recette sur données réelles et réseau Python restent ouvertes. Rev40 inchangée.
