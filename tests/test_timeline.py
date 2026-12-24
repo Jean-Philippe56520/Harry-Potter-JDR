@@ -58,3 +58,21 @@ class TimelineTests(unittest.TestCase):
         self.assertNotIn("xp-31",refs)
         self.assertTrue(all(event.kind not in ("quidditch","experience","holiday") for event in result["planned"]))
         self.assertEqual((state,calendar),before)
+
+
+    def test_school_participation(self):
+        import json
+        from pathlib import Path
+        from copy import deepcopy
+        from engine.timeline import campaign_window
+        state = json.loads((Path(__file__).resolve().parents[1] / "campaign/state_candidate.json").read_text(encoding="utf-8"))
+        before = deepcopy(state)
+        result = campaign_window(state, "1983-10-08T13:00", "1983-10-08T16:00")
+        pending = {item["id"]: item for item in result["pending"] if "id" in item}
+        self.assertEqual(pending["ordinary-classes"]["status"], "timetable_unattested")
+        self.assertEqual(pending["mmm-membership"]["status"], "member_session_reconfirm")
+        self.assertEqual(pending["duel-membership"]["status"], "not_admitted")
+        self.assertTrue(any(item.get("activity") == "MMM" and item["status"] == "reconfirm" for item in result["pending"]))
+        self.assertIsNone(result["stop"])
+        self.assertEqual(result["planned"], [])
+        self.assertEqual(state, before)
