@@ -1,4 +1,6 @@
 import unittest
+import json
+import hashlib
 from engine.mj_context import load_mj_context, player_checkpoint, CONTEXT_PATHS, SCENARIOS
 from engine.persistence import PATHS
 from engine.save import LEDGER_PATH
@@ -12,6 +14,10 @@ class MJContextTests(unittest.TestCase):
         self.files[PATHS[2]] = "secret fixture"
         self.files[LEDGER_PATH] = "[]"
         self.files[OPERATIONS_PATH] = "{}"
+        raw = self.files[PATHS[0]].encode("utf-8")
+        blob = hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\x00" + raw).hexdigest()
+        self.files["campaign/private/npc_registry_manifest.json"] = json.dumps({"revision": 40, "ids": ["test_npc"], "source_blobs": {PATHS[0]: blob}})
+        self.files["campaign/private/npc_records/test_npc.json"] = json.dumps({"id": "test_npc", "name": "Test", "depth": "C", "active": {"fact": {"value": 1, "as_of": "1983-10-04", "source": {"path": PATHS[0], "quote": "# Etat"}}}})
 
     def read(self, path, sha):
         self.assertEqual(sha, self.sha)
@@ -21,6 +27,7 @@ class MJContextTests(unittest.TestCase):
     def test_pinned_context_and_public_allowlist(self):
         ctx = load_mj_context(self.sha, self.read)
         self.assertEqual(ctx["revision"], 40)
+        self.assertEqual(ctx["npc_registry"].get("test_npc").current("fact"), 1)
         self.assertEqual(ctx["scenario"], SCENARIOS[2])
         self.assertEqual(ctx["documents"][PATHS[2]], "secret fixture")
         self.assertEqual(player_checkpoint(ctx), {"revision": 40, "sha": self.sha})
@@ -37,5 +44,10 @@ class MJContextTests(unittest.TestCase):
 
     def test_missing_scenario(self):
         self.files[SCENARIOS[2]] = ""
+        with self.assertRaises(ValueError):
+            load_mj_context(self.sha, self.read)
+
+    def test_registry_source_mismatch(self):
+        self.files[PATHS[0]] += "\nchanged"
         with self.assertRaises(ValueError):
             load_mj_context(self.sha, self.read)

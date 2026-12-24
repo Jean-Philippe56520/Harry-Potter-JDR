@@ -79,9 +79,33 @@ def load_active_registry(sha, read, npc_ids):
 
 
 def load_campaign_registry(sha, read, *, revision):
-    """Load the entire explicitly qualified private registry."""
+    """Load the entire private registry and verify its documentary provenance."""
     import json
+    import hashlib
+    import re
+    if not isinstance(sha, str) or not re.fullmatch(r"[0-9a-f]{40}", sha):
+        raise ValueError("Immutable Git SHA required")
     manifest = json.loads(read("campaign/private/npc_registry_manifest.json", sha))
     if manifest["revision"] != revision:
         raise ValueError("NPC registry revision mismatch")
-    return load_active_registry(sha, read, manifest["ids"])
+    ids = manifest["ids"]
+    if not ids or len(ids) != len(set(ids)):
+        raise ValueError("Invalid registry manifest")
+    sources = {}
+    for path, expected in manifest["source_blobs"].items():
+        raw = read(path, sha)
+        data = raw.encode("utf-8")
+        actual = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\x00" + data).hexdigest()
+        if actual != expected:
+            raise ValueError("NPC documentary source mismatch")
+        sources[path] = raw
+    registry = load_active_registry(sha, read, ids)
+    for npc in registry._records.values():
+        for fact in npc.active.values():
+            source = fact["source"]
+            if not isinstance(source, dict) or source.get("path") not in sources:
+                raise ValueError("Unknown NPC documentary source")
+            quote = source.get("quote")
+            if not quote or quote not in sources[source["path"]]:
+                raise ValueError("NPC documentary quote mismatch")
+    return registry

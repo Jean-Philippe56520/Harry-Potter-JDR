@@ -2,6 +2,7 @@
 import re
 from .campaign_snapshot import load_snapshot
 from .persistence import PATHS
+from .npc_registry import load_campaign_registry
 
 SCENARIOS = {2: "campaign/10_SCENARIO_AMULETTE.md", 3: "campaign/11_SCENARIO_CALICE.md", 4: "campaign/12_SCENARIO_SPECTRES.md"}
 
@@ -29,7 +30,8 @@ def load_mj_context(sha, read):
     context = {path: read(path, sha) for path in (*CONTEXT_PATHS, scenario)}
     if any(not isinstance(v, str) or not v.strip() for v in context.values()):
         raise ValueError("Incomplete MJ context")
-    return {"sha": sha, "revision": int(revisions[0]), "sources": context, "scenario": scenario,
+    registry = load_campaign_registry(sha, read, revision=int(revisions[0]))
+    return {"npc_registry": registry, "sha": sha, "revision": int(revisions[0]), "sources": context, "scenario": scenario,
             "documents": documents, "ledger": ledger, "operations": operations}
 
 def player_checkpoint(context):

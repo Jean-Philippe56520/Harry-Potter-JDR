@@ -489,3 +489,6 @@ Ajout de engine/mj_context.py et tests/test_mj_context.py : lecture des document
 
 ## Lot 4B — qualification et registre (24/12/2026)
 57 fiches privées créées à partir de l'index documentaire rev40 : 5 A, 19 B, 33 C. Profondeurs éditoriales évolutives, aucune statistique inventée. Chargeur exhaustif load_campaign_registry ajouté ; raccord bootstrap MJ, validation de provenance à l'exécution et CI restent à vérifier. Les fiches A ne sont pas encore mécaniquement complètes. Rev40 inchangée.
+
+## Lot 4B — raccord bootstrap MJ
+Le contexte MJ charge le registre privé au même SHA, contrôle la révision, les blobs documentaires et les citations. Le checkpoint joueur reste limité à la révision et au SHA. Tests ajoutés ; CI et recette sur les 57 fiches réelles à confirmer. Le manifeste rev40 devra être actualisé lors des futures sauvegardes modifiant ses sources. Aucune activation ni modification de fiction.
