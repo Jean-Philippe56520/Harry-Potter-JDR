@@ -22,15 +22,15 @@
       ]
     }
   },
-  "start": "1983-10-05T17:00",
-  "end": "1983-10-05T18:00",
+  "start": "1983-10-12T17:00",
+  "end": "1983-10-12T18:00",
   "options": {
-    "slot_id": "routine-1983-10-05-0",
+    "slot_id": "routine-1983-10-12-0",
     "track": "study",
     "minutes": 60,
     "attendance_confirmed": true,
-    "state_before": "RECETTE FICTIVE - ETUDE APPLIQUEE",
-    "state_after": "RECETTE FICTIVE - ETUDE APPLIQUEE - 60 MIN SANS JET",
+    "state_before": "RECETTE FICTIVE - ETUDE APPLIQUEE - 60 MIN SANS JET",
+    "state_after": "RECETTE FICTIVE - ETUDE APPLIQUEE - 60 MIN SANS JET - RECETTE IDENTIFIANT",
     "consequences": "Recette fictive uniquement : 60 minutes sans jet",
     "private_consequences": "MARQUEUR PRIVE HEURES RECETTE"
   }
