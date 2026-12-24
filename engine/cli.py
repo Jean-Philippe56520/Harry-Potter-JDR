@@ -8,6 +8,11 @@ from .magic import threshold
 
 def execute(request, ledger):
     action=request["action"]
+    if action=="potion_check":
+        from .potions import potion_threshold
+        target = potion_threshold(request["skill"], request["malus"], request.get("modifier", 0))
+        entry = ledger.resolve(request["id"], 100, secret=request.get("secret", False))
+        return asdict(resolve(target, entry.result))
     if action=="purchase_quote":
         from .economy import to_noises, from_noises, purchase_balance
         wallet = request["wallet"]
