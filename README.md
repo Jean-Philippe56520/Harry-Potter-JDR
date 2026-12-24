@@ -112,3 +112,5 @@ Application générale publique : raccord prepare_application sur branche isolé
 Recette general_apply : CI 51485656276 réussie sur 027035b, sauvegarde c7466ed, identifiant correct, sortie publique null, 1,61 s. Diff contrôlé : 05/06/09 et registre des opérations uniquement, aucun nouveau jet, marqueur privé exclusivement en 09. Restent rejet du double apply en recette distante, opérations confidentielles, fougue, audit et validation finale. Aucune bascule.
 
 Recette double general_apply : CI 51485897023 sur 1357b82 en échec attendu (Operation deja appliquee). Comparaison GitHub identique, aucun commit de sauvegarde ni modification des registres. Prochaine étape : opérations confidentielles et fougue, puis audit final. Aucune bascule.
+
+Recette confidentielle : CI 51486072993 réussie (bd2132c, résolution, 1,93 s), puis CI 51486166023 réussie (266dfb5, application, 2,04 s). Sauvegarde 2600033, sortie publique null, diff limité à 09 et au registre des opérations, aucun nouveau jet. Prochaine étape : fougue, audit et validation finale. Aucune bascule.
