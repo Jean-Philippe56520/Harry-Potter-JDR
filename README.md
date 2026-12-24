@@ -150,3 +150,5 @@ Recette distante fougue consolidée : réserve fictive préparée 66ec592, réso
 Recette consolidée : CI 51490561989 réussie, sauvegarde 446371a vérifiée, jet fictif 10/inversé 01, 1,65 s. Application avec inversion déclenchée 1b0d22bb6adb3c17c856aed21e02da112788f88f, requête relue conforme. Vérifier CI, réserve, registre inchangé et rejet du double apply avant audit final. Aucune bascule.
 
 Application consolidée : CI 51490825545 réussie, sauvegarde 2e10847 vérifiée, réussite critique fictive 01/50, réserve 0/5, registre des jets inchangé (diff limité à 05/06/09 et operations.json), 2,18 s. Double application déclenchée f1d4bb29ae2f510ac7e274b3407cfb790ffc2387, écriture vérifiée. Contrôler rejet avant audit des gardes et référentiels. Aucune bascule.
+
+Double application consolidée : CI 51490962235 en échec attendu (Invalid pending public fougue operation), branche identique à f1d4bb2, zéro fichier modifié, aucune sauvegarde supplémentaire. Recette distante fougue consolidée validée. Prochaine étape : audit des gardes et référentiels officiels, comparaison sémantique rev40, validation finale. Aucune bascule.
