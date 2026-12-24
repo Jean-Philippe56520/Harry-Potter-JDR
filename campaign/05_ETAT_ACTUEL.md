@@ -31,7 +31,7 @@ Périmètre : liste attestée des préfets, du Primus, des Émérites et groupe 
 - Incident du 3 octobre : Flint a ignoré la provocation de Bevis Trask sur signe de Lucius, sans perte de points. Plus tard Lucius a employé Digitus Wibbly puis Mobilicorpus sur Bevis en salle commune, menace verbale, relâché sans blessure constatée ; Bevis a accepté de laisser Flint tranquille. Davenant prévenu auparavant ; aucune sanction ni réaction de Calista établie. Effets temporaires expirés.
 
 ## LUCIUS — valeurs courantes et progression
-- Année2 commencée jeudi 1er septembre 1983 ; scénario2 actif, fougue0/5
+- Année2 commencée jeudi 1er septembre 1983 ; scénario2 actif, fougue1/5
 
 Recette fictive : opposition terminee, second gagnant. (1 point initial dépensé à l’oral Wycliffe du 17 septembre). PV9/9. Aucun dégât de Lucius lors des entraînements ni du duel du 23 septembre. FOR8 CON11 TAI7, INT16 POU16 PER13 APP15 DEX12 ; Chance80 Idée80, dommage nu 1d3+0. 03 demeure le socle des dons, handicaps et axiomes non modifiés. Humain ; Animagus corbeau non déclaré.
 - Compétences scolaires : Astronomie28, Botanique23, DCFM21, Histoire23, Métamorphose27, Potions30, Mauvais sorts19, Vol26 (−10 effectif et gains réduits d'un tiers), Enchantements32. Plafond année2 45 pour matières suivies, aucun gain gratuit ; choix de deux options en deuxième période, non fait. Protego N4 S FC40 (manuel v1.12 p.134), catégorie S confirmée ; anciens jets corrigés non rejoués.
