@@ -1,0 +1,86 @@
+{
+  "source": "Geek-It v1.12",
+  "pages": [
+    150,
+    154
+  ],
+  "potions": [
+    {
+      "name": "Duplication",
+      "level": 3,
+      "rarity": "rares",
+      "target": "A/O/V/X",
+      "penalty": 30
+    },
+    {
+      "name": "Vérification",
+      "level": 3,
+      "rarity": "communs",
+      "target": "X",
+      "penalty": 30
+    },
+    {
+      "name": "Énergie magique",
+      "level": 4,
+      "rarity": "communs",
+      "target": "O",
+      "penalty": 40
+    },
+    {
+      "name": "Transfert",
+      "level": 4,
+      "rarity": "rares",
+      "target": "A/O/V",
+      "penalty": 40
+    },
+    {
+      "name": "Combinaison",
+      "level": 5,
+      "rarity": "communs",
+      "target": "O",
+      "penalty": 60
+    },
+    {
+      "name": "Conscience",
+      "level": 5,
+      "rarity": "rares",
+      "target": "O",
+      "penalty": 50
+    }
+  ],
+  "combination_max": 5,
+  "verification_optional": true,
+  "verification_alternative": "Révélasort de Scarpin",
+  "temporary_consumable_energy_required": false,
+  "intelligence_methods": [
+    {
+      "name": "Pacte",
+      "initiative": false
+    },
+    {
+      "name": "Extrait de pensine",
+      "scope": "domaines prévus"
+    },
+    {
+      "name": "Transfert de conscience",
+      "learning": true
+    }
+  ],
+  "pending": [
+    {
+      "page": 151,
+      "issue": "Conscience : INT 1d6 dans tableau, 1d4+1 à 1d6+1 dans étape 7",
+      "decision": null
+    },
+    {
+      "page": 152,
+      "issue": "Exemple coffret : parchemin mentionné au transfert",
+      "decision": null
+    },
+    {
+      "page": 151,
+      "issue": "Permanence : combinaison citée dans tableau transfert mais transfert individuel décrit sans combinaison",
+      "decision": null
+    }
+  ]
+}
