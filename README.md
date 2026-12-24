@@ -82,3 +82,5 @@ A7 : CI 51481865315 réussie. Préparation sportive ajoutée dans school_transit
 A7 : CI 51482054262 réussie. Transaction de rentrée ajoutée : promotion annuelle préalablement enregistrée, allocation validée, archive sportive dans le registre d'opérations, remise à zéro de fougue attestée, marqueurs uniques. Test transversal fictif et refus de rejeu. CI à confirmer. Le MJ reste responsable du report exact des allocations et résultats sportifs dans les documents actifs. Prochaine priorité après CI : interface MJ unifiée et recette globale.
 
 A7 : CI 51482461438 réussie sur 47da398. Recette transactionnelle transversale validée sur données fictives. Priorité suivante : interface MJ unifiée, puis recette isolée globale. Le report documentaire sémantique reste sous responsabilité MJ. Aucune bascule autorisée.
+
+Interface MJ : raccord run_transaction dans session.py (910d3b5), test de chargement, publication, reprise, double application et conflit (56e2c3b). CI 51482903880 réussie. Prochaine priorité : recette réelle isolée et contrôle de confidentialité, puis validation finale. Aucun changement de campagne.
