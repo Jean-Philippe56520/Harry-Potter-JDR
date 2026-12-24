@@ -475,3 +475,7 @@ Lot 1 : raccord prodiges validé par CI 51582188069 ; exhaustivité du chargemen
 ## Point de reprise prioritaire — clôture documentaire lot 2
 
 Lots 2A–2D réalisés dans leur périmètre ciblé. [File préparatoire](campaign/arbitration_queue.json) : 31 cas bestiaire et 59 entrées hors bestiaire, non exécutables, doublons liés à rapprocher au lot 6. [Bilan](LOT_2_CLOSURE.md). 2E : CI finale à confirmer avant clôture technique. Prochain Go : vérifier CI puis lot 3 (comparaison sémantique rev40/candidats). Aucun changement de fiction ni activation. Lots 4–7 inchangés.
+
+## Point de reprise prioritaire — lot 3E (24/12/2026)
+
+Consolidation documentaire du lot 3 : [LOT_3_CLOSURE.md](LOT_3_CLOSURE.md). Réserves PNJ conservées sans invention ; rapprochement des deux noms complets via 08. CI de consolidation à vérifier avant clôture technique. Prochain Go : vérifier CI, puis lot 4 (interface MJ, chargement actif exhaustif et sauvegarde réelle). Rev40 inchangée, candidats non autoritatifs, aucun jeu avant validation explicite.
