@@ -438,3 +438,5 @@ Lot 1 : CI 51580786042 réussie. Séparation du résultat général de rentrée 
 Lot 1 : provenance SHA du registre actif contrôlée à la rentrée, rejet des registres non chargés ou issus d'un autre HEAD avant tirage. Tests synthétiques ajoutés ; CI à confirmer. La complétude du registre et la justification des effectifs restent à traiter. Rev40 inchangée.
 
 Lot 1 : éligibilité explicite des candidats exigée via le fait actif prodigy_eligible=true, avec test de rejet si absent. Commit f7e955b relu exactement. CI [[51581657420,"queued",null]]. Reste justification des effectifs incluant PJ, complétude du registre et recette runtime. Rev40 inchangée.
+
+Lot 1 : CI 51581657420 réussie. Contrôle des effectifs continuants contre résultat annuel appliqué, PJ inclus si fait prodigy=true établi, exclusion des sortants et doublons, source documentaire obligatoire. Commit 0ee49b7, trois fichiers relus exactement. CI [[51581866932,"queued",null]]. Reste vérifier complétude effective des données annuelles et du registre (une citation ne suffit pas à prouver exhaustivité), puis recette. Rev40 inchangée.
