@@ -1,0 +1,45 @@
+{
+  "source": "Geek-It v1.12",
+  "pages": [
+    200,
+    201,
+    202
+  ],
+  "status": "partial",
+  "team": {
+    "pursuers": 3,
+    "beaters": 2,
+    "keeper": 1,
+    "seeker": 1
+  },
+  "points": {
+    "goal": 10,
+    "snitch": 150
+  },
+  "end": [
+    "capture du vif d'or",
+    "accord mutuel des capitaines"
+  ],
+  "field": {
+    "feet": [
+      500,
+      180
+    ],
+    "hoops_per_side": 3
+  },
+  "rules": {
+    "out_of_bounds": "souafle à adversaire",
+    "altitude_limit": null,
+    "timeout_after_hours": 12,
+    "timeout_max_hours": 2,
+    "replacements_on_injury": false,
+    "wand_use_against_participants_or_equipment": false,
+    "goal_zone": "seul poursuiveur porteur du souafle",
+    "penalty": "poursuiveur contre gardien",
+    "grab_opponent": false
+  },
+  "fouls": [
+    "Boutenchoc",
+    "Coudoyage"
+  ]
+}
