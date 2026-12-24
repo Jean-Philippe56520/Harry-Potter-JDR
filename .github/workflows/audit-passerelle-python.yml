@@ -1,0 +1,20 @@
+name: Audit passerelle Python
+on:
+  push:
+    branches: [audit-passerelle-python]
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python -m compileall -q engine
+          git archive --format=zip --output=engine.zip HEAD engine
+          sha256sum engine.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: engine-portable
+          path: engine.zip
+          retention-days: 1
