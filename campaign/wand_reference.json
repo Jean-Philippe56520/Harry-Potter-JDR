@@ -1,0 +1,531 @@
+{
+  "source": "Geek-It v1.12",
+  "pdf_pages": [
+    56,
+    57,
+    58,
+    59,
+    60
+  ],
+  "status": "reference_not_runtime",
+  "woods": [
+    {
+      "name": "Acacia",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "Acajou",
+      "min": 3,
+      "max": 4
+    },
+    {
+      "name": "Amourette",
+      "min": 5,
+      "max": 6
+    },
+    {
+      "name": "Aubépine",
+      "min": 7,
+      "max": 8
+    },
+    {
+      "name": "Aubépine des marais",
+      "min": 9,
+      "max": 10
+    },
+    {
+      "name": "Aulne",
+      "min": 11,
+      "max": 12
+    },
+    {
+      "name": "Bouleau",
+      "min": 13,
+      "max": 14
+    },
+    {
+      "name": "Cèdre",
+      "min": 15,
+      "max": 16
+    },
+    {
+      "name": "Cerisier",
+      "min": 17,
+      "max": 18
+    },
+    {
+      "name": "Charme",
+      "min": 19,
+      "max": 20
+    },
+    {
+      "name": "Châtaignier",
+      "min": 21,
+      "max": 22
+    },
+    {
+      "name": "Chêne blanc",
+      "min": 23,
+      "max": 24
+    },
+    {
+      "name": "Chêne rouge",
+      "min": 25,
+      "max": 26
+    },
+    {
+      "name": "Cornouiller",
+      "min": 27,
+      "max": 28
+    },
+    {
+      "name": "Cyprès",
+      "min": 29,
+      "max": 30
+    },
+    {
+      "name": "Ébène",
+      "min": 31,
+      "max": 32
+    },
+    {
+      "name": "Épicéa",
+      "min": 33,
+      "max": 34
+    },
+    {
+      "name": "Érable",
+      "min": 35,
+      "max": 36
+    },
+    {
+      "name": "Érable à sucre",
+      "min": 37,
+      "max": 38
+    },
+    {
+      "name": "Eucalyptus",
+      "min": 39,
+      "max": 40
+    },
+    {
+      "name": "Frêne",
+      "min": 41,
+      "max": 42
+    },
+    {
+      "name": "Frêne épineux",
+      "min": 43,
+      "max": 44
+    },
+    {
+      "name": "Hêtre",
+      "min": 45,
+      "max": 46
+    },
+    {
+      "name": "Houx",
+      "min": 47,
+      "max": 48
+    },
+    {
+      "name": "If",
+      "min": 49,
+      "max": 50
+    },
+    {
+      "name": "Laurier",
+      "min": 51,
+      "max": 52
+    },
+    {
+      "name": "Lierre",
+      "min": 53,
+      "max": 54
+    },
+    {
+      "name": "Mélèze",
+      "min": 55,
+      "max": 56
+    },
+    {
+      "name": "Mélèze laricin",
+      "min": 57,
+      "max": 58
+    },
+    {
+      "name": "Merisier",
+      "min": 59,
+      "max": 60
+    },
+    {
+      "name": "Noisetier",
+      "min": 61,
+      "max": 62
+    },
+    {
+      "name": "Noyer",
+      "min": 63,
+      "max": 64
+    },
+    {
+      "name": "Noyer noir",
+      "min": 65,
+      "max": 66
+    },
+    {
+      "name": "Orme",
+      "min": 67,
+      "max": 68
+    },
+    {
+      "name": "Peuplier",
+      "min": 69,
+      "max": 70
+    },
+    {
+      "name": "Pin",
+      "min": 71,
+      "max": 72
+    },
+    {
+      "name": "Poirier",
+      "min": 73,
+      "max": 74
+    },
+    {
+      "name": "Pommier",
+      "min": 75,
+      "max": 76
+    },
+    {
+      "name": "Prunellier",
+      "min": 77,
+      "max": 78
+    },
+    {
+      "name": "Rose",
+      "min": 79,
+      "max": 80
+    },
+    {
+      "name": "Roseau",
+      "min": 81,
+      "max": 82
+    },
+    {
+      "name": "Sapin",
+      "min": 83,
+      "max": 84
+    },
+    {
+      "name": "Saule",
+      "min": 85,
+      "max": 86
+    },
+    {
+      "name": "Séquoia",
+      "min": 87,
+      "max": 88
+    },
+    {
+      "name": "Sorbier",
+      "min": 89,
+      "max": 90
+    },
+    {
+      "name": "Sureau",
+      "min": 91,
+      "max": 92
+    },
+    {
+      "name": "Sycomore",
+      "min": 93,
+      "max": 94
+    },
+    {
+      "name": "Tilleul argenté",
+      "min": 95,
+      "max": 96
+    },
+    {
+      "name": "Tremble",
+      "min": 97,
+      "max": 98
+    },
+    {
+      "name": "Vigne",
+      "min": 99,
+      "max": 100
+    }
+  ],
+  "cores": [
+    {
+      "rarity": "Commune",
+      "min": 1,
+      "max": 75,
+      "entries": [
+        {
+          "name": "Crin de licorne",
+          "min": 1,
+          "max": 33
+        },
+        {
+          "name": "Plume de phénix",
+          "min": 34,
+          "max": 66
+        },
+        {
+          "name": "Ventricule de dragon",
+          "min": 67,
+          "max": 100
+        }
+      ]
+    },
+    {
+      "rarity": "Peu commune",
+      "min": 76,
+      "max": 85,
+      "entries": [
+        {
+          "name": "Minéral",
+          "min": 1,
+          "max": 25
+        },
+        {
+          "name": "Crin ou poil de créature fantastique",
+          "min": 26,
+          "max": 50
+        },
+        {
+          "name": "Plante",
+          "min": 51,
+          "max": 75
+        },
+        {
+          "name": "Autre",
+          "min": 76,
+          "max": 100
+        }
+      ]
+    },
+    {
+      "rarity": "Rare",
+      "min": 86,
+      "max": 95,
+      "entries": [
+        {
+          "name": "Croc de Basilic",
+          "min": 1,
+          "max": 20
+        },
+        {
+          "name": "Corne de Jackalope",
+          "min": 21,
+          "max": 40
+        },
+        {
+          "name": "Corne de Serpent cornu",
+          "min": 41,
+          "max": 60
+        },
+        {
+          "name": "Ventricule de Snallygaster",
+          "min": 61,
+          "max": 80
+        },
+        {
+          "name": "Autre",
+          "min": 81,
+          "max": 100
+        }
+      ]
+    },
+    {
+      "rarity": "Rarissime",
+      "min": 96,
+      "max": 100,
+      "entries": [
+        {
+          "name": "Épine de monstre du Fleuve Blanc",
+          "min": 1,
+          "max": 25
+        },
+        {
+          "name": "Plume d'oiseau-tonnerre",
+          "min": 26,
+          "max": 50
+        },
+        {
+          "name": "Poil de womatou",
+          "min": 51,
+          "max": 75
+        },
+        {
+          "name": "Autre",
+          "min": 76,
+          "max": 100
+        }
+      ]
+    }
+  ],
+  "lengths": [
+    [
+      1,
+      5,
+      "14-2d10/10",
+      12.9
+    ],
+    [
+      6,
+      15,
+      "15.99+1d100/100",
+      16.5
+    ],
+    [
+      16,
+      30,
+      "17.97+4d100/100",
+      19.5
+    ],
+    [
+      31,
+      70,
+      "21.91+8d100/100",
+      26
+    ],
+    [
+      71,
+      85,
+      "31.97+3d100/100",
+      32.5
+    ],
+    [
+      86,
+      95,
+      "34.99+1d100/100",
+      35.5
+    ],
+    [
+      96,
+      100,
+      "36+1d100/10+1d100/100",
+      41.56
+    ]
+  ],
+  "thickness": [
+    "Très fine",
+    "Moyennement fine",
+    "Fine",
+    "Moyenne",
+    "Légèrement épaisse",
+    "Moyennement épaisse",
+    "Épaisse",
+    "Très épaisse"
+  ],
+  "flexibility": [
+    "Élastique",
+    "Très flexible",
+    "Flexible",
+    "Légèrement flexible",
+    "Assez rigide",
+    "Rigide",
+    "Très rigide",
+    "Inflexible"
+  ],
+  "affinities": [
+    {
+      "name": "Enchantements",
+      "min": 1,
+      "max": 20,
+      "bonus": 10
+    },
+    {
+      "name": "Mauvais Sorts",
+      "min": 21,
+      "max": 40,
+      "bonus": 10
+    },
+    {
+      "name": "Métamorphose",
+      "min": 41,
+      "max": 60,
+      "bonus": 10
+    },
+    {
+      "name": "Potions",
+      "min": 61,
+      "max": 80,
+      "bonus": 10
+    },
+    {
+      "name": "Air",
+      "min": 81,
+      "max": 82,
+      "bonus": 10
+    },
+    {
+      "name": "Animal",
+      "min": 83,
+      "max": 84,
+      "bonus": 10
+    },
+    {
+      "name": "Corps",
+      "min": 85,
+      "max": 86,
+      "bonus": 10
+    },
+    {
+      "name": "Eau",
+      "min": 87,
+      "max": 88,
+      "bonus": 10
+    },
+    {
+      "name": "Esprit",
+      "min": 89,
+      "max": 90,
+      "bonus": 10
+    },
+    {
+      "name": "Feu",
+      "min": 91,
+      "max": 92,
+      "bonus": 10
+    },
+    {
+      "name": "Manipulation",
+      "min": 93,
+      "max": 94,
+      "bonus": 10
+    },
+    {
+      "name": "Objet",
+      "min": 95,
+      "max": 96,
+      "bonus": 10
+    },
+    {
+      "name": "Terre",
+      "min": 97,
+      "max": 98,
+      "bonus": 10
+    },
+    {
+      "name": "Végétaux",
+      "min": 99,
+      "max": 100,
+      "bonus": 10
+    }
+  ],
+  "optional_upgrade": {
+    "cost": 0.5,
+    "increment": 5,
+    "max": 25
+  },
+  "notes": [
+    "Choix ou tirage; rareté adaptable au vendeur. Affinités et effets personnalisés facultatifs, validés par MJ. Réputations qualitatives et calendrier celtique à compléter. Pagination imprimée incohérente (53 puis 50–53); référence PDF utilisée. Moyenne imprimée 32.5 pour moyenne supérieure à vérifier; formule conservée. Aucun recalcul des baguettes existantes. Contrôle visuel restant."
+  ]
+}
