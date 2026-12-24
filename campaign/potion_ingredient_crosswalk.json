@@ -131,7 +131,11 @@
       "status": "unresolved",
       "ingredient": null,
       "review_category": "candidate_to_verify",
-      "review_candidate": "Oignon de Pungous"
+      "review_candidate": "Oignon de Pungous",
+      "recipe_index_checked": true,
+      "recipe_page": 83,
+      "candidate_catalogue_page": 109,
+      "review_evidence": "recipe_and_catalogue_text_index_only"
     },
     {
       "potion": "Anti-furoncle",
@@ -197,7 +201,12 @@
       "mention": "Sécrétions de Bandimon (très diluées)",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "preparation"
+      "review_category": "preparation",
+      "recipe_index_checked": true,
+      "recipe_page": 83,
+      "review_candidate": "Sécrétion de Bandimon",
+      "candidate_catalogue_page": 112,
+      "review_evidence": "recipe_and_catalogue_text_index_only"
     },
     {
       "potion": "Doxicide",
@@ -212,7 +221,10 @@
       "mention": "Essence de ciguë",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "preparation"
+      "review_category": "preparation",
+      "recipe_index_checked": true,
+      "recipe_page": 83,
+      "review_evidence": "no_unique_catalogue_candidate"
     },
     {
       "potion": "Doxicide",
@@ -220,7 +232,12 @@
       "mention": "Essence de ciguë aquatique",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "preparation"
+      "review_category": "preparation",
+      "recipe_index_checked": true,
+      "recipe_page": 83,
+      "review_candidate": "Ciguë aquatique",
+      "candidate_catalogue_page": 101,
+      "review_evidence": "recipe_and_catalogue_text_index_only"
     },
     {
       "potion": "Doxicide",
@@ -249,7 +266,12 @@
       "mention": "Algue sèche",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "preparation"
+      "review_category": "preparation",
+      "recipe_index_checked": true,
+      "recipe_page": 83,
+      "review_candidate": "Algue séchée",
+      "candidate_catalogue_page": 98,
+      "review_evidence": "recipe_and_catalogue_text_index_only"
     },
     {
       "potion": "Engrais magiques",
@@ -280,7 +302,12 @@
       "mention": "Mandragore cuite liquéfiée",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "preparation"
+      "review_category": "preparation",
+      "recipe_index_checked": true,
+      "recipe_page": 83,
+      "review_candidate": "Mandragore cuite",
+      "candidate_catalogue_page": 107,
+      "review_evidence": "recipe_and_catalogue_text_index_only"
     },
     {
       "potion": "Engrais magiques",
@@ -310,7 +337,12 @@
       "mention": "Thorax de libellule grillés en poudre",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "preparation"
+      "review_category": "preparation",
+      "recipe_index_checked": true,
+      "recipe_page": 83,
+      "review_candidate": "Thorax de libellule",
+      "candidate_catalogue_page": 113,
+      "review_evidence": "recipe_and_catalogue_text_index_only"
     },
     {
       "potion": "Fergus Fungal Budge",
@@ -413,7 +445,11 @@
       "status": "unresolved",
       "ingredient": null,
       "review_category": "candidate_to_verify",
-      "review_candidate": "Oignon de Pungous"
+      "review_candidate": "Oignon de Pungous",
+      "recipe_index_checked": true,
+      "recipe_page": 83,
+      "candidate_catalogue_page": 109,
+      "review_evidence": "recipe_and_catalogue_text_index_only"
     },
     {
       "potion": "Furoncle",
@@ -644,7 +680,12 @@
       "mention": "Sécrétions de Bandimon (très diluée)",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "preparation"
+      "review_category": "preparation",
+      "recipe_index_checked": true,
+      "recipe_page": 84,
+      "review_candidate": "Sécrétion de Bandimon",
+      "candidate_catalogue_page": 112,
+      "review_evidence": "recipe_and_catalogue_text_index_only"
     },
     {
       "potion": "Phéromones",
@@ -733,7 +774,11 @@
       "status": "unresolved",
       "ingredient": null,
       "review_category": "candidate_to_verify",
-      "review_candidate": "Venin de raie des rivière"
+      "review_candidate": "Venin de raie des rivière",
+      "recipe_index_checked": true,
+      "recipe_page": 84,
+      "candidate_catalogue_page": 114,
+      "review_evidence": "recipe_and_catalogue_text_index_only"
     },
     {
       "potion": "Rejutage",
@@ -1053,7 +1098,11 @@
       "status": "unresolved",
       "ingredient": null,
       "review_category": "candidate_to_verify",
-      "review_candidate": "Dard de Billywig"
+      "review_candidate": "Dard de Billywig",
+      "recipe_index_checked": true,
+      "recipe_page": 84,
+      "candidate_catalogue_page": 102,
+      "review_evidence": "recipe_and_catalogue_text_index_only"
     },
     {
       "potion": "Doigts agiles",
@@ -1795,7 +1844,11 @@
       "status": "unresolved",
       "ingredient": null,
       "review_category": "candidate_to_verify",
-      "review_candidate": "Fèves sopophoriques"
+      "review_candidate": "Fèves sopophoriques",
+      "recipe_index_checked": true,
+      "recipe_page": 86,
+      "candidate_catalogue_page": 104,
+      "review_evidence": "recipe_and_catalogue_text_index_only"
     },
     {
       "potion": "Brume de Pensine",
@@ -1909,7 +1962,11 @@
       "status": "unresolved",
       "ingredient": null,
       "review_category": "candidate_to_verify",
-      "review_candidate": "Galanthus Nivalis"
+      "review_candidate": "Galanthus Nivalis",
+      "recipe_index_checked": true,
+      "recipe_page": 87,
+      "candidate_catalogue_page": 105,
+      "review_evidence": "recipe_and_catalogue_text_index_only"
     },
     {
       "potion": "Mémoire",
@@ -2292,7 +2349,11 @@
       "status": "unresolved",
       "ingredient": null,
       "review_category": "candidate_to_verify",
-      "review_candidate": "Dard de Billywig"
+      "review_candidate": "Dard de Billywig",
+      "recipe_index_checked": true,
+      "recipe_page": 88,
+      "candidate_catalogue_page": 102,
+      "review_evidence": "recipe_and_catalogue_text_index_only"
     },
     {
       "potion": "Potion de l’œil-vif",
@@ -2563,7 +2624,11 @@
       "status": "unresolved",
       "ingredient": null,
       "review_category": "candidate_to_verify",
-      "review_candidate": "Mauve douce"
+      "review_candidate": "Mauve douce",
+      "recipe_index_checked": true,
+      "recipe_page": 88,
+      "candidate_catalogue_page": 107,
+      "review_evidence": "recipe_and_catalogue_text_index_only"
     },
     {
       "potion": "Vérification",
@@ -2666,7 +2731,11 @@
       "status": "unresolved",
       "ingredient": null,
       "review_category": "candidate_to_verify",
-      "review_candidate": "Carapace de Cisburine"
+      "review_candidate": "Carapace de Cisburine",
+      "recipe_index_checked": true,
+      "recipe_page": 89,
+      "candidate_catalogue_page": 100,
+      "review_evidence": "recipe_and_catalogue_text_index_only"
     },
     {
       "potion": "Antidote aux poisons rares",
@@ -2682,7 +2751,11 @@
       "status": "unresolved",
       "ingredient": null,
       "review_category": "candidate_to_verify",
-      "review_candidate": "Dard de Billywig"
+      "review_candidate": "Dard de Billywig",
+      "recipe_index_checked": true,
+      "recipe_page": 89,
+      "candidate_catalogue_page": 102,
+      "review_evidence": "recipe_and_catalogue_text_index_only"
     },
     {
       "potion": "Antidote aux poisons rares",
@@ -2926,7 +2999,12 @@
       "mention": "Infusion d'armoise",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "preparation"
+      "review_category": "preparation",
+      "recipe_index_checked": true,
+      "recipe_page": 89,
+      "review_candidate": "Armoise",
+      "candidate_catalogue_page": 98,
+      "review_evidence": "recipe_and_catalogue_text_index_only"
     },
     {
       "potion": "Occulus",
@@ -2941,7 +3019,12 @@
       "mention": "Mandragore cuite liquéfiée",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "preparation"
+      "review_category": "preparation",
+      "recipe_index_checked": true,
+      "recipe_page": 89,
+      "review_candidate": "Mandragore cuite",
+      "candidate_catalogue_page": 107,
+      "review_evidence": "recipe_and_catalogue_text_index_only"
     },
     {
       "potion": "Philtre d’amour avancé",
@@ -3257,7 +3340,11 @@
       "status": "unresolved",
       "ingredient": null,
       "review_category": "candidate_to_verify",
-      "review_candidate": "Galanthus Nivalis"
+      "review_candidate": "Galanthus Nivalis",
+      "recipe_index_checked": true,
+      "recipe_page": 90,
+      "candidate_catalogue_page": 105,
+      "review_evidence": "recipe_and_catalogue_text_index_only"
     },
     {
       "potion": "Potion Exstimulo",
@@ -3316,7 +3403,12 @@
       "mention": "Cristal de roche en poudre",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "preparation"
+      "review_category": "preparation",
+      "recipe_index_checked": true,
+      "recipe_page": 90,
+      "review_candidate": "Cristal de roche",
+      "candidate_catalogue_page": 102,
+      "review_evidence": "recipe_and_catalogue_text_index_only"
     },
     {
       "potion": "Remède à la Dragoncelle",
@@ -3692,7 +3784,11 @@
       "status": "unresolved",
       "ingredient": null,
       "review_category": "candidate_to_verify",
-      "review_candidate": "Eau du fleuve Lethé"
+      "review_candidate": "Eau du fleuve Lethé",
+      "recipe_index_checked": true,
+      "recipe_page": 91,
+      "candidate_catalogue_page": 103,
+      "review_evidence": "recipe_and_catalogue_text_index_only"
     },
     {
       "potion": "Conscience",
@@ -4037,7 +4133,12 @@
       "mention": "Infusion de vervaine",
       "status": "unresolved",
       "ingredient": null,
-      "review_category": "preparation"
+      "review_category": "preparation",
+      "recipe_index_checked": true,
+      "recipe_page": 92,
+      "review_candidate": "Verveine",
+      "candidate_catalogue_page": 114,
+      "review_evidence": "recipe_and_catalogue_text_index_only"
     },
     {
       "potion": "Philtre revigorant",
