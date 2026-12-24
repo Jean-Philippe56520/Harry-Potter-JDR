@@ -122,3 +122,5 @@ Double application fougue apprentissage : CI 51486802200 en échec attendu (Miss
 Passerelle fougue ordinaire publique : engine/campaign_fougue.py (a0931b8), CI générale 51487789291 réussie. Tests ciblés ajoutés (d8c2238), relecture vérifiée, CI ciblée à confirmer. Restent raccord runtime, initiative, recette distante et audit final. Aucune bascule.
 
 Tests fougue ordinaire d8c2238 : CI 51487880233 réussie. Passerelle copiée sur branche isolée d50b95d, runtime raccordé 1815d5a (fougue et fougue_apply), relectures conformes. Recette distante à déclencher avec réserve fictive suffisante, puis contrôle de rejeu, initiative et audit final. Aucune bascule.
+
+Recette fougue ordinaire : CI 51488130606 résolution réussie (1,68 s), CI 51488227863 application réussie (2,04 s), sauvegarde 3d208e0, réserve fictive 1/5 vers 0/5, jet inversé 06/50, registre des jets inchangé. Double application déclenchée 948d462f378f81d4835edd0c206333339bf72d65. Restent confirmation du rejet, initiative, audit final. Aucune bascule.
