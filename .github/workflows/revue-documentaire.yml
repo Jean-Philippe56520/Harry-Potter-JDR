@@ -1,0 +1,29 @@
+name: Revue documentaire lot 6
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/revue-documentaire.yml']
+permissions:
+  contents: read
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - name: Extract targeted evidence
+        run: |
+          python - <<'PY'
+          import pathlib, subprocess, re, unicodedata
+          terms = ['capilum','brouillard','cuisant','videntraille','explosion de caisse','ouvre-caisse','ebublio','répulsion','oscausi','bouche soudée','rocket','roquette','tireur de flèche','alarme','confusion','invocation au serpent','mimétisme','legilimens','salamandre géante','vivet doré','louveteau de loup-garou']
+          def norm(s):
+              return ''.join(c for c in unicodedata.normalize('NFD',s.lower()) if not unicodedata.combining(c))
+          for path in sorted(pathlib.Path('sources/manuels').glob('*.pdf')):
+              if not any(x in path.name for x in ('Bestiaire','Grimoire','v1.12')): continue
+              raw = subprocess.check_output(['pdftotext','-layout',str(path),'-'],text=True)
+              for i,page in enumerate(raw.split('\f'),1):
+                  hits=[t for t in terms if norm(t) in norm(page)]
+                  if hits or ('v1.12' in path.name and i in {69,70,186,187,188,196,197,211,212,213}):
+                      print(f'=== {path.name} PDF page {i}: {", ".join(hits)} ===')
+                      print(page)
+          PY
