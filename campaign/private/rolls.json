@@ -1,1 +1,122 @@
-[]
+[
+  {
+    "id": "1983-10-06-wren-perception",
+    "sides": 100,
+    "result": 41,
+    "secret": false
+  },
+  {
+    "id": "1983-10-06-phaedra-bagarre",
+    "sides": 100,
+    "result": 82,
+    "secret": false
+  },
+  {
+    "id": "1983-10-06-phaedra-esquive",
+    "sides": 100,
+    "result": 37,
+    "secret": false
+  },
+  {
+    "id": "1983-10-04-coupe-S",
+    "sides": 100,
+    "result": 56,
+    "secret": true
+  },
+  {
+    "id": "1983-10-04-coupe-G",
+    "sides": 100,
+    "result": 82,
+    "secret": true
+  },
+  {
+    "id": "1983-10-04-coupe-G-annee",
+    "sides": 7,
+    "result": 7,
+    "secret": true
+  },
+  {
+    "id": "1983-10-04-coupe-R",
+    "sides": 100,
+    "result": 43,
+    "secret": true
+  },
+  {
+    "id": "1983-10-04-coupe-P",
+    "sides": 100,
+    "result": 14,
+    "secret": true
+  },
+  {
+    "id": "1983-10-05-coupe-S",
+    "sides": 100,
+    "result": 41,
+    "secret": true
+  },
+  {
+    "id": "1983-10-05-coupe-G",
+    "sides": 100,
+    "result": 78,
+    "secret": true
+  },
+  {
+    "id": "1983-10-05-coupe-G-annee",
+    "sides": 7,
+    "result": 6,
+    "secret": true
+  },
+  {
+    "id": "1983-10-05-coupe-R",
+    "sides": 100,
+    "result": 66,
+    "secret": true
+  },
+  {
+    "id": "1983-10-05-coupe-R-annee",
+    "sides": 7,
+    "result": 5,
+    "secret": true
+  },
+  {
+    "id": "1983-10-05-coupe-P",
+    "sides": 100,
+    "result": 75,
+    "secret": true
+  },
+  {
+    "id": "1983-10-05-coupe-P-annee",
+    "sides": 7,
+    "result": 2,
+    "secret": true
+  },
+  {
+    "id": "1983-10-06-coupe-S",
+    "sides": 100,
+    "result": 14,
+    "secret": true
+  },
+  {
+    "id": "1983-10-06-coupe-G",
+    "sides": 100,
+    "result": 25,
+    "secret": true
+  },
+  {
+    "id": "1983-10-06-coupe-R",
+    "sides": 100,
+    "result": 52,
+    "secret": true
+  },
+  {
+    "id": "1983-10-06-coupe-P",
+    "sides": 100,
+    "result": 68,
+    "secret": true
+  },
+  {
+    "id": "1983-10-06-coupe-P-annee",
+    "sides": 7,
+    "result": 2,
+    "secret": true
+  }
+]
