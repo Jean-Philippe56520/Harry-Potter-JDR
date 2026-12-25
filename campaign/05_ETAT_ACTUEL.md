@@ -1,5 +1,5 @@
 # 05 — ÉTAT ACTIF UNIQUE | Lucius Ashcroft
-**STATUT : ACTIF — révision de continuité 40, consolidation du 23 décembre 2026.** Date en jeu : mardi 4 octobre 1983, pause déjeuner, Grande Salle. Année scolaire 1983–1984, scénario annuel 2 (orientation Geek-It : source année 1, L'Amulette du Savoir ; aucun événement de ce scénario présumé joué). Cette fiche remplace toute ancienne photographie de l’état. Le contenu de 06 est historique ; celui de 03/08 est une base de référence. Ne pas chercher une valeur actuelle dans les anciens registres. Les faits joués depuis cette fiche priment s’ils sont explicites et datés. Champs non établis = inconnus, jamais remplacés par des totaux anciens.
+**STATUT : ACTIF — révision de continuité 41, mise à jour ciblée du 25 décembre 2026.** Date en jeu : mardi 4 octobre 1983, pause déjeuner, Grande Salle. Année scolaire 1983–1984, scénario annuel 2 (orientation Geek-It : source année 1, L'Amulette du Savoir ; aucun événement de ce scénario présumé joué). Cette fiche remplace toute ancienne photographie de l’état. Le contenu de 06 est historique ; celui de 03/08 est une base de référence. Ne pas chercher une valeur actuelle dans les anciens registres. Les faits joués depuis cette fiche priment s’ils sont explicites et datés. Champs non établis = inconnus, jamais remplacés par des totaux anciens.
 
 ## REPRISE — dernière scène jouée
 Lucius termine sa discussion avec Edmund sur le tournoi des quatre reliques ; Edmund doit mettre le projet au propre et le présenter à Éléonore et aux préfets avant Flitwick. Thomas Whitmore doit parler à Neal Johnson, première année de Poufsouffle, au sujet du concours ; aucune rencontre directe avec Neal encore jouée. Reprise au déjeuner du mardi 4 octobre, sans avancer le temps. Entretien Taliesin tenu ; décision de promotion attendue, aucune nomination acquise.
@@ -111,6 +111,7 @@ Périmètre : liste attestée des préfets, du Primus, des Émérites et groupe 
 | Mardi et vendredi 21–22h | Nouveaux sorts (2h/semaine) |
 | Samedi 10–11h | Animagus discret (1h) |
 | Dimanche 10–10h30 | Fourchelangue discret |
+| Dimanche 15–16h | Bibliothèque : étude de Bullatusfors (1h/semaine, dès le 9 octobre 1983 ; sort non acquis) |
 | Samedi 12h30–12h45 | Coordination groupe |
 | Samedi 14–16h | MMM (à reconfirmer) |
 
