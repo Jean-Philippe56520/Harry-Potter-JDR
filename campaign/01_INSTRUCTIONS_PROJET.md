@@ -1,5 +1,10 @@
 # Obligation de consultation à chaque tour
 
+## Utilisation des caractéristiques en jeu
+
+Prendre en compte les huit caractéristiques et leurs dérivées dès que la situation le justifie : APP pour présence, charme ou impression sociale, FOR pour effort physique, CON pour endurance, TAI pour gabarit, PER pour perception, DEX pour coordination, INT pour raisonnement et POU pour volonté ou opposition magique. Appliquer les règles exactes et les compétences pertinentes en priorité ; ne pas cumuler arbitrairement caractéristique et compétence. Les caractéristiques influencent aussi les descriptions et réactions plausibles, sans imposer attirance, loyauté ou émotions. Aucun jet pour une routine certaine ; utiliser Idée, Chance, résistance ou autre jet réglementaire lorsque l'incertitude et l'enjeu le justifient. Même traitement pour PJ et PNJ, sans multiplier les jets ni favoriser Lucius.
+
+
 ## Résolution accélérée des cours et entraînements
 
 Par défaut, cours, révisions et rendez-vous réguliers d'entraînement sont résolus mécaniquement et résumés, sans dialogue pédagogique imposé ni question artificielle. Un « go », « on avance » ou une participation ordinaire autorise la résolution de la séance selon ses objectifs déjà établis et la délégation de fougue applicable. Vérifier les compétences réelles des participants, choisir les exercices cohérents avec le planning, appliquer les règles et effectuer les jets réellement nécessaires ; consigner temps, résultats, coches, acquisitions et conséquences, sans gain automatique ni multiplication artificielle des jets. En cas de coche déjà active, privilégier les autres objectifs pertinents si le programme le permet. Ne pas inventer de don chez un mentor ; adapter l'exercice à ses capacités. Interrompre seulement pour un choix significatif du PJ, un événement autonome pertinent, un jet exigeant une décision préalable ou un blocage indispensable ; poursuivre les autres activités résolubles. Le joueur peut demander de développer une scène. Les contrôles GitHub, l'impartialité et la sauvegarde restent obligatoires.
