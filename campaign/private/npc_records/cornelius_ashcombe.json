@@ -88,5 +88,36 @@
         "quote": "| Cornelius Ashcombe | Serdaigle, 6 | A | complément à contrôler : 11/11/8/10/10/13/9/10, PV10, BD0 | Bibliothèque 65; Connaissance scolaire 60; Psychologie 55; Latin 65 | année 7 si admis ; dispo à vérifier |"
       }
     ]
+  },
+  "mechanical_profile": {
+    "as_of": "1983-10-04",
+    "status": "Socle prospectif ; toute valeur jouée contraire prime.",
+    "school_year": 7,
+    "attributes": {
+      "FOR": 11,
+      "CON": 11,
+      "TAI": 8,
+      "PER": 10,
+      "DEX": 10,
+      "INT": 16,
+      "APP": 9,
+      "POU": 10
+    },
+    "derived": {
+      "max_hp": 10,
+      "idea": 80,
+      "luck": 50
+    },
+    "source": {
+      "path": "campaign/09_CHRONIQUE_MJ.md",
+      "quote": "| Cornelius Ashcombe | Serdaigle, 6 | A | complément à contrôler : 11/11/8/10/10/13/9/10, PV10, BD0 | Bibliothèque 65; Connaissance scolaire 60; Psychologie 55; Latin 65 | année 7 si admis ; dispo à vérifier |"
+    },
+    "growth": "FOR CON TAI +1 si année précédente inférieure à 5 ; §7.1 p64",
+    "pending": [
+      "compétences complètes",
+      "répertoire complet",
+      "avantages et équipement",
+      "PV actuels si enjeu"
+    ]
   }
 }

@@ -65,5 +65,36 @@
         "quote": "| Tristan Blackthorn | Serpentard | 30 | 24 | 19 | 26 | 21 | 25 | 23 | 17 | 21 | 6/1/4; 3/5/2; 3/1/1; 4/6/2; 3/1/3; 2/5/4; 4/3/2; 1/1/1; 1/3/3 |"
       }
     ]
+  },
+  "mechanical_profile": {
+    "as_of": "1983-10-04",
+    "status": "Socle prospectif ; toute valeur jouée contraire prime.",
+    "school_year": 2,
+    "attributes": {
+      "FOR": 9,
+      "CON": 7,
+      "TAI": 5,
+      "PER": 10,
+      "DEX": 13,
+      "INT": 11,
+      "APP": 8,
+      "POU": 14
+    },
+    "derived": {
+      "max_hp": 6,
+      "idea": 55,
+      "luck": 70
+    },
+    "source": {
+      "path": "campaign/09_CHRONIQUE_MJ.md",
+      "quote": "| Tristan Blackthorn | Serpentard, 1 | A | complément à contrôler : 8/6/4/10/13/11/8/9, PV5, BD0 | Athlétisme 50; Acrobatie 40; Esquive 55; Vigilance 50 | année 2 si admis ; dispo à vérifier |"
+    },
+    "growth": "FOR CON TAI +1 si année précédente inférieure à 5 ; §7.1 p64",
+    "pending": [
+      "compétences complètes",
+      "répertoire complet",
+      "avantages et équipement",
+      "PV actuels si enjeu"
+    ]
   }
 }

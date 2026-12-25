@@ -69,5 +69,36 @@
         "quote": "| Phaedra Goyle | Serpentard, 4 | B | complément à contrôler : 8/10/6/8/11/11/11/8, PV8, BD0 | Athlétisme 65; Acrobatie 55; Esquive 70; Vigilance 60 | année 5 si admis ; dispo à vérifier |"
       }
     ]
+  },
+  "mechanical_profile": {
+    "as_of": "1983-10-04",
+    "status": "Socle prospectif ; toute valeur jouée contraire prime.",
+    "school_year": 5,
+    "attributes": {
+      "FOR": 9,
+      "CON": 11,
+      "TAI": 7,
+      "PER": 8,
+      "DEX": 11,
+      "INT": 11,
+      "APP": 11,
+      "POU": 8
+    },
+    "derived": {
+      "max_hp": 9,
+      "idea": 55,
+      "luck": 40
+    },
+    "source": {
+      "path": "campaign/09_CHRONIQUE_MJ.md",
+      "quote": "| Phaedra Goyle | Serpentard, 4 | B | complément à contrôler : 8/10/6/8/11/11/11/8, PV8, BD0 | Athlétisme 65; Acrobatie 55; Esquive 70; Vigilance 60 | année 5 si admis ; dispo à vérifier |"
+    },
+    "growth": "FOR CON TAI +1 si année précédente inférieure à 5 ; §7.1 p64",
+    "pending": [
+      "compétences complètes",
+      "répertoire complet",
+      "avantages et équipement",
+      "PV actuels si enjeu"
+    ]
   }
 }

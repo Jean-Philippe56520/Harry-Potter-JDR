@@ -37,5 +37,36 @@
         "quote": "| Thomas Whitmore | Poufsouffle | 26 | 21 | 20 | 20 | 35 | 21 | 22 | 22 | 19 | 5/1/1; 4/1/2; 4/1/1; 1/3/2; 6/6/3; 1/5/1; 1/6/1; 5/2/1; 3/1/1 |"
       }
     ]
+  },
+  "mechanical_profile": {
+    "as_of": "1983-10-04",
+    "status": "Socle prospectif ; toute valeur jouée contraire prime.",
+    "school_year": 2,
+    "attributes": {
+      "FOR": 6,
+      "CON": 7,
+      "TAI": 6,
+      "PER": 11,
+      "DEX": 11,
+      "INT": 12,
+      "APP": 11,
+      "POU": 11
+    },
+    "derived": {
+      "max_hp": 7,
+      "idea": 60,
+      "luck": 55
+    },
+    "source": {
+      "path": "campaign/08_REFERENTIEL_PNJ.md",
+      "quote": "| Thomas Whitmore | 1 | 5 / 6 / 5 / 11 / 11 / 12 / 11 / 11 | 6 | 0 | 60 | 55 | 11 | 30/35/45/35/25 | 5/0/0 | Empathie 45; Bibliothèque 35; Athlétisme 25 |"
+    },
+    "growth": "FOR CON TAI +1 si année précédente inférieure à 5 ; §7.1 p64",
+    "pending": [
+      "compétences complètes",
+      "répertoire complet",
+      "avantages et équipement",
+      "PV actuels si enjeu"
+    ]
   }
 }

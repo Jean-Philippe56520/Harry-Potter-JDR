@@ -28,5 +28,36 @@
         "quote": "| Cassandre Selwyn | Serpentard | 30 | 22 | 25 | 26 | 23 | 25 | 20 | 22 | 21 | 2/6/3; 3/3/2; 3/6/2; 5/6/1; 4/3/2; 5/5/1; 2/3/1; 4/2/2; 2/4/1 |"
       }
     ]
+  },
+  "mechanical_profile": {
+    "as_of": "1983-10-04",
+    "status": "Socle prospectif ; toute valeur jouée contraire prime.",
+    "school_year": 2,
+    "attributes": {
+      "FOR": 6,
+      "CON": 8,
+      "TAI": 7,
+      "PER": 13,
+      "DEX": 12,
+      "INT": 13,
+      "APP": 14,
+      "POU": 12
+    },
+    "derived": {
+      "max_hp": 8,
+      "idea": 65,
+      "luck": 60
+    },
+    "source": {
+      "path": "campaign/08_REFERENTIEL_PNJ.md",
+      "quote": "| Cassandre Selwyn | 1 | 5 / 7 / 6 / 13 / 12 / 13 / 14 / 12 | 7 | 0 | 65 | 60 | 12 | 40/45/50/40/35 | 5/0/0 | Empathie 50; Persuasion 40; Bibliothèque 45; Culture générale 40 |"
+    },
+    "growth": "FOR CON TAI +1 si année précédente inférieure à 5 ; §7.1 p64",
+    "pending": [
+      "compétences complètes",
+      "répertoire complet",
+      "avantages et équipement",
+      "PV actuels si enjeu"
+    ]
   }
 }

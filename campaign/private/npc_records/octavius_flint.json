@@ -65,5 +65,36 @@
         "quote": "| Octavius Flint | Serpentard, 3 | B | 08 établi : 10/10/10/12/13/12/13/13, PV10, BD0 | Athlétisme 55; Acrobatie 45; Esquive 60; Vigilance 55 | année 4 si admis ; dispo à vérifier |"
       }
     ]
+  },
+  "mechanical_profile": {
+    "as_of": "1983-10-04",
+    "status": "Socle prospectif ; toute valeur jouée contraire prime.",
+    "school_year": 4,
+    "attributes": {
+      "FOR": 11,
+      "CON": 11,
+      "TAI": 11,
+      "PER": 12,
+      "DEX": 13,
+      "INT": 12,
+      "APP": 13,
+      "POU": 13
+    },
+    "derived": {
+      "max_hp": 11,
+      "idea": 60,
+      "luck": 65
+    },
+    "source": {
+      "path": "campaign/08_REFERENTIEL_PNJ.md",
+      "quote": "| Octavius Flint | 3 | 10 / 10 / 10 / 12 / 13 / 12 / 13 / 13 | 10 | 0 | 60 | 65 | 13 | 55/45/45/40/55 | 34/30/35 | Bagarre 50; Commandement 50; Culture générale 45; Athlétisme 45; Intimidation via APP selon §1 |"
+    },
+    "growth": "FOR CON TAI +1 si année précédente inférieure à 5 ; §7.1 p64",
+    "pending": [
+      "compétences complètes",
+      "répertoire complet",
+      "avantages et équipement",
+      "PV actuels si enjeu"
+    ]
   }
 }
