@@ -1,0 +1,32 @@
+{
+  "id": "cassandre_selwyn",
+  "name": "Cassandre Selwyn",
+  "depth": "A",
+  "active": {},
+  "reference_material": {
+    "as_of": "1983-10-04",
+    "status": "Sources historiques indexées, valeurs anciennes non activées ; 05 et derniers faits joués priment.",
+    "sources": [
+      {
+        "path": "campaign/08_REFERENTIEL_PNJ.md",
+        "quote": "| Cassandre Selwyn | 1 | 5 / 7 / 6 / 13 / 12 / 13 / 14 / 12 | 7 | 0 | 65 | 60 | 12 | 40/45/50/40/35 | 5/0/0 | Empathie 50; Persuasion 40; Bibliothèque 45; Culture générale 40 |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Cassandre Selwyn | Observatrice, malicieuse et mesurée ; rit des contradictions | Devenir redoutable aux échecs et acquérir une influence propre | Attentive aux faibles qu'elle juge méritants ; peut laisser une rivalité dévorer un adversaire sans intervenir | Lignage comme responsabilité, pas preuve de valeur ; peu d'intérêt pour des slogans | Lecture sociale, stratégie, étude ; évite d'exposer ses fragilités | Lien amical et jeu établis ; soutien de Lucius tant qu'il mérite son rang, protège sa capacité de jugement |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Cassandre Selwyn | Stature encore petite (TAI6), silhouette fine, cheveux châtains lisses ramenés derrière les oreilles, yeux gris noisette, traits fins. | Uniforme net, plis soignés ; maintien droit, un léger mouvement de tête lorsqu’elle écoute. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Cassandre Selwyn | Serpentard, 1 | A | 08 établi : 5/7/6/13/12/13/14/12, PV7, BD0 | Empathie 50; Persuasion/Baratin 40; Psychologie 35; Jeux sorciers 40 | année 2 si admis ; dispo à vérifier |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Cassandre Selwyn | Serpentard | 30 | 22 | 25 | 26 | 23 | 25 | 20 | 22 | 21 | 2/6/3; 3/3/2; 3/6/2; 5/6/1; 4/3/2; 5/5/1; 2/3/1; 4/2/2; 2/4/1 |"
+      }
+    ]
+  }
+}

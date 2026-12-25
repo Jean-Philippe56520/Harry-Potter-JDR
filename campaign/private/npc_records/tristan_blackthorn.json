@@ -43,5 +43,27 @@
         "quote": "- Phaedra veut remonter ; Alistair soutient son retour sous conditions de résultats. Flint reconnaît publiquement la supériorité au combat de Lucius, s’engage à essayer jusqu’à Noël et à ne plus provoquer de bagarres ; aucune loyauté acquise. Ses proches sont en partie réservés ; poignée non dénombrée. Tristan souhaite éviter les sanctions injustes. Phaedra a averti Lucius de l’intérêt des proches de Flint pour ses innés. Aucune modification de rang/points/mérite liée au duel du 23 septembre. Flint a repris les cours ; PV exact non observé, effet Digitus expiré. Aucun ancien subordonné non listé n’est encore sous Lucius par présomption."
       }
     }
+  },
+  "reference_material": {
+    "as_of": "1983-10-04",
+    "status": "Sources historiques indexées, valeurs anciennes non activées ; 05 et derniers faits joués priment.",
+    "sources": [
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Tristan Blackthorn | Orgueilleux, susceptible, obstiné, aime la compétition | Préfectorat et maîtrise de duel ; prouver qu'il n'est pas inférieur aux héritiers mieux formés | Accepte la compétition agressive, déteste humiliation publique ; peut riposter par un défi, pas de trahison passée postulée | Traditions et autorité, respect gagné ; ressent les privilèges reçus sans effort | POU élevé, persévérance ; colère quand comparé, difficulté à admettre échec | Rivalité initiale jouée avec Lucius ; cherche à gagner contre lui plutôt qu'à servir inconditionnellement |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Tristan Blackthorn | Élève de 1re année : de taille un peu inférieure à la moyenne pour son âge, silhouette légère ; cheveux brun noisette, coupe courte et irrégulière, yeux gris-vert, teint olive, une discrète asymétrie aux sourcils. | Robe d’école retouchée à l’ourlet, tissu propre et de bonne tenue ; occupe l’espace avec aisance. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Tristan Blackthorn | Serpentard, 1 | A | complément à contrôler : 8/6/4/10/13/11/8/9, PV5, BD0 | Athlétisme 50; Acrobatie 40; Esquive 55; Vigilance 50 | année 2 si admis ; dispo à vérifier |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Tristan Blackthorn | Serpentard | 30 | 24 | 19 | 26 | 21 | 25 | 23 | 17 | 21 | 6/1/4; 3/5/2; 3/1/1; 4/6/2; 3/1/3; 2/5/4; 4/3/2; 1/1/1; 1/3/3 |"
+      }
+    ]
   }
 }

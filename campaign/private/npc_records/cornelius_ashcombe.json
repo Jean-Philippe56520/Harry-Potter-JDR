@@ -70,5 +70,23 @@
     "completion": {
       "value": "Partiel : autres caractéristiques, score Occlumancie, équipement et avantages à compléter avant enjeu ; aucune progression rétroactive."
     }
+  },
+  "reference_material": {
+    "as_of": "1983-10-04",
+    "status": "Sources historiques indexées, valeurs anciennes non activées ; 05 et derniers faits joués priment.",
+    "sources": [
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Cornelius Ashcombe | Serdaigle, 6e | Brillant, ambitieux, parfois professoral, curieux | Reconnaissance savante, recherches sérieuses et études avancées | Respecte les accords de recherche, peut vouloir du crédit ; refuse un danger incontrôlé | Autonomie intellectuelle, compétition intermaisons sans haine automatique | Enchantements68, Occlumancie et bibliothèque ; confiance dans expertise | Associé aux recherches Wren et mentorat, ses examens comptent, aucun savoir secret supplémentaire |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Cornelius Ashcombe | Sixième année, silhouette longue plutôt mince ; cheveux châtains foncés avec une mèche rabattue de côté, regard brun et front haut. | Robe d’école nette, manches dégagées lorsqu’il manipule du matériel ; maintient souvent la tête légèrement inclinée en observant. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Cornelius Ashcombe | Serdaigle, 6 | A | complément à contrôler : 11/11/8/10/10/13/9/10, PV10, BD0 | Bibliothèque 65; Connaissance scolaire 60; Psychologie 55; Latin 65 | année 7 si admis ; dispo à vérifier |"
+      }
+    ]
   }
 }

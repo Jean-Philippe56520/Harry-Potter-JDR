@@ -27,5 +27,31 @@
         "quote": "- Jeudi 16h : essai Mobilicorpus multiple supervisé par Flitwick, Charlotte et Edmund volontaires. Mercredi préparer notes avec Cecily puis fixer rendez-vous Flitwick. Prochain DCFM : relancer Calder pour rapport et directives du gardien, dernière rencontre Marius. Avant Toussaint : rapport Béatrix. Noël : restituer Abracadabra, bilan règlement. Wycliffe : offre écrite attendue, aucune acceptation ni retrait formel. Deux options scolaires en deuxième période. Quidditch : calendrier à annoncer, premier match prévu S/G 5 novembre."
       }
     }
+  },
+  "reference_material": {
+    "as_of": "1983-10-04",
+    "status": "Sources historiques indexées, valeurs anciennes non activées ; 05 et derniers faits joués priment.",
+    "sources": [
+      {
+        "path": "campaign/08_REFERENTIEL_PNJ.md",
+        "quote": "| Edmund Selwyn | 1 | 6 / 7 / 6 / 12 / 13 / 12 / 14 / 11 | 7 | 0 | 60 | 55 | 13 | 50/45/35/45/30 | 5/0/0 | Persuasion 50; Jeux sorciers 45; Culture générale 35; Acrobatie 35; Athlétisme 35 |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Edmund Selwyn | Enthousiaste, compétitif, sociable, franc avec ceux qu'il estime | Devenir excellent duelliste, faire reconnaître sa capacité à guider | Défend ses proches ; accepte les coups de ruse loyaux, n'aime pas la cruauté gratuite ; peut couvrir un compagnon par réflexe | Prestige de la maison avant querelles de sang ; souhaite distinguer force et injustice | Duel, coordination et gestes ; impatience, aime les défis | Amitié jouée avec Lucius, mentorat d'Aspirants ; souhaite pouvoir décider seul plutôt que rester son exécutant |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Edmund Selwyn | À son âge, stature encore enfantine (TAI6), silhouette fine ; cheveux châtains foncés soigneusement coiffés, yeux vert-gris, traits réguliers. | Robe d’école bien ajustée, poignets nets ; gestes vifs et précis, se place naturellement face à son interlocuteur. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Edmund Selwyn | Serpentard, 1 | A | 08 établi : 6/7/6/12/13/12/14/11, PV7, BD0 | Athlétisme 50; Acrobatie 40; Esquive 55; Vigilance 50 | année 2 si admis ; dispo à vérifier |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Edmund Selwyn | Serpentard | 26 | 21 | 25 | 20 | 23 | 26 | 23 | 26 | 27 | 1/3/3; 2/4/1; 5/2/4; 1/2/3; 4/2/3; 5/6/1; 4/1/4; 6/3/3; 4/6/3 |"
+      }
+    ]
   }
 }

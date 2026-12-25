@@ -1,0 +1,24 @@
+{
+  "id": "cecily_davenant",
+  "name": "Cecily Davenant",
+  "depth": "A",
+  "active": {},
+  "reference_material": {
+    "as_of": "1983-10-04",
+    "status": "Sources historiques indexées, valeurs anciennes non activées ; 05 et derniers faits joués priment.",
+    "sources": [
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Cecily Davenant | Serdaigle, 4e | Réservée, précise, inventive, goût du défi et de l'ironie | Objets magiques, recherches abouties, réussite personnelle de Serdaigle | Accord de confidentialité et loyauté de projet ; accepte rivalité vive, refuse appropriation unilatérale ; pas de responsabilité pour père | Sensible au nom familial mais juge par rigueur ; autonomie politique en développement | Enchantements, runes, arithmancie ; perfectionnisme et indépendance | Partenariat confidentiel et appréciation réciproque joués, ambitions propres et famille ; pas d'attirance romantique imposée |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Cecily Davenant | Quatrième année, silhouette fine et de taille intermédiaire pour son âge, cheveux châtains lisses, yeux bleu-gris et visage aux traits nets. | Robe d’école de belle coupe, fournitures ordonnées en séance ; mouvements précis, posture attentive, gestes courts lorsqu’elle explique. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Cecily Davenant | Serdaigle, 4 | A | complément à contrôler : 6/7/9/8/10/11/8/10, PV8, BD0 | Bibliothèque 60; Connaissance scolaire 55; Psychologie 50; Latin 55 | année 5 si admis ; dispo à vérifier |"
+      }
+    ]
+  }
+}

@@ -19,5 +19,27 @@
         "quote": "- Concours d’enchantements intermaisons : Éléonore envisage de soumettre l’idée à Flitwick ; Edmund a évoqué une compétition de deuxième année, Charlotte pour Gryffondor et Thomas pour Poufsouffle. Lucius souhaite une sélection interne compétitive et des marques de mérite pour le représentant puis davantage en cas de victoire ; Edmund transmettra aux préfets. Éléonore envisage trois épreuves (précision, problème pratique, création libre), éventuellement années 1 à 5, un représentant par maison, sélection libre. Lucius attend l’annonce officielle. Format définitif, participants, accord des professeurs, dates et récompenses non établis. Projet Tournoi des quatre reliques, proposé le mardi 4 octobre 1983 au déjeuner par Lucius et Edmund : quatre QG, quatre couloirs privatifs et un couloir neutre ; six élèves par maison proposés, rôles attaquants/défenseurs adaptables. Chaque QG possède trois coffrets à énigmes complexes d’enchantements, chacun contenant la clé du coffre à relique d’une maison adverse ; une salle secrète magiquement dissimulée contient le coffre de sa propre relique. Coffre public à baguettes indépendant dans la salle principale. Enchantements initiaux professoraux, renforçables par les élèves selon leurs capacités et jets réglementaires. Attaquants libres dès le départ : reconnaissance, localisation des salles, harcèlement, désarmement, récupération des baguettes et secours. Désarmement effectif : immobilisation arbitrale proposée par Petrificus Totalus, levée à restitution de la baguette ; baguettes récupérées déposables au coffre public. Toutes maisons libres de s’affronter et de former/rompre des alliances ; aucun rapport proie-prédateur. Élimination définitive par récupération de la relique adverse avec la clé correspondante et dépôt dans sa propre salle secrète ; dernière maison active gagnante. Edmund met au propre et présentera à Éléonore et aux préfets avant Flitwick. Aucun accord acquis ; effectifs, durée, sécurité, devenir des baguettes après élimination, départage et récompenses à valider. Aucun jet ni événement futur induit."
       }
     }
+  },
+  "reference_material": {
+    "as_of": "1983-10-04",
+    "status": "Sources historiques indexées, valeurs anciennes non activées ; 05 et derniers faits joués priment.",
+    "sources": [
+      {
+        "path": "campaign/08_REFERENTIEL_PNJ.md",
+        "quote": "| Éléonore Marchbanks | 2 | 6 / 8 / 8 / 14 / 12 / 15 / 12 / 13 | 8 | 0 | 75 | 65 | 12 | 45/50/45/50/40 | 24/20/15 | Bibliothèque 55; Fouille 50; Mythes et légendes 40; Discrétion 40; Alohomora : usage simplement déclaré par elle |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Éléonore Marchbanks | Serdaigle, 2e | Prudente, méthodique, exigeante intellectuellement | Excellence scolaire, comprendre les mécanismes d'illusions | Confidentialité, consentement et preuves ; n'aime pas être instrumentalisée | Savoir partagé de manière responsable, pas de dogme familial | Bibliothèque et enquête ; prudence parfois paralysante | Alliance scientifique jouée, formule son avis et protège ses limites |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Éléonore Marchbanks | Stature un peu plus développée qu’en première année (TAI8), silhouette fine ; cheveux bruns attachés bas, yeux gris, traits doux. | Manches de robe bien rangées et tenue soignée ; prend une position stable près d’un bureau ou d’un ouvrage quand elle étudie. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Éléonore Marchbanks | Serdaigle, 2 | A | 08 établi : 6/8/8/14/12/15/12/13, PV8, BD0 | Bibliothèque 50; Connaissance scolaire 45; Psychologie 40; Latin 50 | année 3 si admis ; dispo à vérifier |"
+      }
+    ]
   }
 }

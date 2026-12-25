@@ -43,5 +43,27 @@
         "quote": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur."
       }
     }
+  },
+  "reference_material": {
+    "as_of": "1983-10-04",
+    "status": "Sources historiques indexées, valeurs anciennes non activées ; 05 et derniers faits joués priment.",
+    "sources": [
+      {
+        "path": "campaign/08_REFERENTIEL_PNJ.md",
+        "quote": "| Octavius Flint | 3 | 10 / 10 / 10 / 12 / 13 / 12 / 13 / 13 | 10 | 0 | 60 | 65 | 13 | 55/45/45/40/55 | 34/30/35 | Bagarre 50; Commandement 50; Culture générale 45; Athlétisme 45; Intimidation via APP selon §1 |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Octavius Flint | Brutal, dominateur, méprisant, impulsif devant humiliation | S'imposer par intimidation et être reconnu comme fort | Peu de scrupules pour brimer ; rationalise ses écarts, n'est pas invulnérable aux conséquences | Sensibilité au prestige traditionnel, méprise ce qu'il juge faible ; idéologie complète non connue de Lucius | Force, bagarre, assurance ; répétition de sanctions et mauvaise maîtrise de soi | Incidents joués, critique du soutien intermaisons ; peut évoluer si conséquence crédible, jamais ami forcé |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Octavius Flint | Stature solide pour un troisième année (TAI10, FOR10), carrure déjà marquée ; cheveux bruns courts, regard sombre, nez large. | Robe d’école à l’ajustement ordinaire ; occupe volontiers l’espace, épaules assez en avant. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Octavius Flint | Serpentard, 3 | B | 08 établi : 10/10/10/12/13/12/13/13, PV10, BD0 | Athlétisme 55; Acrobatie 45; Esquive 60; Vigilance 55 | année 4 si admis ; dispo à vérifier |"
+      }
+    ]
   }
 }

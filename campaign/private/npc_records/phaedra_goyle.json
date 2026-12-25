@@ -51,5 +51,23 @@
         "quote": "- Phaedra veut remonter ; Alistair soutient son retour sous conditions de résultats. Flint reconnaît publiquement la supériorité au combat de Lucius, s’engage à essayer jusqu’à Noël et à ne plus provoquer de bagarres ; aucune loyauté acquise. Ses proches sont en partie réservés ; poignée non dénombrée. Tristan souhaite éviter les sanctions injustes. Phaedra a averti Lucius de l’intérêt des proches de Flint pour ses innés. Aucune modification de rang/points/mérite liée au duel du 23 septembre. Flint a repris les cours ; PV exact non observé, effet Digitus expiré. Aucun ancien subordonné non listé n’est encore sous Lucius par présomption."
       }
     }
+  },
+  "reference_material": {
+    "as_of": "1983-10-04",
+    "status": "Sources historiques indexées, valeurs anciennes non activées ; 05 et derniers faits joués priment.",
+    "sources": [
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Phaedra Goyle | Volontaire, combative, franche jusqu'à l'insulte | Émérite, duels et influence sur ses cadets | Ne tolère pas lâcheté et dénonciation mensongère ; capable de sévère intimidation | Forte préférence pour la solidarité de maison, sensible au prestige familial | Duel, commandement ; agressivité | Préfère les preuves d'efficacité aux discours, tient à son groupe |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Phaedra Goyle | Élève de 4e année : stature assez petite pour son âge, silhouette compacte ; cheveux blond cendré, coupe nette autour des tempes, yeux gris-vert, teint mat, légère fossette au sourire. | Robe d’école de couleur réglementaire, étoffe plutôt épaisse ; démarche à petits pas réguliers. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Phaedra Goyle | Serpentard, 4 | B | complément à contrôler : 8/10/6/8/11/11/11/8, PV8, BD0 | Athlétisme 65; Acrobatie 55; Esquive 70; Vigilance 60 | année 5 si admis ; dispo à vérifier |"
+      }
+    ]
   }
 }
