@@ -70,5 +70,58 @@
       "solitaire"
     ],
     "mechanical_status": "Vérifier valeurs historiques et évolution avant jet"
+  },
+  "mechanical_profile": {
+    "as_of": "1983-10-07",
+    "status": "Socle naturel prospectif; effets particuliers séparés; faits joués prioritaires",
+    "school_year": 1,
+    "attributes": {
+      "FOR": 5,
+      "CON": 6,
+      "TAI": 6,
+      "PER": 11,
+      "DEX": 9,
+      "INT": 14,
+      "APP": 9,
+      "POU": 14
+    },
+    "derived": {
+      "max_hp": 6,
+      "idea": 70,
+      "luck": 70
+    },
+    "generation": {
+      "method": "3d6 x8",
+      "threshold": 84,
+      "first": [
+        10,
+        8,
+        7,
+        15,
+        10,
+        10,
+        13,
+        7
+      ],
+      "second": [
+        6,
+        9,
+        6,
+        5,
+        9,
+        11,
+        14,
+        14
+      ],
+      "selection": "second définitif",
+      "allocation": "INT POU puis PER, DEX APP, physique adapté à première année",
+      "source": "08 §1; manuel §21-22; 04 relance unique"
+    },
+    "pending": [
+      "compétences et budget",
+      "sorts naturels",
+      "avantages et équipement",
+      "état actuel selon scénario"
+    ]
   }
 }
