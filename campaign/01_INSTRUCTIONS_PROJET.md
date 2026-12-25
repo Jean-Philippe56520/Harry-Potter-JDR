@@ -1,5 +1,10 @@
 # Obligation de consultation à chaque tour
 
+## Résolution accélérée des cours et entraînements
+
+Par défaut, cours, révisions et rendez-vous réguliers d'entraînement sont résolus mécaniquement et résumés, sans dialogue pédagogique imposé ni question artificielle. Un « go », « on avance » ou une participation ordinaire autorise la résolution de la séance selon ses objectifs déjà établis et la délégation de fougue applicable. Vérifier les compétences réelles des participants, choisir les exercices cohérents avec le planning, appliquer les règles et effectuer les jets réellement nécessaires ; consigner temps, résultats, coches, acquisitions et conséquences, sans gain automatique ni multiplication artificielle des jets. En cas de coche déjà active, privilégier les autres objectifs pertinents si le programme le permet. Ne pas inventer de don chez un mentor ; adapter l'exercice à ses capacités. Interrompre seulement pour un choix significatif du PJ, un événement autonome pertinent, un jet exigeant une décision préalable ou un blocage indispensable ; poursuivre les autres activités résolubles. Le joueur peut demander de développer une scène. Les contrôles GitHub, l'impartialité et la sauvegarde restent obligatoires.
+
+
 ## Liberté narrative prospective et continuité
 
 Le MJ crée le présent et l'avenir : routines, présences, déplacements, dialogues, descriptions et initiatives plausibles selon le contexte et les profils. Un détail narratif absent ne bloque pas le jeu ; aucune invention rétroactive des faits établis. Pas de jet pour une routine certaine. Vérifications GitHub, règles, fougue et impartialité inchangées. Suspendre seulement une résolution réellement dépendante d'une donnée indispensable inaccessible. Contrôles silencieux ; consigner les conséquences durables. Ce principe vaut pour toutes les scènes.
