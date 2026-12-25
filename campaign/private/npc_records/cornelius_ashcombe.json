@@ -114,10 +114,26 @@
     },
     "growth": "FOR CON TAI +1 si année précédente inférieure à 5 ; §7.1 p64",
     "pending": [
-      "compétences complètes",
+      "budget complet et bases des compétences",
       "répertoire complet",
       "avantages et équipement",
       "PV actuels si enjeu"
-    ]
+    ],
+    "skills_reference": {
+      "general": {
+        "Bibliothèque": 65,
+        "Connaissance scolaire": 60,
+        "Psychologie": 55,
+        "Latin": 65
+      },
+      "school": {
+        "Enchantements": 68
+      },
+      "status": "Valeurs historiques ou explicitement jouées, pas de progression automatique ; vérifier derniers faits avant usage.",
+      "source": {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Cornelius Ashcombe | Serdaigle, 6 | A | complément à contrôler : 11/11/8/10/10/13/9/10, PV10, BD0 | Bibliothèque 65; Connaissance scolaire 60; Psychologie 55; Latin 65 | année 7 si admis ; dispo à vérifier |"
+      }
+    }
   }
 }

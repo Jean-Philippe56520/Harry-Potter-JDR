@@ -63,10 +63,27 @@
     },
     "growth": "FOR CON TAI +1 si année précédente inférieure à 5 ; §7.1 p64",
     "pending": [
-      "compétences complètes",
+      "budget complet et bases des compétences",
       "répertoire complet",
       "avantages et équipement",
       "PV actuels si enjeu"
-    ]
+    ],
+    "skills_reference": {
+      "general": {
+        "Empathie": 45,
+        "Bibliothèque": 35,
+        "Athlétisme": 25
+      },
+      "school": {
+        "Enchantements": 5,
+        "Métamorphose": 0,
+        "Mauvais sorts": 0
+      },
+      "status": "Valeurs historiques ou explicitement jouées, pas de progression automatique ; vérifier derniers faits avant usage.",
+      "source": {
+        "path": "campaign/08_REFERENTIEL_PNJ.md",
+        "quote": "| Thomas Whitmore | 1 | 5 / 6 / 5 / 11 / 11 / 12 / 11 / 11 | 6 | 0 | 60 | 55 | 11 | 30/35/45/35/25 | 5/0/0 | Empathie 45; Bibliothèque 35; Athlétisme 25 |"
+      }
+    }
   }
 }

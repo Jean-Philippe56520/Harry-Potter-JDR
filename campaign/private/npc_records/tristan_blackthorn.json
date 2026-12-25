@@ -91,10 +91,24 @@
     },
     "growth": "FOR CON TAI +1 si année précédente inférieure à 5 ; §7.1 p64",
     "pending": [
-      "compétences complètes",
+      "budget complet et bases des compétences",
       "répertoire complet",
       "avantages et équipement",
       "PV actuels si enjeu"
-    ]
+    ],
+    "skills_reference": {
+      "general": {
+        "Athlétisme": 50,
+        "Acrobatie": 40,
+        "Esquive": 55,
+        "Vigilance": 50
+      },
+      "school": {},
+      "status": "Valeurs historiques ou explicitement jouées, pas de progression automatique ; vérifier derniers faits avant usage.",
+      "source": {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Tristan Blackthorn | Serpentard, 1 | A | complément à contrôler : 8/6/4/10/13/11/8/9, PV5, BD0 | Athlétisme 50; Acrobatie 40; Esquive 55; Vigilance 50 | année 2 si admis ; dispo à vérifier |"
+      }
+    }
   }
 }

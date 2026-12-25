@@ -54,10 +54,29 @@
     },
     "growth": "FOR CON TAI +1 si année précédente inférieure à 5 ; §7.1 p64",
     "pending": [
-      "compétences complètes",
+      "budget complet et bases des compétences",
       "répertoire complet",
       "avantages et équipement",
       "PV actuels si enjeu"
-    ]
+    ],
+    "skills_reference": {
+      "general": {
+        "Empathie": 50,
+        "Persuasion": 40,
+        "Bibliothèque": 45,
+        "Culture générale": 40,
+        "Commandement": 35
+      },
+      "school": {
+        "Enchantements": 5,
+        "Métamorphose": 0,
+        "Mauvais sorts": 0
+      },
+      "status": "Valeurs historiques ou explicitement jouées, pas de progression automatique ; vérifier derniers faits avant usage.",
+      "source": {
+        "path": "campaign/08_REFERENTIEL_PNJ.md",
+        "quote": "| Cassandre Selwyn | 1 | 5 / 7 / 6 / 13 / 12 / 13 / 14 / 12 | 7 | 0 | 65 | 60 | 12 | 40/45/50/40/35 | 5/0/0 | Empathie 50; Persuasion 40; Bibliothèque 45; Culture générale 40 |"
+      }
+    }
   }
 }

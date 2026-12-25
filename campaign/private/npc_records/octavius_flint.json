@@ -91,10 +91,28 @@
     },
     "growth": "FOR CON TAI +1 si année précédente inférieure à 5 ; §7.1 p64",
     "pending": [
-      "compétences complètes",
+      "budget complet et bases des compétences",
       "répertoire complet",
       "avantages et équipement",
       "PV actuels si enjeu"
-    ]
+    ],
+    "skills_reference": {
+      "general": {
+        "Bagarre": 50,
+        "Commandement": 50,
+        "Culture générale": 45,
+        "Athlétisme": 45
+      },
+      "school": {
+        "Enchantements": 34,
+        "Métamorphose": 30,
+        "Mauvais sorts": 35
+      },
+      "status": "Valeurs historiques ou explicitement jouées, pas de progression automatique ; vérifier derniers faits avant usage.",
+      "source": {
+        "path": "campaign/08_REFERENTIEL_PNJ.md",
+        "quote": "| Octavius Flint | 3 | 10 / 10 / 10 / 12 / 13 / 12 / 13 / 13 | 10 | 0 | 60 | 65 | 13 | 55/45/45/40/55 | 34/30/35 | Bagarre 50; Commandement 50; Culture générale 45; Athlétisme 45; Intimidation via APP selon §1 |"
+      }
+    }
   }
 }

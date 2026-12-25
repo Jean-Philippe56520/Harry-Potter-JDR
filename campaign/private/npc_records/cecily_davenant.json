@@ -31,13 +31,13 @@
       "TAI": 10,
       "PER": 8,
       "DEX": 10,
-      "INT": 11,
+      "INT": 15,
       "APP": 8,
       "POU": 10
     },
     "derived": {
       "max_hp": 9,
-      "idea": 55,
+      "idea": 75,
       "luck": 50
     },
     "source": {
@@ -46,10 +46,25 @@
     },
     "growth": "FOR CON TAI +1 si année précédente inférieure à 5 ; §7.1 p64",
     "pending": [
-      "compétences complètes",
+      "budget complet et bases des compétences",
       "répertoire complet",
       "avantages et équipement",
       "PV actuels si enjeu"
-    ]
+    ],
+    "review": "INT11 était un complément à contrôler, non un score joué identifié ; INT15 fixé prospectivement pour cohérence avec spécialisation et autonomie scientifique, sans gain XP ni modification des jets passés.",
+    "skills_reference": {
+      "general": {
+        "Bibliothèque": 60,
+        "Connaissance scolaire": 55,
+        "Psychologie": 50,
+        "Latin": 55
+      },
+      "school": {},
+      "status": "Valeurs historiques ou explicitement jouées, pas de progression automatique ; vérifier derniers faits avant usage.",
+      "source": {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Cecily Davenant | Serdaigle, 4 | A | complément à contrôler : 6/7/9/8/10/11/8/10, PV8, BD0 | Bibliothèque 60; Connaissance scolaire 55; Psychologie 50; Latin 55 | année 5 si admis ; dispo à vérifier |"
+      }
+    }
   }
 }

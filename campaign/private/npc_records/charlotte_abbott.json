@@ -87,10 +87,29 @@
     },
     "growth": "FOR CON TAI +1 si année précédente inférieure à 5 ; §7.1 p64",
     "pending": [
-      "compétences complètes",
+      "budget complet et bases des compétences",
       "répertoire complet",
       "avantages et équipement",
       "PV actuels si enjeu"
-    ]
+    ],
+    "skills_reference": {
+      "general": {
+        "Bibliothèque": 50,
+        "Acrobatie/Quidditch": 40,
+        "Connaissance scolaire": 45,
+        "Empathie": 45,
+        "Athlétisme": 35
+      },
+      "school": {
+        "Enchantements": 5,
+        "Métamorphose": 0,
+        "Mauvais sorts": 0
+      },
+      "status": "Valeurs historiques ou explicitement jouées, pas de progression automatique ; vérifier derniers faits avant usage.",
+      "source": {
+        "path": "campaign/08_REFERENTIEL_PNJ.md",
+        "quote": "| Charlotte Abbott | 1 | 6 / 7 / 6 / 13 / 13 / 14 / 12 / 12 | 7 | 0 | 70 | 60 | 13 | 40/45/45/35/35 | 5/0/0 | Bibliothèque 50; Acrobatie/Quidditch 40; Connaissance scolaire 45; Empathie 45; Athlétisme 35 |"
+      }
+    }
   }
 }

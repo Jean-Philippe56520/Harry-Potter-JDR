@@ -67,10 +67,28 @@
     },
     "growth": "FOR CON TAI +1 si année précédente inférieure à 5 ; §7.1 p64",
     "pending": [
-      "compétences complètes",
+      "budget complet et bases des compétences",
       "répertoire complet",
       "avantages et équipement",
       "PV actuels si enjeu"
-    ]
+    ],
+    "skills_reference": {
+      "general": {
+        "Bibliothèque": 65,
+        "Fouille": 50,
+        "Mythes et légendes": 40,
+        "Discrétion": 40
+      },
+      "school": {
+        "Enchantements": 24,
+        "Métamorphose": 20,
+        "Mauvais sorts": 15
+      },
+      "status": "Valeurs historiques ou explicitement jouées, pas de progression automatique ; vérifier derniers faits avant usage.",
+      "source": {
+        "path": "campaign/08_REFERENTIEL_PNJ.md",
+        "quote": "| Éléonore Marchbanks | 2 | 6 / 8 / 8 / 14 / 12 / 15 / 12 / 13 | 8 | 0 | 75 | 65 | 12 | 45/50/45/50/40 | 24/20/15 | Bibliothèque 55; Fouille 50; Mythes et légendes 40; Discrétion 40; Alohomora : usage simplement déclaré par elle |"
+      }
+    }
   }
 }
