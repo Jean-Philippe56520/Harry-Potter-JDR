@@ -59,5 +59,16 @@
         "quote": "- Savoir : distinguer strictement ses connaissances personnelles, les rumeurs publiques et les informations confidentielles du scénario. Ne pas transformer une rumeur en fait avéré. Réactions autonomes et proportionnées ; aucune rencontre ni issue imposée."
       }
     }
+  },
+  "reference_material": {
+    "sources": [],
+    "status": "Historique; état actif prioritaire"
+  },
+  "preparation": {
+    "archetypes": [
+      "travailleur",
+      "solitaire"
+    ],
+    "mechanical_status": "Vérifier valeurs historiques et évolution avant jet"
   }
 }

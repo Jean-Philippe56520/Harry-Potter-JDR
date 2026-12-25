@@ -27,5 +27,29 @@
         "quote": "| Serpentard | Batteur | Fenella Avery | 5 |"
       }
     }
+  },
+  "reference_material": {
+    "sources": [
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Fenella Avery | Impassible, habile en société, calculatrice | Devenir interlocutrice recherchée, accéder aux connaissances rares | Prête à exploiter le besoin d'approbation d'autrui ; rarement de promesse affective ; refuse action trop exposée | Traditions et distinction sociale, prudent quant aux causes extrêmes | Persuasion et psychologie ; méfiance | Cherche alliances rentables, pas forcément fidèles |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Fenella Avery | Élève de 4e année : taille plutôt supérieure à la moyenne pour son âge, corpulence moyenne ; cheveux brun foncé, souples, raie légèrement décentrée, yeux gris-vert, teint pâle, sourcils arqués. | Robe d’école un peu ample, tissu ayant visiblement servi ; posture légèrement asymétrique, gestes simples. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Fenella Avery | Serpentard, 4 | B | complément à contrôler : 8/6/6/12/11/9/14/9, PV6, BD0 | Empathie 65; Persuasion/Baratin 55; Psychologie 50; Jeux sorciers 50 | année 5 si admis ; dispo à vérifier |"
+      }
+    ],
+    "status": "Historique; état actif prioritaire"
+  },
+  "preparation": {
+    "archetypes": [
+      "manipulateur",
+      "opportuniste"
+    ],
+    "mechanical_status": "Vérifier valeurs historiques et évolution avant jet"
   }
 }

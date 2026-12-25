@@ -27,5 +27,29 @@
         "quote": "| Serpentard | Poursuiveur | Benedict Crowhurst | 4 |"
       }
     }
+  },
+  "reference_material": {
+    "sources": [
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Benedict Crowhurst | Solennel, ambitieux, soucieux du respect | Émérite, groupe efficace, montrer qu'il tient ses Aspirants | Accepte sanctions fermes et pression ; refuse de falsifier un rapport s'il risque de discréditer sa fonction | Maison forte sous régulation, prestige des familles sans privilège automatique | Commandement et duel ; peur de perdre la face | Supérieur de Flint, devra arbitrer l'indiscipline et sa réputation, pas de complicité présumée |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Benedict Crowhurst | Élève de 3e année : un peu au-dessus de la taille moyenne de son âge, silhouette mince ; cheveux châtains bouclés autour du visage, yeux vert-gris, teint olive, petit grain de beauté près de la tempe. | Robe d’école légèrement froissée à la taille, col propre ; démarche régulière, épaules dégagées. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Benedict Crowhurst | Serpentard, 3 | B | complément à contrôler : 8/7/7/12/12/9/15/8, PV7, BD0 | Commandement 45; Persuasion/Baratin 45; Psychologie 40; Empathie 55 | année 4 si admis ; dispo à vérifier |"
+      }
+    ],
+    "status": "Historique; état actif prioritaire"
+  },
+  "preparation": {
+    "archetypes": [
+      "ambitieux",
+      "loyaliste"
+    ],
+    "mechanical_status": "Vérifier valeurs historiques et évolution avant jet"
   }
 }

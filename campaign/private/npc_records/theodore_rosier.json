@@ -27,5 +27,37 @@
         "quote": "| Serpentard | Réserve B | Théodore Rosier | 2 |"
       }
     }
+  },
+  "reference_material": {
+    "sources": [
+      {
+        "path": "campaign/08_REFERENTIEL_PNJ.md",
+        "quote": "| Théodore Rosier | 1 | 7 / 7 / 6 / 12 / 12 / 12 / 12 / 12 | 7 | 0 | 60 | 60 | 12 | 35/40/35/35/45 | 5/0/0 | Bagarre 45; Culture générale 35; Athlétisme 35 |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Théodore Rosier | Impétueux, fier, sensible au regard des plus grands | Duel, statut de combattant redouté | Peut être brutal pour faire impression ; révulsé par une humiliation subie ; sait que blesser gravement entraîne un prix | Attiré par récits de puissance familiale, adhésion réelle non arrêtée | Bagarre, athlétisme ; peu patient avec l'étude | Sous Edmund ; cherche des défis reconnus et des modèles puissants |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Théodore Rosier | Stature de première année (TAI6), carrure déjà un peu solide pour son âge (FOR7) ; cheveux bruns courts, regard gris sombre. | Robe d’école ajustée sans ornement particulier ; port droit, mains spontanément dégagées lors des entraînements. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Théodore Rosier | Serpentard, 1 | B | 08 établi : 7/7/6/12/12/12/12/12, PV7, BD0 | Athlétisme 50; Acrobatie 40; Esquive 55; Vigilance 50 | année 2 si admis ; dispo à vérifier |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Théodore Rosier | Serpentard | 28 | 25 | 22 | 28 | 25 | 24 | 20 | 22 | 21 | 3/4/2; 5/2/4; 2/2/4; 6/5/3; 3/6/2; 3/3/4; 2/2/2; 4/1/3; 4/1/2 |"
+      }
+    ],
+    "status": "Historique; état actif prioritaire"
+  },
+  "preparation": {
+    "archetypes": [
+      "duelliste",
+      "dominateur"
+    ],
+    "mechanical_status": "Vérifier valeurs historiques et évolution avant jet"
   }
 }
