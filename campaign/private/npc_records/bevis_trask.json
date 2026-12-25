@@ -11,5 +11,31 @@
         "quote": "- Incident du 3 octobre : Flint a ignoré la provocation de Bevis Trask sur signe de Lucius, sans perte de points. Plus tard Lucius a employé Digitus Wibbly puis Mobilicorpus sur Bevis en salle commune, menace verbale, relâché sans blessure constatée ; Bevis a accepté de laisser Flint tranquille. Davenant prévenu auparavant ; aucune sanction ni réaction de Calista établie. Effets temporaires expirés."
       }
     }
+  },
+  "reference_material": {
+    "as_of": "1983-10-07",
+    "status": "Reference historique, etat actif prioritaire",
+    "sources": [
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Bevis Trask | Affable, opportuniste, bon vendeur | Obtenir ressources et recommandations sans s'épuiser | Accords respectés tant qu'ils restent utiles ; peut se défausser sur un autre sauf preuve écrite | Pluraliste par intérêt, flatterie envers toutes les positions | Persuasion et négociation ; manque de courage | Aime les échanges de services, cherchera des initiatives créditables |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Bevis Trask | Élève de 3e année : taille moyenne pour son âge, silhouette souple ; cheveux noirs, lisses, front bien dégagé, yeux bleus pâles, teint pâle, pommettes hautes. | Robe d’école à la coupe pratique, pans souvent légèrement froissés ; visage expressif, mouvements de tête accueillants. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Bevis Trask | Serpentard, 3 | B | complément à contrôler : 7/6/8/12/12/12/15/9, PV7, BD0 | Commandement 45; Persuasion/Baratin 45; Psychologie 40; Empathie 55 | année 4 si admis ; dispo à vérifier |"
+      }
+    ]
+  },
+  "preparation": {
+    "archetypes": [
+      "opportuniste",
+      "diplomate"
+    ],
+    "mechanical_status": "incomplet; fixer avant enjeu",
+    "reputation_status": "aucune generalisation au-dela des faits joues"
   }
 }
