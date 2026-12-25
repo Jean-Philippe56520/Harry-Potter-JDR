@@ -76,46 +76,46 @@
     "status": "Socle naturel prospectif; effets particuliers séparés; faits joués prioritaires",
     "school_year": 1,
     "attributes": {
-      "FOR": 3,
-      "CON": 4,
-      "TAI": 3,
-      "PER": 10,
-      "DEX": 9,
+      "FOR": 5,
+      "CON": 5,
+      "TAI": 5,
+      "PER": 11,
+      "DEX": 11,
       "INT": 14,
-      "APP": 12,
+      "APP": 13,
       "POU": 13
     },
     "derived": {
-      "max_hp": 4,
+      "max_hp": 5,
       "idea": 70,
       "luck": 65
     },
     "generation": {
-      "method": "3d6 x8 via Python secrets.randbelow(6)+1, execution container",
+      "method": "3d6 x8, Python secrets.randbelow(6)+1, executed container",
       "threshold": 84,
       "first": [
-        5,
+        8,
+        14,
+        8,
+        11,
         10,
-        8,
-        9,
-        8,
+        10,
         11,
-        11,
-        10
+        11
       ],
       "second": [
-        12,
+        11,
+        11,
+        14,
         13,
-        9,
-        8,
-        8,
-        9,
+        13,
         10,
-        14
+        10,
+        10
       ],
       "selection": "second définitif",
       "allocation": "INT POU APP PER DEX CON TAI FOR; FOR CON TAI -5",
-      "correction": "Remplace les deux tirages non vérifiables, jamais utilisés en jeu."
+      "correction": "Remplace les tirages antérieurs non vérifiés, jamais utilisés en jeu."
     },
     "pending": [
       "compétences et budget",
