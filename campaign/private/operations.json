@@ -1,1 +1,10 @@
-{}
+{
+  "save-rev42-1983-10-06-1645": {
+    "status": "committed",
+    "expected_sha": "3d3b44d9adb9b0d106d009e187e949487b2597f8",
+    "revision": 42,
+    "kind": "continuity_save",
+    "visibility": "private",
+    "note": "No new rolls; unverified historical announcements recorded in journal; no mechanical credit."
+  }
+}
