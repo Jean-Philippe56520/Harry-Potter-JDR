@@ -27,5 +27,30 @@
         "quote": "| Serdaigle | Poursuiveur | Cressida Malkin | 2 |"
       }
     }
+  },
+  "reference_material": {
+    "sources": [
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Cressida Malkin | Serdaigle, 1re | Fière, curieuse, méthodique, impatiente | Réussir les enchantements sans dépendre éternellement du soutien | Respecte bon enseignant, déteste appropriation de ses efforts | Mérite intellectuel et rivalité scolaire | Enchantements15, exercice critique joué ; impatience après succès | Pourrait devenir contributrice, ne l'est pas automatiquement ; soutien de Lucius établi |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Cressida Malkin | Élève de 1re année : de taille un peu inférieure à la moyenne pour son âge, silhouette légère ; cheveux bruns, ondulations serrées, yeux ambrés, teint mat, petit grain de beauté près de la tempe. | Robe d’école de couleur réglementaire, étoffe plutôt épaisse ; gesticule par petits mouvements rapides. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Cressida Malkin | Serdaigle, 1 | B | complément à contrôler : 6/7/5/10/11/12/9/12, PV6, BD0 | Vigilance 50; Orientation 50; Athlétisme 50; Survie 20 | année 2 si admis ; dispo à vérifier |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Cressida Malkin | Serdaigle | 28 | 24 | 25 | 20 | 19 | 19 | 25 | 25 | 19 | 1/5/3; 3/3/4; 1/6/4; 2/3/1; 1/3/1; 2/1/2; 3/4/4; 4/5/2; 1/3/1 |"
+      }
+    ],
+    "status": "Historique; état actif prioritaire"
+  },
+  "preparation": {
+    "mechanical_status": "Compléter selon catégorie avant enjeu",
+    "archetype_status": "Déduire des traits établis"
   }
 }

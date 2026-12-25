@@ -27,5 +27,30 @@
         "quote": "| Gryffondor | Réserve A/P | Owain Bell | 2 |"
       }
     }
+  },
+  "reference_material": {
+    "sources": [
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Owain Bell | Gryffondor, 1re | Expressif, enthousiaste, anxieux sous pression | Maîtriser enfin les enchantements et retrouver confiance | Reconnaissant quand aidé, refuse de blesser ses camarades ; honte des maladresses | Courage par persévérance, peu idéologue | Enchantements13 et réapprentissage réussi, INT12 ; stress | Soutien Lucius et Flitwick joué, ne présume ni loyauté envers Serpentard ni trait |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Owain Bell | Élève de 1re année : stature moyenne pour son âge, carrure compacte ; cheveux roux cuivré, ondulations courtes, yeux brun chaud, teint brun clair, sourcils très fins. | Uniforme sobre, poignets bien rabattus ; démarche vive et tête mobile. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Owain Bell | Gryffondor, 1 | B | complément à contrôler : 6/7/6/15/13/12/10/8, PV7, BD0 | Discrétion 40; Fouille/ménage 50; Psychologie 35; Vigilance 50 | année 2 si admis ; dispo à vérifier |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Owain Bell | Gryffondor | 32 | 26 | 24 | 26 | 26 | 19 | 22 | 22 | 27 | 4/6/3; 6/3/3; 4/3/3; 4/6/2; 3/5/4; 1/3/1; 2/5/1; 1/6/1; 6/5/2 |"
+      }
+    ],
+    "status": "Historique; état actif prioritaire"
+  },
+  "preparation": {
+    "mechanical_status": "Compléter selon catégorie avant enjeu",
+    "archetype_status": "Déduire des traits établis"
   }
 }

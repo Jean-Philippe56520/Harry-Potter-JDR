@@ -27,5 +27,26 @@
         "quote": "| Gryffondor | Batteur | Jago Wicks | 3 |"
       }
     }
+  },
+  "reference_material": {
+    "sources": [
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Jago Wicks | Gryffondor, 2e | Téméraire, fanfaron, joueur de défis | Épater ses amis, devenir audacieux et faire reconnaître sa bravoure | Accepte farce et infractions mineures, évite blessures intentionnelles ; peut nier par peur | Courage parfois confondu avec témérité | Agilité et Discrétion35 ; écarts répétés | Trait perte+5, incidents joués ; évolution possible, pas de mauvais fond automatique |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Jago Wicks | Deuxième année, un peu plus grand que Lucius, silhouette fine et mobile ; cheveux châtains en bataille, yeux noisette, nez légèrement retroussé. | Robe de Gryffondor aux plis parfois froissés, tenue scolaire ordinaire ; changements de posture rapides, penche la tête lorsqu’il écoute. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Jago Wicks | Gryffondor, 2 | A | complément à contrôler : 6/4/8/11/15/9/12/8, PV6, BD0 | Vigilance 55; Orientation 55; Athlétisme 55; Survie 30 | année 3 si admis ; dispo à vérifier |"
+      }
+    ],
+    "status": "Historique; état actif prioritaire"
+  },
+  "preparation": {
+    "mechanical_status": "Compléter selon catégorie avant enjeu",
+    "archetype_status": "Déduire des traits établis"
   }
 }

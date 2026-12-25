@@ -27,5 +27,30 @@
         "quote": "| Gryffondor | Attrapeur | Eleri Morgan | 2 |"
       }
     }
+  },
+  "reference_material": {
+    "sources": [
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Eleri Morgan | Gryffondor, 1re | Indépendante, persévérante, espiègle | Apprendre rapidement, défendre ses camarades et explorer | Accepte entorse bénigne mais refuse de dénoncer un innocent | Courage et solidarité ; conteste domination par rang | Enchantements13, Discrétion30 ; prend parfois des risques | Soutien joué, événement autonome sans sanction le27 mars, pas de trait |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Eleri Morgan | Élève de 1re année : de taille un peu inférieure à la moyenne pour son âge, silhouette légère ; cheveux noirs, une mèche qui retombe près de l’œil, yeux bleu-gris, teint brun foncé, nez légèrement retroussé. | Robe d’école légèrement froissée à la taille, col propre ; démarche à petits pas réguliers. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Eleri Morgan | Gryffondor, 1 | B | complément à contrôler : 5/7/5/8/12/9/9/12, PV6, BD0 | Vigilance 50; Orientation 50; Athlétisme 50; Survie 20 | année 2 si admis ; dispo à vérifier |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Eleri Morgan | Gryffondor | 33 | 24 | 26 | 22 | 25 | 23 | 24 | 27 | 25 | 5/5/4; 1/6/3; 4/5/3; 1/4/3; 4/6/1; 1/5/3; 4/5/1; 6/3/4; 6/3/2 |"
+      }
+    ],
+    "status": "Historique; état actif prioritaire"
+  },
+  "preparation": {
+    "mechanical_status": "Compléter selon catégorie avant enjeu",
+    "archetype_status": "Déduire des traits établis"
   }
 }
