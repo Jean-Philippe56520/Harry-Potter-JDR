@@ -1,0 +1,74 @@
+{
+  "id": "cornelius_ashcombe",
+  "name": "Cornelius Ashcombe",
+  "depth": "A",
+  "active": {
+    "school_year": {
+      "value": 7,
+      "as_of": "1983-10-04",
+      "source": {
+        "path": "campaign/06_JOURNAL.md",
+        "quote": "- Cornelius Ashcombe (6e Serdaigle, MMM) : veut connaissance et reconnaissance, pratique Occlumancie depuis 3 ans, pas Legilimens déclaré. INT16 (Idée80), Enchantements68, Wingardium acquis (68 FC0), a enseigné Fixatio Sensus, connaît aussi Specialis, Hominium, Désillusion, Cridurut. Autres caractéristiques non utilisées à fixer avant premier jet nécessaire selon 08. Il avait déclaré être le sujet B de ses propres expériences ; a reconnu les risques, accepté absence de nouvelle exposition humaine sans accord, financement de fiole de remplacement. Collabore, a confirmé réglage 21° le 1er nov, a partagé l'étude avec enseignants. Il connaît les dons mentaux de Lucius, groupe et portrait depuis le 1er nov ; ignore Animagus/Fourchelangue. Aucune preuve de victime contemporaine autre que ses propres auto-expositions déclarées."
+      }
+    },
+    "house": {
+      "value": "Serdaigle",
+      "source": {
+        "path": "campaign/06_JOURNAL.md",
+        "quote": "- Cornelius Ashcombe (6e Serdaigle, MMM) : veut connaissance et reconnaissance, pratique Occlumancie depuis 3 ans, pas Legilimens déclaré. INT16 (Idée80), Enchantements68, Wingardium acquis (68 FC0), a enseigné Fixatio Sensus, connaît aussi Specialis, Hominium, Désillusion, Cridurut. Autres caractéristiques non utilisées à fixer avant premier jet nécessaire selon 08. Il avait déclaré être le sujet B de ses propres expériences ; a reconnu les risques, accepté absence de nouvelle exposition humaine sans accord, financement de fiole de remplacement. Collabore, a confirmé réglage 21° le 1er nov, a partagé l'étude avec enseignants. Il connaît les dons mentaux de Lucius, groupe et portrait depuis le 1er nov ; ignore Animagus/Fourchelangue. Aucune preuve de victime contemporaine autre que ses propres auto-expositions déclarées."
+      }
+    },
+    "INT": {
+      "value": 16,
+      "source": {
+        "path": "campaign/06_JOURNAL.md",
+        "quote": "- Cornelius Ashcombe (6e Serdaigle, MMM) : veut connaissance et reconnaissance, pratique Occlumancie depuis 3 ans, pas Legilimens déclaré. INT16 (Idée80), Enchantements68, Wingardium acquis (68 FC0), a enseigné Fixatio Sensus, connaît aussi Specialis, Hominium, Désillusion, Cridurut. Autres caractéristiques non utilisées à fixer avant premier jet nécessaire selon 08. Il avait déclaré être le sujet B de ses propres expériences ; a reconnu les risques, accepté absence de nouvelle exposition humaine sans accord, financement de fiole de remplacement. Collabore, a confirmé réglage 21° le 1er nov, a partagé l'étude avec enseignants. Il connaît les dons mentaux de Lucius, groupe et portrait depuis le 1er nov ; ignore Animagus/Fourchelangue. Aucune preuve de victime contemporaine autre que ses propres auto-expositions déclarées."
+      }
+    },
+    "Enchantements": {
+      "value": 68,
+      "source": {
+        "path": "campaign/06_JOURNAL.md",
+        "quote": "- Cornelius Ashcombe (6e Serdaigle, MMM) : veut connaissance et reconnaissance, pratique Occlumancie depuis 3 ans, pas Legilimens déclaré. INT16 (Idée80), Enchantements68, Wingardium acquis (68 FC0), a enseigné Fixatio Sensus, connaît aussi Specialis, Hominium, Désillusion, Cridurut. Autres caractéristiques non utilisées à fixer avant premier jet nécessaire selon 08. Il avait déclaré être le sujet B de ses propres expériences ; a reconnu les risques, accepté absence de nouvelle exposition humaine sans accord, financement de fiole de remplacement. Collabore, a confirmé réglage 21° le 1er nov, a partagé l'étude avec enseignants. Il connaît les dons mentaux de Lucius, groupe et portrait depuis le 1er nov ; ignore Animagus/Fourchelangue. Aucune preuve de victime contemporaine autre que ses propres auto-expositions déclarées."
+      }
+    },
+    "Occlumancie": {
+      "value": "pratiquée depuis trois ans en septembre 1982 ; score non établi",
+      "source": {
+        "path": "campaign/06_JOURNAL.md",
+        "quote": "- Cornelius Ashcombe (6e Serdaigle, MMM) : veut connaissance et reconnaissance, pratique Occlumancie depuis 3 ans, pas Legilimens déclaré. INT16 (Idée80), Enchantements68, Wingardium acquis (68 FC0), a enseigné Fixatio Sensus, connaît aussi Specialis, Hominium, Désillusion, Cridurut. Autres caractéristiques non utilisées à fixer avant premier jet nécessaire selon 08. Il avait déclaré être le sujet B de ses propres expériences ; a reconnu les risques, accepté absence de nouvelle exposition humaine sans accord, financement de fiole de remplacement. Collabore, a confirmé réglage 21° le 1er nov, a partagé l'étude avec enseignants. Il connaît les dons mentaux de Lucius, groupe et portrait depuis le 1er nov ; ignore Animagus/Fourchelangue. Aucune preuve de victime contemporaine autre que ses propres auto-expositions déclarées."
+      }
+    },
+    "Legilimancie": {
+      "value": "non déclarée ; ne pas utiliser",
+      "source": {
+        "path": "campaign/06_JOURNAL.md",
+        "quote": "- Cornelius Ashcombe (6e Serdaigle, MMM) : veut connaissance et reconnaissance, pratique Occlumancie depuis 3 ans, pas Legilimens déclaré. INT16 (Idée80), Enchantements68, Wingardium acquis (68 FC0), a enseigné Fixatio Sensus, connaît aussi Specialis, Hominium, Désillusion, Cridurut. Autres caractéristiques non utilisées à fixer avant premier jet nécessaire selon 08. Il avait déclaré être le sujet B de ses propres expériences ; a reconnu les risques, accepté absence de nouvelle exposition humaine sans accord, financement de fiole de remplacement. Collabore, a confirmé réglage 21° le 1er nov, a partagé l'étude avec enseignants. Il connaît les dons mentaux de Lucius, groupe et portrait depuis le 1er nov ; ignore Animagus/Fourchelangue. Aucune preuve de victime contemporaine autre que ses propres auto-expositions déclarées."
+      }
+    },
+    "known_spells": {
+      "value": [
+        "Wingardium Leviosa",
+        "Fixatio Sensus",
+        "Specialis Revelio",
+        "Hominium Revelo",
+        "Désillusion",
+        "Cridurut"
+      ],
+      "source": {
+        "path": "campaign/06_JOURNAL.md",
+        "quote": "- Cornelius Ashcombe (6e Serdaigle, MMM) : veut connaissance et reconnaissance, pratique Occlumancie depuis 3 ans, pas Legilimens déclaré. INT16 (Idée80), Enchantements68, Wingardium acquis (68 FC0), a enseigné Fixatio Sensus, connaît aussi Specialis, Hominium, Désillusion, Cridurut. Autres caractéristiques non utilisées à fixer avant premier jet nécessaire selon 08. Il avait déclaré être le sujet B de ses propres expériences ; a reconnu les risques, accepté absence de nouvelle exposition humaine sans accord, financement de fiole de remplacement. Collabore, a confirmé réglage 21° le 1er nov, a partagé l'étude avec enseignants. Il connaît les dons mentaux de Lucius, groupe et portrait depuis le 1er nov ; ignore Animagus/Fourchelangue. Aucune preuve de victime contemporaine autre que ses propres auto-expositions déclarées."
+      }
+    },
+    "availability": {
+      "value": "mardi 17–18h",
+      "source": {
+        "path": "campaign/05_ETAT_ACTUEL.md",
+        "quote": "| Mardi 17–18h | Cornelius |"
+      }
+    },
+    "completion": {
+      "value": "Partiel : autres caractéristiques, score Occlumancie, équipement et avantages à compléter avant enjeu ; aucune progression rétroactive."
+    }
+  }
+}
