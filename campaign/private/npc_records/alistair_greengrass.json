@@ -35,5 +35,29 @@
         "quote": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur."
       }
     }
+  },
+  "reference_material": {
+    "sources": [
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Alistair Greengrass | Réfléchi, fier, discret dans ses manœuvres, compétitif | Primus et influence intellectuelle | Loyal à ses accords explicites, use d'exclusion sociale pour défendre ses intérêts | Traditionaliste attaché à l'excellence, critique des privilèges non mérités | Analyse, organisation ; réserve et difficulté à déléguer | Pair du groupe de Septimus ; veut distinguer sa réputation de celle de l'autre Alistair |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Alistair Greengrass | Élève de 4e année : de taille moyenne pour son âge, ossature plutôt solide ; cheveux châtains bouclés autour du visage, yeux gris-vert, teint olive, visage aux contours carrés. | Robe d’école retouchée à l’ourlet, tissu propre et de bonne tenue ; regard calme qui passe brièvement sur les alentours. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Alistair Greengrass | Serpentard, 4 | A | complément à contrôler : 10/10/10/10/8/10/14/11, PV10, BD0 | Empathie 65; Persuasion/Baratin 55; Psychologie 50; Jeux sorciers 50 | année 5 si admis ; dispo à vérifier |"
+      }
+    ],
+    "status": "Historique; état actif prioritaire"
+  },
+  "preparation": {
+    "archetypes": [
+      "ambitieux",
+      "érudit"
+    ],
+    "mechanical_status": "Vérifier valeurs historiques et évolution avant jet"
   }
 }

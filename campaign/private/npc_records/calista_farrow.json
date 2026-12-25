@@ -43,5 +43,29 @@
         "quote": "- Réforme : Davenant, Farrow, Sykes et Rookwood soutiennent le texte au 4 octobre ; Greengrass reste à consulter par Davenant. Aucune adoption. Excellence individuelle, concours et défis, abandon du barème fixe, devoir ordinaire sans mérite automatique. Taliesin favorable au retour de Lucius parmi les Émérites après entretiens des 3 et 4 octobre ; décision et répartition attendues le 5 octobre. Davenant doit présenter les candidatures de Phaedra, Flint et Tristan ; marques proposées non créditées, promotions non acquises. Derniers comptes historiques évoqués : Phaedra 13, Flint 3, Tristan 4 ; totaux courants inconnus. Edmund ou Cassandre évoqués comme autres rattachements possibles, aucun changement."
       }
     }
+  },
+  "reference_material": {
+    "sources": [
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Calista Farrow | Posée, incisive, tacticienne, exigeante | Primus et reconnaissance intellectuelle | Privilégie accords précis et efficacité ; peut prendre des décisions impopulaires mais assume leur coût | Maison forte, alliances pragmatiques sans dogme du sang | Organisation et analyse ; perfectionnisme, haute exigence | Maintient des limites professionnelles, juge les nouveaux rangs sur résultats |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Calista Farrow | Élève de 5e année : de taille moyenne pour son âge, ossature plutôt solide ; cheveux brun foncé, souples, raie légèrement décentrée, yeux noisette, teint brun foncé, visage aux contours carrés. | Robe d’école un peu ample, tissu ayant visiblement servi ; gestes souples, prend le temps de s’installer. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Calista Farrow | Serpentard, 5 | B | complément à contrôler : 9/9/7/12/11/10/14/9, PV8, BD0 | Commandement 60; Persuasion/Baratin 60; Psychologie 55; Empathie 70 | année 6 si admis ; dispo à vérifier |"
+      }
+    ],
+    "status": "Historique; état actif prioritaire"
+  },
+  "preparation": {
+    "archetypes": [
+      "ambitieux",
+      "érudit"
+    ],
+    "mechanical_status": "Vérifier valeurs historiques et évolution avant jet"
   }
 }

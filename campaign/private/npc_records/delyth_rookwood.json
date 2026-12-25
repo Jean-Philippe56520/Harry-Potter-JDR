@@ -43,5 +43,29 @@
         "quote": "- Réforme : Davenant, Farrow, Sykes et Rookwood soutiennent le texte au 4 octobre ; Greengrass reste à consulter par Davenant. Aucune adoption. Excellence individuelle, concours et défis, abandon du barème fixe, devoir ordinaire sans mérite automatique. Taliesin favorable au retour de Lucius parmi les Émérites après entretiens des 3 et 4 octobre ; décision et répartition attendues le 5 octobre. Davenant doit présenter les candidatures de Phaedra, Flint et Tristan ; marques proposées non créditées, promotions non acquises. Derniers comptes historiques évoqués : Phaedra 13, Flint 3, Tristan 4 ; totaux courants inconnus. Edmund ou Cassandre évoqués comme autres rattachements possibles, aucun changement."
       }
     }
+  },
+  "reference_material": {
+    "sources": [
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Delyth Rookwood | Méthodique, sévère envers elle-même, calme et ambitieuse | Carrière de médicomage, excellence en potions, rang gagné | Respecte règles de sécurité et travail réel, ne tolère pas une expérience risquée pour gagner des points | Compétence clinique et responsabilité avant querelles de lignage | Potions60, bibliothèque, enchantements ; impatience envers amateurs | Coopération de soutien réussie ; attirée par projets réellement utiles et reconnaissance de son expertise |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Delyth Rookwood | Élève de 6e année : stature moyenne pour son âge, carrure compacte ; cheveux blond cendré, coupe nette autour des tempes, yeux noisette, teint chaud, traits doux. | Uniforme de bonne confection, sans signe ostentatoire ; gestes courts et réguliers. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Delyth Rookwood | Serpentard, 6 | A | complément à contrôler : 12/8/9/11/8/13/8/11, PV9, BD0 | Bibliothèque 65; Connaissance scolaire 60; Psychologie 55; Latin 65 | année 7 si admis ; dispo à vérifier |"
+      }
+    ],
+    "status": "Historique; état actif prioritaire"
+  },
+  "preparation": {
+    "archetypes": [
+      "travailleur",
+      "érudit"
+    ],
+    "mechanical_status": "Vérifier valeurs historiques et évolution avant jet"
   }
 }

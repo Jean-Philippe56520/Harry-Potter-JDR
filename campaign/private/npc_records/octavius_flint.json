@@ -46,7 +46,7 @@
   },
   "reference_material": {
     "as_of": "1983-10-04",
-    "status": "Sources historiques indexées, valeurs anciennes non activées ; 05 et derniers faits joués priment.",
+    "status": "Historique; état actif prioritaire",
     "sources": [
       {
         "path": "campaign/08_REFERENTIEL_PNJ.md",
@@ -114,5 +114,12 @@
         "quote": "| Octavius Flint | 3 | 10 / 10 / 10 / 12 / 13 / 12 / 13 / 13 | 10 | 0 | 60 | 65 | 13 | 55/45/45/40/55 | 34/30/35 | Bagarre 50; Commandement 50; Culture générale 45; Athlétisme 45; Intimidation via APP selon §1 |"
       }
     }
+  },
+  "preparation": {
+    "archetypes": [
+      "dominateur",
+      "duelliste"
+    ],
+    "mechanical_status": "Vérifier valeurs historiques et évolution avant jet"
   }
 }
