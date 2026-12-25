@@ -27,5 +27,26 @@
         "quote": "| Serpentard | Attrapeur | Cormac Wylde | 6 |"
       }
     }
+  },
+  "reference_material": {
+    "sources": [
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Cormac Wylde | Replié, ambitieux, patient, fasciné par les choses interdites | Maîtriser protections et prendre sa revanche sur ses difficultés | Peut cacher un manquement plutôt que demander aide ; respecte ceux qui savent tenir un secret | Pouvoir et savoir comme moyens d'autonomie, pas d'allégeance présumée | Étude spécialisée et persévérance ; ressentiment | Cherchera des ouvrages accessibles légalement ou des occasions risquées selon contexte |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Cormac Wylde | Élève de 5e année : stature moyenne pour son âge, épaules étroites ; cheveux brun clair, boucles lâches, yeux gris ardoise, teint olive, visage rond. | Robe d’école à la coupe pratique, pans souvent légèrement froissés ; port droit et contact visuel franc. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Cormac Wylde | Serpentard, 5 | B | complément à contrôler : 8/9/11/9/11/12/10/13, PV10, BD0 | Bibliothèque 65; Connaissance scolaire 60; Psychologie 55; Latin 65 | année 6 si admis ; dispo à vérifier |"
+      }
+    ],
+    "status": "Historique; état actif prioritaire"
+  },
+  "preparation": {
+    "mechanical_status": "Compléter selon catégorie avant enjeu",
+    "archetype_status": "Déduire des traits établis"
   }
 }

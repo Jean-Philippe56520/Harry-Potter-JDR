@@ -27,5 +27,26 @@
         "quote": "| Serpentard | Batteur | Gethin Blount | 6 |"
       }
     }
+  },
+  "reference_material": {
+    "sources": [
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Gethin Blount | Laconique, désabusé, rusé, drôle quand en confiance | Obtenir le diplôme et préserver sa liberté | Prêt à contourner les règles mineures, refuse de porter le chapeau d'un autre | Cynique envers la pureté du sang et les discours de mérite ostentatoires | Discrétion et débrouillardise ; motivation fluctuante | Rend des services si la contrepartie est claire |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Gethin Blount | Élève de 5e année : taille plutôt supérieure à la moyenne pour son âge, corpulence moyenne ; cheveux roux cuivré, ondulations courtes, yeux bleus pâles, teint brun foncé, traits anguleux. | Uniforme simple, coutures solides et bas de robe marqué par les déplacements ; se tourne franchement vers son interlocuteur. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Gethin Blount | Serpentard, 5 | B | complément à contrôler : 10/9/11/10/11/15/8/11, PV10, BD0 | Psychologie 55; Commandement 60; Jeux sorciers 60; Vigilance 70 | année 6 si admis ; dispo à vérifier |"
+      }
+    ],
+    "status": "Historique; état actif prioritaire"
+  },
+  "preparation": {
+    "mechanical_status": "Compléter selon catégorie avant enjeu",
+    "archetype_status": "Déduire des traits établis"
   }
 }

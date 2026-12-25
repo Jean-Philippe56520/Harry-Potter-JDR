@@ -27,5 +27,26 @@
         "quote": "| Serpentard | Poursuiveur | Dafydd Merriweather | 6 |"
       }
     }
+  },
+  "reference_material": {
+    "sources": [
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Dafydd Merriweather | Patient, cultivé, ambitieux, solitaire | Passer Émérite par recherche reconnue | Honnête sur les données ; peut conserver pour lui une découverte tant qu'aucun accord n'exige partage | Valorise la transmission sous contrôle de l'auteur | Bibliothèque, théorie ; faible goût du commandement | À un mérite du rang, rivalité possible sans ressentiment obligatoire |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Dafydd Merriweather | Élève de 5e année : taille moyenne pour son âge, silhouette souple ; cheveux châtains bouclés autour du visage, yeux bleu foncé, teint brun clair, traits réguliers. | Robe d’école à la coupe pratique, pans souvent légèrement froissés ; mouvements de mains modestes pendant une conversation. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Dafydd Merriweather | Serpentard, 5 | B | complément à contrôler : 7/9/11/11/12/12/11/11, PV10, BD0 | Bibliothèque 65; Connaissance scolaire 60; Psychologie 55; Latin 65 | année 6 si admis ; dispo à vérifier |"
+      }
+    ],
+    "status": "Historique; état actif prioritaire"
+  },
+  "preparation": {
+    "mechanical_status": "Compléter selon catégorie avant enjeu",
+    "archetype_status": "Déduire des traits établis"
   }
 }

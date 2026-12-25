@@ -27,5 +27,26 @@
         "quote": "| Gryffondor | Poursuiveur | Fergus McBride | 7 |"
       }
     }
+  },
+  "reference_material": {
+    "sources": [
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Fergus McBride | Gryffondor, 6e, 16 ans, préfet | Franc, énergique, fier, sensible aux défis et à la loyauté collective ; écoute les arguments concrets | Préserver l'autonomie de Gryffondor et soutenir des élèves en difficulté sans transformer la maison en argument publicitaire | Honnête dans les engagements, refuse l'humiliation et la pression dissimulée ; peut se montrer brusque lorsqu'il croit qu'un camarade est attaqué | Courage, solidarité et indépendance ; méfiance envers les jeux de réputation, jugement individuel | Commandement, activité collective et communication ; impatience face aux insinuations | Première rencontre préparée le 4 mai avec Lucius après proposition de Charlotte ; souhaite discuter des conditions, pas d'accord présumé. N'a pas connaissance de la consigne interne de Serpentard. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Fergus McBride | Élève de 6e année : un peu au-dessus de la taille moyenne de son âge, silhouette mince ; cheveux châtains bouclés autour du visage, yeux bleus pâles, teint brun clair, pommettes hautes. | Uniforme bien tenu, insigne officiel de préfet ou préfète uniquement lorsqu’effectivement porté ; change aisément d’appui en parlant. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Fergus McBride | Gryffondor, 6 | B | complément à contrôler : 8/12/10/9/10/12/13/9, PV11, BD0 | Commandement 60; Persuasion/Baratin 60; Psychologie 55; Empathie 70 | année 7 si admis ; dispo à vérifier |"
+      }
+    ],
+    "status": "Historique; état actif prioritaire"
+  },
+  "preparation": {
+    "mechanical_status": "Compléter selon catégorie avant enjeu",
+    "archetype_status": "Déduire des traits établis"
   }
 }

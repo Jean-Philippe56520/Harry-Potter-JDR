@@ -27,5 +27,26 @@
         "quote": "| Serpentard | Poursuiveur | Iris Fenwick | 6 |"
       }
     }
+  },
+  "reference_material": {
+    "sources": [
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Iris Fenwick | Vive, empathique, délicatement sarcastique | Devenir compétente sans perdre son indépendance | N'apprécie pas les humiliations de faibles, peut s'opposer publiquement à un supérieur | Préfère les actes, considère la famille comme non déterminante | Empathie et enchantements ; franchise risquée | Veut des opportunités réelles, pas protection paternaliste |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Iris Fenwick | Élève de 5e année : stature assez petite pour son âge, silhouette compacte ; cheveux noirs, une mèche qui retombe près de l’œil, yeux bleu foncé, teint chaud, yeux légèrement enfoncés. | Uniforme net, col bien ajusté et plis réguliers ; gesticule par petits mouvements rapides. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Iris Fenwick | Serpentard, 5 | B | complément à contrôler : 10/9/10/10/9/13/14/9, PV10, BD0 | Empathie 70; Persuasion/Baratin 60; Psychologie 55; Jeux sorciers 60 | année 6 si admis ; dispo à vérifier |"
+      }
+    ],
+    "status": "Historique; état actif prioritaire"
+  },
+  "preparation": {
+    "mechanical_status": "Compléter selon catégorie avant enjeu",
+    "archetype_status": "Déduire des traits établis"
   }
 }

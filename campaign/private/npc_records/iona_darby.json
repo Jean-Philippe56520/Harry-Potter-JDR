@@ -27,5 +27,26 @@
         "quote": "| Serpentard | Réserve A/P | Iona Darby | 4 |"
       }
     }
+  },
+  "reference_material": {
+    "sources": [
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Iona Darby | Franche, pragmatique, sensible aux humiliations | Progresser concrètement et être laissée en paix | Refuse la cruauté gratuite ; peut répondre durement, protège sa réputation | Peu intéressée par les querelles héréditaires | Travail régulier, soin des plantes ; réticence aux responsabilités | Attend que Hamish fournisse un encadrement utile |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Iona Darby | Élève de 3e année : taille plutôt supérieure à la moyenne pour son âge, corpulence moyenne ; cheveux brun foncé, souples, raie légèrement décentrée, yeux gris-vert, teint rosé, menton pointu. | Robe d’école un peu ample, tissu ayant visiblement servi ; regard attentif, tête légèrement inclinée. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Iona Darby | Serpentard, 3 | B | complément à contrôler : 8/7/5/13/11/12/12/12, PV6, BD0 | Dressage/soin 45; Empathie 55; Secourisme 35; Vigilance 55 | année 4 si admis ; dispo à vérifier |"
+      }
+    ],
+    "status": "Historique; état actif prioritaire"
+  },
+  "preparation": {
+    "mechanical_status": "Compléter selon catégorie avant enjeu",
+    "archetype_status": "Déduire des traits établis"
   }
 }

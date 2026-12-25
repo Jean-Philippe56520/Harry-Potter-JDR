@@ -27,5 +27,26 @@
         "quote": "| Serpentard | Gardien et capitaine | Keir Hallowes | 7 |"
       }
     }
+  },
+  "reference_material": {
+    "sources": [
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Keir Hallowes | Calme, loyal, consciencieux, circonspect | Bon responsable d'Aspirants et expérience utile pour carrière | Respecte engagements et discipline, intervient contre une faute injuste si elle menace son groupe | Maison collective, valeur du travail plutôt que pur lignage | Organisation, potions ; difficulté à déléguer sous pression | Sous Delyth ; apprécie suivi praticable, pas manoeuvre sans objectif |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Keir Hallowes | Élève de 6e année : stature assez petite pour son âge, silhouette compacte ; cheveux noirs, lisses, front bien dégagé, yeux bleu foncé, teint brun foncé, sourcils droits et fournis. | Robe d’école légèrement froissée à la taille, col propre ; gestes posés et voix régulière. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Keir Hallowes | Serpentard, 6 | B | complément à contrôler : 13/9/11/12/13/11/9/11, PV10, BD0 | Athlétisme 70; Acrobatie 60; Esquive 75; Vigilance 70 | année 7 si admis ; dispo à vérifier |"
+      }
+    ],
+    "status": "Historique; état actif prioritaire"
+  },
+  "preparation": {
+    "mechanical_status": "Compléter selon catégorie avant enjeu",
+    "archetype_status": "Déduire des traits établis"
   }
 }
