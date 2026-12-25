@@ -22,7 +22,7 @@
   },
   "reference_material": {
     "as_of": "1983-10-04",
-    "status": "Sources historiques indexées, valeurs anciennes non activées ; 05 et derniers faits joués priment.",
+    "status": "Historique; état actif prioritaire",
     "sources": [
       {
         "path": "campaign/08_REFERENTIEL_PNJ.md",
@@ -90,5 +90,9 @@
         "quote": "| Éléonore Marchbanks | 2 | 6 / 8 / 8 / 14 / 12 / 15 / 12 / 13 | 8 | 0 | 75 | 65 | 12 | 45/50/45/50/40 | 24/20/15 | Bibliothèque 55; Fouille 50; Mythes et légendes 40; Discrétion 40; Alohomora : usage simplement déclaré par elle |"
       }
     }
+  },
+  "preparation": {
+    "mechanical_status": "Vérifier valeurs historiques et évolution avant jet",
+    "archetype_status": "Déduire des traits établis, sans modifier la personnalité"
   }
 }

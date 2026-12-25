@@ -30,7 +30,7 @@
   },
   "reference_material": {
     "as_of": "1983-10-04",
-    "status": "Sources historiques indexées, valeurs anciennes non activées ; 05 et derniers faits joués priment.",
+    "status": "Historique; état actif prioritaire",
     "sources": [
       {
         "path": "campaign/08_REFERENTIEL_PNJ.md",
@@ -104,5 +104,9 @@
         "quote": "| Edmund Selwyn | 1 | 6 / 7 / 6 / 12 / 13 / 12 / 14 / 11 | 7 | 0 | 60 | 55 | 13 | 50/45/35/45/30 | 5/0/0 | Persuasion 50; Jeux sorciers 45; Culture générale 35; Acrobatie 35; Athlétisme 35 |"
       }
     }
+  },
+  "preparation": {
+    "mechanical_status": "Vérifier valeurs historiques et évolution avant jet",
+    "archetype_status": "Déduire des traits établis, sans modifier la personnalité"
   }
 }

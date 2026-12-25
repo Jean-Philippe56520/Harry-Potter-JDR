@@ -5,7 +5,7 @@
   "active": {},
   "reference_material": {
     "as_of": "1983-10-04",
-    "status": "Sources historiques indexées, valeurs anciennes non activées ; 05 et derniers faits joués priment.",
+    "status": "Historique; état actif prioritaire",
     "sources": [
       {
         "path": "campaign/09_CHRONIQUE_MJ.md",
@@ -66,5 +66,9 @@
         "quote": "| Cecily Davenant | Serdaigle, 4 | A | complément à contrôler : 6/7/9/8/10/11/8/10, PV8, BD0 | Bibliothèque 60; Connaissance scolaire 55; Psychologie 50; Latin 55 | année 5 si admis ; dispo à vérifier |"
       }
     }
+  },
+  "preparation": {
+    "mechanical_status": "Vérifier valeurs historiques et évolution avant jet",
+    "archetype_status": "Déduire des traits établis, sans modifier la personnalité"
   }
 }
