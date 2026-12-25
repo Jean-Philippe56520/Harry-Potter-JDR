@@ -27,5 +27,26 @@
         "quote": "| Poufsouffle | Batteur | Bramwell Pike | 4 |"
       }
     }
+  },
+  "reference_material": {
+    "sources": [
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Bramwell Pike | Poufsouffle, 3e | Débrouillard, réservé, défiant à l'autorité, curieux | Mener ses activités personnelles sans intrusion, rester maître de son temps | Contournement du couvre-feu, n'aime pas dénoncer ; limites réelles à déterminer par faits | Autonomie, pas de doctrine de sang présumée | Discrétion35 ; répétition d'écarts et risque de sanction | Perturbateur suivi, activités nocturnes non élucidées ; ne pas supposer leurs motifs connus |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Bramwell Pike | Élève de 3e année : taille légèrement supérieure à celle de la plupart des élèves de son année, silhouette fine ; cheveux brun-noir, bien dégagés des yeux, yeux brun clair, teint chaud, joues rondes. | Uniforme de bonne confection, sans signe ostentatoire ; maintien légèrement en retrait. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Bramwell Pike | Poufsouffle, 3 | A | complément à contrôler : 9/7/8/10/10/10/15/8, PV8, BD0 | Commandement 45; Persuasion/Baratin 45; Psychologie 40; Empathie 55 | année 4 si admis ; dispo à vérifier |"
+      }
+    ],
+    "status": "Historique; état actif prioritaire"
+  },
+  "preparation": {
+    "mechanical_status": "Compléter selon catégorie avant enjeu",
+    "archetype_status": "Déduire des traits établis"
   }
 }

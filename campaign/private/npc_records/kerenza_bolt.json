@@ -27,5 +27,26 @@
         "quote": "| Poufsouffle | Poursuiveur | Kerenza Bolt | 3 |"
       }
     }
+  },
+  "reference_material": {
+    "sources": [
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Kerenza Bolt | Poufsouffle, 2e | Volontaire, malicieuse, assez spontanée | Explorer et prouver qu'elle est capable de se débrouiller | Préfère entraide, peut enfreindre un règlement qu'elle juge inutile | Confiance envers pairs, peu de politique | Curiosité et initiative ; précipitation | Sanction du13 février seule, pas de trait durable présumé |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Kerenza Bolt | Élève de 2e année : taille moyenne pour son âge, silhouette souple ; cheveux brun chaud, épaisseur marquée à la nuque, yeux noisette, teint mat, légère fossette au sourire. | Robe d’école entretenue avec soin, pli du col marqué ; se tient souvent de trois quarts lors d’un échange. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Kerenza Bolt | Poufsouffle, 2 | B | complément à contrôler : 6/6/7/11/14/10/11/10, PV7, BD0 | Vigilance 55; Orientation 55; Athlétisme 55; Survie 30 | année 3 si admis ; dispo à vérifier |"
+      }
+    ],
+    "status": "Historique; état actif prioritaire"
+  },
+  "preparation": {
+    "mechanical_status": "Compléter selon catégorie avant enjeu",
+    "archetype_status": "Déduire des traits établis"
   }
 }

@@ -27,5 +27,26 @@
         "quote": "| Poufsouffle | Attrapeur | Winifred Hatherley | 7 |"
       }
     }
+  },
+  "reference_material": {
+    "sources": [
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Winifred Hatherley | Poufsouffle, 6e, 16 ans, préfète | Posée, directe, pragmatique, fière de sa maison, ne se laisse pas intimider | Renforcer solidarité réelle, préserver temps de ses élèves et résultats | Sincère dans l’entraide, refuse manipulation et humiliation ; peut devenir ferme face à une condescendance, ne sacrifiera pas un élève pour faire bonne figure | Valeur du travail et respect mutuel, critique du prestige héréditaire sans hostilité automatique aux familles | Organisation, communication, écoute ; orgueil de maison et méfiance envers les offres intéressées | Nouvelle apparition préparée 27 avril : a entendu remarques sur soutien scolaire, souhaite clarifier la démarche et l'autonomie de son projet, aucun consentement garanti ; ignore qui a lancé les remarques. Ne pas présumer que ses initiatives existantes se limitent à des cours. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Winifred Hatherley | Élève de 6e année : taille légèrement supérieure à celle de la plupart des élèves de son année, silhouette fine ; cheveux blond foncé, une raie irrégulière, yeux noisette, teint brun foncé, petit grain de beauté près de la joue. | Uniforme bien tenu, insigne officiel de préfet ou préfète uniquement lorsqu’effectivement porté ; maintien légèrement en retrait. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Winifred Hatherley | Poufsouffle, 6 | B | complément à contrôler : 9/12/11/12/10/10/12/11, PV12, BD0 | Empathie 70; Persuasion/Baratin 60; Psychologie 55; Jeux sorciers 60 | année 7 si admis ; dispo à vérifier |"
+      }
+    ],
+    "status": "Historique; état actif prioritaire"
+  },
+  "preparation": {
+    "mechanical_status": "Compléter selon catégorie avant enjeu",
+    "archetype_status": "Déduire des traits établis"
   }
 }
