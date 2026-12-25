@@ -27,5 +27,26 @@
         "quote": "| Serdaigle | Attrapeur | Agatha Pembroke | 3 |"
       }
     }
+  },
+  "reference_material": {
+    "sources": [
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Agatha Pembroke | Serdaigle, 2e | Sociable, curieuse, joueuse | Perfectionner échecs et résultats scolaires | Fair-play, préfère conseil utile à exclusion ; peut être critique | Curiosité avant distinction de sang | Stratégie et apprentissage ; distraction | Connaissance de Cassandre et Lucius depuis rencontre jouée ; pas d'alliance présumée |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Agatha Pembroke | Élève de 2e année : stature moyenne pour son âge, épaules étroites ; cheveux brun-noir, bien dégagés des yeux, yeux ambrés, teint brun foncé, sourcils arqués. | Uniforme simple, coutures solides et bas de robe marqué par les déplacements ; visage expressif, mouvements de tête accueillants. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Agatha Pembroke | Serdaigle, 2 | B | complément à contrôler : 10/8/5/9/14/9/10/8, PV7, BD0 | Vigilance 55; Orientation 55; Athlétisme 55; Survie 30 | année 3 si admis ; dispo à vérifier |"
+      }
+    ],
+    "status": "Historique; état actif prioritaire"
+  },
+  "preparation": {
+    "mechanical_status": "Compléter selon catégorie avant enjeu",
+    "archetype_status": "Déduire des traits établis"
   }
 }

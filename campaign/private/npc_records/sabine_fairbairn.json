@@ -27,5 +27,26 @@
         "quote": "| Serdaigle | Gardien et capitaine | Sabine Fairbairn | 7 |"
       }
     }
+  },
+  "reference_material": {
+    "sources": [
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Sabine Fairbairn | Serdaigle, 6e, préfète | Organisée, stratégique, pragmatique, compétitive | Réussir son programme de soutien et conserver avance de la maison | Respecte charte et échanges mais protège crédit de son équipe ; accepte concurrence | Solidarité et prestige intellectuel, pas d'obligation de se soumettre à Serpentard | Coordination, communication ; risque de surcharger son programme | A accepté méthode et suivi le25 avril, souhaite indépendance |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Sabine Fairbairn | Élève de 6e année : stature assez petite pour son âge, silhouette compacte ; cheveux châtains à reflets acajou, mèches épaisses, yeux ambrés, teint beige doré, pommettes hautes. | Uniforme bien tenu, insigne officiel de préfet ou préfète uniquement lorsqu’effectivement porté ; posture légèrement asymétrique, gestes simples. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Sabine Fairbairn | Serdaigle, 6 | B | complément à contrôler : 12/12/10/12/11/14/10/10, PV11, BD0 | Psychologie 55; Commandement 60; Jeux sorciers 60; Vigilance 70 | année 7 si admis ; dispo à vérifier |"
+      }
+    ],
+    "status": "Historique; état actif prioritaire"
+  },
+  "preparation": {
+    "mechanical_status": "Compléter selon catégorie avant enjeu",
+    "archetype_status": "Déduire des traits établis"
   }
 }
