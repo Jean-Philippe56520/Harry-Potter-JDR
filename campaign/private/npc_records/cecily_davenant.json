@@ -32,7 +32,7 @@
       "PER": 8,
       "DEX": 10,
       "INT": 15,
-      "APP": 8,
+      "APP": 15,
       "POU": 10
     },
     "derived": {
@@ -51,7 +51,7 @@
       "avantages et équipement",
       "PV actuels si enjeu"
     ],
-    "review": "INT11 était un complément à contrôler, non un score joué identifié ; INT15 fixé prospectivement pour cohérence avec spécialisation et autonomie scientifique, sans gain XP ni modification des jets passés.",
+    "review": "INT11 était un complément à contrôler, non un score joué identifié ; INT15 fixé prospectivement pour cohérence avec spécialisation et autonomie scientifique, sans gain XP ni modification des jets passés. APP15 fixé prospectivement sur validation du joueur, ancien complément non confirmé ; aucune relation modifiée.",
     "skills_reference": {
       "general": {
         "Bibliothèque": 60,
