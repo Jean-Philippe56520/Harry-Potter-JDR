@@ -43,5 +43,29 @@
         "quote": "- Réforme : Davenant, Farrow, Sykes et Rookwood soutiennent le texte au 4 octobre ; Greengrass reste à consulter par Davenant. Aucune adoption. Excellence individuelle, concours et défis, abandon du barème fixe, devoir ordinaire sans mérite automatique. Taliesin favorable au retour de Lucius parmi les Émérites après entretiens des 3 et 4 octobre ; décision et répartition attendues le 5 octobre. Davenant doit présenter les candidatures de Phaedra, Flint et Tristan ; marques proposées non créditées, promotions non acquises. Derniers comptes historiques évoqués : Phaedra 13, Flint 3, Tristan 4 ; totaux courants inconnus. Edmund ou Cassandre évoqués comme autres rattachements possibles, aucun changement."
       }
     }
+  },
+  "reference_material": {
+    "sources": [
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Taliesin Warrington | Mesuré, ambitieux, cérémonieux, aime les chaînes nettes | Consolider son autorité de Primus, démontrer stabilité | Admet la manipulation politique tant qu'elle reste défendable ; protège sa clientèle utile ; respecte les engagements formels | Traditions de la maison, élitisme, reconnaissance par compétence | Organisation, stratégie ; rigidité et souci de prestige | Intérêt pour un groupe performant ; peut s'opposer à Septimus sur les méthodes |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Taliesin Warrington | Élève de 6e année : de taille un peu inférieure à la moyenne pour son âge, silhouette légère ; cheveux brun noisette, coupe courte et irrégulière, yeux vert-gris, teint clair, front large. | Uniforme de bonne confection, sans signe ostentatoire ; occupe l’espace avec aisance. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Taliesin Warrington | Serpentard, 6 | B | complément à contrôler : 11/11/11/12/10/13/11/12, PV11, BD0 | Psychologie 55; Commandement 60; Jeux sorciers 60; Vigilance 70 | année 7 si admis ; dispo à vérifier |"
+      }
+    ],
+    "status": "Historique; état actif prioritaire"
+  },
+  "preparation": {
+    "archetypes": [
+      "ambitieux",
+      "manipulateur"
+    ],
+    "mechanical_status": "Vérifier valeurs historiques et évolution avant jet"
   }
 }

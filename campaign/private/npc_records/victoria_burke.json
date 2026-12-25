@@ -27,5 +27,33 @@
         "quote": "| Victoria Burke | 7e | Préfète | Autorité officielle sous Rogue |"
       }
     }
+  },
+  "reference_material": {
+    "sources": [
+      {
+        "path": "campaign/08_REFERENTIEL_PNJ.md",
+        "quote": "| Victoria Burke | 6 | 10 / 12 / 11 / 15 / 13 / 15 / 14 / 15 | 12 | 0 | 75 | 75 | 13 | 60/65/60/50/45 | 65/60/57 | Commandement 60; Connaissance scolaire 70; Culture générale 55; Bibliothèque 55 |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Victoria Burke | Maîtrisée, diplomate, attentive aux rapports de force | Finir son mandat avec une Maison victorieuse et un système crédible | Valorise loyauté et preuves ; accepte une pression interne légitime mais refuse d'exposer Rogue à un scandale ; peut être sévère | Tradition et mérite combinés, pas de bonus sanguin instauré | Commandement, connaissance scolaire ; nécessité de ménager plusieurs camps | A validé la réforme et les nominations ; obligations de préfète avant allégeance personnelle |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Victoria Burke | Sixième année, silhouette de corpulence moyenne (TAI11), visage aux traits réguliers, cheveux châtains foncés noués bas, yeux gris-bleu. | Uniforme de très bonne tenue, insigne de préfète en service ; port droit, geste discret et contrôlé. |"
+      },
+      {
+        "path": "campaign/09_CHRONIQUE_MJ.md",
+        "quote": "| Victoria Burke | Serpentard, 6 | A | 08 établi : 10/12/11/15/13/15/14/15, PV12, BD0 | Commandement 60; Persuasion/Baratin 60; Psychologie 55; Empathie 70 | année 7 si admis ; dispo à vérifier |"
+      }
+    ],
+    "status": "Historique; état actif prioritaire"
+  },
+  "preparation": {
+    "archetypes": [
+      "diplomate",
+      "ambitieux"
+    ],
+    "mechanical_status": "Vérifier valeurs historiques et évolution avant jet"
   }
 }
