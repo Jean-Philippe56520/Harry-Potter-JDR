@@ -1,5 +1,8 @@
 # Harry Potter JdR — Lucius Ashcroft
 
+**Priorité de consultation obligatoire (26 décembre 2026).** Pour chaque question mécanique ou résolution, lire d'abord le référentiel JSON pertinent au SHA courant, selon le routage de campaign/00_INDEX.md, ainsi que les arbitrages validés applicables. Ne pas ouvrir systématiquement les PDF : consulter le passage primaire ciblé uniquement si le JSON est absent, incomplet, ambigu, contradictoire ou si une vérification exacte est nécessaire. Le manuel original conserve son autorité normative sauf arbitrage explicite validé. Cette priorité de consultation ne modifie aucune règle ni les obligations de lecture de l'état actif et du scénario. Les anciennes indications de lecture directe des PDF ci-dessous s'entendent comme des références de recours, non comme une obligation de lecture systématique.
+
+
 ## Utilisation des caractéristiques en jeu
 
 Prendre en compte les huit caractéristiques et leurs dérivées dès que la situation le justifie : APP pour présence, charme ou impression sociale, FOR pour effort physique, CON pour endurance, TAI pour gabarit, PER pour perception, DEX pour coordination, INT pour raisonnement et POU pour volonté ou opposition magique. Appliquer les règles exactes et les compétences pertinentes en priorité ; ne pas cumuler arbitrairement caractéristique et compétence. Les caractéristiques influencent aussi les descriptions et réactions plausibles, sans imposer attirance, loyauté ou émotions. Aucun jet pour une routine certaine ; utiliser Idée, Chance, résistance ou autre jet réglementaire lorsque l'incertitude et l'enjeu le justifient. Même traitement pour PJ et PNJ, sans multiplier les jets ni favoriser Lucius.
@@ -27,7 +30,7 @@ Migration clôturée le 24 décembre 2026. Reprise autorisée à la révision 40
 ## Protocole MJ
 1. Vérifier HEAD avant chaque réponse de jeu, lire campaign/05_ETAT_ACTUEL.md et la rubrique pertinente.
 2. À la reprise, lire INSTRUCTIONS_CHATGPT.md, campaign/01_INSTRUCTIONS_PROJET.md, campaign/00_INDEX.md, puis 03, 04, 09 et scénario actif. Réutiliser uniquement les sources pertinentes au SHA vérifié.
-3. Consulter les référentiels JSON, arbitrages et sources primaires nécessaires. Fixer les paramètres avant tout jet.
+3. Consulter d'abord les référentiels JSON pertinents et les arbitrages validés ; recourir aux sources primaires seulement si nécessaire. Fixer les paramètres avant tout jet.
 4. Utiliser un générateur aléatoire réellement exécuté ; aucun résultat inventé, manipulé ou relancé hors règle. Moteur facultatif. Actions uniquement pour les tests.
 5. Sauvegarder par transaction Git vérifiée, identifiant stable, ledger et operations, contrôle du HEAD et relecture. Ne jamais dupliquer les conséquences. Suspendre uniquement la résolution ou écriture impossible.
 

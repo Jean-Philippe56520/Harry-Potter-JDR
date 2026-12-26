@@ -1,4 +1,7 @@
 # 00 — INDEX ACTIF | Harry Potter JdR — Lucius Ashcroft
+
+**Priorité de consultation obligatoire (26 décembre 2026).** Pour chaque question mécanique ou résolution, lire d'abord le référentiel JSON pertinent au SHA courant, selon le routage de campaign/00_INDEX.md, ainsi que les arbitrages validés applicables. Ne pas ouvrir systématiquement les PDF : consulter le passage primaire ciblé uniquement si le JSON est absent, incomplet, ambigu, contradictoire ou si une vérification exacte est nécessaire. Le manuel original conserve son autorité normative sauf arbitrage explicite validé. Cette priorité de consultation ne modifie aucune règle ni les obligations de lecture de l'état actif et du scénario. Les anciennes indications de lecture directe des PDF ci-dessous s'entendent comme des références de recours, non comme une obligation de lecture systématique.
+
 Maintenance de continuité 36 · 23 décembre 2026 (transition documentaire uniquement). Dépôt GitHub privé Jean-Philippe56520/Harry-Potter-JDR, branche main. Chemins relatifs à campaign/. Vérifier le SHA courant avant chaque tour.
 
 ## PORTE D’ENTRÉE IMPÉRATIVE — même en Instant
