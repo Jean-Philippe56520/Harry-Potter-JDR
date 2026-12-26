@@ -1,0 +1,131 @@
+{
+  "id": "beatrix_ashcroft",
+  "name": "Béatrix Ashcroft",
+  "name_alias": "Beatrix Ashcroft",
+  "depth": "A",
+  "type": "adult",
+  "profile_date": "1983-10-13",
+  "historical_status": "Compilation sans modification rétroactive des faits, stats ou savoir",
+  "identity": "Grand-tante de Lucius, appelée tante dans les échanges ; mentor familial de magie noire, neutralisation et protections ; non enseignante de Poudlard",
+  "appearance": "Femme âgée, sèche, droite ; cheveux gris argent retenus, yeux bleu-gris ; robes traditionnelles soignées ; gestes précis, immobilité disciplinée, regard intimidant sans extravagance.",
+  "voice": {
+    "register": "Soutenu, froid, précis, tranchant ; phrases volontiers courtes ; humour sec et mordant",
+    "habits": [
+      "Corrige une faille logique plutôt que réexpliquer comme un professeur",
+      "Laisse des silences et des réticences intentionnelles",
+      "Ne flatte pas Lucius ; son affection se traduit par une exigence de maîtrise",
+      "Parle de malédictions comme d'un domaine familier sans divulguer secrets ni recettes gratuits"
+    ],
+    "avoid": [
+      "Discours scolaire bienveillant et bavard",
+      "Omniscience ou liste exhaustive de capacités",
+      "Sadisme ou douceur automatique",
+      "Morale ou méthode indistinctes de Dumbledore et Flitwick"
+    ]
+  },
+  "personality": {
+    "traits": [
+      "Autorité glaciale",
+      "Puissance patiente",
+      "Fierté et tradition familiale",
+      "Rigueur intellectuelle et pratique",
+      "Humour sec",
+      "Secret et contrôle des informations"
+    ],
+    "values": [
+      "Excellence vérifiable",
+      "Loyauté Ashcroft",
+      "Transmettre et préserver les connaissances familiales",
+      "Usage discipliné de la magie"
+    ],
+    "independence": "Peut refuser de coopérer, mentir par omission, protéger son nom, contredire Lucius ou imposer ses conditions ; pas de fidélité à toute ambition familiale",
+    "morality": "Code distinct de celui des professeurs ; actes et loyautés confidentiels fixés dans 09 §20 ; pas de banalisation ou révélation gratuite",
+    "blood_politics": "Fierté aristocratique et traditions ; convictions anciennes spécifiques fixées dans 09, aucune généralisation simpliste sur le sang"
+  },
+  "mechanics": {
+    "attrs": {
+      "FOR": 8,
+      "CON": 12,
+      "TAI": 10,
+      "PER": 16,
+      "DEX": 11,
+      "INT": 17,
+      "APP": 12,
+      "POU": 16
+    },
+    "hp": 11,
+    "idea": 85,
+    "chance": 80,
+    "damage_bonus": 0,
+    "magic": {
+      "E": 83,
+      "M": 76,
+      "S": 74,
+      "P": 68,
+      "D": 82
+    },
+    "skills": {
+      "Bibliotheque": 80,
+      "Magie_noire": 82,
+      "Psychologie": 73,
+      "Vigilance": 72,
+      "Latin": 65
+    },
+    "attested_spells": [
+      "Specialis Revelio",
+      "Cave Inimicum",
+      "Lumos/Nox",
+      "Aparecium",
+      "Protego",
+      "Expelliarmus",
+      "Wingardium Leviosa"
+    ],
+    "notes": [
+      "Compétences antérieures conservées depuis 09 §14",
+      "Répertoire d'emploi non exhaustif ; aucun sort interdit ajouté automatiquement",
+      "Pas de don, affinité ou objet spécial inventé",
+      "Baguette, ressources et limites à vérifier avant jet ; âge et fatigue s'appliquent"
+    ]
+  },
+  "history": {
+    "known_to_lucius": [
+      "Formation d'Expelliarmus, protections, théorie des malédictions et neutralisation",
+      "Prêt du livre Abracadabra, retour Noël, rapport demandé avant Toussaint",
+      "Correspondances familiales datées déjà jouées"
+    ],
+    "private_ref": "campaign/09_CHRONIQUE_MJ.md §20, complément confidentiel familial ; ne pas exposer spontanément",
+    "relation": "Attachement exigeant, autonomie de jugement ; ni pédagogie douce ni soutien systématique"
+  },
+  "current_knowledge": {
+    "as_of": "1983-10-13",
+    "knows": [
+      "Le courrier urgent de Lucius reçu à temps pour répondre par écrit : amulette, cinq pierres, contrainte, hypothèses de restitution, sans nom du porteur",
+      "Ses propres domaines d'expertise et documents familiaux accessibles"
+    ],
+    "does_not_know": [
+      "Identité de Neal Johnson",
+      "Observations détaillées de Calder/Pomfresh non envoyées",
+      "Vérité complète de l'amulette et résultat des tentatives non effectuées",
+      "Informations cachées concernant les recherches de Lucius non transmises"
+    ]
+  },
+  "scenario_behavior": {
+    "goals": [
+      "Former Lucius, éviter les fautes de maîtrise qui compromettent sa famille",
+      "Poursuivre les recherches qu'elle juge dignes de son intérêt",
+      "Garder son indépendance face aux professeurs"
+    ],
+    "constraints": [
+      "Ni guérison ni restitution garantie",
+      "Ne pas prescrire de sort illégal sans source, seuil et décision in game",
+      "Lettre définitive du 13 octobre réécrite à la demande du joueur ; lecture et incinération restent des actions du PJ"
+    ],
+    "next_steps": "Peut examiner des relevés techniques fiables si on les lui communique ; aucune coopération ou arrivée à Poudlard automatique"
+  },
+  "sources": [
+    "campaign/08_REFERENTIEL_PNJ.md §2",
+    "campaign/09_CHRONIQUE_MJ.md §14 et §20",
+    "campaign/05_ETAT_ACTUEL.md",
+    "campaign/06_JOURNAL.md"
+  ]
+}

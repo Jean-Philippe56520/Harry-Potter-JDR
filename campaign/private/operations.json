@@ -125,5 +125,14 @@
     "visibility": "private",
     "note": "Séance Cecily théorique, discrétion sur Neal, venue Flitwick à 18h55 ; aucun jet, aucune clôture du fond.",
     "roll_ids": []
+  },
+  "save-rev52-1983-10-13-beatrix": {
+    "status": "committed",
+    "expected_sha": "27713fe862352b1d721cb25f651e6186a0504726",
+    "revision": 52,
+    "kind": "continuity_save_npc_audit",
+    "visibility": "private",
+    "note": "Audit and A-profile Beatrix; corrected letter, consolidation of previously played events without re-rolling; no mechanical change.",
+    "roll_ids": []
   }
 }
