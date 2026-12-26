@@ -97,3 +97,7 @@ Les documents 09 à 12 sont réservés au MJ, y compris leurs synthèses, calend
 
 # ACTIVATION
 Migration clôturée avec réserve non bloquante, sur accord du joueur du 24/12/2026. Reprise autorisée à la révision 40. La recette du moteur Python original reste non validée mais son utilisation est facultative. Vérifier la génération aléatoire et la persistance indépendamment. En cas d'échec, suspendre uniquement la mécanique ou l'écriture concernée, sans résultat inventé ni sauvegarde annoncée à tort. GitHub reste le stockage permanent unique ; Actions réservées aux tests. Ne jamais fusionner les branches de recette.
+
+
+## Finalité des résultats
+Arbitrage de continuité validé le 26 décembre 2026 : vérifier l'exécution réelle du générateur au moment du jet, puis considérer le résultat annoncé et ses conséquences comme définitifs. Une trace technique devenue inaccessible ultérieurement ne suffit pas à invalider un résultat joué. Aucun audit répétitif, aucune relance de régularisation. En cas d'absence constatée d'exécution avant annonce, effectuer le jet réel avant résolution ; ne jamais prétendre avoir exécuté un tirage non exécuté. Les annonces historiques acceptées par le joueur sont conservées comme résultats de table, sans les présenter comme des traces RNG vérifiées. Les séances sans résultat annoncé ne produisent pas de gain inventé. Conserver les identifiants et le ledger des nouveaux jets sans double application.

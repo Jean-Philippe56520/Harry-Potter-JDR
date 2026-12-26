@@ -30,5 +30,13 @@
     "kind": "continuity_save",
     "visibility": "private",
     "note": "Harmonisation documentaire, 12 PNJ, aucun jet ni temps avancé."
+  },
+  "maintenance-rev46-finalite-jets": {
+    "status": "committed",
+    "expected_sha": "c37409d26d0d980943724ef720e7c781992bd0be",
+    "revision": 46,
+    "kind": "continuity_save",
+    "visibility": "private",
+    "note": "Arbitrage joueur, résultats historiques acceptés, aucun nouveau tirage."
   }
 }

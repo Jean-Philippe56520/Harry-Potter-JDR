@@ -1764,3 +1764,7 @@ Finestra premier jet attesté 11/75, acquis ; anciens 18/75 et Animagus 15/25, 8
 
 ## Révision 45 — harmonisation documentaire sans avance
 État actif harmonisé avec rev44, rapport Calder reçu, tournoi transmis, réponse Béatrix reçue, 12 fiches PNJ actualisées et manifeste raccordé. Aucun jet, gain, changement de rang ou temps supplémentaire. Réserves mécaniques historiques maintenues.
+
+
+## Révision 46 — arbitrage de finalité des jets
+Le joueur valide les résultats annoncés antérieurement malgré l'absence de trace technique retrouvée. Coche Animagus du 8 octobre et coche Magie noire du 3 octobre rétablies, une par compétence ; aucun gain immédiat. Finestra acquis une seule fois sur réussite initiale annoncée 18/75 ; tirage ultérieur 11/75 conservé au ledger comme historique sans effet supplémentaire. Fond lundi conservé. Aucun jet nouveau, aucune relance, aucun temps avancé. Les cours sans résultat annoncé restent sans gain inventé.

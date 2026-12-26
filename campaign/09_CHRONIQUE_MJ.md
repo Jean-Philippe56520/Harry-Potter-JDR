@@ -1399,3 +1399,7 @@ Faits joués dans 06 rev44. Observation publique Neal du 7 octobre conservée, a
 
 ## Actualisation active MJ — rev45, dimanche 9 octobre 1983 19h
 Maintenance documentaire uniquement : état et fiches ciblées raccordés aux faits rev44. Échéances et réserves rev44 inchangées ; aucune scène ni résolution nouvelle.
+
+
+## Actualisation active MJ — rev46, dimanche 9 octobre 1983 19h
+Arbitrage de finalité des jets annoncé et validé par le joueur ; appliquer 04 et 01. Aucun changement de calendrier, aucune scène nouvelle. Les résultats historiques acceptés ne sont pas présentés comme des exécutions RNG attestées. Ne pas rouvrir les résolutions jouées pour absence de trace.
