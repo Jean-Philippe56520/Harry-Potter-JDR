@@ -230,5 +230,14 @@
       "1983-10-16-hebdo-R-perte-origine",
       "1983-10-16-hebdo-R-perte-discretion"
     ]
+  },
+  "save-rev59-1983-10-17-tournoi-correction": {
+    "status": "committed",
+    "expected_sha": "abb0b9d4df363a5f4a99d337b3cde9ec3d377afd",
+    "revision": 59,
+    "kind": "continuity_correction",
+    "visibility": "private",
+    "note": "Correction de continuité : Rogue retient Lucius Ashcroft pour la deuxième année de Serpentard, en appréciant l'efficacité et l'initiative dans les limites explicites de l'épreuve. Les jets et la réussite de William restent inchangés. Chourave reporte la sélection de première année de Poufsouffle en raison de l'état de Neal, sans lui réserver la place. Les 27 autres désignations sont maintenues ; liste nominative complète de la conversation non récupérée, ne pas inventer ni rejouer. Publication officielle prévue mardi 18 octobre au matin ; date du tournoi à fixer. Aucun temps, point, rang ou ressource supplémentaire.",
+    "roll_ids": []
   }
 }

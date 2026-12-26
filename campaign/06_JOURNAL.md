@@ -1834,3 +1834,6 @@ Le joueur valide les résultats annoncés antérieurement malgré l'absence de t
  
 
 - Coupe : fonds 15 octobre : S+10 G+0 R+5 P+5 ; 16 octobre : S+10 G+0 R-5 P+0. Semaine clôturée dimanche soir : perte Serdaigle −5 liée à un élève surpris hors des limites de couvre-feu, aucune autre contribution ; totaux S95 G50 R15 P80. Épreuve annoncée à 18h15 : conduire une clef en laiton dans une coupe en évitant deux clochettes, choix du moyen laissé au joueur, arrêt avant jet. Aucune conséquence d'épreuve.
+
+## Révision 59 — correction de continuité du 17 octobre 1983
+Correction de continuité : Rogue retient Lucius Ashcroft pour la deuxième année de Serpentard, en appréciant l'efficacité et l'initiative dans les limites explicites de l'épreuve. Les jets et la réussite de William restent inchangés. Chourave reporte la sélection de première année de Poufsouffle en raison de l'état de Neal, sans lui réserver la place. Les 27 autres désignations sont maintenues ; liste nominative complète de la conversation non récupérée, ne pas inventer ni rejouer. Publication officielle prévue mardi 18 octobre au matin ; date du tournoi à fixer. Aucun temps, point, rang ou ressource supplémentaire.
