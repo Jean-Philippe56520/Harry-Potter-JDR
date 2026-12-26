@@ -602,5 +602,28 @@
     "sides": 100,
     "result": 17,
     "secret": true
+  },
+  {
+    "id": "1983-10-15-1130-phaedra-bagarre-manequin",
+    "sides": 100,
+    "result": 4,
+    "threshold": 30,
+    "skill": "Bagarre",
+    "base": 30,
+    "modifier": 0,
+    "fougue": 0,
+    "critical": true,
+    "secret": false
+  },
+  {
+    "id": "1983-10-15-1145-phaedra-esquive-pendule",
+    "sides": 100,
+    "result": 86,
+    "threshold": 45,
+    "skill": "Esquive",
+    "base": 45,
+    "modifier": 0,
+    "fougue": 0,
+    "secret": false
   }
 ]

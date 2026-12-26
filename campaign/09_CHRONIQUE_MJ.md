@@ -1440,3 +1440,9 @@ Fond dimanche et bilan hebdomadaire résolus réellement, aucune occasion nomina
 
 ## Actualisation active MJ — rev54, samedi 15 octobre 1983, 8h05
 - Lucius réserve son choix de candidature jusqu'à la présentation officielle de Rogue ; aucun dossier ou inscription. Edmund veut se présenter à la sélection des deuxièmes années. Rogue et sa direction de maison doivent préciser les modalités selon leur initiative, sans présumer du résultat ni de la candidature. Les calendriers concurrents et l'intrigue médicale continuent indépendamment ; aucun nouvel événement secret résolu ce tour.
+
+
+## Actualisation active MJ — rev55, samedi 15 octobre 1983, 13h25
+- Matinée du samedi : entraînement privé Animagus sans transformation ni prise de risque ; Phaedra supervise une pratique technique sans contact blessant, Bagarre critique04/30 et coche, Esquive86/45 et aucune nouvelle coche. Aucune conséquence physique, sociale ou matérielle. Coordination groupée normale.
+- Rogue donne à 13h15 les règles d'inscription interne au Tournoi des quatre reliques : une candidature par élève auprès de Victoria avant dimanche 16 après dîner, sélection lundi 17 à 18h15 par précision magique, raisonnement tactique et sang-froid. Chaque année une place, sans privilège de conception du tournoi. Lucius n'a encore ni répondu ni choisi ; Edmund avait exprimé son intention mais aucune inscription officialisée. Les autres candidats restent indépendants et ne sont pas déclarés automatiquement. Selections/dates intermaisons non résolues. Arrêt après annonce.
+- Neal : aucune nouvelle donnée médicale connue de Lucius entre 8h05 et 13h25 ; les démarches des adultes se poursuivent sans résultat déterminé automatiquement. Calendrier branche Amulette doit continuer selon causalité et prochaines informations disponibles ; ne pas imposer coma ni transfert si objet retenu par adultes. Pas de fond de Coupe samedi clôturé.

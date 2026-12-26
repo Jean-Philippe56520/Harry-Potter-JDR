@@ -172,5 +172,17 @@
     "visibility": "private",
     "note": "Lucius differe sa position avant l'annonce officielle de Rogue; Edmund souhaite candidater. Aucun jet, aucune selection.",
     "roll_ids": []
+  },
+  "save-rev55-1983-10-15-1325": {
+    "status": "committed",
+    "expected_sha": "f0365fb487717feef4582e1c5a784d1bd97bafb6",
+    "revision": 55,
+    "kind": "continuity_save_acceleration",
+    "visibility": "private",
+    "note": "Samedi matin entrainement sans transformation, deux reels jets Python secrets, coche Bagarre, annonce selection interne par Rogue. Pas de candidature ni sortie du scenario.",
+    "roll_ids": [
+      "1983-10-15-1130-phaedra-bagarre-manequin",
+      "1983-10-15-1145-phaedra-esquive-pendule"
+    ]
   }
 }

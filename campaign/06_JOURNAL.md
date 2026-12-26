@@ -1814,3 +1814,8 @@ Le joueur valide les résultats annoncés antérieurement malgré l'absence de t
 
 ## Révision 54 — samedi 15 octobre 1983, 8h05
 - Après l'annonce du Tournoi des quatre reliques, Lucius dit à Edmund attendre la présentation officielle de Rogue avant de se positionner. Edmund exprime son souhait de candidater et de voir une sélection réelle plutôt que purement scolaire. Aucun engagement de Lucius ni résultat de sélection ; petit-déjeuner, reprise de la routine, arrêt avant la suite de matinée. Aucun jet ni nouvelle ressource.
+
+
+## Révision 55 — samedi 15 octobre 1983, 8h05 à 13h25
+- Matin après annonce tournoi : travail Animagus 10–11h (représentation, transition, contrôle, sans transformation ni jet) ; entraînement Phaedra 11h30–12h30 en sécurité, mannequins rembourrés, Bagarre Lucius 04/30 critique (nouvelle coche), Esquive Lucius 86/45 échec (coche existante), aucun dégât. Groupe 12h30–12h45, échanges ordinaires avec Phaedra, Flint, Tristan, aucune sanction ou faveur.
+- Samedi 13h15–13h25 salle commune : Rogue annonce pour les sept années de Serpentard une sélection par année, candidatures à Victoria Burke avant dimanche 16 octobre après dîner, essais lundi 17 octobre 18h15 : maîtrise de la magie, choix tactique, maîtrise de soi sous pression. Pas d'avantage accordé à Lucius comme coauteur ; aucune inscription ou décision de Lucius ni d'Edmund officiellement enregistrée. Fin de scène après annonce, date de l'épreuve générale toujours non fixée. Aucun événement médical porté à la connaissance de Lucius entre 8h05 et 13h25. Fougue0/5, PV9/9, argent, rang, points inchangés. Tirages Bagarre/Esquive réellement exécutés Python secrets et enregistrés ; pas de fond Coupe du samedi anticipé.
