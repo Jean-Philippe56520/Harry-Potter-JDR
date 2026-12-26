@@ -66,6 +66,14 @@
         "path": "campaign/06_JOURNAL.md",
         "section": "Révision 44"
       }
+    },
+    "condition:public": {
+      "value": "Fatigue et difficulté de concentration rapportées par Thomas le 12 octobre, visibles au petit-déjeuner ; aucun diagnostic ni changement mécanique public.",
+      "as_of": "1983-10-12",
+      "source": {
+        "path": "campaign/06_JOURNAL.md",
+        "section": "Révision 48"
+      }
     }
   },
   "reference_material": {

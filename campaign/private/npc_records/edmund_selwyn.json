@@ -4,19 +4,19 @@
   "depth": "A",
   "active": {
     "pending_initiative": {
-      "value": "Projet transmis par Victoria à Flitwick ; rencontre souhaitée lundi 10 octobre, heure non fixée.",
-      "as_of": "1983-10-09",
+      "value": "Réunion du tournoi achevée le 10 octobre ; Flitwick consulte direction et collègues.",
+      "as_of": "1983-10-10",
       "source": {
         "path": "campaign/06_JOURNAL.md",
-        "section": "Révision 44"
+        "section": "Révision 48"
       }
     },
     "knowledge:relic_tournament": {
-      "value": "Coauteur ; deux formats 16/28 proposés, alliances libres, récompenses individuelles évoquées, aucune approbation.",
-      "as_of": "1983-10-09",
+      "value": "Coauteur, propositions consolidées le 10 octobre, deux formats encore concurrents, classement maisons, aucune approbation.",
+      "as_of": "1983-10-10",
       "source": {
         "path": "campaign/06_JOURNAL.md",
-        "section": "Révision 44"
+        "section": "Révision 48"
       }
     },
     "objective:mobilicorpus": {

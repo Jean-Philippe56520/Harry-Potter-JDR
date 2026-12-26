@@ -26,6 +26,14 @@
         "path": "campaign/06_JOURNAL.md",
         "section": "Révision 44"
       }
+    },
+    "activity:relic_tournament": {
+      "value": "A participé à la réunion du 10 octobre ; Flitwick soumettra les propositions, aucun accord.",
+      "as_of": "1983-10-10",
+      "source": {
+        "path": "campaign/06_JOURNAL.md",
+        "section": "Révision 48"
+      }
     }
   },
   "reference_material": {

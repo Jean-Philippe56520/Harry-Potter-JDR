@@ -311,5 +311,110 @@
     "base": 32,
     "modifier": -10,
     "fougue": 0
+  },
+  {
+    "id": "1983-10-10-wren-latin-inscription",
+    "sides": 100,
+    "result": 50,
+    "secret": false,
+    "threshold": 28,
+    "skill": "Latin",
+    "base": 28,
+    "modifier": 0,
+    "fougue": 0
+  },
+  {
+    "id": "1983-10-10-abracadabra-antidoigtencoton-reprise",
+    "sides": 100,
+    "result": 58,
+    "secret": false,
+    "threshold": 65,
+    "skill": "Apprentissage Anti-Doigtencoton",
+    "base": 80,
+    "modifier": -15,
+    "fougue": 0
+  },
+  {
+    "id": "1983-10-11-cornelius-illusion-indices",
+    "sides": 100,
+    "result": 89,
+    "secret": false,
+    "threshold": 6,
+    "skill": "Connaissance spécialisée illusions",
+    "base": 6,
+    "modifier": 0,
+    "fougue": 0
+  },
+  {
+    "id": "1983-10-10-coupe-S",
+    "sides": 100,
+    "result": 34,
+    "secret": true
+  },
+  {
+    "id": "1983-10-10-coupe-G",
+    "sides": 100,
+    "result": 73,
+    "secret": true
+  },
+  {
+    "id": "1983-10-10-coupe-G-annee",
+    "sides": 7,
+    "result": 4,
+    "secret": true
+  },
+  {
+    "id": "1983-10-10-coupe-R",
+    "sides": 100,
+    "result": 50,
+    "secret": true
+  },
+  {
+    "id": "1983-10-10-coupe-P",
+    "sides": 100,
+    "result": 73,
+    "secret": true
+  },
+  {
+    "id": "1983-10-10-coupe-P-annee",
+    "sides": 7,
+    "result": 2,
+    "secret": true
+  },
+  {
+    "id": "1983-10-11-coupe-S",
+    "sides": 100,
+    "result": 70,
+    "secret": true
+  },
+  {
+    "id": "1983-10-11-coupe-S-annee",
+    "sides": 7,
+    "result": 7,
+    "secret": true
+  },
+  {
+    "id": "1983-10-11-coupe-G",
+    "sides": 100,
+    "result": 35,
+    "secret": true
+  },
+  {
+    "id": "1983-10-11-coupe-R",
+    "sides": 100,
+    "result": 19,
+    "secret": true
+  },
+  {
+    "id": "1983-10-11-coupe-P",
+    "sides": 100,
+    "result": 84,
+    "secret": true
+  },
+  {
+    "id": "1983-10-11-coupe-P-annee",
+    "sides": 7,
+    "result": 4,
+    "secret": true
   }
 ]

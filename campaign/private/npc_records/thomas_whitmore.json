@@ -4,11 +4,11 @@
   "depth": "B",
   "active": {
     "pending_initiative": {
-      "value": "Parler à Neal Johnson au sujet du concours ; aucune rencontre directe avec Neal encore jouée.",
-      "as_of": "1983-10-04",
+      "value": "A parlé à Neal du tournoi le 11 octobre ; signale spontanément sa fatigue à Lucius le 12, attend réponse.",
+      "as_of": "1983-10-12",
       "source": {
-        "path": "campaign/05_ETAT_ACTUEL.md",
-        "quote": "Lucius termine sa discussion avec Edmund sur le tournoi des quatre reliques ; Edmund doit mettre le projet au propre et le présenter à Éléonore et aux préfets avant Flitwick. Thomas Whitmore doit parler à Neal Johnson, première année de Poufsouffle, au sujet du concours ; aucune rencontre directe avec Neal encore jouée. Reprise au déjeuner du mardi 4 octobre, sans avancer le temps. Entretien Taliesin tenu ; décision de promotion attendue, aucune nomination acquise."
+        "path": "campaign/06_JOURNAL.md",
+        "section": "Révision 48"
       }
     }
   },
