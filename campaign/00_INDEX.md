@@ -7,6 +7,8 @@ Maintenance de continuité 36 · 23 décembre 2026 (transition documentaire uniq
 3. En jeu/reprise : 03 pour le socle non modifié de Lucius, 04 pour le cadre/A1–A7, 09 confidentiel pour dernier bloc « Actualisation active MJ » en fin de fichier, §0–2, chapitre de l'année jouée et profils/branches applicables. L'ancienne §13 de 09 est une transition archivée, non l'état actuel. Lire le tableau de bord actualisé et le dernier bloc actif de 09 ; les §26 et §27 sont des références historiques ; les anciennes préparations annuelles sont des branches secondaires, non un déroulement obligatoire. Ne jamais révéler les contenus confidentiels de 09 à 12. Si inaccessible, bloquer la scène à secret, signaler l’accès impossible.
 4. 08 pour le profil stable d'un PNJ, après contrôle de sa situation actuelle dans 05 ; 03/08 ne sauraient écraser le présent. 02 + section exacte du v1.12 / supplément pour toute mécanique non vérifiée. Aucune relance d'un jet passé ni double comptage. Ne pas relire de volumineux dossiers intempestivement si les données requises sont déjà vérifiées et valides ; actualiser à chaque reprise.
 
+**Rythme de jeu :** pour toutes recherches, créations et apprentissages, appliquer le protocole « Résolution des recherches et créations magiques » de 04 et les instructions de jeu en 01 : résolution mécanique effective, magie et actions concrètes, pas de débat scientifique répétitif. Les faits de 05 restent inchangés.
+
 ## Routage par question (nom stable des rubriques de 05)
 | Question | Première source | Puis si nécessaire |
 |---|---|---|

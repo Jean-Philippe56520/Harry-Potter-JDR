@@ -8,6 +8,8 @@ Source primaire : Harry-Potter-JdR-v1.12.pdf (Keul / Geek-It). Les pages ci-dess
 - Avant un jet public : annoncer seuil et modificateurs, puis résultat et conséquence. Jamais de rattrapage arbitraire.
 - Temps, mouvement et poursuites §1.6–1.7 p18–20. Blessures, agonie, mort et causes §1.8–1.9 p20–23 ; PV0 = mort selon §1.1 ; vérifier la situation particulière avant de conclure.
 
+- Recherche et création : appliquer la mécanique spécifique si elle existe, sinon un jet pertinent par objectif incertain, après le temps nécessaire ; résoudre directement les conséquences. Ne pas imposer une méthode scientifique au joueur ni multiplier les jets pour un même résultat. En cas d'échec, nouvelle tentative uniquement selon les règles et circonstances. Voir 04 « Résolution des recherches et créations magiques » ; aucun changement des seuils, prérequis, fougue ou progression.
+
 ## 2. Combats et duels
 - Combat ordinaire : chapitre 2 (p24–32), vérifier l'initiative, les attaques, réactions/défenses, oppositions et critiques. Initiative usuelle DEX+1d6, modificateurs selon circonstances. Lucius part de DEX12.
 - Duel formel : §27 p195–200. Participants conviennent des règles avant la passe : innés autorisés ou non, sorts admis, nombre de passes, blessure permise ou non, condition de victoire. Arbitrage de campagne favorable à l'autorisation des innés, sans annuler les autres restrictions.
