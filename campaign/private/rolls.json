@@ -118,5 +118,95 @@
     "sides": 7,
     "result": 2,
     "secret": true
+  },
+  {
+    "id": "1983-10-07-finestra-first-verifiable",
+    "sides": 100,
+    "result": 11,
+    "secret": false
+  },
+  {
+    "id": "1983-10-08-bagarre-exercice",
+    "sides": 100,
+    "result": 84,
+    "secret": false
+  },
+  {
+    "id": "1983-10-08-MMM-illusions",
+    "sides": 100,
+    "result": 75,
+    "secret": false
+  },
+  {
+    "id": "1983-10-08-cecily-psychologie",
+    "sides": 100,
+    "result": 77,
+    "secret": false
+  },
+  {
+    "id": "1983-10-09-fourchelangue",
+    "sides": 100,
+    "result": 37,
+    "secret": false
+  },
+  {
+    "id": "1983-10-07-coupe-S",
+    "sides": 100,
+    "result": 14,
+    "secret": true
+  },
+  {
+    "id": "1983-10-07-coupe-G",
+    "sides": 100,
+    "result": 41,
+    "secret": true
+  },
+  {
+    "id": "1983-10-07-coupe-R",
+    "sides": 100,
+    "result": 27,
+    "secret": true
+  },
+  {
+    "id": "1983-10-07-coupe-P",
+    "sides": 100,
+    "result": 22,
+    "secret": true
+  },
+  {
+    "id": "1983-10-08-coupe-S",
+    "sides": 100,
+    "result": 69,
+    "secret": true
+  },
+  {
+    "id": "1983-10-08-coupe-G",
+    "sides": 100,
+    "result": 57,
+    "secret": true
+  },
+  {
+    "id": "1983-10-08-coupe-R",
+    "sides": 100,
+    "result": 94,
+    "secret": true
+  },
+  {
+    "id": "1983-10-08-coupe-P",
+    "sides": 100,
+    "result": 25,
+    "secret": true
+  },
+  {
+    "id": "1983-10-08-coupe-S-annee",
+    "sides": 7,
+    "result": 7,
+    "secret": true
+  },
+  {
+    "id": "1983-10-08-coupe-R-annee",
+    "sides": 7,
+    "result": 7,
+    "secret": true
   }
 ]

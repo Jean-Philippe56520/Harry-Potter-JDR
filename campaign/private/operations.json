@@ -14,5 +14,13 @@
     "kind": "continuity_save",
     "visibility": "private",
     "note": "Consolidation des faits joués et tirages conservés, sans relance."
+  },
+  "save-rev44-1983-10-09-1900": {
+    "status": "committed",
+    "expected_sha": "de13668d99d5ed2c7e1abfd8d772517e92225877",
+    "revision": 44,
+    "kind": "continuity_save",
+    "visibility": "private",
+    "note": "Faits joués, jets attestés, aucune relance ni avance temporelle."
   }
 }
