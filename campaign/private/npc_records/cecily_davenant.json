@@ -2,7 +2,24 @@
   "id": "cecily_davenant",
   "name": "Cecily Davenant",
   "depth": "A",
-  "active": {},
+  "active": {
+    "research:guardian": {
+      "value": "Rapport Calder expurgé partagé avec autorisation ; permanence depuis 1842, aucune preuve de conscience.",
+      "as_of": "1983-10-08",
+      "source": {
+        "path": "campaign/06_JOURNAL.md",
+        "section": "Révision 44"
+      }
+    },
+    "research:memory": {
+      "value": "Critères mémoire/raisonnement travaillés samedi ; hypothèses à reprendre, aucune découverte validée.",
+      "as_of": "1983-10-08",
+      "source": {
+        "path": "campaign/06_JOURNAL.md",
+        "section": "Révision 44"
+      }
+    }
+  },
   "reference_material": {
     "as_of": "1983-10-04",
     "status": "Historique; état actif prioritaire",

@@ -18,6 +18,14 @@
         "path": "campaign/05_ETAT_ACTUEL.md",
         "quote": "- Concours d’enchantements intermaisons : Éléonore envisage de soumettre l’idée à Flitwick ; Edmund a évoqué une compétition de deuxième année, Charlotte pour Gryffondor et Thomas pour Poufsouffle. Lucius souhaite une sélection interne compétitive et des marques de mérite pour le représentant puis davantage en cas de victoire ; Edmund transmettra aux préfets. Éléonore envisage trois épreuves (précision, problème pratique, création libre), éventuellement années 1 à 5, un représentant par maison, sélection libre. Lucius attend l’annonce officielle. Format définitif, participants, accord des professeurs, dates et récompenses non établis. Projet Tournoi des quatre reliques, proposé le mardi 4 octobre 1983 au déjeuner par Lucius et Edmund : quatre QG, quatre couloirs privatifs et un couloir neutre ; six élèves par maison proposés, rôles attaquants/défenseurs adaptables. Chaque QG possède trois coffrets à énigmes complexes d’enchantements, chacun contenant la clé du coffre à relique d’une maison adverse ; une salle secrète magiquement dissimulée contient le coffre de sa propre relique. Coffre public à baguettes indépendant dans la salle principale. Enchantements initiaux professoraux, renforçables par les élèves selon leurs capacités et jets réglementaires. Attaquants libres dès le départ : reconnaissance, localisation des salles, harcèlement, désarmement, récupération des baguettes et secours. Désarmement effectif : immobilisation arbitrale proposée par Petrificus Totalus, levée à restitution de la baguette ; baguettes récupérées déposables au coffre public. Toutes maisons libres de s’affronter et de former/rompre des alliances ; aucun rapport proie-prédateur. Élimination définitive par récupération de la relique adverse avec la clé correspondante et dépôt dans sa propre salle secrète ; dernière maison active gagnante. Edmund met au propre et présentera à Éléonore et aux préfets avant Flitwick. Aucun accord acquis ; effectifs, durée, sécurité, devenir des baguettes après élimination, départage et récompenses à valider. Aucun jet ni événement futur induit."
       }
+    },
+    "knowledge:relic_tournament": {
+      "value": "Participe à la rédaction ; conserve une copie, formats 16/28, alliances libres, aucune approbation.",
+      "as_of": "1983-10-08",
+      "source": {
+        "path": "campaign/06_JOURNAL.md",
+        "section": "Révision 44"
+      }
     }
   },
   "reference_material": {

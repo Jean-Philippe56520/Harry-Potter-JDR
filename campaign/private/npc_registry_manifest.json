@@ -66,5 +66,25 @@
     "cassandre_selwyn",
     "cecily_davenant"
   ],
-  "qualification": "Editorial depth, not mechanical completeness; missing values remain unknown."
+  "qualification": "Editorial depth, not mechanical completeness; missing values remain unknown.",
+  "continuity_update": {
+    "revision": 45,
+    "as_of": "1983-10-09",
+    "updated_ids": [
+      "edmund_selwyn",
+      "charlotte_abbott",
+      "cecily_davenant",
+      "cornelius_ashcombe",
+      "eleonore_marchbanks",
+      "william_bletchley",
+      "alistair_davenant",
+      "phaedra_goyle",
+      "octavius_flint",
+      "tristan_blackthorn",
+      "victoria_burke",
+      "neal_johnson"
+    ],
+    "source": "campaign/06_JOURNAL.md, révision 44",
+    "scope": "Actualisation ciblée des faits joués ; qualification mécanique inchangée."
+  }
 }

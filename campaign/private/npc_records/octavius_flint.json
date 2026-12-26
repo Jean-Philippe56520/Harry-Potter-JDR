@@ -42,6 +42,14 @@
         "path": "campaign/09_CHRONIQUE_MJ.md",
         "quote": "- Taliesin favorable au retour de Lucius parmi les Émérites, décision et affectations encore en attente. Alistair doit défendre les candidatures Phaedra, Flint et Tristan ; aucune marque ni promotion créditée. Delyth soutient désormais le projet Flint : quatre Émérites favorables, Greengrass reste à consulter par Alistair. Réforme non en vigueur."
       }
+    },
+    "activity:training": {
+      "value": "Entraînement collectif non blessant, conseils de placement ; attend évolution de rang, aucune promotion.",
+      "as_of": "1983-10-08",
+      "source": {
+        "path": "campaign/06_JOURNAL.md",
+        "section": "Révision 44"
+      }
     }
   },
   "reference_material": {

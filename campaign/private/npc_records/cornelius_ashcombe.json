@@ -69,6 +69,14 @@
     },
     "completion": {
       "value": "Partiel : autres caractéristiques, score Occlumancie, équipement et avantages à compléter avant enjeu ; aucune progression rétroactive."
+    },
+    "activity:MMM": {
+      "value": "Séance illusions le 8 octobre ; recommande Au-delà des cinq sens ; deux ouvrages empruntés par Lucius, retour 8 novembre.",
+      "as_of": "1983-10-08",
+      "source": {
+        "path": "campaign/06_JOURNAL.md",
+        "section": "Révision 44"
+      }
     }
   },
   "reference_material": {

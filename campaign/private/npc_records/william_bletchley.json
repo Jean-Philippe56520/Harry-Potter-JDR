@@ -26,6 +26,14 @@
         "path": "campaign/05_ETAT_ACTUEL.md",
         "quote": "| Serpentard | Réserve P/G | William Bletchley | 2 |"
       }
+    },
+    "knowledge:relic_tournament": {
+      "value": "Participe à la discussion ; alliances sans obligation de fidélité, défenses proposées, aucun règlement approuvé.",
+      "as_of": "1983-10-08",
+      "source": {
+        "path": "campaign/06_JOURNAL.md",
+        "section": "Révision 44"
+      }
     }
   },
   "reference_material": {

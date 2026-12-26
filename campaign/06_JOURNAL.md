@@ -1760,3 +1760,7 @@ Planification validée par le joueur : étude de Bullatusfors à la bibliothèqu
 - Dimanche : Fourchelangue 37/20 échec ; promenade Charlotte, discussion famille et ambitions, aucune promesse ni changement de statut. Wren 14–15h ancrage +1h ; Bullatusfors 15–16h 1h d'étude, non acquis ; lecture Au-delà 2h. Dîner Edmund : Victoria a transmis, Flitwick souhaite rencontre lundi, Émérites discutent sélection ; Lucius verra avec eux. Aucun accord tournoi. Ancrage 20h non effectué. PV9/9 fougue0/5, argent inchangé, aucune nouvelle coche attestée.
 
 Finestra premier jet attesté 11/75, acquis ; anciens 18/75 et Animagus 15/25, 8/25 non attestés, aucune validation de ces derniers. Fonds Coupe vendredi S/G/R/P 14/41/27/22 ; samedi 69/57/94/25, S+5 R−5, années7/7. Totaux S75 G45 R25 P50. Aucun temps avancé par sauvegarde.
+
+
+## Révision 45 — harmonisation documentaire sans avance
+État actif harmonisé avec rev44, rapport Calder reçu, tournoi transmis, réponse Béatrix reçue, 12 fiches PNJ actualisées et manifeste raccordé. Aucun jet, gain, changement de rang ou temps supplémentaire. Réserves mécaniques historiques maintenues.

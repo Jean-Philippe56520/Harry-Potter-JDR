@@ -28,11 +28,19 @@
       }
     },
     "objective:mobilicorpus": {
-      "value": "Volontaire pour l'essai supervisé de Mobilicorpus multiple.",
-      "as_of": "1983-10-04",
+      "value": "Essai du 6 octobre effectué ; aucune nouvelle participation confirmée.",
+      "as_of": "1983-10-09",
       "source": {
-        "path": "campaign/05_ETAT_ACTUEL.md",
-        "quote": "- Jeudi 16h : essai Mobilicorpus multiple supervisé par Flitwick, Charlotte et Edmund volontaires. Mercredi préparer notes avec Cecily puis fixer rendez-vous Flitwick. Prochain DCFM : relancer Calder pour rapport et directives du gardien, dernière rencontre Marius. Avant Toussaint : rapport Béatrix. Noël : restituer Abracadabra, bilan règlement. Wycliffe : offre écrite attendue, aucune acceptation ni retrait formel. Deux options scolaires en deuxième période. Quidditch : calendrier à annoncer, premier match prévu S/G 5 novembre."
+        "path": "campaign/06_JOURNAL.md",
+        "section": "Révision 44"
+      }
+    },
+    "relationship:lucius": {
+      "value": "Promenade au lac le 9 octobre, échange sur ambitions et famille ; estime personnelle, aucune romance ni promesse établie.",
+      "as_of": "1983-10-09",
+      "source": {
+        "path": "campaign/06_JOURNAL.md",
+        "section": "Révision 44"
       }
     }
   },

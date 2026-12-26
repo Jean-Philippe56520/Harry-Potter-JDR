@@ -50,6 +50,14 @@
         "path": "campaign/05_ETAT_ACTUEL.md",
         "quote": "- Phaedra veut remonter ; Alistair soutient son retour sous conditions de résultats. Flint reconnaît publiquement la supériorité au combat de Lucius, s’engage à essayer jusqu’à Noël et à ne plus provoquer de bagarres ; aucune loyauté acquise. Ses proches sont en partie réservés ; poignée non dénombrée. Tristan souhaite éviter les sanctions injustes. Phaedra a averti Lucius de l’intérêt des proches de Flint pour ses innés. Aucune modification de rang/points/mérite liée au duel du 23 septembre. Flint a repris les cours ; PV exact non observé, effet Digitus expiré. Aucun ancien subordonné non listé n’est encore sous Lucius par présomption."
       }
+    },
+    "activity:training": {
+      "value": "Entraînement collectif non blessant ; souhaite toujours remonter, aucune promotion annoncée.",
+      "as_of": "1983-10-08",
+      "source": {
+        "path": "campaign/06_JOURNAL.md",
+        "section": "Révision 44"
+      }
     }
   },
   "reference_material": {

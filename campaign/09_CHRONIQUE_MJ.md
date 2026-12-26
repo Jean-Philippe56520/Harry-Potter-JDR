@@ -1395,3 +1395,7 @@ Cadre canonique : le refus opposé à Voldemort et la succession annuelle des en
 
 ## Actualisation active MJ — rev44, dimanche 9 octobre 1983 19h
 Faits joués dans 06 rev44. Observation publique Neal du 7 octobre conservée, aucun événement ultérieur présumé joué ; contrôler bilan hebdomadaire et calendrier actif avant franchissement du lundi 10 octobre. Aucun résultat de bilan inventé. Flitwick rencontre proposée lundi, heure non fixée ; échéances autonomes antérieures maintenues sauf rapport Calder et réponse Béatrix reçus. Fonds dimanche restant, ancrage 20h restant. Aucun temps avancé.
+
+
+## Actualisation active MJ — rev45, dimanche 9 octobre 1983 19h
+Maintenance documentaire uniquement : état et fiches ciblées raccordés aux faits rev44. Échéances et réserves rev44 inchangées ; aucune scène ni résolution nouvelle.

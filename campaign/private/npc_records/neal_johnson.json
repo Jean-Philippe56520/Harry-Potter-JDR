@@ -58,6 +58,14 @@
         "path": "campaign/09_CHRONIQUE_MJ.md",
         "quote": "- Savoir : distinguer strictement ses connaissances personnelles, les rumeurs publiques et les informations confidentielles du scénario. Ne pas transformer une rumeur en fait avéré. Réactions autonomes et proportionnées ; aucune rencontre ni issue imposée."
       }
+    },
+    "reputation:public": {
+      "value": "Commentaires scolaires sur ses progrès, fierté de certains Poufsouffle et scepticisme de certains Serdaigle ; aucune altercation ni aptitude permanente déduite.",
+      "as_of": "1983-10-07",
+      "source": {
+        "path": "campaign/06_JOURNAL.md",
+        "section": "Révision 44"
+      }
     }
   },
   "reference_material": {

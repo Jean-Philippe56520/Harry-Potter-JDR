@@ -22,5 +22,13 @@
     "kind": "continuity_save",
     "visibility": "private",
     "note": "Faits joués, jets attestés, aucune relance ni avance temporelle."
+  },
+  "maintenance-rev45-1983-10-09-1900": {
+    "status": "committed",
+    "expected_sha": "e6f706db453db83332ff848fc5070dc6a8da32e0",
+    "revision": 45,
+    "kind": "continuity_save",
+    "visibility": "private",
+    "note": "Harmonisation documentaire, 12 PNJ, aucun jet ni temps avancé."
   }
 }
