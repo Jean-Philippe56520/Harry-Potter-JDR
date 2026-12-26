@@ -416,5 +416,68 @@
     "sides": 7,
     "result": 4,
     "secret": true
+  },
+  {
+    "id": "1983-10-12-0745-neal-observation-troisieme-oeil",
+    "sides": 100,
+    "result": 53,
+    "threshold": 56,
+    "secret": false
+  },
+  {
+    "id": "1983-10-12-0755-neal-amulette-troisieme-oeil",
+    "sides": 100,
+    "result": 61,
+    "threshold": 56,
+    "secret": false
+  },
+  {
+    "id": "1983-10-12-0755-neal-amulette-specialis",
+    "sides": 100,
+    "result": 91,
+    "threshold": 2,
+    "secret": false
+  },
+  {
+    "id": "1983-10-12-0756-neal-amulette-connaissance-magie-noire",
+    "sides": 100,
+    "result": 57,
+    "threshold": 50,
+    "secret": false
+  },
+  {
+    "id": "1983-10-12-0805-calder-examine-amulette-magie-noire",
+    "sides": 100,
+    "result": 35,
+    "threshold": 66,
+    "secret": true
+  },
+  {
+    "id": "1983-10-12-0805-calder-specialis-amulette",
+    "sides": 100,
+    "result": 28,
+    "threshold": 50,
+    "secret": true
+  },
+  {
+    "id": "1983-10-12-neal-recherche-bibliotheque",
+    "sides": 100,
+    "result": 46,
+    "threshold": 53,
+    "secret": false
+  },
+  {
+    "id": "1983-10-12-neal-abracadabra-magie-noire",
+    "sides": 100,
+    "result": 70,
+    "threshold": 50,
+    "secret": false
+  },
+  {
+    "id": "1983-10-12-neal-comparaison-traites-magie-noire",
+    "sides": 100,
+    "result": 20,
+    "threshold": 60,
+    "secret": false
   }
 ]
