@@ -255,5 +255,13 @@
     "kind": "continuity_correction",
     "note": "Liste nominative rétablie par le joueur, 27/28 confirmés, sans rejouer les sélections. Publication prévue le 18 octobre au matin. Première année Poufsouffle reportée par Chourave ; Elowen Bracken non confirmée, Neal sans place réservée.\n\n| Année | Serpentard | Gryffondor | Serdaigle | Poufsouffle |\n|---|---|---|---|---|\n| 1 | Merryn Glynn | Tamsin Wrenlow | Nerys Quill | En attente |\n| 2 | Lucius Ashcroft | Charlotte Abbott | Cressida Malkin | Daisy Fenwick |\n| 3 | Imelda Baddock | Jago Wicks | Éléonore Marchbanks | Arthur Marshwick |\n| 4 | Iona Darby | Hugh Alderwick | Hester Marlowby | Rosemary Cottrell |\n| 5 | Phaedra Goyle | Freya Keating | Cecily Davenant | Pippa Hazelbrook |\n| 6 | Lionel Sykes | Fiona Brackenby | Celia Hartwick | Owen Tanglewood |\n| 7 | Marcus Avery | Orla McKinnon | Sabine Fairbairn | Daphne Hartley |\n\nAlistair et Edmund non sélectionnés. Lucius envisage l'attaque, reconnaissance des QG et priorité tactique Poufsouffle ; aucune affectation définitive. Réunion annoncée mardi après dîner par Victoria. Aucun nouveau jet ni gain ni changement temporel imputable à cette consolidation.",
     "roll_ids": []
+  },
+  "save-rev62-1983-10-17-evening": {
+    "status": "committed",
+    "expected_sha": "61ad99b0c5d575e22a1e66d2d7df9afe47e48ee0",
+    "revision": 62,
+    "kind": "narrative_consolidation",
+    "note": "Lundi 17 octobre 1983, 19h30–21h35 : échanges avec Alistair et Edmund sur les rôles du tournoi ; Lucius privilégie reconnaissance des QG et attaque de Poufsouffle pour limiter ses points. 20–21h : travail sur le rapport et les contre-malédictions de Béatrix, aucun nouveau sort ni jet attesté. Victoria annonce réunion des sept représentants mardi après dîner. Phaedra souhaite attaquer avec Lucius ; ils envisagent une alliance initiale avec Serdaigle et des captures dans le règlement. Lucius propose un ambassadeur élu par les sept et se porte candidat ; Phaedra soutient sa candidature, sans élection ni alliance acquise. Edmund propose une aide préparatoire si autorisée. Fin de scène 21h35, salle commune, avant coucher. PV9/9, fougue0/5, aucune modification attestée des points, coches ou ressources. Fond Coupe du lundi non résolu : traiter avant passage au mardi, sans inventer de jet historique.",
+    "roll_ids": []
   }
 }

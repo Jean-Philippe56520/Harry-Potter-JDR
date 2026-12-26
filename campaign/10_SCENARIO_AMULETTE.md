@@ -1,16 +1,16 @@
 # CONFIDENTIEL MJ — Amulette — 1983–1984
 
-Statut : non commencé. Sources Geek-It originales ; extraction textuelle indexée, pas une adaptation exhaustive validée. Les PDF priment sur les tableaux extraits.
+Statut : actif, manifestations déjà jouées ; voir 05, 06 et actualisation rev62 de 09. Sources Geek-It originales ; extraction textuelle indexée, pas une adaptation exhaustive validée. Les PDF priment sur les tableaux extraits.
 
 ## Pilotage obligatoire
 Consulter le calendrier ci-dessous avant chaque reprise et accélération. Semaine source transposée à la semaine scolaire correspondante, vérifier vacances et dates réelles. Les événements autonomes ont lieu même sans Lucius ; les actions du PJ et résultats ne sont jamais présumés. Préparer les seuils et profils avant résolution. Les événements passés non joués ne sont pas rétroactivement acquis.
 
 ## Déclencheur actif (adaptation MJ)
-Au plus tard lundi 3 octobre 1983 avant le dîner : première manifestation publique des rumeurs de la semaine 2, par un canal scolaire plausible ; aucune connaissance automatique de Lucius. Semaine 5 : progression autonome prévue au calendrier, à ajuster causalement si intervention. Ne pas sauter cette échéance. Statut : à jouer, non réalisé.
+Au plus tard lundi 3 octobre 1983 avant le dîner : première manifestation publique des rumeurs de la semaine 2, par un canal scolaire plausible ; aucune connaissance automatique de Lucius. Semaine 5 : progression autonome prévue au calendrier, à ajuster causalement si intervention. Ne pas sauter cette échéance. Statut : déclenchement historique réalisé ; suites conditionnelles selon 09.
 
 ## Fiche opérationnelle MJ — synthèse 1A
 
-**Statut : préparation, aucun fait joué.** Source scénario v1.4, calendrier p.1–3, annexes PNJ indexées plus bas. Les semaines ci-dessous sont celles de la source, pas des dates transposées certifiées (étape 2). Le déclencheur actif ci-dessus reste prioritaire.
+**Statut : synthèse source de préparation ; faits joués dans 05, 06 et 09.** Source scénario v1.4, calendrier p.1–3, annexes PNJ indexées plus bas. Les semaines ci-dessous sont celles de la source, pas des dates transposées certifiées (étape 2). Le déclencheur actif ci-dessus reste prioritaire.
 
 ### Moteur causal et acteurs
 L’objet maudit, acquis à l’insu de la famille Johnson, augmente les capacités magiques de son porteur puis épuise celui-ci et stocke son âme dans ses cinq quartz. La succession des porteurs est conditionnelle à la circulation effective de l’objet, non une fatalité si celui-ci est intercepté. Neal Johnson, Prude Prescott, Andy MacMilliam et Winston Ward sont les porteurs prévus ; le dernier porteur est un PJ dans la source multijoueur. Rusard peut conserver l’objet sans subir ses effets (Cracmol). Venusia Scallander enquête et tente de sauver les victimes ; Rogue soupçonne ses méthodes, Dumbledore et Pomfresh peuvent intervenir selon les preuves et les circonstances. Vérifier les profils sources et les identités déjà établies avant introduction, notamment le poste de Scallander face au professeur Calder existant. Ne pas remplacer Calder ni attribuer un poste incompatible sans adaptation explicite.
@@ -37,7 +37,7 @@ Rumeurs et résultats scolaires : élèves et professeurs, sans connaissance aut
 - Avant chaque événement : lire le chapitre et la fiche PNJ concernés ; contrôler identité, année, maison, compétences, sorts, lieu, connaissance, état et ressources. Les profils source ne sont pas encore certifiés compatibles avec les fiches existantes (étape 5). En cas de conflit, conserver les faits joués et documenter une adaptation avant le jet.
 
 ### Registre de suivi
-Dernier événement officiel joué : aucun. Prochain déclencheur : voir en-tête, non joué. Porteur initial : prévu par la source, état caché à confirmer avant activation ; aucun transfert ultérieur acquis. À chaque résolution inscrire date, événement, statut (prévu/joué/évité/modifié), porteur réel, indices accessibles et connus, conséquences et prochaine échéance dans 09. Ne pas avancer la fiction en maintenance.
+Dernier état joué : voir 05 et 09 rev62. Prochaine fenêtre autonome : 17–23 octobre, semaine 8, selon causalité actuelle. Porteur initial : prévu par la source, état caché à confirmer avant activation ; aucun transfert ultérieur acquis. À chaque résolution inscrire date, événement, statut (prévu/joué/évité/modifié), porteur réel, indices accessibles et connus, conséquences et prochaine échéance dans 09. Ne pas avancer la fiction en maintenance.
 
 
 ## Calendrier transposé — étape 2
@@ -3120,3 +3120,5 @@ Compétences de
    Baguette        Bois d’orme, 26.9 cm, Crin de licorne : Enchantement +10%
     Balais         -
    Familier        Chouette chevêche commune nommé Sylle
+## Suivi actif rev62
+Pilotage prospectif rev62 : contrôler le fond Coupe du 17 octobre avant changement de jour ; le 18 au matin publication des 27 noms, place Poufsouffle première année toujours ouverte selon décision Chourave et état médical réel ; réunion des sept après dîner, choix libres, aucun mandat anticipé. Fenêtre autonome scénario semaine 8 du 17 au 23 octobre : vérifier quotidiennement évolution médicale, objet et interventions adultes selon état causal rev57–61, au plus tard avant sortie de fenêtre ; ne pas imposer les étapes source devenues incompatibles. Prochains créneaux mardi Cornelius 17–18h, ancrage 20–21h, sort 21–22h ; mercredi Cecily 17–19h et étude 20–21h ; jeudi Flitwick et autres engagements selon 05. Suivre courrier Oswald, Wycliffe, rapport Béatrix avant Toussaint, restitution Noël, litige familial, gardien/Wren, options scolaires et match du 5 novembre. Scénarios Calice 1984–85 et Spectres 1985–86 : dossiers 11 et 12 consultés pour leur cadrage ; conserver leurs déclencheurs de rentrée, dépendances causales et compatibilité des PNJ, adapter aux résultats réels de l'année précédente. Aucun événement futur joué ni résultat fixé. Préparations des années suivantes dans 09 restent conditionnelles.
