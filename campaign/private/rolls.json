@@ -479,5 +479,128 @@
     "result": 20,
     "threshold": 60,
     "secret": false
+  },
+  {
+    "id": "1983-10-13-1600-mobilicorpus-mouvement",
+    "sides": 100,
+    "result": 57,
+    "threshold": 70,
+    "secret": false
+  },
+  {
+    "id": "1983-10-13-1615-concentration-double",
+    "sides": 100,
+    "result": 51,
+    "threshold": 70,
+    "secret": false
+  },
+  {
+    "id": "1983-10-13-1615-wingardium-simultane",
+    "sides": 100,
+    "result": 4,
+    "threshold": 32,
+    "secret": false
+  },
+  {
+    "id": "1983-10-13-1700-wren-latin",
+    "sides": 100,
+    "result": 1,
+    "threshold": 28,
+    "secret": false
+  },
+  {
+    "id": "1983-10-13-1900-phaedra-bagarre",
+    "sides": 100,
+    "result": 42,
+    "threshold": 30,
+    "secret": false
+  },
+  {
+    "id": "1983-10-13-1915-phaedra-esquive",
+    "sides": 100,
+    "result": 45,
+    "threshold": 45,
+    "secret": false
+  },
+  {
+    "id": "1983-10-14-1230-jambencoton",
+    "sides": 100,
+    "result": 8,
+    "threshold": 65,
+    "secret": false
+  },
+  {
+    "id": "1983-10-14-1700-cecily-psychologie",
+    "sides": 100,
+    "result": 35,
+    "threshold": 55,
+    "secret": false
+  },
+  {
+    "id": "1983-10-14-2100-reparo",
+    "sides": 100,
+    "result": 42,
+    "threshold": 70,
+    "secret": false
+  },
+  {
+    "id": "1983-10-13-coupe-S",
+    "sides": 100,
+    "result": 60,
+    "secret": true
+  },
+  {
+    "id": "1983-10-13-coupe-G",
+    "sides": 100,
+    "result": 58,
+    "secret": true
+  },
+  {
+    "id": "1983-10-13-coupe-R",
+    "sides": 100,
+    "result": 63,
+    "secret": true
+  },
+  {
+    "id": "1983-10-13-coupe-R-annee",
+    "sides": 7,
+    "result": 3,
+    "secret": true
+  },
+  {
+    "id": "1983-10-13-coupe-P",
+    "sides": 100,
+    "result": 30,
+    "secret": true
+  },
+  {
+    "id": "1983-10-14-coupe-S",
+    "sides": 100,
+    "result": 95,
+    "secret": true
+  },
+  {
+    "id": "1983-10-14-coupe-S-annee",
+    "sides": 7,
+    "result": 2,
+    "secret": true
+  },
+  {
+    "id": "1983-10-14-coupe-G",
+    "sides": 100,
+    "result": 7,
+    "secret": true
+  },
+  {
+    "id": "1983-10-14-coupe-R",
+    "sides": 100,
+    "result": 29,
+    "secret": true
+  },
+  {
+    "id": "1983-10-14-coupe-P",
+    "sides": 100,
+    "result": 17,
+    "secret": true
   }
 ]

@@ -134,5 +134,34 @@
     "visibility": "private",
     "note": "Audit and A-profile Beatrix; corrected letter, consolidation of previously played events without re-rolling; no mechanical change.",
     "roll_ids": []
+  },
+  "save-rev53-1983-10-15-0800": {
+    "status": "committed",
+    "expected_sha": "b0f4b131b2cb09bdf0a915217d20c9b521c2399b",
+    "revision": 53,
+    "kind": "continuity_save_acceleration",
+    "visibility": "private",
+    "note": "Consolidation des faits déjà joués jeudi matin-midi, accélération 13–15 octobre, RNG Python secrets, apprentissages et fonds, annonce tournoi ; aucun jet antérieur relancé.",
+    "roll_ids": [
+      "1983-10-13-1600-mobilicorpus-mouvement",
+      "1983-10-13-1615-concentration-double",
+      "1983-10-13-1615-wingardium-simultane",
+      "1983-10-13-1700-wren-latin",
+      "1983-10-13-1900-phaedra-bagarre",
+      "1983-10-13-1915-phaedra-esquive",
+      "1983-10-14-1230-jambencoton",
+      "1983-10-14-1700-cecily-psychologie",
+      "1983-10-14-2100-reparo",
+      "1983-10-13-coupe-S",
+      "1983-10-13-coupe-G",
+      "1983-10-13-coupe-R",
+      "1983-10-13-coupe-R-annee",
+      "1983-10-13-coupe-P",
+      "1983-10-14-coupe-S",
+      "1983-10-14-coupe-S-annee",
+      "1983-10-14-coupe-G",
+      "1983-10-14-coupe-R",
+      "1983-10-14-coupe-P"
+    ]
   }
 }
