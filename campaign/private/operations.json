@@ -184,5 +184,14 @@
       "1983-10-15-1130-phaedra-bagarre-manequin",
       "1983-10-15-1145-phaedra-esquive-pendule"
     ]
+  },
+  "save-rev56-1983-10-15-1335": {
+    "status": "committed",
+    "expected_sha": "d4e35323d1a5307c39b4588dddaf9929a1467aaa",
+    "revision": 56,
+    "kind": "continuity_save_scene_npc",
+    "visibility": "private",
+    "note": "Inscription officielle Lucius et Edmund au tournoi, demande de reconnaissance du mérite suggérée et engagement de rivalité amicale confirmé. Aucun jet ni progression temporelle au-delà de 13h35.",
+    "roll_ids": []
   }
 }

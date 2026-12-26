@@ -28,11 +28,11 @@
       }
     },
     "activity:relic_tournament": {
-      "value": "A participé à la réunion du 10 octobre ; Flitwick soumettra les propositions, aucun accord.",
-      "as_of": "1983-10-10",
+      "value": "Samedi 15 octobre vers 13h30 : Victoria Burke enregistre dans son registre les candidatures de Lucius Ashcroft et Edmund Selwyn pour les présélections de deuxième année du lundi 17 octobre à 18h15 ; deux inscriptions effectives, résultats inconnus, autres candidats non encore observés.",
+      "as_of": "1983-10-15",
       "source": {
         "path": "campaign/06_JOURNAL.md",
-        "section": "Révision 48"
+        "section": "Révision 56"
       }
     }
   },

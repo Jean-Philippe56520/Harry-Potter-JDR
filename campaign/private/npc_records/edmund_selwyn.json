@@ -12,11 +12,11 @@
       }
     },
     "knowledge:relic_tournament": {
-      "value": "Samedi 15 octobre : tournoi autorise, format 28 participants, un eleve par annee et par maison. Edmund annonce vouloir se presenter aux selections de deuxieme annee ; Lucius attend les modalites officielles de Rogue. Aucune candidature enregistree ni selection effectuee.",
+      "value": "Inscription officielle enregistrée par Victoria le 15 octobre vers 13h30, avec celle de Lucius ; sélection deuxième année lundi 17 à 18h15 ; aucune victoire anticipée. Rivalité sportive amicale confirmée par poignée de main avec Lucius. Lucius suggère de solliciter un supérieur pour reconnaître le mérite de la conception du tournoi, sans demande ni récompense jouée.",
       "as_of": "1983-10-15",
       "source": {
         "path": "campaign/06_JOURNAL.md",
-        "section": "Révision 54"
+        "section": "Révision 56"
       }
     },
     "objective:mobilicorpus": {

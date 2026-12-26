@@ -69,13 +69,14 @@
   ],
   "qualification": "Editorial depth, not mechanical completeness; missing values remain unknown.",
   "continuity_update": {
-    "revision": 53,
+    "revision": 56,
     "as_of": "1983-10-15",
     "updated_ids": [
-      "neal_johnson"
+      "edmund_selwyn",
+      "victoria_burke"
     ],
-    "source": "campaign/06_JOURNAL.md, révision 53",
-    "scope": "Faits joués et état individuel connu sous confidentialité ; aucun changement mécanique."
+    "source": "campaign/06_JOURNAL.md, révision 56",
+    "scope": "Candidatures au tournoi enregistrées et engagement d'amitié ; aucune valeur mécanique modifiée."
   },
   "adult_profile_addition": {
     "revision": 52,
