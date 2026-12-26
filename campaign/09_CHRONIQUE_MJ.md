@@ -1403,3 +1403,7 @@ Maintenance documentaire uniquement : état et fiches ciblées raccordés aux fa
 
 ## Actualisation active MJ — rev46, dimanche 9 octobre 1983 19h
 Arbitrage de finalité des jets annoncé et validé par le joueur ; appliquer 04 et 01. Aucun changement de calendrier, aucune scène nouvelle. Les résultats historiques acceptés ne sont pas présentés comme des exécutions RNG attestées. Ne pas rouvrir les résolutions jouées pour absence de trace.
+
+
+## Actualisation active MJ — rev47, lundi 10 octobre 1983 16h
+Fond dimanche et bilan hebdomadaire résolus réellement, aucune occasion nominative ouverte ; dates, deltas et conséquences en 05/06 et ledger. Neal : trait mérite P+5 provisoire à compter du 10 octobre, réévaluer les observations et sa disponibilité ; aucun point ni aptitude permanente attribués. Progression scénario contrôlée, dernière manifestation publique déjà jouée les 6–7 octobre ; semaine 7 ouverte, évolution autonome à traiter causalement au prochain créneau pertinent, sans présumer une rencontre ni la suite. Flitwick reçoit les organisateurs à 16h ; choix du format et mesures d’équité en attente, aucun arbitrage obtenu. Réponses Eleanor, offre Wycliffe, réforme et vote Goyle toujours non établis. Prochains créneaux Wren 17h, Abracadabra 20h et clôture du fond lundi. Aucun temps ni résultat ultérieur présumé.

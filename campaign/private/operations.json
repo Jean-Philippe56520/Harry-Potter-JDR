@@ -38,5 +38,30 @@
     "kind": "continuity_save",
     "visibility": "private",
     "note": "Arbitrage joueur, résultats historiques acceptés, aucun nouveau tirage."
+  },
+  "save-rev47-1983-10-10-1600": {
+    "status": "committed",
+    "expected_sha": "f321ca2ca883eaf85600a8a2cfc9e2480ed10ff3",
+    "revision": 47,
+    "kind": "continuity_save",
+    "visibility": "private",
+    "note": "Faits joués 9–10 octobre, RNG système Python secrets effectif, id stables, aucune relance, clôture fond et hebdo, rencontre ouverte.",
+    "roll_ids": [
+      "1983-10-09-coupe-S",
+      "1983-10-09-coupe-G",
+      "1983-10-09-coupe-R",
+      "1983-10-09-coupe-R-annee",
+      "1983-10-09-coupe-P",
+      "1983-10-09-coupe-P-annee",
+      "1983-10-09-hebdo-S-merite",
+      "1983-10-09-hebdo-S-perte",
+      "1983-10-09-hebdo-G-merite",
+      "1983-10-09-hebdo-G-perte",
+      "1983-10-09-hebdo-R-merite",
+      "1983-10-09-hebdo-R-perte",
+      "1983-10-09-hebdo-P-merite",
+      "1983-10-09-hebdo-P-perte",
+      "1983-10-10-cours-flitwick-wingardium-anneaux-lucius"
+    ]
   }
 }

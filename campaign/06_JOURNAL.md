@@ -1768,3 +1768,8 @@ Finestra premier jet attesté 11/75, acquis ; anciens 18/75 et Animagus 15/25, 8
 
 ## Révision 46 — arbitrage de finalité des jets
 Le joueur valide les résultats annoncés antérieurement malgré l'absence de trace technique retrouvée. Coche Animagus du 8 octobre et coche Magie noire du 3 octobre rétablies, une par compétence ; aucun gain immédiat. Finestra acquis une seule fois sur réussite initiale annoncée 18/75 ; tirage ultérieur 11/75 conservé au ledger comme historique sans effet supplémentaire. Fond lundi conservé. Aucun jet nouveau, aucune relance, aucun temps avancé. Les cours sans résultat annoncé restent sans gain inventé.
+
+
+## Révision 47 — 9 octobre 19h au 10 octobre 1983 16h
+- Dimanche ancrage 20–21h : +1h, total 5/60h ; pas de jet avant jalon. Fond Coupe S0 G0 R−10 P+10 ; totaux documentés S75 G45 R15 P60. Clôture hebdomadaire 9 octobre : aucune occasion ouverte, pas de point nominatif. Neal P+5 mérite provisoire seulement à partir du lundi 10 (réputation et progrès répétés observés, aucun point automatique ni aptitude permanente). 
+- Lundi matin, cours Flitwick : Wingardium Leviosa sphère de cuivre entre trois anneaux, E32−10 précision=22, 40/22 échec, aucune blessure, récompense, nouvelle coche ou maîtrise. Autres cours ordinaires sans gain mécanique. À 16h rencontre Flitwick, Edmund, Éléonore, Victoria et Lucius : le professeur pose la question du format de première édition et de l’équité entre années ; aucun règlement accepté. Reprise sur sa question. Wren 17h, Abracadabra 20h non effectués. PV9/9 fougue0/5 argent inchangé.
