@@ -1436,3 +1436,7 @@ Fond dimanche et bilan hebdomadaire résolus réellement, aucune occasion nomina
 - Tradition familiale Ashcroft explicitée par joueur : discrétion et secret jusqu'au moment adéquat. Calder reconnaît la réputation sans confiance inconditionnelle. Pas de modification mécanique ni réécriture historique.
 - Flitwick soumet et obtient validation de la direction vendredi ; sélection par année plutôt que fourchettes à plafonds : un représentant chacune des sept années, pour chaque maison. Les professeurs arbitrent la sécurité ; date de l'épreuve et sélections à venir. Affichage public samedi 8h, Edmund attire l'attention de Lucius ; arrêter avant choix. Les maisons définissent leurs sélections indépendamment. Ni qualification ni mérite attribués. Pas d'autre échéance privée activée entre jeudi 13 midi et samedi 15 à 8h. Toutes échéances ultérieures restent conditionnelles.
 - Fonds Coupe clôturés 13–14 (ledger) ; prochain samedi. Aucune clôture de période. Prochains apprentissages du planning à poursuivre seulement à la reprise.
+
+
+## Actualisation active MJ — rev54, samedi 15 octobre 1983, 8h05
+- Lucius réserve son choix de candidature jusqu'à la présentation officielle de Rogue ; aucun dossier ou inscription. Edmund veut se présenter à la sélection des deuxièmes années. Rogue et sa direction de maison doivent préciser les modalités selon leur initiative, sans présumer du résultat ni de la candidature. Les calendriers concurrents et l'intrigue médicale continuent indépendamment ; aucun nouvel événement secret résolu ce tour.

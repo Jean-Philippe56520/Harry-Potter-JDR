@@ -12,11 +12,11 @@
       }
     },
     "knowledge:relic_tournament": {
-      "value": "Coauteur, propositions consolidées le 10 octobre, deux formats encore concurrents, classement maisons, aucune approbation.",
-      "as_of": "1983-10-10",
+      "value": "Samedi 15 octobre : tournoi autorise, format 28 participants, un eleve par annee et par maison. Edmund annonce vouloir se presenter aux selections de deuxieme annee ; Lucius attend les modalites officielles de Rogue. Aucune candidature enregistree ni selection effectuee.",
+      "as_of": "1983-10-15",
       "source": {
         "path": "campaign/06_JOURNAL.md",
-        "section": "Révision 48"
+        "section": "Révision 54"
       }
     },
     "objective:mobilicorpus": {

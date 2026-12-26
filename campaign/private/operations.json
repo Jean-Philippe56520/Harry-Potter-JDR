@@ -163,5 +163,14 @@
       "1983-10-14-coupe-R",
       "1983-10-14-coupe-P"
     ]
+  },
+  "save-rev54-1983-10-15-0805": {
+    "status": "committed",
+    "expected_sha": "6108a058331bfe7f687a3c9018b2a1beb4156424",
+    "revision": 54,
+    "kind": "continuity_save_scene",
+    "visibility": "private",
+    "note": "Lucius differe sa position avant l'annonce officielle de Rogue; Edmund souhaite candidater. Aucun jet, aucune selection.",
+    "roll_ids": []
   }
 }
