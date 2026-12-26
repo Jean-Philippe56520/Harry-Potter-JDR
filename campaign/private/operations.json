@@ -107,5 +107,14 @@
       "1983-10-12-neal-abracadabra-magie-noire",
       "1983-10-12-neal-comparaison-traites-magie-noire"
     ]
+  },
+  "save-rev50-1983-10-12-1710": {
+    "status": "committed",
+    "expected_sha": "b30569cd371a7476248a92a89ac0693b826f1904",
+    "revision": 50,
+    "kind": "continuity_save",
+    "visibility": "private",
+    "note": "Transmission des hypothèses à Calder et remise du courrier urgent anonymisé à Béatrix ; aucune résolution aléatoire nouvelle.",
+    "roll_ids": []
   }
 }
