@@ -625,5 +625,198 @@
     "modifier": 0,
     "fougue": 0,
     "secret": false
+  },
+  {
+    "id": "1983-10-15-1705-cecily-bibliotheque",
+    "sides": 100,
+    "result": 87,
+    "threshold": 53,
+    "skill": "Bibliothèque",
+    "base": 53,
+    "modifier": 0,
+    "fougue": 0,
+    "secret": false
+  },
+  {
+    "id": "1983-10-16-1000-fourchelangue",
+    "sides": 100,
+    "result": 1,
+    "threshold": 20,
+    "skill": "Fourchelangue",
+    "base": 20,
+    "modifier": 0,
+    "fougue": 0,
+    "critical": true,
+    "secret": false
+  },
+  {
+    "id": "1983-10-17-cours-reparo",
+    "sides": 100,
+    "result": 72,
+    "threshold": 27,
+    "skill": "Enchantements",
+    "base": 32,
+    "modifier": -5,
+    "fougue": 0,
+    "secret": false
+  },
+  {
+    "id": "1983-10-17-1700-wren-enchantements",
+    "sides": 100,
+    "result": 65,
+    "threshold": 42,
+    "skill": "Enchantements",
+    "base": 32,
+    "modifier": 10,
+    "fougue": 0,
+    "secret": false
+  },
+  {
+    "id": "1983-10-15-coupe-S",
+    "sides": 100,
+    "result": 82,
+    "secret": true
+  },
+  {
+    "id": "1983-10-15-coupe-S-annee",
+    "sides": 7,
+    "result": 2,
+    "secret": true
+  },
+  {
+    "id": "1983-10-15-coupe-G",
+    "sides": 100,
+    "result": 11,
+    "secret": true
+  },
+  {
+    "id": "1983-10-15-coupe-R",
+    "sides": 100,
+    "result": 63,
+    "secret": true
+  },
+  {
+    "id": "1983-10-15-coupe-R-annee",
+    "sides": 7,
+    "result": 7,
+    "secret": true
+  },
+  {
+    "id": "1983-10-15-coupe-P",
+    "sides": 100,
+    "result": 62,
+    "secret": true
+  },
+  {
+    "id": "1983-10-15-coupe-P-annee",
+    "sides": 7,
+    "result": 4,
+    "secret": true
+  },
+  {
+    "id": "1983-10-16-coupe-S",
+    "sides": 100,
+    "result": 81,
+    "secret": true
+  },
+  {
+    "id": "1983-10-16-coupe-S-annee",
+    "sides": 7,
+    "result": 3,
+    "secret": true
+  },
+  {
+    "id": "1983-10-16-coupe-G",
+    "sides": 100,
+    "result": 56,
+    "secret": true
+  },
+  {
+    "id": "1983-10-16-coupe-R",
+    "sides": 100,
+    "result": 91,
+    "secret": true
+  },
+  {
+    "id": "1983-10-16-coupe-R-annee",
+    "sides": 7,
+    "result": 4,
+    "secret": true
+  },
+  {
+    "id": "1983-10-16-coupe-P",
+    "sides": 100,
+    "result": 42,
+    "secret": true
+  },
+  {
+    "id": "1983-10-16-hebdo-S-merite",
+    "sides": 100,
+    "result": 69,
+    "threshold": 15,
+    "secret": true
+  },
+  {
+    "id": "1983-10-16-hebdo-S-perte",
+    "sides": 100,
+    "result": 52,
+    "threshold": 10,
+    "secret": true
+  },
+  {
+    "id": "1983-10-16-hebdo-G-merite",
+    "sides": 100,
+    "result": 30,
+    "threshold": 10,
+    "secret": true
+  },
+  {
+    "id": "1983-10-16-hebdo-G-perte",
+    "sides": 100,
+    "result": 75,
+    "threshold": 10,
+    "secret": true
+  },
+  {
+    "id": "1983-10-16-hebdo-R-merite",
+    "sides": 100,
+    "result": 93,
+    "threshold": 30,
+    "secret": true
+  },
+  {
+    "id": "1983-10-16-hebdo-R-perte",
+    "sides": 100,
+    "result": 5,
+    "threshold": 5,
+    "secret": true
+  },
+  {
+    "id": "1983-10-16-hebdo-P-merite",
+    "sides": 100,
+    "result": 35,
+    "threshold": 10,
+    "secret": true
+  },
+  {
+    "id": "1983-10-16-hebdo-P-perte",
+    "sides": 100,
+    "result": 80,
+    "threshold": 10,
+    "secret": true
+  },
+  {
+    "id": "1983-10-16-hebdo-R-perte-origine",
+    "sides": 5,
+    "result": 5,
+    "secret": true
+  },
+  {
+    "id": "1983-10-16-hebdo-R-perte-discretion",
+    "sides": 100,
+    "result": 80,
+    "threshold": 25,
+    "skill": "Discrétion",
+    "secret": true
   }
 ]

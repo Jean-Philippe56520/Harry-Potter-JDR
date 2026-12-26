@@ -193,5 +193,42 @@
     "visibility": "private",
     "note": "Inscription officielle Lucius et Edmund au tournoi, demande de reconnaissance du mérite suggérée et engagement de rivalité amicale confirmé. Aucun jet ni progression temporelle au-delà de 13h35.",
     "roll_ids": []
+  },
+  "save-rev57-1983-10-17-1815": {
+    "status": "committed",
+    "expected_sha": "7498393b6ff20a59cee937bb172cc36e4e1e6d8d",
+    "revision": 57,
+    "kind": "continuity_save_acceleration",
+    "visibility": "private",
+    "note": "Recherches et apprentissages résolus 15–17 ; fonds et hebdomadaire 16 clôturés ; arrêt à l'épreuve de précision avant décision.",
+    "roll_ids": [
+      "1983-10-15-1705-cecily-bibliotheque",
+      "1983-10-16-1000-fourchelangue",
+      "1983-10-17-cours-reparo",
+      "1983-10-17-1700-wren-enchantements",
+      "1983-10-15-coupe-S",
+      "1983-10-15-coupe-S-annee",
+      "1983-10-15-coupe-G",
+      "1983-10-15-coupe-R",
+      "1983-10-15-coupe-R-annee",
+      "1983-10-15-coupe-P",
+      "1983-10-15-coupe-P-annee",
+      "1983-10-16-coupe-S",
+      "1983-10-16-coupe-S-annee",
+      "1983-10-16-coupe-G",
+      "1983-10-16-coupe-R",
+      "1983-10-16-coupe-R-annee",
+      "1983-10-16-coupe-P",
+      "1983-10-16-hebdo-S-merite",
+      "1983-10-16-hebdo-S-perte",
+      "1983-10-16-hebdo-G-merite",
+      "1983-10-16-hebdo-G-perte",
+      "1983-10-16-hebdo-R-merite",
+      "1983-10-16-hebdo-R-perte",
+      "1983-10-16-hebdo-P-merite",
+      "1983-10-16-hebdo-P-perte",
+      "1983-10-16-hebdo-R-perte-origine",
+      "1983-10-16-hebdo-R-perte-discretion"
+    ]
   }
 }
