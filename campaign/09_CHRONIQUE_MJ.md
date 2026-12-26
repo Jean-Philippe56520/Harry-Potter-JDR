@@ -1420,3 +1420,7 @@ Fond dimanche et bilan hebdomadaire résolus réellement, aucune occasion nomina
 
 ## Actualisation active MJ — rev50, mercredi 12 octobre 1983 vers 17h10
 - Calder a reçu les hypothèses de Lucius et prévoit concertation Dumbledore/Flitwick/Pomfresh ce soir. Pas de preuve d'une restitution possible ni de délai patient communiqué. Lettre urgente de Lucius à Béatrix remise à Calder ; contenu anonymisé, expédition prioritaire à assurer par le professeur. Suivre livraison et réponse selon disponibilité réelle et moyens de correspondance ; aucune réponse anticipée. Aucun changement de l'état de Neal non joué. Séance Cecily prévue 17h, pas encore jouée ; continuer agenda et ne pas anticiper les résultats.
+
+
+## Actualisation active MJ — rev51, mercredi 12 octobre 1983 vers 18h55
+- Séance Cecily 17h20–18h55 : protocole théorique Wren proposé, son accord et toute expérience encore à solliciter ; Cecily ne sait que le malaise non nominatif d'un élève, aucun accès aux secrets de l'amulette. Pas de jet, gain ou conclusion. Flitwick, informé par Calder de l'enquête, vient demander un entretien privé à Lucius ; son propos précis et les conclusions de la concertation ne sont pas encore joués. Neal reste sous garde médicale sans nouvelle évolution constatée par Lucius, lettre Béatrix réponse non connue. Ne pas imposer l'issue de l'amulette ou la participation de Lucius. Absentéisme aux cours du 12 : possible suivi ordinaire, aucune sanction rétroactive. Abracadabra 20h et fond à résoudre si temps franchi, en respectant l'arrêt de scène.

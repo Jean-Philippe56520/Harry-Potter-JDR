@@ -116,5 +116,14 @@
     "visibility": "private",
     "note": "Transmission des hypothèses à Calder et remise du courrier urgent anonymisé à Béatrix ; aucune résolution aléatoire nouvelle.",
     "roll_ids": []
+  },
+  "save-rev51-1983-10-12-1855": {
+    "status": "committed",
+    "expected_sha": "8532ab85b1989f210111c2010081b565db0b0836",
+    "revision": 51,
+    "kind": "continuity_save",
+    "visibility": "private",
+    "note": "Séance Cecily théorique, discrétion sur Neal, venue Flitwick à 18h55 ; aucun jet, aucune clôture du fond.",
+    "roll_ids": []
   }
 }
