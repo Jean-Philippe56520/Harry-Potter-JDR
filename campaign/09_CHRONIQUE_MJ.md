@@ -1464,3 +1464,18 @@ Correction de continuité : Rogue retient Lucius Ashcroft pour la deuxième ann�
 ## Actualisation MJ rev60 — Ashcroft et Davenant
 17 octobre 1983, vers 19h25, après dîner : Lucius a rejoint Cecily et Éléonore à Serdaigle, discuté Coupe et Neal, puis salué les élèves. Lucius confirme que sa mère accepte en principe un séjour aux prochaines vacances sous réserve de l'accord du père de Cecily ; Cecily a écrit et attend sa réponse. Lucius apprécie particulièrement Cecily, pense souvent à elle et en a déjà parlé à sa mère (précision explicite du joueur). Collaboration et amitié établies, sentiments réciproques non présumés. Bonnes relations avec Alistair, sans loyauté inconditionnelle. Le litige adulte des trois dossiers reste ouvert, sans réconciliation acquise.
 Suivre prospectivement la visibilité croissante de la fréquentation scolaire et extrascolaire, les réactions individuelles des pairs et adultes selon leur connaissance effective, les intérêts des lignées et l'évolution du litige documentaire. Les traditionalistes peuvent spéculer sur un rapprochement familial à long terme, sans engagement, pression romantique imposée ni issue prédéterminée. Respecter l'âge des enfants et leur autonomie ; distinguer affection, amitié, réputation et diplomatie familiale. Alistair peut faciliter les échanges ou exprimer des réserves selon ses propres intérêts. Ne pas inventer de réponse parentale, de rumeur déjà diffusée, de preuve ou de résolution du contentieux. Traiter les réponses et évolutions aux échéances plausibles.
+
+## Actualisation MJ rev61
+Liste nominative rétablie par le joueur, 27/28 confirmés, sans rejouer les sélections. Publication prévue le 18 octobre au matin. Première année Poufsouffle reportée par Chourave ; Elowen Bracken non confirmée, Neal sans place réservée.
+
+| Année | Serpentard | Gryffondor | Serdaigle | Poufsouffle |
+|---|---|---|---|---|
+| 1 | Merryn Glynn | Tamsin Wrenlow | Nerys Quill | En attente |
+| 2 | Lucius Ashcroft | Charlotte Abbott | Cressida Malkin | Daisy Fenwick |
+| 3 | Imelda Baddock | Jago Wicks | Éléonore Marchbanks | Arthur Marshwick |
+| 4 | Iona Darby | Hugh Alderwick | Hester Marlowby | Rosemary Cottrell |
+| 5 | Phaedra Goyle | Freya Keating | Cecily Davenant | Pippa Hazelbrook |
+| 6 | Lionel Sykes | Fiona Brackenby | Celia Hartwick | Owen Tanglewood |
+| 7 | Marcus Avery | Orla McKinnon | Sabine Fairbairn | Daphne Hartley |
+
+Alistair et Edmund non sélectionnés. Lucius envisage l'attaque, reconnaissance des QG et priorité tactique Poufsouffle ; aucune affectation définitive. Réunion annoncée mardi après dîner par Victoria. Aucun nouveau jet ni gain ni changement temporel imputable à cette consolidation.

@@ -247,5 +247,13 @@
     "kind": "narrative_consolidation",
     "note": "17 octobre 1983, vers 19h25, après dîner : Lucius a rejoint Cecily et Éléonore à Serdaigle, discuté Coupe et Neal, puis salué les élèves. Lucius confirme que sa mère accepte en principe un séjour aux prochaines vacances sous réserve de l'accord du père de Cecily ; Cecily a écrit et attend sa réponse. Lucius apprécie particulièrement Cecily, pense souvent à elle et en a déjà parlé à sa mère (précision explicite du joueur). Collaboration et amitié établies, sentiments réciproques non présumés. Bonnes relations avec Alistair, sans loyauté inconditionnelle. Le litige adulte des trois dossiers reste ouvert, sans réconciliation acquise.",
     "roll_ids": []
+  },
+  "save-rev61-tournoi-liste": {
+    "status": "committed",
+    "expected_sha": "0c67987eaed87edf2fe2ee8fd6e04ae0d99ae8c2",
+    "revision": 61,
+    "kind": "continuity_correction",
+    "note": "Liste nominative rétablie par le joueur, 27/28 confirmés, sans rejouer les sélections. Publication prévue le 18 octobre au matin. Première année Poufsouffle reportée par Chourave ; Elowen Bracken non confirmée, Neal sans place réservée.\n\n| Année | Serpentard | Gryffondor | Serdaigle | Poufsouffle |\n|---|---|---|---|---|\n| 1 | Merryn Glynn | Tamsin Wrenlow | Nerys Quill | En attente |\n| 2 | Lucius Ashcroft | Charlotte Abbott | Cressida Malkin | Daisy Fenwick |\n| 3 | Imelda Baddock | Jago Wicks | Éléonore Marchbanks | Arthur Marshwick |\n| 4 | Iona Darby | Hugh Alderwick | Hester Marlowby | Rosemary Cottrell |\n| 5 | Phaedra Goyle | Freya Keating | Cecily Davenant | Pippa Hazelbrook |\n| 6 | Lionel Sykes | Fiona Brackenby | Celia Hartwick | Owen Tanglewood |\n| 7 | Marcus Avery | Orla McKinnon | Sabine Fairbairn | Daphne Hartley |\n\nAlistair et Edmund non sélectionnés. Lucius envisage l'attaque, reconnaissance des QG et priorité tactique Poufsouffle ; aucune affectation définitive. Réunion annoncée mardi après dîner par Victoria. Aucun nouveau jet ni gain ni changement temporel imputable à cette consolidation.",
+    "roll_ids": []
   }
 }
